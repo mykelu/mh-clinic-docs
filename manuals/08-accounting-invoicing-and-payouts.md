@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](02-scheduling-and-hmo-operations.md) · [BI & Reports](06-reporting-and-analytics-guide.md) · [Finance Persona Guide](../personas/08-hmo-billing-and-finance-officer.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -105,6 +105,10 @@ These captures show the separate Accounting workspace, not the Clinic payer desk
 ![Accounting Transactions and reports screen showing guided transaction entry alongside a PHP cash flow report](../assets/screenshots/accounting-cash-flow.png)
 
 *Synthetic operator-training capture, November 2026. Confirm the book, date window, and branch filter when reviewing operating cash movement and ending balances.*
+
+## Obligation calendar record examples
+
+The [short deck library](../decks/04-persona-feature-library.md) separates owner and finance administrator scheduling, sourced deadline changes and internal completion records. Five additional grant combinations have their own read-only calendar, empty-overdue, completed-history and past-cutoff examples. Applying an earlier cutoff changes the view of recorded evidence and removes operator actions at that cutoff; returning to today retains the same book grants. These fictional examples do not calculate statutory deadlines, submit filings or verify agency acceptance. Confirm legal requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
 ---
 

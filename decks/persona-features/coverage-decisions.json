@@ -970,6 +970,195 @@
         "variant": "action"
       },
       "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "08a9dce57d411964170f",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        },
+        {
+          "plan_key": "314d11c1a42ae3596dd2",
+          "route": "/obligations",
+          "feature": "Schedule obligation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Schedule and reopen an internal obligation record",
+        "variant": "action"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5784f1561ecae5a961b1",
+          "route": "/obligations",
+          "feature": "Adjust deadline",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Adjust a recorded deadline with a source and reason",
+        "variant": "action"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e187a66dc8b82546e879",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        },
+        {
+          "plan_key": "3348cf2d259883e4fe3c",
+          "route": "/obligations",
+          "feature": "Schedule obligation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Schedule and reopen an internal obligation record",
+        "variant": "action"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "94172c68ec3c87357e4c",
+          "route": "/obligations",
+          "feature": "Adjust deadline",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Adjust a recorded deadline with a source and reason",
+        "variant": "action"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dc91d51c18579f13b260",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        },
+        {
+          "plan_key": "f3e918240ca5fa694f68",
+          "route": "/obligations",
+          "feature": "Record completion",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Read the obligation calendar without operator controls",
+        "variant": "review"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6c3b13896c15a7345b3d",
+          "route": "/obligations",
+          "feature": "Apply calendar cutoff — Obligations calendar",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Inspect a past calendar cutoff and return to today",
+        "variant": "review"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "194cb94b6d69684be16d",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Read the obligation calendar without operator controls",
+        "variant": "review"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ce6259d12de931ecd9ef",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Read the obligation calendar without operator controls",
+        "variant": "review"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d590313151776934aee6",
+          "route": "/obligations",
+          "feature": "Obligations calendar",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/obligations",
+        "feature": "Read the obligation calendar without operator controls",
+        "variant": "review"
+      },
+      "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
     }
   ]
 }

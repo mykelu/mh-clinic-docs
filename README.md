@@ -54,6 +54,8 @@ Neurologist and medical acupuncturist decks distinguish dedicated chart entry, s
 
 Protocol-reference decks separate administrator draft preparation, clinical publication and retirement, and current chart choices. They also show the preparation/review workspace boundaries and keep references separate from consent and procedure recording.
 
+Accounting obligation guides distinguish owner and finance administrator record changes from five read-only grant combinations. Separate decks cover overdue filters, retained completion history and past calendar cutoffs; the calendar records team-entered evidence and does not submit filings or calculate legal deadlines.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

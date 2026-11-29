@@ -9925,5 +9925,2561 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b47994b7e30458a9ce8fbdf0f4d3fcb19d1ed1233e2f3ae08006b9b0998228bf",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record",
+      "Adjust a recorded deadline with a source and reason",
+      "Record and reopen internal completion evidence",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 1,
+      "Adjust a recorded deadline with a source and reason": 1,
+      "Record and reopen internal completion evidence": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "entry"
+      ],
+      "Adjust a recorded deadline with a source and reason": [
+        "entry"
+      ],
+      "Record and reopen internal completion evidence": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record",
+      "Adjust a recorded deadline with a source and reason",
+      "Record and reopen internal completion evidence",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 1,
+      "Adjust a recorded deadline with a source and reason": 1,
+      "Record and reopen internal completion evidence": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "entry"
+      ],
+      "Adjust a recorded deadline with a source and reason": [
+        "entry"
+      ],
+      "Record and reopen internal completion evidence": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-schedule-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b0e9216b773cf92697c6004383eea2fad2ec05a5c7b8ccf8bd4d77e4db809dcc",
+    "alt": "Schedule obligation contains the fictional title, manually entered date, Manual channel and source.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 2
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-scheduled-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native schedule action confirms Record saved.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-scheduled-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c3dd45fb9f86593f9d77d6628fff2d2488c24c862f0da2f23f62a89ba780fc02",
+    "alt": "After reload, the intended fictional obligation title remains in the calendar.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-scheduled-status-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f94e620df1f59ee20950f363f29cf32af01d3742eb9929f7674842d1ca50d056",
+    "alt": "After reload, the fictional obligation’s status remains scheduled.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-adjust-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4914a5c23106d944ce1142b74d4f15d5ae6e2a4bacd146bb8bffcfdebe694e17",
+    "alt": "Adjust deadline contains the selected obligation, revised date, fictional source and reason.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 2
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-adjusted-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native deadline-change action confirms Record saved.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 3
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-adjusted-source-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "27c520838392998d23fa94bd205299e61f5714abef0546905519ffd2c587a72e",
+    "alt": "The reloaded Source cell retains original context alongside the revised notice and change reason.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 3
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-complete-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3768e6df6d3328a5a328d87d5fa83fa1ae94e5ba62e9f60247b6e0796719da65",
+    "alt": "Record completion contains the intended obligation and fictional evidence reference.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 2
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-completed-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native internal-completion action confirms Record saved.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-completed-evidence-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "80a85e2ee7a7085933863957310e35b6146712545cb105c2f75c06230ef990d5",
+    "alt": "Reloaded completion evidence retains the fictional internal reference.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9e1db25670da282431d6c9240fac156a10eaba91c8648e9fa0da092c7e9d9d06",
+    "alt": "The completion record’s filing history retains the earlier fictional deadline-change reason.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "702241a443dc3852ec0d46afa59c556a663a16465c3f96f2938cd44a0c82d6d4",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-owner-returned-controls-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6cb8bf2522c268f6d0ccf190491362f16bd7d45f8df87c7695ea110683b5fa37",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "13c53fb179aa939584642f936d45431c78d9e785d0342c448481ba0fc5348bbb",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record",
+      "Adjust a recorded deadline with a source and reason",
+      "Record and reopen internal completion evidence",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 1,
+      "Adjust a recorded deadline with a source and reason": 1,
+      "Record and reopen internal completion evidence": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "entry"
+      ],
+      "Adjust a recorded deadline with a source and reason": [
+        "entry"
+      ],
+      "Record and reopen internal completion evidence": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record",
+      "Adjust a recorded deadline with a source and reason",
+      "Record and reopen internal completion evidence",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 1,
+      "Adjust a recorded deadline with a source and reason": 1,
+      "Record and reopen internal completion evidence": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "entry"
+      ],
+      "Adjust a recorded deadline with a source and reason": [
+        "entry"
+      ],
+      "Record and reopen internal completion evidence": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-schedule-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b95004ef19188abed9024b457c181c5e398c7db369d6905ac76e1b07526c9d44",
+    "alt": "Schedule obligation contains the fictional title, manually entered date, Manual channel and source.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 2
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-scheduled-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native schedule action confirms Record saved.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-scheduled-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cfc25da2f7d4d282db63aa97fd6d27dd7562099b1eee1710a631bbf54617cd8e",
+    "alt": "After reload, the intended fictional obligation title remains in the calendar.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-scheduled-status-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0d95eb01dcdf708e186d3e908303f4afef2258bc3a6e19df89b4fd54446c65e6",
+    "alt": "After reload, the fictional obligation’s status remains scheduled.",
+    "guide_features": [
+      "Schedule and reopen an internal obligation record"
+    ],
+    "guide_steps": {
+      "Schedule and reopen an internal obligation record": 3
+    },
+    "guide_phases": {
+      "Schedule and reopen an internal obligation record": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-adjust-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "14267920b6f90fd0969aac041ef65084bb125a649848d9c942feb0c7cbe890ab",
+    "alt": "Adjust deadline contains the selected obligation, revised date, fictional source and reason.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 2
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-adjusted-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native deadline-change action confirms Record saved.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 3
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-adjusted-source-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9bc4c7d29ef7b2dd1e6aae6339cdbfd65539d50053ebd33ec8176cc5aa17122e",
+    "alt": "The reloaded Source cell retains original context alongside the revised notice and change reason.",
+    "guide_features": [
+      "Adjust a recorded deadline with a source and reason"
+    ],
+    "guide_steps": {
+      "Adjust a recorded deadline with a source and reason": 3
+    },
+    "guide_phases": {
+      "Adjust a recorded deadline with a source and reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-complete-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70e1beeca3039110c02dcdf18c04d091b6e6c81998d2c00ddb0d58521d37088a",
+    "alt": "Record completion contains the intended obligation and fictional evidence reference.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 2
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-completed-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native internal-completion action confirms Record saved.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-completed-evidence-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "47782e7b780062733d8ed985bc60d75fd760d72b1ac226d3f04e1967850700cf",
+    "alt": "Reloaded completion evidence retains the fictional internal reference.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "549eb461114b58c152be5058c12cfff1a440fe964e6284e0ff4a2e354d77e282",
+    "alt": "The completion record’s filing history retains the earlier fictional deadline-change reason.",
+    "guide_features": [
+      "Record and reopen internal completion evidence"
+    ],
+    "guide_steps": {
+      "Record and reopen internal completion evidence": 3
+    },
+    "guide_phases": {
+      "Record and reopen internal completion evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "702241a443dc3852ec0d46afa59c556a663a16465c3f96f2938cd44a0c82d6d4",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-admin-returned-controls-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cb183c9c247e36e9eb7df7a4d2f551693acc4f40dec38e77780605e12e457496",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c7674b429b8f001a579af2e5984c865a06a8ff160293848df78aadbcb3288406",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-completed-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bfe2a74b4314f4e53071dc557940570826af9fa8a679de35095bb222c0c63b9",
+    "alt": "The read-only calendar exposes the retained fictional completed obligation.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 2
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-overdue-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70d54773901cfc0ac1b56eb74e3e0b8bee212f6e6393eea990cc8e7ef925a6ca",
+    "alt": "The overdue filter shows no obligations for the selected book and current cutoff.",
+    "guide_features": [
+      "Interpret an empty overdue-obligations filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty overdue-obligations filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-completed-filter-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "05c8ff5ae6ef4dd852bf9021d757e2414c0374a807f178e0210ea34fc0c21979",
+    "alt": "Show obligations is set to Completed for the retained-record review.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 3,
+      "Interpret an empty overdue-obligations filter": 3,
+      "Review completed obligations and their recorded history": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "result"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "result"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e458d5e3930f9fdd1648341dbd83706d9d9739052460ac53ce85e4104eb32136",
+    "alt": "Deadline changes retains Synthetic owner deadline correction for the fictional completed record.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 2
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-completion-summary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3ce4f6a48db7b03231068957971ac8eab8770132965107c34924ec6f9f5df0af",
+    "alt": "The fictional completion summary retains its entered internal evidence reference.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 3
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8e75835b7ed63592870cf80c4929958b2955143e02c28287a0371d8ec606c21b",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-bookkeeper-returned-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2245bf3db2a8652b2f3baa6e0257eab1a864b09dd52434eb7cf3473d723ced8e",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "74ea76d81b908c700e0e78558c3735d3d22025975893851b4fa2de3f3d17f330",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-completed-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bfe2a74b4314f4e53071dc557940570826af9fa8a679de35095bb222c0c63b9",
+    "alt": "The read-only calendar exposes the retained fictional completed obligation.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 2
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-overdue-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70d54773901cfc0ac1b56eb74e3e0b8bee212f6e6393eea990cc8e7ef925a6ca",
+    "alt": "The overdue filter shows no obligations for the selected book and current cutoff.",
+    "guide_features": [
+      "Interpret an empty overdue-obligations filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty overdue-obligations filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-completed-filter-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "05c8ff5ae6ef4dd852bf9021d757e2414c0374a807f178e0210ea34fc0c21979",
+    "alt": "Show obligations is set to Completed for the retained-record review.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 3,
+      "Interpret an empty overdue-obligations filter": 3,
+      "Review completed obligations and their recorded history": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "result"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "result"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e458d5e3930f9fdd1648341dbd83706d9d9739052460ac53ce85e4104eb32136",
+    "alt": "Deadline changes retains Synthetic owner deadline correction for the fictional completed record.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 2
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-completion-summary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3ce4f6a48db7b03231068957971ac8eab8770132965107c34924ec6f9f5df0af",
+    "alt": "The fictional completion summary retains its entered internal evidence reference.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 3
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8e75835b7ed63592870cf80c4929958b2955143e02c28287a0371d8ec606c21b",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-finance-approver-returned-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2245bf3db2a8652b2f3baa6e0257eab1a864b09dd52434eb7cf3473d723ced8e",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0991e213f859595b7057d12c8849c262bfff1f56f1a25b86eb383b30b38a1cad",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-completed-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bfe2a74b4314f4e53071dc557940570826af9fa8a679de35095bb222c0c63b9",
+    "alt": "The read-only calendar exposes the retained fictional completed obligation.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 2
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-overdue-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70d54773901cfc0ac1b56eb74e3e0b8bee212f6e6393eea990cc8e7ef925a6ca",
+    "alt": "The overdue filter shows no obligations for the selected book and current cutoff.",
+    "guide_features": [
+      "Interpret an empty overdue-obligations filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty overdue-obligations filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-completed-filter-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "05c8ff5ae6ef4dd852bf9021d757e2414c0374a807f178e0210ea34fc0c21979",
+    "alt": "Show obligations is set to Completed for the retained-record review.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 3,
+      "Interpret an empty overdue-obligations filter": 3,
+      "Review completed obligations and their recorded history": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "result"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "result"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e458d5e3930f9fdd1648341dbd83706d9d9739052460ac53ce85e4104eb32136",
+    "alt": "Deadline changes retains Synthetic owner deadline correction for the fictional completed record.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 2
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-completion-summary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3ce4f6a48db7b03231068957971ac8eab8770132965107c34924ec6f9f5df0af",
+    "alt": "The fictional completion summary retains its entered internal evidence reference.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 3
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8e75835b7ed63592870cf80c4929958b2955143e02c28287a0371d8ec606c21b",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-auditor-returned-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2245bf3db2a8652b2f3baa6e0257eab1a864b09dd52434eb7cf3473d723ced8e",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0b8c74f0cf6ad100519f181bc27d326e3d2a9ac06733e52cd5f68c4a1236bd21",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-completed-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bfe2a74b4314f4e53071dc557940570826af9fa8a679de35095bb222c0c63b9",
+    "alt": "The read-only calendar exposes the retained fictional completed obligation.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 2
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-overdue-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70d54773901cfc0ac1b56eb74e3e0b8bee212f6e6393eea990cc8e7ef925a6ca",
+    "alt": "The overdue filter shows no obligations for the selected book and current cutoff.",
+    "guide_features": [
+      "Interpret an empty overdue-obligations filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty overdue-obligations filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-completed-filter-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "05c8ff5ae6ef4dd852bf9021d757e2414c0374a807f178e0210ea34fc0c21979",
+    "alt": "Show obligations is set to Completed for the retained-record review.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 3,
+      "Interpret an empty overdue-obligations filter": 3,
+      "Review completed obligations and their recorded history": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "result"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "result"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e458d5e3930f9fdd1648341dbd83706d9d9739052460ac53ce85e4104eb32136",
+    "alt": "Deadline changes retains Synthetic owner deadline correction for the fictional completed record.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 2
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-completion-summary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3ce4f6a48db7b03231068957971ac8eab8770132965107c34924ec6f9f5df0af",
+    "alt": "The fictional completion summary retains its entered internal evidence reference.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 3
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8e75835b7ed63592870cf80c4929958b2955143e02c28287a0371d8ec606c21b",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-operator-returned-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2245bf3db2a8652b2f3baa6e0257eab1a864b09dd52434eb7cf3473d723ced8e",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The fictional selected-book header shows this account’s exact granted role combination.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f2800ad1f4a07f41b5596ac369ee98e3537e5d57cddd866622fd7c516466f752",
+    "alt": "The calendar identifies the fictional selected accounting book.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history",
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 1,
+      "Interpret an empty overdue-obligations filter": 1,
+      "Review completed obligations and their recorded history": 1,
+      "Inspect a past calendar cutoff and return to today": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ],
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-completed-title-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bfe2a74b4314f4e53071dc557940570826af9fa8a679de35095bb222c0c63b9",
+    "alt": "The read-only calendar exposes the retained fictional completed obligation.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 2
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-overdue-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "70d54773901cfc0ac1b56eb74e3e0b8bee212f6e6393eea990cc8e7ef925a6ca",
+    "alt": "The overdue filter shows no obligations for the selected book and current cutoff.",
+    "guide_features": [
+      "Interpret an empty overdue-obligations filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty overdue-obligations filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty overdue-obligations filter": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-completed-filter-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "05c8ff5ae6ef4dd852bf9021d757e2414c0374a807f178e0210ea34fc0c21979",
+    "alt": "Show obligations is set to Completed for the retained-record review.",
+    "guide_features": [
+      "Read the obligation calendar without operator controls",
+      "Interpret an empty overdue-obligations filter",
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Read the obligation calendar without operator controls": 3,
+      "Interpret an empty overdue-obligations filter": 3,
+      "Review completed obligations and their recorded history": 1
+    },
+    "guide_phases": {
+      "Read the obligation calendar without operator controls": [
+        "result"
+      ],
+      "Interpret an empty overdue-obligations filter": [
+        "result"
+      ],
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-history-reason-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e458d5e3930f9fdd1648341dbd83706d9d9739052460ac53ce85e4104eb32136",
+    "alt": "Deadline changes retains Synthetic owner deadline correction for the fictional completed record.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 2
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-completion-summary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3ce4f6a48db7b03231068957971ac8eab8770132965107c34924ec6f9f5df0af",
+    "alt": "The fictional completion summary retains its entered internal evidence reference.",
+    "guide_features": [
+      "Review completed obligations and their recorded history"
+    ],
+    "guide_steps": {
+      "Review completed obligations and their recorded history": 3
+    },
+    "guide_phases": {
+      "Review completed obligations and their recorded history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8e75835b7ed63592870cf80c4929958b2955143e02c28287a0371d8ec606c21b",
+    "alt": "Calendar as of displays the earlier selected date and offers Return to today.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-past-boundary-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f765a137f405016eaf826d9403d5c48401cca3e838cd83ac1f65d70b248e3b8f",
+    "alt": "The calendar explicitly identifies an earlier read-only cutoff and its historical evidence scope.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 2
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-returned-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/obligations",
+    "guide_routes": [
+      "/obligations"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer with isolated grants for a fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2245bf3db2a8652b2f3baa6e0257eab1a864b09dd52434eb7cf3473d723ced8e",
+    "alt": "Returning to today restores the current calendar view under the same book grants.",
+    "guide_features": [
+      "Inspect a past calendar cutoff and return to today"
+    ],
+    "guide_steps": {
+      "Inspect a past calendar cutoff and return to today": 3
+    },
+    "guide_phases": {
+      "Inspect a past calendar cutoff and return to today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

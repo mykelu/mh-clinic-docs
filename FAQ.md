@@ -197,6 +197,10 @@ No. The [neurology and acupuncture draft examples](decks/04-persona-feature-libr
 
 No. The [protocol-reference decks](decks/04-persona-feature-library.md) separate draft preparation from clinical publication and retirement; each workspace has its own controls. Selecting a published reference does not record consent or a procedure, and the retirement example checks future choices without demonstrating historical signed-chart behavior.
 
+## Accounting users: does recording completion prove an agency filing was accepted?
+
+No. The [obligation calendar decks](decks/04-persona-feature-library.md) show manually entered dates, sources and internal completion evidence, with separate role, filter and past-cutoff examples. The calendar does not calculate legal deadlines or submit filings, and an empty overdue filter is only a result for the selected book and date.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
