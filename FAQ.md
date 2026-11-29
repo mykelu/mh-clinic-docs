@@ -381,6 +381,10 @@ No. Separate [comparison guides](decks/04-persona-feature-library.md) show ficti
 
 No. The [queue and history guides](decks/04-persona-feature-library.md) distinguish **Ready for my review** from **All versions**. Withdrawn and Published records remain in history while the current eligible-review queue is empty. A separate later proposal is published; the initial withdrawn proposal is not restored.
 
+## CRM administrators: does a covered control mean every choice is illustrated?
+
+No. The coverage map links **Save access** to the checked [Manager grant](decks/persona-features/0072-crm-administrator-grant-manager-access-to-a-crm-workspace.md), **Merge contacts** to the [reviewed pair](decks/persona-features/0076-crm-administrator-merge-the-reviewed-crm-contact-pair.md), and **Record outcome** to the [declined retention outcome](decks/persona-features/0078-crm-administrator-record-a-declined-crm-retention-outcome.md). Other access changes, role combinations and disposition outcomes need separate evidence and guides.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

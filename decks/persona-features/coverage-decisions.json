@@ -2348,6 +2348,63 @@
         "variant": "action"
       },
       "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ca78cb957d3138ed2ed9",
+          "route": "/",
+          "feature": "Save access",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Grant Manager access to a CRM workspace",
+        "variant": "action"
+      },
+      "reason": "The same Administrator source control has a checked native Manager-grant task, with the prepared form, refreshed roster and separately checked recipient role. This mapping covers that Manager grant; removal and other role changes remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d5df3297928a1f786c71",
+          "route": "/",
+          "feature": "Merge contacts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Merge the reviewed CRM contact pair",
+        "variant": "action"
+      },
+      "reason": "The same Administrator source control has a checked native exact-pair merge task, reviewed confirmation, saved receipt and retained kept/unrelated records. This mapping does not infer Manager access, automatic matching or other merge/conflict outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2ec9ef4d4c75157472b8",
+          "route": "/",
+          "feature": "Record outcome",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Record a declined CRM retention outcome",
+        "variant": "action"
+      },
+      "reason": "The same Administrator source control has a checked native Declined outcome task, reason, saved receipt and retained history while the contact stays active. This mapping does not cover completed disposition, archive or deletion."
     }
   ]
 }

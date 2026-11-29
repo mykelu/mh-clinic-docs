@@ -99,6 +99,12 @@ The pending-read example deliberately holds a response: **Checking CRM status** 
 
 A separately scoped brand returns the instruction to ask the Clinic administrator to set up CRM status; configuration is not illustrated. A different appointment is preconfigured as cancelled with an existing request. Its native view says it is closed to new outreach requests, has no new-record control, rejects another record attempt and retains the prior history. The existing request remains readable and returns unconfirmed delivery. This does not demonstrate cancellation, reopening, deletion or delivery.
 
+## Reviewed CRM control coverage
+
+The source-discovered Administrator controls now point to three existing checked tasks: [grant Manager access](../decks/persona-features/0072-crm-administrator-grant-manager-access-to-a-crm-workspace.md), [merge the reviewed contact pair](../decks/persona-features/0076-crm-administrator-merge-the-reviewed-crm-contact-pair.md) and [record a declined retention outcome](../decks/persona-features/0078-crm-administrator-record-a-declined-crm-retention-outcome.md). Their existing synthetic screenshots show the prepared inputs and corresponding roster, merge receipt or outcome history.
+
+These mappings reuse the specific illustrated task. They do not establish other access changes, Manager-role merges, unreviewed contact matching, completed disposition or deletion. The declined retention example leaves the contact active; legal and retention decisions still require your organization’s review with a lawyer or the Data Protection Officer.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

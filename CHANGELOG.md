@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: CRM existing-task coverage mappings
+
+- Updated the wiki CRM coverage front door, FAQ, sidebar and changelog in wiki commit `44f61ddcb1de1dd136df664b0c233c5dd0fdbf8c`.
+- Mapped three Administrator controls to existing checked Manager-grant, reviewed contact-pair merge and declined-retention guides, with explicit limits on other roles and outcomes. The 382 decks and 1,006 reviewed captures are unchanged.
+- Reviewed consolidations now cover 145 source entries and 118 checked tasks. The authoring plan contains 1,436 paths, with 1,054 pending candidates. No new workflows, images or access claims are introduced by these mappings.
+
 ## 30 November 2026: Posting-rule author and reviewer guides
 
 - Updated the wiki posting-rule front door, FAQ, sidebar and changelog in wiki commit `31c2f45e8ea2c936f99aad49ab0c98d1402bbf52`.
