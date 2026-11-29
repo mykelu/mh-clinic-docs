@@ -5474,6 +5474,98 @@
     "exported": true
   },
   {
+    "plan_key": "dc3d4d9d40841a0b076d",
+    "id": "MHD-DCK-242",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Finance source intake controls",
+    "feature": "Pause a specific finance source with a recorded reason",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0242-bookkeeper-pause-a-specific-finance-source-with-a-recorded-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d54d50b7f13ceced7bc7",
+    "id": "MHD-DCK-243",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Finance source intake controls",
+    "feature": "Check manual-staging availability while a finance source is paused",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0243-bookkeeper-check-manual-staging-availability-while-a-finance-source-is-paused.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a6579671effde0a54933",
+    "id": "MHD-DCK-244",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Finance source intake controls",
+    "feature": "Resume a cleared finance source and verify staging availability",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0244-bookkeeper-resume-a-cleared-finance-source-and-verify-staging-availability.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c818b36f066a5e35ad66",
+    "id": "MHD-DCK-245",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Finance source intake controls",
+    "feature": "Review finance-source pause history without mapping controls",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0245-finance-approver-review-finance-source-pause-history-without-mapping-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",

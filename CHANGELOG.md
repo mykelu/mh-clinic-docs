@@ -8,6 +8,8 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added four source-control guides with 19 reviewed synthetic captures: reasoned pause, source-specific staging availability, reasoned resumption and reviewer history. Existing receipts remain available; no external delivery or automatic retry is inferred.
+- Updated the wiki source-control front door, FAQ, sidebar and changelog in wiki commit `67b992269ebd`.
 - Added 14 Finance Intake and journal-reversal guides with 44 individually reviewed synthetic captures. Native mapping, staging, independent acceptance/rejection, exact-source scope, disabled empty matches and saved links remain separate from journal reversal preparation/posting and reasoned evidence replacement. Two retained history entries preserve Current/Superseded context; the rejected source is a separate fictional record.
 - Recorded five additional source-entry consolidations into four user tasks, bringing the reviewed totals to 91 source entries and 65 checked tasks.
 - Preserved each deck’s revision and capture date across the Philippine Time date change.

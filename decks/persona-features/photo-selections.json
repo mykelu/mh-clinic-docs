@@ -16395,5 +16395,567 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The native book access card identifies the actual grants used to operate or review source intake.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason",
+      "Check manual-staging availability while a finance source is paused",
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 0,
+      "Check manual-staging availability while a finance source is paused": 0,
+      "Resume a cleared finance source and verify staging availability": 0
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "entry"
+      ],
+      "Check manual-staging availability while a finance source is paused": [
+        "entry"
+      ],
+      "Resume a cleared finance source and verify staging availability": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The native book context identifies the fictional selected book.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason",
+      "Check manual-staging availability while a finance source is paused",
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 0,
+      "Check manual-staging availability while a finance source is paused": 0,
+      "Resume a cleared finance source and verify staging availability": 0
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "detail"
+      ],
+      "Check manual-staging availability while a finance source is paused": [
+        "detail"
+      ],
+      "Resume a cleared finance source and verify staging availability": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The native book access card identifies the actual grants used to operate or review source intake.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 0
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The native book context identifies the fictional selected book.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 0
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-open-before-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eba538be462d0a7066e3746a62e2c553c86b578b38021fcaa3fb80c6a9d72bd7",
+    "alt": "The fictional book-level source mapping is Open before the pause.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 1
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-pause-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1d59eb0e7f37718605487148b0775ada0c0c3d496f499fd96814a030424ea559",
+    "alt": "Pause Crew intake selects the intended source and records its fictional audit reason.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 2
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-pause-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native pause action confirms Record saved.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 3
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-paused-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7c1eefde4995cb79e2c1fb38af369423df022a1b2182571a982f0c0c44c85f55",
+    "alt": "After reload, the same source is Paused with its saved audit reason.",
+    "guide_features": [
+      "Pause a specific finance source with a recorded reason",
+      "Check manual-staging availability while a finance source is paused",
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Pause a specific finance source with a recorded reason": 0,
+      "Check manual-staging availability while a finance source is paused": 1,
+      "Resume a cleared finance source and verify staging availability": 1
+    },
+    "guide_phases": {
+      "Pause a specific finance source with a recorded reason": [
+        "result"
+      ],
+      "Check manual-staging availability while a finance source is paused": [
+        "entry"
+      ],
+      "Resume a cleared finance source and verify staging availability": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-paused-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6cd5d10f4165560bcc9a99402c4209fe6e5cac7442a790d29bd40a4349e4dd72",
+    "alt": "Operator actions offers separate pause and resume forms when different mappings have different intake states.",
+    "guide_features": [
+      "Check manual-staging availability while a finance source is paused"
+    ],
+    "guide_steps": {
+      "Check manual-staging availability while a finance source is paused": 2
+    },
+    "guide_phases": {
+      "Check manual-staging availability while a finance source is paused": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-paused-other-source-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c383305399215cb25167554977b9861146d56905dfb15660ba3e38c51f6a004c",
+    "alt": "The staging Source selector still offers another open mapping while excluding the paused fictional source.",
+    "guide_features": [
+      "Check manual-staging availability while a finance source is paused"
+    ],
+    "guide_steps": {
+      "Check manual-staging availability while a finance source is paused": 0
+    },
+    "guide_phases": {
+      "Check manual-staging availability while a finance source is paused": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-paused-existing-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f2450ab03863596e0177815b54fead61ea290116fffdeea65903d5b305157475",
+    "alt": "The earlier fictional source receipt remains Pending while its mapping is paused.",
+    "guide_features": [
+      "Check manual-staging availability while a finance source is paused"
+    ],
+    "guide_steps": {
+      "Check manual-staging availability while a finance source is paused": 3
+    },
+    "guide_phases": {
+      "Check manual-staging availability while a finance source is paused": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77e2b92cabf0331ea613ce3a4f0353f316f4cccfae9022128b96d3cebf86f974",
+    "alt": "The review account’s Operator actions omit source pause and resume controls under its captured grants.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 1
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-preserved-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "95d06f663a66fe2038dc3b9bf3d33f4990fc1ce2df4dd2956874508d8d13d02e",
+    "alt": "The independent review account can still read the earlier Pending receipt while its source is paused.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 0
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-resume-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "03bf2263b04871cece6d84e8db28e020b9c1db194eeb85765faa52ae841d13aa",
+    "alt": "Resume Crew intake selects the paused source and a distinct fictional clearance reason.",
+    "guide_features": [
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Resume a cleared finance source and verify staging availability": 2
+    },
+    "guide_phases": {
+      "Resume a cleared finance source and verify staging availability": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-resume-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native resume action confirms Record saved.",
+    "guide_features": [
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Resume a cleared finance source and verify staging availability": 3
+    },
+    "guide_phases": {
+      "Resume a cleared finance source and verify staging availability": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-resumed-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "976da895d8f06cdd068544e65e16effc2e4bb7fea17821eb7512e38839813b2e",
+    "alt": "After reload, the source is Open with the new resume reason.",
+    "guide_features": [
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Resume a cleared finance source and verify staging availability": 0
+    },
+    "guide_phases": {
+      "Resume a cleared finance source and verify staging availability": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-stage-available-again-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3c2194eab98e46018d920bc247723015ef8134f164d438f5cf9e4228ad5d133a",
+    "alt": "After resumption, Stage a finance event offers the same source without submitting another event.",
+    "guide_features": [
+      "Resume a cleared finance source and verify staging availability"
+    ],
+    "guide_steps": {
+      "Resume a cleared finance source and verify staging availability": 0
+    },
+    "guide_phases": {
+      "Resume a cleared finance source and verify staging availability": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-open-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "82b5abd7241edce469127b3c6130badac44be45a49ac4b48add48b7da3d18d46",
+    "alt": "The review account sees the resumed source’s Open intake state and latest history label.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 2
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-controls-reviewer-history-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab344f88bb206a37952e69f6ad60eacce65a2134d8be0399f95f76ae8a398798",
+    "alt": "Crew intake status history retains the newer Resumed and earlier Paused entries with separate reasons.",
+    "guide_features": [
+      "Review finance-source pause history without mapping controls"
+    ],
+    "guide_steps": {
+      "Review finance-source pause history without mapping controls": 3
+    },
+    "guide_phases": {
+      "Review finance-source pause history without mapping controls": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

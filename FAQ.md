@@ -213,6 +213,10 @@ A refund allocation adds its amount back to the document’s open balance after 
 
 No. The [Finance Intake decks](decks/04-persona-feature-library.md) separate manual staging, independent acceptance or rejection and a saved link to eligible posted evidence. A staged source event is not proof of cash collection, and reversal or replacement retains earlier journal relationships.
 
+## Accounting users: does pausing intake delete earlier receipts?
+
+No. The [source-control decks](decks/04-persona-feature-library.md) show a paused source with its earlier receipt retained, and a separate resume action with an audit reason. Resuming reopens the source; it does not establish that an event was retried, delivered or accepted.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

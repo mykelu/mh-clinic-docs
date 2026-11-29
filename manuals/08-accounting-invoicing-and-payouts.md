@@ -122,6 +122,10 @@ The [settlement decks](../decks/04-persona-feature-library.md) show a fictional 
 
 The [Finance Intake decks](../decks/04-persona-feature-library.md) distinguish mapping a fictional source to an existing branch, manually staging its event, independent acceptance or rejection and linking matching posted evidence. Exact-source queries retain the selected receipt-view scope; an accepted receipt can be absent from the pending-review view or have no eligible journal match. Separate guides prepare and post a native reversal, inspect both evidence links, save a reasoned replacement and review two retained history entries. The separate rejection example uses another fictional source record. Staging, acceptance and evidence linking do not demonstrate an external delivery or cash collection.
 
+## Source pause, resumption and history
+
+The [source-control decks](../decks/04-persona-feature-library.md) separate a reasoned pause, source-specific staging choices, a reasoned resumption and read-only inspection of retained status history. Existing staged receipts remain available while the source is paused. The paused source is excluded from manual-staging choices until resumption; another open mapping remains available in this fictional example. Resume only after the responsible owner clears the source issue. The examples do not demonstrate external delivery, receiver status lookup or automatic retry.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

@@ -60,7 +60,7 @@ Receivable/payable guides separate posted-document registration, unissued invoic
 
 Settlement decks separately show saved credit, offered receipt, supplier-payment and refund allocations, journal-availability and refundable-cash rejections, exhausted receipt choices and retained history. A further comparison keeps an original internal invoice total distinct from the changing open balance.
 
-Finance Intake decks distinguish source mapping, manual staging, independent acceptance or rejection, exact-source searches, empty evidence matches and saved journal links. Native reversal preparation/posting, reversed-evidence review, reasoned replacement and a two-entry evidence history have separate guides; a staged receipt does not prove cash collection.
+Finance Intake decks distinguish source mapping, manual staging, independent acceptance or rejection, exact-source searches, empty evidence matches and saved journal links. Native reversal preparation/posting, reversed-evidence review, reasoned replacement and a two-entry evidence history have separate guides; a staged receipt does not prove cash collection. Separate source-control guides show pause and resume receipts, retained earlier events, staging availability and a reviewer’s two-entry status history.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
