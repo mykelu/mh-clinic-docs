@@ -405,6 +405,18 @@ No. The [Read-only directory guide](decks/04-persona-feature-library.md) retains
 
 No. The [standalone creation guides](decks/04-persona-feature-library.md) start from three different existing-workspace roles. **Create workspace** gives the creator Administrator access in the separate new workspace; returning to the original workspace retains its earlier role. This does not demonstrate Clinic-connected creation or adding other members.
 
+## CRM pipeline users: why can two roles see different leads in the same queue?
+
+The [pipeline guides](decks/04-persona-feature-library.md) check team leads for Administrator and Manager views, and owned leads for Member and Read-only views. **Due today** and **Overdue** use UTC dates and open stages; choosing **All leads** restores the currently accessible list without changing records.
+
+## CRM users: does saving a lead mean someone was contacted?
+
+The [lead-recording guides](decks/04-persona-feature-library.md) save fictional lead fields, an explicit date and a retained creation event without sending a message, recording completed contact or creating a directory contact. The separate stage guide configures default days without demonstrating a calculated blank lead date.
+
+## CRM Read-only users: can a separate new workspace give me access in the old one?
+
+The [separate creation guide](decks/04-persona-feature-library.md) verifies Administrator access only in the new standalone workspace; the original workspace remains Read-only. Its earlier owned leads remain readable there without stage or lead writer controls. Clinic-connected creation and promotion in the original workspace remain separate.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

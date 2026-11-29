@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Scoped CRM pipeline guides
+
+- Updated the wiki pipeline front door, FAQ, sidebar and changelog in wiki commit `e2cad7a3e1ecb9bcf1637c0378516291b87b3e8d`.
+- Added fourteen guides with 56 reviewed synthetic captures: retained open-stage settings, three explicit-date lead records, four roles’ Due today/Overdue queues, Read-only writer boundaries and separate new-workspace creation from a Read-only starting state.
+- Mapped eight source controls to eight checked tasks. Reviewed consolidations cover 168 source entries and 141 tasks. The library contains 416 checked decks and 1,143 reviewed captures; the 1,447-path plan retains 1,031 pending candidates. Team and owned-lead views, original membership, global creation and contact completion remain distinct.
+
 ## 30 November 2026: Separate CRM workspace-creation guides
 
 - Updated the wiki workspace-creation front door, FAQ, sidebar and changelog in wiki commit `9496ce87e1895053a062d5ae11359a088f193a09`.

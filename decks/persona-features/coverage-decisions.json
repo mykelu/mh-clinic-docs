@@ -2690,6 +2690,158 @@
         "variant": "action"
       },
       "reason": "The exact standalone starting role is checked in the original workspace, with unsaved preparation, one native creation receipt and reopened new workspace Administrator role. Original workspace membership remains unchanged. Global standalone creation does not establish Clinic-connected creation, promotion in the old workspace, member addition or directory organization creation."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a19971fb3f25f9223377",
+          "route": "/",
+          "feature": "Apply filter",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Review CRM leads due today",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5c79c857ae6b7fcb7a17",
+          "route": "/",
+          "feature": "Save lead",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Record a fictional lead with an explicit follow-up date",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ec2205c1c71c8f18035d",
+          "route": "/",
+          "feature": "Save stage",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add an open CRM pipeline stage",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "07c247de9ed928d74a84",
+          "route": "/",
+          "feature": "Apply filter",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Review CRM leads due today",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7e10db84424df7773c74",
+          "route": "/",
+          "feature": "Save lead",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Record a fictional lead with an explicit follow-up date",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fbfd0e64d1ab522165b2",
+          "route": "/",
+          "feature": "Apply filter",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Review CRM leads due today",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "11f603b01ab41b61b47b",
+          "route": "/",
+          "feature": "Save lead",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Record a fictional lead with an explicit follow-up date",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-read-only",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "59d3ed26590f58adc3d8",
+          "route": "/",
+          "feature": "Apply filter",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Review CRM leads due today",
+        "variant": "action"
+      },
+      "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
     }
   ]
 }

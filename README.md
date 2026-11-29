@@ -104,6 +104,8 @@ Seventeen CRM directory guides now cover fictional organization/contact creation
 
 Three standalone CRM workspace-creation guides distinguish Administrator, Manager and Member starting states in an existing workspace from Administrator access in a separately created workspace. Original membership remains unchanged.
 
+Fourteen CRM pipeline and scope guides now cover an open stage, three explicit-date lead records, role-scoped Due today/Overdue queues, Read-only writer boundaries and separate workspace creation from a Read-only starting state. Team and owned-lead views remain distinct.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

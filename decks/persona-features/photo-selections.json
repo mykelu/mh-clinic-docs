@@ -31778,5 +31778,1726 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3a4b3fff25a55137351af8117e8b3718104268ebb97d779bd90acfafb31f64f",
+    "alt": "The native heading identifies the intended fictional pipeline workspace.",
+    "guide_features": [
+      "Add an open CRM pipeline stage",
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Add an open CRM pipeline stage": 0,
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Add an open CRM pipeline stage": [
+        "detail"
+      ],
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e9254fd0ff97298375e0b9ccd19141badd3034221de46c07a00d28e5bba223c5",
+    "alt": "The native selected-workspace heading states the exact current membership role.",
+    "guide_features": [
+      "Add an open CRM pipeline stage",
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Add an open CRM pipeline stage": 0,
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Add an open CRM pipeline stage": [
+        "detail"
+      ],
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-stage-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c57059af6138e11bb958f768dc5eece731a9dc5f10e8bbc399d297b675b149d",
+    "alt": "The native stage prepared view distinguishes unsaved settings, the explicit receipt and reopened retained values.",
+    "guide_features": [
+      "Add an open CRM pipeline stage"
+    ],
+    "guide_steps": {
+      "Add an open CRM pipeline stage": 1
+    },
+    "guide_phases": {
+      "Add an open CRM pipeline stage": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-stage-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9c4b9a40e525a51a438ba99bafda0fbf504c65b4f1bd230aebca35e46c7e60ee",
+    "alt": "The native stage receipt view distinguishes unsaved settings, the explicit receipt and reopened retained values.",
+    "guide_features": [
+      "Add an open CRM pipeline stage"
+    ],
+    "guide_steps": {
+      "Add an open CRM pipeline stage": 2
+    },
+    "guide_phases": {
+      "Add an open CRM pipeline stage": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-stage-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0a2e4a6883596b412251b2a5194e6907e3b96a8dd248fe6df406cb9394657b3d",
+    "alt": "The native stage retained view distinguishes unsaved settings, the explicit receipt and reopened retained values.",
+    "guide_features": [
+      "Add an open CRM pipeline stage"
+    ],
+    "guide_steps": {
+      "Add an open CRM pipeline stage": 3
+    },
+    "guide_phases": {
+      "Add an open CRM pipeline stage": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-lead-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f994abe99ff8bb6778e99b097ee2b4c47609dfaedb8f9986963fc77e0a4ca26",
+    "alt": "The native lead prepared view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 1
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-lead-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0d5fcd064e97a643b22e0da75d1340df56314425f1eaeb3766a3d25fab7b1775",
+    "alt": "The native lead receipt view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 2
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-lead-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d005accbc3c1f846bbfe86aef3018f04102a9ea3bf561e6070ec42c1bad302c0",
+    "alt": "The native lead retained view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 3
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-lead-history-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18c04a26af4e666b121c1bc98988d27fe94894d0a1eaf5bf40c9e5d08f44d97b",
+    "alt": "The native lead history view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-due-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0519093c1df9bac6c2857ff3dec26acd8e8295467a4d68fdc5a6c53ee0428632",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 1
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-due-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8712136af2c9152c8de782bb1f7bc1d9143f6ec769e8024f19e7b3cc396c5225",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 2
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-overdue-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f3e7bf4061f22c5c65674234c06a7f42cd1f9963c62934eafbd439a47d1f654b",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 1
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-overdue-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f48f0ffc48d972728750d27bd90822435141305c1e987387d9c1c202ad221220",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 2
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-reset-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "da767f7163d0aa1f10352ef4de6fe64bf339c5cf540a7aa3afd90feb33bf01bf",
+    "alt": "The native All leads recovery prepared view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-admin-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "267721575d873591179211c722e195a4ead1b13110b949c5bb4b818cdee9e14a",
+    "alt": "The native All leads recovery result view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3a4b3fff25a55137351af8117e8b3718104268ebb97d779bd90acfafb31f64f",
+    "alt": "The native heading identifies the intended fictional pipeline workspace.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c3d535192bac59174ee5966e622a00ad2c1ad6d1550282fb7632b944de9a6da9",
+    "alt": "The native selected-workspace heading states the exact current membership role.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-lead-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b3f48230e22b261144750ecbb46d5d0a9c2f243fee8e79697308b5186aab2c7",
+    "alt": "The native lead prepared view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 1
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-lead-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0d5fcd064e97a643b22e0da75d1340df56314425f1eaeb3766a3d25fab7b1775",
+    "alt": "The native lead receipt view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 2
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-lead-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b4addc164b8f68c13235614e329ccae90e04877e2fa8d2a130c96955ded67677",
+    "alt": "The native lead retained view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 3
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-lead-history-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "12b27b77357d4d5adbf7e937cd135b8a6a300e97a1fbe188692fa7088201c709",
+    "alt": "The native lead history view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-due-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fbe74e9cee35f0a18e61428f5e93ba02ac5b12193fecf3266a0cabab4ed58d42",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 1
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-due-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "36b0ed341121fb0495672ae342970298f2c1c7798915af04c2f8a4c723939b96",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 2
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-overdue-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5308cfca544dfa0a304e1d506e1c1691fe13a605701aceaeb07e50c4f308e80a",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 1
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-overdue-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b4addc164b8f68c13235614e329ccae90e04877e2fa8d2a130c96955ded67677",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 2
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-reset-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3aae037385d9566b1b3310290ffdf088d32d058a788b096c5a5db1e58668ae54",
+    "alt": "The native All leads recovery prepared view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-manager-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "42112e24ad0795fe08964b2e87701fdb017b280a293f455c54b0afbc026ed832",
+    "alt": "The native All leads recovery result view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3a4b3fff25a55137351af8117e8b3718104268ebb97d779bd90acfafb31f64f",
+    "alt": "The native heading identifies the intended fictional pipeline workspace.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cc00fa207f8cbecc665f3f5736ff3297fd6e0d55251c0638e2a6a99d8a680e7f",
+    "alt": "The native selected-workspace heading states the exact current membership role.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date",
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0,
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ],
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-lead-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "adea805cac5a800601cb8259c132505d4870fb44ade815816b32f1dab11f70ba",
+    "alt": "The native lead prepared view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 1
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-lead-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0d5fcd064e97a643b22e0da75d1340df56314425f1eaeb3766a3d25fab7b1775",
+    "alt": "The native lead receipt view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 2
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-lead-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "92c629f2a12df4e9fd88ce6a34dee193eede02abbcc9a804cea9c18ba7b15146",
+    "alt": "The native lead retained view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 3
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-lead-history-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7f10686a9ab85f78be61f8b1634e89cacd8d16f87fcb12d6dc7e1e7e02b76981",
+    "alt": "The native lead history view shows the fictional fields, save receipt, reopened row or retained creation event.",
+    "guide_features": [
+      "Record a fictional lead with an explicit follow-up date"
+    ],
+    "guide_steps": {
+      "Record a fictional lead with an explicit follow-up date": 0
+    },
+    "guide_phases": {
+      "Record a fictional lead with an explicit follow-up date": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-due-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cbe8690830715bec949aa9e82a328ba8e25982ddae5c004c764e14a34a73b1f6",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 1
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-due-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "033c6b82499fdd3d7dede3e3432c390e6f6defcec499c795ea2a41c4152d350a",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 2
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-overdue-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "683f2d036b2ca0a7169055b7f67e5163094d8ee43474e069d1bde1f321512924",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 1
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-overdue-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0cd8b7a417d37f2eae56fb0e620e91209f9bfe12e28c7257923788833157d2e8",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 2
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-reset-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6151494cd9dd33e9d4913fa01e666c8cce62081c350b1f2386597b50b30eb37d",
+    "alt": "The native All leads recovery prepared view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-member-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1aaea5d0d428acb1d8366380f70e84b3d10343f54fff5138a7f870409cc92477",
+    "alt": "The native All leads recovery result view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3a4b3fff25a55137351af8117e8b3718104268ebb97d779bd90acfafb31f64f",
+    "alt": "The native heading identifies the intended fictional pipeline workspace.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads",
+      "Recognize Read-only CRM pipeline controls"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0,
+      "Recognize Read-only CRM pipeline controls": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ],
+      "Recognize Read-only CRM pipeline controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00ec0fb32673a42cbbcc470039c3c359bdb796101247232a3925e7f886e140f5",
+    "alt": "The native selected-workspace heading states the exact current membership role.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads",
+      "Recognize Read-only CRM pipeline controls"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0,
+      "Recognize Read-only CRM pipeline controls": 1
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ],
+      "Recognize Read-only CRM pipeline controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-due-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cbe8690830715bec949aa9e82a328ba8e25982ddae5c004c764e14a34a73b1f6",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 1
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-due-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "033c6b82499fdd3d7dede3e3432c390e6f6defcec499c795ea2a41c4152d350a",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review CRM leads due today"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 2
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-overdue-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "683f2d036b2ca0a7169055b7f67e5163094d8ee43474e069d1bde1f321512924",
+    "alt": "The native queue form selects the intended UTC follow-up filter before Apply filter.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 1
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-overdue-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0cd8b7a417d37f2eae56fb0e620e91209f9bfe12e28c7257923788833157d2e8",
+    "alt": "The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.",
+    "guide_features": [
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review overdue CRM leads": 2
+    },
+    "guide_phases": {
+      "Review overdue CRM leads": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-reset-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6151494cd9dd33e9d4913fa01e666c8cce62081c350b1f2386597b50b30eb37d",
+    "alt": "The native All leads recovery prepared view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1aaea5d0d428acb1d8366380f70e84b3d10343f54fff5138a7f870409cc92477",
+    "alt": "The native All leads recovery result view preserves the role’s original accessible lead scope.",
+    "guide_features": [
+      "Review CRM leads due today",
+      "Review overdue CRM leads"
+    ],
+    "guide_steps": {
+      "Review CRM leads due today": 0,
+      "Review overdue CRM leads": 0
+    },
+    "guide_phases": {
+      "Review CRM leads due today": [
+        "detail"
+      ],
+      "Review overdue CRM leads": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-boundary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dfb449cd565a343065477d58a2673e544eeee90a32d318b3099fc4bc7eaf77ff",
+    "alt": "The native Read-only pipeline keeps owned records and queue filtering visible without stage or lead writer forms.",
+    "guide_features": [
+      "Recognize Read-only CRM pipeline controls"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM pipeline controls": 2
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM pipeline controls": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-source-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3a4b3fff25a55137351af8117e8b3718104268ebb97d779bd90acfafb31f64f",
+    "alt": "The native standalone creation source-workspace view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-source-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00ec0fb32673a42cbbcc470039c3c359bdb796101247232a3925e7f886e140f5",
+    "alt": "The native standalone creation source-access view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b37599b46c221d14e16e73f9060ee4381b70a468b93063790d2f29174671080c",
+    "alt": "The native standalone creation prepared view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 1
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c3bf5bbb68bb2541dc943d1ef509be907d7866de19fedc4192d9994a411aee8",
+    "alt": "The native standalone creation receipt view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 2
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-retained-admin-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8548883b756579b8aecb81d66751f611ce754e948600371a510e66d891f94cfe",
+    "alt": "The native standalone creation retained-admin view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 3
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-retained-list-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4cecc0d14d96b4a6ec236d56112ad75f7ef4e39860a96a57f2422512bab09d99",
+    "alt": "The native standalone creation retained-list view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-empty-pipeline-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a5b950527c1da4f3f3298172b657aa35be27ea19d32eb7d02202976bf61e7afd",
+    "alt": "The native standalone creation empty-pipeline view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-pipeline-read-only-create-source-role-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; peer memberships used sequentially; new-workspace creation yields Administrator only there",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00ec0fb32673a42cbbcc470039c3c359bdb796101247232a3925e7f886e140f5",
+    "alt": "The native standalone creation source-role-retained view distinguishes original Read-only membership from Administrator access only in the separate new workspace.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -1,0 +1,79 @@
+# Review overdue CRM leads — CRM administrator
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
+>
+> **Doc ID:** `MHD-DCK-411` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** CRM · **Workspace:** `/` · **Path:** action
+
+[HTML presentation](formats/0411-crm-administrator-review-overdue-crm-leads.html) · [PDF](formats/0411-crm-administrator-review-overdue-crm-leads.pdf) · [PowerPoint](formats/0411-crm-administrator-review-overdue-crm-leads.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Review overdue CRM leads
+
+Use this short guide as crm administrator.
+
+This standalone Administrator view is scoped to workspace team leads. One account remains Administrator; a second synthetic account changes sequentially through Manager, Member and Read-only in the same training workspace. The peer’s earlier leads remain owned by that account when its membership becomes Read-only; ownership does not restore write controls. Workspace creation and membership changes are prerequisites unless explicitly illustrated. Queue dates use UTC; the captured current date is 2026-11-29. Public identifiers are minimized.
+
+![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-admin-workspace-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Choose the Overdue queue
+
+In **Follow-up queue**, choose **Overdue** in the intended workspace. This Administrator view reads workspace team leads.
+
+![The native queue form selects the intended UTC follow-up filter before Apply filter.](../../assets/screenshots/short-guides/crm-pipeline-admin-overdue-prepared-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Apply the queue filter
+
+Select **Apply filter**. This changes the displayed queue without saving or changing a lead.
+
+![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-admin-overdue-result-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Review the records within your lead scope
+
+Review the visible lead names, stage, timing and next step. With captured UTC today 2026-11-29, this example shows Synthetic manager lead dated 2026-11-28. The queue uses UTC rather than a local appointment date.
+
+![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-admin-overdue-result-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The **Overdue** queue displays only the checked workspace team leads with an open stage and qualifying UTC date. Choosing **All leads** and selecting **Apply filter** restores the current accessible list; filtering does not record contact, complete a follow-up or change ownership.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-admin-overdue-result-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed review overdue crm leads in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-admin-workspace-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/09-crm-inquiries-and-outreach.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md) →

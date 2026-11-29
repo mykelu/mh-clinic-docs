@@ -121,6 +121,16 @@ Three [workspace-creation guides](../decks/04-persona-feature-library.md) begin 
 
 Each sequence separates unsaved input, one explicit **Workspace created.** receipt and the reopened new workspace. The creator has Administrator access there; returning to the original workspace retains its previous membership. The original workspace and sequential peer Manager/Member grants are prerequisites. The new pipeline is empty and still needs configuration; creation does not add other members, stages or leads.
 
+## Pipeline stages, explicit lead dates and scoped queues
+
+Fourteen [pipeline and scope guides](../decks/04-persona-feature-library.md) separate saving an open stage, recording three fictional leads, filtering two UTC queues in four roles, inspecting Read-only controls and creating a separate standalone workspace from a Read-only starting state. One account remains Administrator; a second account changes sequentially through Manager, Member and Read-only in the original workspace.
+
+The stage example retains **Synthetic initial**, position 10, default follow-up days 2 and an unchecked **Closed stage** setting. Each writer records its own fictional lead with **Review fictional inquiry** as the next step and an explicit **Follow-up date**. Save receipts, reopened rows and one retained creation event distinguish preparation from recording. These examples do not demonstrate a blank date being calculated from the stage default, contacting anyone or completing a follow-up.
+
+Administrator and Manager queues read team leads; Member and Read-only queues read only the current member’s owned leads. All four roles separately check **Due today**, **Overdue** and returning to **All leads** against exact expected records without saving changes. Dates use UTC. The peer keeps ownership of earlier leads when its membership becomes Read-only; that does not restore stage or lead writer controls.
+
+Global standalone **Create workspace** remains separate from pipeline capabilities. The Read-only starting-state example creates another workspace where the creator is Administrator, then verifies that the original workspace remains Read-only. It does not add other members, configure stages or create leads in the new workspace, and it does not illustrate Clinic-connected creation.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →
