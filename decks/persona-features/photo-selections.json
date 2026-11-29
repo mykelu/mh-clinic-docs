@@ -1883,5 +1883,555 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-native-sign-in-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "standalone CRM sign-in",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4ec7a0c9a626500c0e2b7bbcb122d5d3a5d211b87a2d1493a501d157f20854d9",
+    "alt": "Standalone Crew CRM sign-in has Email, a hidden Password field and Sign in.",
+    "guide_features": [
+      "Use standalone CRM sign-in"
+    ],
+    "guide_steps": {
+      "Use standalone CRM sign-in": 1
+    },
+    "guide_phases": {
+      "Use standalone CRM sign-in": [
+        "entry",
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-admin-role-grant-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "574d88d9e92fd160f6eb814eabbc01b7077513f64bdafeb6e959dc944104e336",
+    "alt": "Harbor Consulting shows Your access and the current Administrator team roster and access form.",
+    "guide_features": [
+      "Use standalone CRM sign-in",
+      "Choose a CRM workspace",
+      "Grant Manager access to a CRM workspace"
+    ],
+    "guide_steps": {
+      "Use standalone CRM sign-in": 3,
+      "Choose a CRM workspace": 2,
+      "Grant Manager access to a CRM workspace": 1
+    },
+    "guide_phases": {
+      "Use standalone CRM sign-in": [
+        "result"
+      ],
+      "Choose a CRM workspace": [
+        "entry",
+        "result"
+      ],
+      "Grant Manager access to a CRM workspace": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-manager-role-view-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "CRM manager",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "918282e334e2fd7325c8a2ba9e543561e93e9d9f05c77e8c521d023a303b4694",
+    "alt": "Harbor Consulting shows Your access and the current Manager roster without an access form.",
+    "guide_features": [
+      "Use standalone CRM sign-in",
+      "Choose a CRM workspace"
+    ],
+    "guide_steps": {
+      "Use standalone CRM sign-in": 3,
+      "Choose a CRM workspace": 2
+    },
+    "guide_phases": {
+      "Use standalone CRM sign-in": [
+        "result"
+      ],
+      "Choose a CRM workspace": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "CRM member",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "49b30d578557a984e8ebf5d4c6dc0e2e33d34141f4c06da2fb9dc5fbc607a4c6",
+    "alt": "Harbor Consulting shows Your access and the current Member role heading.",
+    "guide_features": [
+      "Use standalone CRM sign-in",
+      "Choose a CRM workspace"
+    ],
+    "guide_steps": {
+      "Use standalone CRM sign-in": 3,
+      "Choose a CRM workspace": 2
+    },
+    "guide_phases": {
+      "Use standalone CRM sign-in": [
+        "result"
+      ],
+      "Choose a CRM workspace": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-read_only-workspace-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "CRM read-only member",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cb71fce04989001481c19a555b5f2ff305a873fba1947b0a684e2b169b589653",
+    "alt": "Harbor Consulting shows Your access and the current Read-only role heading.",
+    "guide_features": [
+      "Use standalone CRM sign-in",
+      "Choose a CRM workspace"
+    ],
+    "guide_steps": {
+      "Use standalone CRM sign-in": 3,
+      "Choose a CRM workspace": 2
+    },
+    "guide_phases": {
+      "Use standalone CRM sign-in": [
+        "result"
+      ],
+      "Choose a CRM workspace": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-admin-grant-form-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a89e74e35a0f1febc1653d9e5d33532191919428138430e3431f849c5f81dfe1",
+    "alt": "Change access has a hidden Member ID, Manager selected and Save access.",
+    "guide_features": [
+      "Grant Manager access to a CRM workspace"
+    ],
+    "guide_steps": {
+      "Grant Manager access to a CRM workspace": 2
+    },
+    "guide_phases": {
+      "Grant Manager access to a CRM workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e905b51e35029029df735f0a66f5047114a1725c7a2250f86f4e4fed6e17dcd8",
+    "alt": "Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.",
+    "guide_features": [
+      "Preview a CRM contact import",
+      "Import reviewed ready CRM contacts"
+    ],
+    "guide_steps": {
+      "Preview a CRM contact import": 1,
+      "Import reviewed ready CRM contacts": 1
+    },
+    "guide_phases": {
+      "Preview a CRM contact import": [
+        "entry",
+        "form"
+      ],
+      "Import reviewed ready CRM contacts": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-import-preview-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a62be451a9c2e49562b789201d46adf4840906287e0cc30886176973a7f6baab",
+    "alt": "Current import preview shows one ready fictional contact, one existing email skipped and Import ready rows.",
+    "guide_features": [
+      "Preview a CRM contact import",
+      "Import reviewed ready CRM contacts"
+    ],
+    "guide_steps": {
+      "Preview a CRM contact import": 3,
+      "Import reviewed ready CRM contacts": 2
+    },
+    "guide_phases": {
+      "Preview a CRM contact import": [
+        "result"
+      ],
+      "Import reviewed ready CRM contacts": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-import-receipt-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9bc357e6a7894dd8dcdaf12702b42db58ff9d2803b075e3d92a92c596434825f",
+    "alt": "Saved import receipt says 1 contacts imported.",
+    "guide_features": [
+      "Import reviewed ready CRM contacts"
+    ],
+    "guide_steps": {
+      "Import reviewed ready CRM contacts": 3
+    },
+    "guide_phases": {
+      "Import reviewed ready CRM contacts": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-contact-merge-pair-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "34aa32f3645811c72ba390d6b4c83e3ed634a468a02c63fc64dd4bcab4a15914",
+    "alt": "Keep contact and Duplicate contact select two fictional lookalikes; identifiers are hidden and Preview merge is available.",
+    "guide_features": [
+      "Preview a duplicate CRM contact pair",
+      "Merge the reviewed CRM contact pair"
+    ],
+    "guide_steps": {
+      "Preview a duplicate CRM contact pair": 1,
+      "Merge the reviewed CRM contact pair": 1
+    },
+    "guide_phases": {
+      "Preview a duplicate CRM contact pair": [
+        "entry",
+        "form"
+      ],
+      "Merge the reviewed CRM contact pair": [
+        "entry"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-contact-merge-review-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4ffbc683c2b223ace79938a013ab8d2637becae30468e2f89eb263df0bf15d07",
+    "alt": "Confirm merge identifies the kept and archived records with hidden identifiers, a fictional reason and Merge contacts.",
+    "guide_features": [
+      "Preview a duplicate CRM contact pair",
+      "Merge the reviewed CRM contact pair"
+    ],
+    "guide_steps": {
+      "Preview a duplicate CRM contact pair": 3,
+      "Merge the reviewed CRM contact pair": 2
+    },
+    "guide_phases": {
+      "Preview a duplicate CRM contact pair": [
+        "result"
+      ],
+      "Merge the reviewed CRM contact pair": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-contact-merge-receipt-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "58544aee70a66f517a92906feb6c374c8f0a652a5dfb9c832da05b1e2ba11e5c",
+    "alt": "Saved receipt says Contacts merged.",
+    "guide_features": [
+      "Merge the reviewed CRM contact pair"
+    ],
+    "guide_steps": {
+      "Merge the reviewed CRM contact pair": 3
+    },
+    "guide_phases": {
+      "Merge the reviewed CRM contact pair": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-retention-request-form-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1538513e850a9ae8c0a5bf4e1be6e7e4467052b10e5789092c65080042204b30",
+    "alt": "Retention request form has a hidden Contact ID, a fictional Request reason and Record request.",
+    "guide_features": [
+      "Record a CRM retention request"
+    ],
+    "guide_steps": {
+      "Record a CRM retention request": 1
+    },
+    "guide_phases": {
+      "Record a CRM retention request": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-retention-request-receipt-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6a344f0d7f9a370e8a21831c45c07d6ac5b2d33bdf8bbba31d1289905065555f",
+    "alt": "Saved receipt says Retention request recorded.",
+    "guide_features": [
+      "Record a CRM retention request"
+    ],
+    "guide_steps": {
+      "Record a CRM retention request": 3
+    },
+    "guide_phases": {
+      "Record a CRM retention request": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-retention-outcome-form-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "29312637653838cdcebfb124a08063d5c59f489b8c4b2fc674ca532c0471e86c",
+    "alt": "Selected request reference with hidden Contact ID, Declined outcome, fictional Outcome reason and Record outcome.",
+    "guide_features": [
+      "Record a declined CRM retention outcome"
+    ],
+    "guide_steps": {
+      "Record a declined CRM retention outcome": 2
+    },
+    "guide_phases": {
+      "Record a declined CRM retention outcome": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-retention-outcome-receipt-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cf4cec63934a153f7de2c2979ae53ada101426c2ad684f667870745f24ee00b9",
+    "alt": "Saved receipt says Retention outcome recorded.",
+    "guide_features": [
+      "Record a declined CRM retention outcome"
+    ],
+    "guide_steps": {
+      "Record a declined CRM retention outcome": 3
+    },
+    "guide_phases": {
+      "Record a declined CRM retention outcome": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-retention-outcome-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7af61577614cb28ba82955dc60aa608d203b286b3adbc07d2a3abbb080d1c84c",
+    "alt": "Request history shows Declined and Requested entries and the fictional retention reasons.",
+    "guide_features": [
+      "Record a declined CRM retention outcome"
+    ],
+    "guide_steps": {
+      "Record a declined CRM retention outcome": 0
+    },
+    "guide_phases": {
+      "Record a declined CRM retention outcome": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-mobile-overdue-filter-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3460ddc6b316339b2144ec67d4a4218337e36746eb136950454f09369524e0cf",
+    "alt": "Mobile Follow-up queue is set to Overdue.",
+    "guide_features": [
+      "Update an overdue CRM follow-up on mobile"
+    ],
+    "guide_steps": {
+      "Update an overdue CRM follow-up on mobile": 1
+    },
+    "guide_phases": {
+      "Update an overdue CRM follow-up on mobile": [
+        "entry"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-mobile-lead-form-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4a9a6810900d733b1a424574764423cbd1ae848feec8ec14eb94393865f17934",
+    "alt": "Mobile lead update has the fictional next step, Me selected as Lead owner, an owner warning, UTC date guidance and Save lead.",
+    "guide_features": [
+      "Update an overdue CRM follow-up on mobile"
+    ],
+    "guide_steps": {
+      "Update an overdue CRM follow-up on mobile": 2
+    },
+    "guide_phases": {
+      "Update an overdue CRM follow-up on mobile": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-guide-mobile-lead-readback-2026-11-29.png",
+    "application": "CRM",
+    "route": "/",
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "CRM administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "18e96c9f8e1d2b96b9ce8961d1a4a8484505bcd9098b097912660894d7a37093",
+    "alt": "After reload the same fictional overdue lead retains Follow up from mobile.",
+    "guide_features": [
+      "Update an overdue CRM follow-up on mobile"
+    ],
+    "guide_steps": {
+      "Update an overdue CRM follow-up on mobile": 3
+    },
+    "guide_phases": {
+      "Update an overdue CRM follow-up on mobile": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

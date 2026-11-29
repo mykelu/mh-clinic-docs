@@ -104,6 +104,18 @@ No. Check **Awaiting clinic confirmation** after accepting and reserving a selec
 
 The coordinator assigns an approved form version, the client submits the assigned task, and the assigned professional saves review observations. **Submitted for professional review** and **Reviewed by your professional** are different states. The guides use an invented training exercise with no clinical meaning and show the coordinator’s status-only view separately from professional observations.
 
+## CRM users: which workspace access should I check?
+
+Check the workspace name and **Your access** after opening it. The [short deck library](decks/04-persona-feature-library.md) separates standalone Administrator, Manager, Member and Read-only views; a role in one workspace does not grant access to another. Standalone CRM uses its own **Email**, **Password** and **Sign in** form.
+
+## CRM administrators: does a preview complete the action?
+
+No. An import preview reviews ready and skipped rows; **Import ready rows** saves the reviewed batch. A merge preview identifies the exact kept and archived contacts; review that pair and its reason before **Merge contacts**, then check the saved receipt. The short decks show preview and saved outcomes separately.
+
+## CRM administrators: does recording a retention request remove a contact?
+
+No. A request and its reviewed outcome are separate records. The illustrated **Declined** outcome keeps the contact active; confirm retention and legal decisions with a lawyer or the Data Protection Officer. See the [CRM manual](manuals/09-crm-inquiries-and-outreach.md) and the short deck library.
+
 
 ---
 
