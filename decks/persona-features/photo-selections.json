@@ -20581,5 +20581,523 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-program-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f16f47cb71c1b18efb924acd8470002aa8cef091566132d28d242427019e1dac",
+    "alt": "The native program selector identifies the assigned fictional payer and branch before request preparation.",
+    "guide_features": [
+      "Preview and apply fictional referral fields without submitting a request",
+      "Submit a fictional referral and verify its retained Requested state"
+    ],
+    "guide_steps": {
+      "Preview and apply fictional referral fields without submitting a request": 0,
+      "Submit a fictional referral and verify its retained Requested state": 0
+    },
+    "guide_phases": {
+      "Preview and apply fictional referral fields without submitting a request": [
+        "detail"
+      ],
+      "Submit a fictional referral and verify its retained Requested state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-paste-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7b27f12fdaa2c8d85b7faa81a0b3a9fe11d2e91c10e052a19a86be29188aff4",
+    "alt": "The native paste box contains labelled fictional fields and one unrecognized line before review.",
+    "guide_features": [
+      "Preview and apply fictional referral fields without submitting a request"
+    ],
+    "guide_steps": {
+      "Preview and apply fictional referral fields without submitting a request": 1
+    },
+    "guide_phases": {
+      "Preview and apply fictional referral fields without submitting a request": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-paste-preview-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bca7b1d45eb7804d41bb2ae702ede9e7132fb91cf352076b285e8d8777cc6340",
+    "alt": "The native preview lists supported fictional fields and one omitted line before applying or submitting.",
+    "guide_features": [
+      "Preview and apply fictional referral fields without submitting a request"
+    ],
+    "guide_steps": {
+      "Preview and apply fictional referral fields without submitting a request": 2
+    },
+    "guide_phases": {
+      "Preview and apply fictional referral fields without submitting a request": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-applied-fields-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "609cf115cfed61a3578e2ffa6cc8dd0d80e8ba374284b901ecc160304fb0d927",
+    "alt": "The native unsent request fields retain the applied fictional name, email, company and consultation type.",
+    "guide_features": [
+      "Preview and apply fictional referral fields without submitting a request"
+    ],
+    "guide_steps": {
+      "Preview and apply fictional referral fields without submitting a request": 3
+    },
+    "guide_phases": {
+      "Preview and apply fictional referral fields without submitting a request": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-date-only-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc6baf6f312ae31f79ed3f6c9610255516322fd2c7a6628a88a2f1dabe72bc83",
+    "alt": "The prepared request has a fictional date but an empty Manila time field.",
+    "guide_features": [
+      "Correct an incomplete scheduling preference before submitting a request"
+    ],
+    "guide_steps": {
+      "Correct an incomplete scheduling preference before submitting a request": 1
+    },
+    "guide_phases": {
+      "Correct an incomplete scheduling preference before submitting a request": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-preference-feedback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "37f3d332b462cfa43918b49f92ff2bf370c910686d57fe4cf13e8c716e0a6a8d",
+    "alt": "The native validation message requires both date and time before sending a scheduling preference.",
+    "guide_features": [
+      "Correct an incomplete scheduling preference before submitting a request"
+    ],
+    "guide_steps": {
+      "Correct an incomplete scheduling preference before submitting a request": 2
+    },
+    "guide_phases": {
+      "Correct an incomplete scheduling preference before submitting a request": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-corrected-preference-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "31283449dfca623ed4d2633ad54c82e5527bd8eef226686eb6fdb6c11aabb404",
+    "alt": "The unsent form now has the fictional date and 15:00 Manila time together.",
+    "guide_features": [
+      "Correct an incomplete scheduling preference before submitting a request"
+    ],
+    "guide_steps": {
+      "Correct an incomplete scheduling preference before submitting a request": 3
+    },
+    "guide_phases": {
+      "Correct an incomplete scheduling preference before submitting a request": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-ready-fields-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d0aee5f85ebf6ed2ed919756dcce2b2c68e7ab37ed714a1d7d80a3d51f42c87b",
+    "alt": "The assigned fictional request fields and complete requested date and time are ready for a separate submit action.",
+    "guide_features": [
+      "Submit a fictional referral and verify its retained Requested state",
+      "Correct an incomplete scheduling preference before submitting a request"
+    ],
+    "guide_steps": {
+      "Submit a fictional referral and verify its retained Requested state": 1,
+      "Correct an incomplete scheduling preference before submitting a request": 0
+    },
+    "guide_phases": {
+      "Submit a fictional referral and verify its retained Requested state": [
+        "entry",
+        "form"
+      ],
+      "Correct an incomplete scheduling preference before submitting a request": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-submit-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f9081a841056540d2ab1c31c8d126b6951a6d1166dbd38df449172f570b0fe9c",
+    "alt": "The native receipt records the fictional request and states that this action does not send invitations.",
+    "guide_features": [
+      "Submit a fictional referral and verify its retained Requested state"
+    ],
+    "guide_steps": {
+      "Submit a fictional referral and verify its retained Requested state": 2
+    },
+    "guide_phases": {
+      "Submit a fictional referral and verify its retained Requested state": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-recorded-row-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2b15b4acb35882d6118378d3a7f9632c072579a8d9c6b206653aa90b67996e5a",
+    "alt": "The newly recorded fictional request is Requested and not scheduled.",
+    "guide_features": [
+      "Submit a fictional referral and verify its retained Requested state"
+    ],
+    "guide_steps": {
+      "Submit a fictional referral and verify its retained Requested state": 0
+    },
+    "guide_phases": {
+      "Submit a fictional referral and verify its retained Requested state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-requested-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "919ef1db66035cd64d3c3ed28eaa3ef86b83bd7d1209d6491deb3b66c0312de1",
+    "alt": "The native status close-up reads Requested and says that the clinic is reviewing the request.",
+    "guide_features": [
+      "Submit a fictional referral and verify its retained Requested state"
+    ],
+    "guide_steps": {
+      "Submit a fictional referral and verify its retained Requested state": 0
+    },
+    "guide_phases": {
+      "Submit a fictional referral and verify its retained Requested state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-reload-row-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3dbda8ddc2ccc52b3dc04c2005debb313e12d8c8998aee08a2a619320331b5e6",
+    "alt": "After reload, the same fictional request remains Requested with no scheduled appointment.",
+    "guide_features": [
+      "Submit a fictional referral and verify its retained Requested state"
+    ],
+    "guide_steps": {
+      "Submit a fictional referral and verify its retained Requested state": 3
+    },
+    "guide_phases": {
+      "Submit a fictional referral and verify its retained Requested state": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-matching-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2d275b1ca00605294f24ab77c831c1ad563657c658fb68a160621d8a0eb19e7e",
+    "alt": "Searching for the saved fictional name produces one matching loaded request.",
+    "guide_features": [
+      "Recover an empty filtered request board without creating another request"
+    ],
+    "guide_steps": {
+      "Recover an empty filtered request board without creating another request": 1
+    },
+    "guide_phases": {
+      "Recover an empty filtered request board without creating another request": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-empty-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4420277ee97e2ddf707be4096e9b727e9651646bbdd95071d23fc029d98ea95c",
+    "alt": "A nonmatching fictional search produces zero matching loaded requests.",
+    "guide_features": [
+      "Recover an empty filtered request board without creating another request"
+    ],
+    "guide_steps": {
+      "Recover an empty filtered request board without creating another request": 2
+    },
+    "guide_phases": {
+      "Recover an empty filtered request board without creating another request": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-empty-message-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "885c47c6903a3c5d08c9ac7e09b7088cae2981f195567b90aa8f4c043e353756",
+    "alt": "The native board explicitly shows No matching requests for the nonmatching filter.",
+    "guide_features": [
+      "Recover an empty filtered request board without creating another request"
+    ],
+    "guide_steps": {
+      "Recover an empty filtered request board without creating another request": 0
+    },
+    "guide_phases": {
+      "Recover an empty filtered request board without creating another request": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-recovered-board-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3dbda8ddc2ccc52b3dc04c2005debb313e12d8c8998aee08a2a619320331b5e6",
+    "alt": "After clearing the search and refreshing, the same fictional Requested row is visible again.",
+    "guide_features": [
+      "Recover an empty filtered request board without creating another request"
+    ],
+    "guide_steps": {
+      "Recover an empty filtered request board without creating another request": 3
+    },
+    "guide_phases": {
+      "Recover an empty filtered request board without creating another request": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6b6363b2d422c4387f6b539b7c6d27ca35073e069663c2b2eb27ced7cc4a0151",
+    "alt": "The statement page without a target instructs the user to open the clinic-provided statement link.",
+    "guide_features": [
+      "Return to requests when a statement review link is missing"
+    ],
+    "guide_steps": {
+      "Return to requests when a statement review link is missing": 1
+    },
+    "guide_phases": {
+      "Return to requests when a statement review link is missing": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-request-return-from-statements-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "assigned coordinator account with one active synthetic contract and a fictional request",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3dbda8ddc2ccc52b3dc04c2005debb313e12d8c8998aee08a2a619320331b5e6",
+    "alt": "The native Consultation requests link returns to the existing fictional Requested record.",
+    "guide_features": [
+      "Return to requests when a statement review link is missing"
+    ],
+    "guide_steps": {
+      "Return to requests when a statement review link is missing": 3
+    },
+    "guide_phases": {
+      "Return to requests when a statement review link is missing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

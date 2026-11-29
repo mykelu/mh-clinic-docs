@@ -1582,6 +1582,25 @@
         "variant": "review"
       },
       "reason": "Native synthetic entry navigation establishes this specific information or sign-in-method task. Separate guides retain published branch navigation, authorized program inspection and unmatched-branch recovery. No completed authentication, request submission or confirmed consultation is inferred from an entry-page capture."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "87709905d8d2190f24ea",
+          "route": "/hmo",
+          "feature": "Review HMO consultation requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/hmo",
+        "feature": "Recover an empty filtered request board without creating another request",
+        "variant": "review"
+      },
+      "reason": "Native search, empty-filter feedback, clearing the search and refresh recover the exact saved fictional Requested row without another submission. Separate guides retain paste preview/application, incomplete-preference validation and saved-request readback. This board task does not demonstrate confirmation, appointment booking, all request-status combinations or successful statement review."
     }
   ]
 }

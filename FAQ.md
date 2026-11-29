@@ -241,6 +241,18 @@ The [separate no-withholding guides](decks/04-persona-feature-library.md) show p
 
 No. The [entry and program-selection guides](decks/04-persona-feature-library.md) distinguish a branch-bound assigned program from an unmatched branch that leaves the program empty. Check the clinic-provided branch link and displayed program before entering patient details; sign-in alone does not grant contract access or confirm a consultation.
 
+## HMO coordinators: does applying pasted referral text submit it?
+
+No. The [request-preparation guides](decks/04-persona-feature-library.md) separate reviewing pasted fields, applying them to the unsent form and the explicit submit action. A date-and-time scheduling preference must be complete; it does not reserve a time.
+
+## HMO coordinators: is Requested the same as Confirmed?
+
+No. The synthetic submission reloads as **Requested** with no scheduled appointment; the clinic still needs to review it. An empty search result can also hide that existing request, so clear the filter and refresh before treating it as missing.
+
+## HMO coordinators: why does the statement page ask for a link?
+
+Open the exact statement review link provided by the clinic. The [missing-link guide](decks/04-persona-feature-library.md) returns to the request board without loading or confirming a statement.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

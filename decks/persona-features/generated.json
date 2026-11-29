@@ -2758,5 +2758,55 @@
     "area": "HMO entry and program selection",
     "photo_count": 4,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-280",
+    "name": "0280-hmo-scheduler-preview-and-apply-fictional-referral-fields-without-submitting-a-request",
+    "persona": "hmo-scheduler",
+    "feature": "Preview and apply fictional referral fields without submitting a request",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-281",
+    "name": "0281-hmo-scheduler-correct-an-incomplete-scheduling-preference-before-submitting-a-request",
+    "persona": "hmo-scheduler",
+    "feature": "Correct an incomplete scheduling preference before submitting a request",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-282",
+    "name": "0282-hmo-scheduler-submit-a-fictional-referral-and-verify-its-retained-requested-state",
+    "persona": "hmo-scheduler",
+    "feature": "Submit a fictional referral and verify its retained Requested state",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-283",
+    "name": "0283-hmo-scheduler-recover-an-empty-filtered-request-board-without-creating-another-request",
+    "persona": "hmo-scheduler",
+    "feature": "Recover an empty filtered request board without creating another request",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-284",
+    "name": "0284-hmo-scheduler-return-to-requests-when-a-statement-review-link-is-missing",
+    "persona": "hmo-scheduler",
+    "feature": "Return to requests when a statement review link is missing",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "photo_count": 2,
+    "slide_count": 6
   }
 ]

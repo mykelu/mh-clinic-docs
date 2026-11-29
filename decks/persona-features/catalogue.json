@@ -15216,6 +15216,276 @@
         "HMO"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-request-task-paste",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "one explicitly assigned active synthetic HMO contract and a fictional request",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Preview and apply fictional referral fields without submitting a request",
+      "area": "HMO request preparation and board review",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Paste labelled fields into the assigned request form",
+        "Review the supported fields and omitted-line message",
+        "Apply the fields while keeping the request unsubmitted"
+      ],
+      "steps": [
+        "Check HMO program, then open Paste referral details. Enter the fictional patient, email, company and consultation type as labelled lines. The example also includes one unrecognized field to show its omission; it contains no real referral information.",
+        "Select Review pasted fields. The paste box clears and the preview shows supported values plus the omitted-line count. The Patient name field remains empty until you explicitly apply the preview. No request is submitted by this review.",
+        "Select Use these fields. Check the fictional Patient name, Patient email, Patient company (optional) and Consultation type in the request form. Applying the preview fills the form but does not select Submit consultation request or create a saved request."
+      ],
+      "result": "The supported fictional fields are applied to the unsent form. The unrecognized line is omitted. Review and apply produce no request submission; check the fields before a separate submit action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This health maintenance organization (HMO) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. Requested is distinct from Confirmed; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.",
+      "ui_labels": [
+        "HMO program",
+        "New consultation request",
+        "Paste referral details",
+        "Referral fields",
+        "Review pasted fields",
+        "Use these fields",
+        "Patient name",
+        "Patient email",
+        "Patient company (optional)",
+        "Consultation type",
+        "Requested date (Manila)",
+        "Requested time (Manila)",
+        "Submit consultation request",
+        "Requested",
+        "Confirmed",
+        "Find patient or company",
+        "Refresh request board",
+        "No matching requests.",
+        "Consultation requests",
+        "Open the statement link provided by the clinic."
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-request-task-preference",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "one explicitly assigned active synthetic HMO contract and a fictional request",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Correct an incomplete scheduling preference before submitting a request",
+      "area": "HMO request preparation and board review",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Read the date-only preference in the prepared form",
+        "Read the validation message before retrying",
+        "Complete the date and time pair"
+      ],
+      "steps": [
+        "In the prepared fictional form, Requested date (Manila) is 8 May 2030 while Requested time (Manila) is empty. A date and time preference must be supplied together; neither field reserves an appointment.",
+        "Select Submit consultation request and read the message requiring both date and time for a scheduling preference. In this date-only example, the native validation stops the request before a submission is sent. Keep the other prepared fields intact.",
+        "Enter 15:00 (3:00 PM) as Requested time (Manila) alongside the date and review the pair. This guide stops with corrected form inputs. Saving the request is a separate step; even a submitted preference remains subject to clinic review."
+      ],
+      "result": "The form now has a complete fictional Manila date-and-time preference. The earlier validation attempt sent no request; correcting the inputs does not itself save a request or reserve a time.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This health maintenance organization (HMO) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. Requested is distinct from Confirmed; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.",
+      "ui_labels": [
+        "HMO program",
+        "New consultation request",
+        "Paste referral details",
+        "Referral fields",
+        "Review pasted fields",
+        "Use these fields",
+        "Patient name",
+        "Patient email",
+        "Patient company (optional)",
+        "Consultation type",
+        "Requested date (Manila)",
+        "Requested time (Manila)",
+        "Submit consultation request",
+        "Requested",
+        "Confirmed",
+        "Find patient or company",
+        "Refresh request board",
+        "No matching requests.",
+        "Consultation requests",
+        "Open the statement link provided by the clinic."
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-request-task-submit",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "one explicitly assigned active synthetic HMO contract and a fictional request",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Submit a fictional referral and verify its retained Requested state",
+      "area": "HMO request preparation and board review",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the assigned program and completed fictional fields",
+        "Submit once and read the recorded-request receipt",
+        "Reload the board and distinguish Requested from Confirmed"
+      ],
+      "steps": [
+        "Check the intended assigned HMO program, fictional patient and email, consultation type, and complete Manila preference of 8 May 2030 at 15:00 (3:00 PM). These are requested details, not a confirmed schedule. The example begins after paste application and preference correction.",
+        "Select Submit consultation request once. Read the native recorded-request receipt, which says to refresh the board and that the action does not send invitations. The example receives one saved request rather than treating a click alone as success.",
+        "Reload the workspace and find Synthetic Request Guide on the board. Its retained status is Requested and its schedule is Not scheduled. Read the next-step instruction that the clinic is reviewing the request; do not treat it as a confirmed consultation."
+      ],
+      "result": "One fictional request is saved and reloads as Requested with no appointment attached. This does not send invitations, reserve a slot or confirm a consultation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This health maintenance organization (HMO) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. Requested is distinct from Confirmed; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.",
+      "ui_labels": [
+        "HMO program",
+        "New consultation request",
+        "Paste referral details",
+        "Referral fields",
+        "Review pasted fields",
+        "Use these fields",
+        "Patient name",
+        "Patient email",
+        "Patient company (optional)",
+        "Consultation type",
+        "Requested date (Manila)",
+        "Requested time (Manila)",
+        "Submit consultation request",
+        "Requested",
+        "Confirmed",
+        "Find patient or company",
+        "Refresh request board",
+        "No matching requests.",
+        "Consultation requests",
+        "Open the statement link provided by the clinic."
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-request-task-filter",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "one explicitly assigned active synthetic HMO contract and a fictional request",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Recover an empty filtered request board without creating another request",
+      "area": "HMO request preparation and board review",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the saved fictional request",
+        "Read the empty result under a nonmatching search",
+        "Clear the search and refresh the existing request"
+      ],
+      "steps": [
+        "On the loaded Request status board, use Find patient or company to search for Synthetic Request Guide. Read the matching count and its authorized program. Counts reflect the selected filters and latest 200 loaded requests per contract, not all-time activity.",
+        "Replace the search with No matching synthetic request. Read 0 matching requests and No matching requests. in this filtered view. The empty view does not establish that the previously saved request was deleted or failed.",
+        "Clear Find patient or company and select Refresh request board. Find the same fictional request with status Requested. This recovery reads the existing record; it does not select Submit consultation request or create a replacement."
+      ],
+      "result": "The existing fictional request is visible again after clearing the search and refreshing. The empty filter did not remove the saved request, and no additional request was submitted.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This health maintenance organization (HMO) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. Requested is distinct from Confirmed; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.",
+      "ui_labels": [
+        "HMO program",
+        "New consultation request",
+        "Paste referral details",
+        "Referral fields",
+        "Review pasted fields",
+        "Use these fields",
+        "Patient name",
+        "Patient email",
+        "Patient company (optional)",
+        "Consultation type",
+        "Requested date (Manila)",
+        "Requested time (Manila)",
+        "Submit consultation request",
+        "Requested",
+        "Confirmed",
+        "Find patient or company",
+        "Refresh request board",
+        "No matching requests.",
+        "Consultation requests",
+        "Open the statement link provided by the clinic."
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-request-task-statement-link",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "one explicitly assigned active synthetic HMO contract and a fictional request",
+      "application": "Clinic",
+      "route": "/hmo/statements",
+      "feature": "Return to requests when a statement review link is missing",
+      "area": "HMO request preparation and board review",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the statement-page instruction",
+        "Obtain the exact statement link from the clinic",
+        "Return to the existing consultation request board"
+      ],
+      "steps": [
+        "If you open the statement page without its statement target, read Open the statement link provided by the clinic. This captured example has no statement review details or confirmation controls. Signing in does not identify which statement to review.",
+        "Use the exact statement link supplied by the clinic for any later review. Do not guess a contract or statement identifier, and do not treat this missing-link page as an empty or confirmed statement. A successful statement review is outside this example.",
+        "Select Consultation requests to return to the board. Check the previously saved fictional request, still Requested. Returning to the board does not submit another request or confirm any statement."
+      ],
+      "result": "The missing statement target is clearly labeled and the existing request board remains reachable. No statement is loaded, downloaded or confirmed by this path.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This health maintenance organization (HMO) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. Requested is distinct from Confirmed; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.",
+      "ui_labels": [
+        "HMO program",
+        "New consultation request",
+        "Paste referral details",
+        "Referral fields",
+        "Review pasted fields",
+        "Use these fields",
+        "Patient name",
+        "Patient email",
+        "Patient company (optional)",
+        "Consultation type",
+        "Requested date (Manila)",
+        "Requested time (Manila)",
+        "Submit consultation request",
+        "Requested",
+        "Confirmed",
+        "Find patient or company",
+        "Refresh request board",
+        "No matching requests.",
+        "Consultation requests",
+        "Open the statement link provided by the clinic."
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

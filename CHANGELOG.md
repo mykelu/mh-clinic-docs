@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: HMO request guides
+
+- Added five request-preparation, validation, retained-request, filter-recovery and missing-statement-link guides with 18 reviewed synthetic captures. Preview, application and validation send no request; the separate successful submission reloads as Requested without an attached appointment.
+- Consolidated the request-board source entry into a checked filter-and-recovery task, bringing reviewed totals to 102 source entries and 76 checked tasks. Successful statement review remains outside the missing-link example.
+- Updated the wiki request guides, FAQ, sidebar and changelog in wiki commit `646df1c24124`.
+
 ## 30 November 2026: HMO entrance guides
 
 - Added five entry and program-selection guides with 13 reviewed synthetic captures. Public information, a published branch link, alternative sign-in options, an assigned program and unmatched-branch recovery remain separate outcomes. These entry examples do not submit or confirm a consultation request.

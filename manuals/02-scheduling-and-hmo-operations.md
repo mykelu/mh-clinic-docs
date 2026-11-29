@@ -78,6 +78,10 @@ Administrators can promote draft planned hours to bookable calendar capacity in 
 
 The [five entrance guides](../decks/04-persona-feature-library.md) distinguish the fallback corporate-care information page, a published fictional branch’s coordinator link, alternative sign-in options, an assigned program and recovery from an unmatched branch. Published coordinator and client entrances remain separate. In the synthetic replay, an unmatched branch leaves **HMO program** empty; returning through the intended authorized branch link restores its exact contract selection. These examples do not complete Google authentication, submit a request, reserve a slot or confirm a consultation. Public branch configuration and the account’s assigned active contracts determine the available path.
 
+## Referral preparation, recorded requests and board recovery
+
+The [request guides](../decks/04-persona-feature-library.md) separate paste preview and explicit field application from submission. The fictional date-only attempt stops at native validation; correcting the Manila date-and-time pair leaves an unsent form until **Submit consultation request** is selected. The successful example retains one **Requested** record with no attached appointment after reload. It does not send invitations, reserve a slot or establish **Confirmed** status. Clearing a nonmatching search and refreshing recovers that same record. The separate statement-page example asks for the clinic-provided statement link and does not load, download or confirm a statement.
+
 ---
 
 ← Previous: [Manual 01: Getting Started, Authentication & Mandatory MFA](01-getting-started-and-mfa.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 03: Clinical Workflows, 14-Domain MSE, `eRx` & Certificates](03-clinical-workflows-and-prescribing.md) →

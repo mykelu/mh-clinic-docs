@@ -6348,6 +6348,121 @@
     "exported": true
   },
   {
+    "plan_key": "68c5b61fcd12c1529b10",
+    "id": "MHD-DCK-280",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "feature": "Preview and apply fictional referral fields without submitting a request",
+    "route": "/hmo",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0280-hmo-scheduler-preview-and-apply-fictional-referral-fields-without-submitting-a-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f4cb9d3f61a5f92fbd15",
+    "id": "MHD-DCK-281",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "feature": "Correct an incomplete scheduling preference before submitting a request",
+    "route": "/hmo",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0281-hmo-scheduler-correct-an-incomplete-scheduling-preference-before-submitting-a-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e1a2025adc08eaf033ca",
+    "id": "MHD-DCK-282",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "feature": "Submit a fictional referral and verify its retained Requested state",
+    "route": "/hmo",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0282-hmo-scheduler-submit-a-fictional-referral-and-verify-its-retained-requested-state.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2c5bfcfece9bf8f6c348",
+    "id": "MHD-DCK-283",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "feature": "Recover an empty filtered request board without creating another request",
+    "route": "/hmo",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0283-hmo-scheduler-recover-an-empty-filtered-request-board-without-creating-another-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a4f196f2699c09554e49",
+    "id": "MHD-DCK-284",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO request preparation and board review",
+    "feature": "Return to requests when a statement review link is missing",
+    "route": "/hmo/statements",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0284-hmo-scheduler-return-to-requests-when-a-statement-review-link-is-missing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -12411,31 +12526,6 @@
     "area": "Clinic operations",
     "feature": "Check in",
     "route": "/events/[eventSlug]/check-in",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "87709905d8d2190f24ea",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
-    "application": "Clinic",
-    "area": "HMO and corporate care",
-    "feature": "Review HMO consultation requests",
-    "route": "/hmo",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
