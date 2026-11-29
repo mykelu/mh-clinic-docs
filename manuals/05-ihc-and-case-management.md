@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Counselor Guide](../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-MAN-05` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-05` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ## 1. Zero-Billing Institutional Mode
 Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such as ABC Bank IHC) operate completely outside Accounting/SOA billing:
@@ -55,6 +55,12 @@ Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such 
 ![Case episodes workspace scoped to MindWell.PH showing the brand selector, follow-up queue in Philippine time, care-gap summary link, and New case episode button](../assets/screenshots/case-manager-episodes.png)
 
 *Synthetic case-manager training capture, November 2026. Case episodes are explicitly brand-scoped and display follow-up windows in Philippine time.*
+
+## Scoped case-episode training examples
+
+Six [case-coordination guides](../decks/04-persona-feature-library.md) distinguish a coordinator’s operational readiness in `/case-manager` from another account’s assigned `/case-manager/episodes` workspace. The episode account has a professional staff grant plus an explicit brand case-management assignment and no clinical case-note access in the native check. The coordinator example reads current consent and intake readiness without changing client records; contact details are excluded from the captures.
+
+The fictional episode is opened at Tier 2 and retained at revision 1, then updated to Tier 4 with a revised operational reason and retained at revision 2 after reload. These selections illustrate native fields and saved follow-up windows, not clinical triage decisions. An empty overdue filter is recovered by selecting the matching upcoming queue without another save. The brand-scoped care-gap summary retains its Manila observation time and withholds small-cohort counts; withheld is not zero. A separate administrator’s background revocation leaves the episode account with an unavailable page and no record readback. Assignment administration, restored access, shared care plans and milestones are separate workflows.
 
 ---
 

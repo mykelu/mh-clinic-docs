@@ -7015,6 +7015,144 @@
     "exported": true
   },
   {
+    "plan_key": "cb7dff4e92a96d4516c8",
+    "id": "MHD-DCK-309",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Review brand-scoped contact preparation as a coordinator",
+    "route": "/case-manager",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0309-case-manager-review-brand-scoped-contact-preparation-as-a-coordinator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c7d1f9d065ee7ddab92c",
+    "id": "MHD-DCK-310",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Open a fictional case episode and verify its retained tier",
+    "route": "/case-manager/episodes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0310-case-manager-open-a-fictional-case-episode-and-verify-its-retained-tier.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9b22f84b5a27a5b88ab4",
+    "id": "MHD-DCK-311",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Update a fictional episode tier and check the retained revision",
+    "route": "/case-manager/episodes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0311-case-manager-update-a-fictional-episode-tier-and-check-the-retained-revision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5fdf6f605da86cfec39f",
+    "id": "MHD-DCK-312",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Recover a case episode hidden by a follow-up filter",
+    "route": "/case-manager/episodes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0312-case-manager-recover-a-case-episode-hidden-by-a-follow-up-filter.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d94162b6a9e5e4e5d98a",
+    "id": "MHD-DCK-313",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Read a privacy-withheld care-gap summary for the assigned brand",
+    "route": "/case-manager/episodes/care-gap",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0313-case-manager-read-a-privacy-withheld-care-gap-summary-for-the-assigned-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9dfcce680272a881849b",
+    "id": "MHD-DCK-314",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Case coordination and assigned case episodes",
+    "feature": "Recognize unavailable case access after an assignment is revoked",
+    "route": "/case-manager/episodes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0314-case-manager-recognize-unavailable-case-access-after-an-assignment-is-revoked.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -11574,56 +11712,6 @@
     "exported": false
   },
   {
-    "plan_key": "d6e5b93ad7e3a622dfbb",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Case coordination",
-    "feature": "Care-gap summary",
-    "route": "/case-manager/episodes/care-gap",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "29d8c652e1299738dcd7",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Case coordination",
-    "feature": "Case episodes",
-    "route": "/case-manager/episodes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ffce51c9b65730f9a47c",
     "id": null,
     "persona": "case-manager",
@@ -11664,31 +11752,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "693946cd9ddba092e677",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Case coordination",
-    "feature": "Case manager",
-    "route": "/case-manager",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

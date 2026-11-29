@@ -1740,6 +1740,63 @@
         "variant": "action"
       },
       "reason": "The native source control is documented as a concrete proposal or separate-review task with retained values and revision readback. Separate validation and author-boundary guides preserve distinct outcomes. Preparer combined grants and separate reviewer administrator-only staff grants are explicit; fictional settings do not establish real commercial or tax approval."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "693946cd9ddba092e677",
+          "route": "/case-manager",
+          "feature": "Case manager",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/case-manager",
+        "feature": "Review brand-scoped contact preparation as a coordinator",
+        "variant": "review"
+      },
+      "reason": "The native source workspace is documented as a concrete scoped readiness, episode-opening or privacy-withheld-summary task. Coordinator contact preparation and explicitly assigned case-episode access use different accounts and grants. Separate update, empty-filter recovery and revoked-access guides preserve distinct outcomes; shared care plans and milestones remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "29d8c652e1299738dcd7",
+          "route": "/case-manager/episodes",
+          "feature": "Case episodes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/case-manager/episodes",
+        "feature": "Open a fictional case episode and verify its retained tier",
+        "variant": "action"
+      },
+      "reason": "The native source workspace is documented as a concrete scoped readiness, episode-opening or privacy-withheld-summary task. Coordinator contact preparation and explicitly assigned case-episode access use different accounts and grants. Separate update, empty-filter recovery and revoked-access guides preserve distinct outcomes; shared care plans and milestones remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d6e5b93ad7e3a622dfbb",
+          "route": "/case-manager/episodes/care-gap",
+          "feature": "Care-gap summary",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/case-manager/episodes/care-gap",
+        "feature": "Read a privacy-withheld care-gap summary for the assigned brand",
+        "variant": "review"
+      },
+      "reason": "The native source workspace is documented as a concrete scoped readiness, episode-opening or privacy-withheld-summary task. Coordinator contact preparation and explicitly assigned case-episode access use different accounts and grants. Separate update, empty-filter recovery and revoked-access guides preserve distinct outcomes; shared care plans and milestones remain separate."
     }
   ]
 }

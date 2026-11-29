@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Case-episode and readiness guides
+
+- Updated the wiki case-library front door, FAQ, sidebar and changelog in wiki commit `33bed4cb59f8714098ea490fa89969c4cc5f8792`.
+
+- Added six coordinator-readiness, case-episode creation/update, filter-recovery, privacy-withheld-summary and revoked-access guides with 17 reviewed synthetic captures. Captured staff grants and the separate case assignment remain explicit; fictional tiers do not teach clinical triage or confer clinical-note access. Shared care plans, milestones and restored access remain outside this batch.
+- Consolidated three source workspaces into three checked tasks, bringing reviewed totals to 113 source entries and 86 checked tasks. The library now contains 311 checked decks and 822 reviewed captures; the 1,397-path plan retains 1,086 pending candidates.
+
 ## 30 November 2026: HMO service-rate and document-terms guides
 
 - Updated the wiki terms-library front door, FAQ, sidebar and changelog in wiki commit `42496773ffd3ce258937b754304a93292f81d2cf`.

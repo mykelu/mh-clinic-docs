@@ -22926,5 +22926,495 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-contact-brand-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager",
+    "guide_routes": [
+      "/case-manager"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "coordinator with selected-brand operational access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eda8703e2c9fff98c8abce9301b6d65e754b3591190b859e17a2e184b6d26814",
+    "alt": "The operational contact workspace shows the coordinator’s selected working brand.",
+    "guide_features": [
+      "Review brand-scoped contact preparation as a coordinator"
+    ],
+    "guide_steps": {
+      "Review brand-scoped contact preparation as a coordinator": 1
+    },
+    "guide_phases": {
+      "Review brand-scoped contact preparation as a coordinator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-contact-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager",
+    "guide_routes": [
+      "/case-manager"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "coordinator with selected-brand operational access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "22ddc66989b74d6766bd660ed582b5b2b3abe5e235caf90935dfdf8e39628f26",
+    "alt": "The native brand-scoped search contains the intended fictional client name.",
+    "guide_features": [
+      "Review brand-scoped contact preparation as a coordinator"
+    ],
+    "guide_steps": {
+      "Review brand-scoped contact preparation as a coordinator": 2
+    },
+    "guide_phases": {
+      "Review brand-scoped contact preparation as a coordinator": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-contact-readiness-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager",
+    "guide_routes": [
+      "/case-manager"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "coordinator with selected-brand operational access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2bc853cb099f92d086cd6bc0fa32d87d8950baa7720016a1fdf39deb6d63ca72",
+    "alt": "The native readiness fields show current consent and intake status without contact details.",
+    "guide_features": [
+      "Review brand-scoped contact preparation as a coordinator"
+    ],
+    "guide_steps": {
+      "Review brand-scoped contact preparation as a coordinator": 3
+    },
+    "guide_phases": {
+      "Review brand-scoped contact preparation as a coordinator": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-new-episode-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "673aadb7096cd75aefb0bef8cf2c39b683be85b6a4959195cbfb27e8711bd032",
+    "alt": "The assigned episode workspace offers New case episode as a separate action.",
+    "guide_features": [
+      "Open a fictional case episode and verify its retained tier"
+    ],
+    "guide_steps": {
+      "Open a fictional case episode and verify its retained tier": 0
+    },
+    "guide_phases": {
+      "Open a fictional case episode and verify its retained tier": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-client-search-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7ad68dd5d9ca906b18e0faf74a124ce862bfaa1ad812895923cf7c22e27b4059",
+    "alt": "The native assigned-brand search offers the exact fictional client as a match.",
+    "guide_features": [
+      "Open a fictional case episode and verify its retained tier"
+    ],
+    "guide_steps": {
+      "Open a fictional case episode and verify its retained tier": 1
+    },
+    "guide_phases": {
+      "Open a fictional case episode and verify its retained tier": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-open-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b89dc89ccbbb1a2372735bac6c827c364635c5353a562d74a9b8b33d8db4991c",
+    "alt": "The native new-episode form contains the fictional Tier 2 and operational reason before opening the episode.",
+    "guide_features": [
+      "Open a fictional case episode and verify its retained tier"
+    ],
+    "guide_steps": {
+      "Open a fictional case episode and verify its retained tier": 2
+    },
+    "guide_phases": {
+      "Open a fictional case episode and verify its retained tier": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-opened-readback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "28abefe79cba78951faa15880b8eead1f4e9660d48bf5cad4e700a5a29d6261f",
+    "alt": "After reload, the intended episode retains Tier 2, its operational reason and revision 1.",
+    "guide_features": [
+      "Open a fictional case episode and verify its retained tier",
+      "Update a fictional episode tier and check the retained revision"
+    ],
+    "guide_steps": {
+      "Open a fictional case episode and verify its retained tier": 3,
+      "Update a fictional episode tier and check the retained revision": 1
+    },
+    "guide_phases": {
+      "Open a fictional case episode and verify its retained tier": [
+        "action",
+        "result"
+      ],
+      "Update a fictional episode tier and check the retained revision": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-update-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c81c723b07ba207a55d5cf7872b0f18e1ada7b23580c5d11a6677c1b6d7ae08",
+    "alt": "The same episode’s native update form contains the fictional Tier 4 and revised operational reason.",
+    "guide_features": [
+      "Update a fictional episode tier and check the retained revision"
+    ],
+    "guide_steps": {
+      "Update a fictional episode tier and check the retained revision": 2
+    },
+    "guide_phases": {
+      "Update a fictional episode tier and check the retained revision": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dbda6c6918586a095d9cd5c4c94b63277f7dc1c09c720d49c5227bd1e03180c8",
+    "alt": "After reload, the same episode retains Tier 4, its revised reason and revision 2.",
+    "guide_features": [
+      "Update a fictional episode tier and check the retained revision",
+      "Recognize unavailable case access after an assignment is revoked"
+    ],
+    "guide_steps": {
+      "Update a fictional episode tier and check the retained revision": 3,
+      "Recognize unavailable case access after an assignment is revoked": 1
+    },
+    "guide_phases": {
+      "Update a fictional episode tier and check the retained revision": [
+        "action",
+        "result"
+      ],
+      "Recognize unavailable case access after an assignment is revoked": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7edfc4797dd32e5aae9199717a6fb0aad2ce55108ad46ac4ab4bc8550f3432e9",
+    "alt": "The native follow-up selector is set to Overdue for an episode that is upcoming.",
+    "guide_features": [
+      "Recover a case episode hidden by a follow-up filter"
+    ],
+    "guide_steps": {
+      "Recover a case episode hidden by a follow-up filter": 1
+    },
+    "guide_phases": {
+      "Recover a case episode hidden by a follow-up filter": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-empty-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a97dca317a8fcb163130757f8476c6fd64b3686a2f3b2e2cd7a0813a1541a906",
+    "alt": "The queue reports no episodes matching the selected follow-up filter.",
+    "guide_features": [
+      "Recover a case episode hidden by a follow-up filter"
+    ],
+    "guide_steps": {
+      "Recover a case episode hidden by a follow-up filter": 2
+    },
+    "guide_phases": {
+      "Recover a case episode hidden by a follow-up filter": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-recovered-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dbda6c6918586a095d9cd5c4c94b63277f7dc1c09c720d49c5227bd1e03180c8",
+    "alt": "Selecting Upcoming restores the intended retained episode without another save.",
+    "guide_features": [
+      "Recover a case episode hidden by a follow-up filter"
+    ],
+    "guide_steps": {
+      "Recover a case episode hidden by a follow-up filter": 3
+    },
+    "guide_phases": {
+      "Recover a case episode hidden by a follow-up filter": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-summary-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4f225df0d2728c1706c6a14828164dbbb2ed82f9a157cb281cdffa631250deb8",
+    "alt": "The assigned episode page links to the brand-scoped care-gap summary.",
+    "guide_features": [
+      "Read a privacy-withheld care-gap summary for the assigned brand"
+    ],
+    "guide_steps": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": 1
+    },
+    "guide_phases": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-summary-as-of-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d4f044fec330e4ad4cb7374414b5d416d3aecec78ad5ced815017f9f2bcf1abc",
+    "alt": "The native care-gap snapshot displays its observation time in Manila time.",
+    "guide_features": [
+      "Read a privacy-withheld care-gap summary for the assigned brand"
+    ],
+    "guide_steps": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": 0
+    },
+    "guide_phases": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-summary-matrix-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "908ac8c046315dd20b75384b92bb4fc36fe8345116c39f05b8c685ffbff8f7ea",
+    "alt": "The native tier and follow-up matrix withholds every small-cohort count for privacy.",
+    "guide_features": [
+      "Read a privacy-withheld care-gap summary for the assigned brand"
+    ],
+    "guide_steps": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": 2
+    },
+    "guide_phases": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-summary-refresh-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0080c47569057b80287abf8f48e6eed6416a8fbecf2ae412d34c3f6dc8320855",
+    "alt": "The native Refresh summary control requests a current observation without changing episodes.",
+    "guide_features": [
+      "Read a privacy-withheld care-gap summary for the assigned brand"
+    ],
+    "guide_steps": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": 3
+    },
+    "guide_phases": {
+      "Read a privacy-withheld care-gap summary for the assigned brand": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-episode-revoked-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with a brand case-management assignment revoked before this readback",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9e2d624c52819279f3cf86e98440562d9efcf9c2713f3ea389665eabc28e4e7a",
+    "alt": "After the separate assignment revocation, the native page is unavailable and offers Go to home page.",
+    "guide_features": [
+      "Recognize unavailable case access after an assignment is revoked"
+    ],
+    "guide_steps": {
+      "Recognize unavailable case access after an assignment is revoked": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable case access after an assignment is revoked": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "split"
   }
 ]

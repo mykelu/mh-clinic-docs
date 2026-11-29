@@ -82,6 +82,8 @@ Seven invoice and remittance guides distinguish missing terms, review before iss
 
 Eight terms guides distinguish service-rate and document-setting proposals, input validation, the preparer’s absent review controls and another administrator’s retained revision after review. Flat-rate values, issuer details, numbering and percentages are fictional. These guides do not establish real commercial or tax approval, issue invoices or post to Accounting.
 
+Six case-coordination guides distinguish coordinator readiness review from explicitly assigned case episodes, saved tier updates, empty-filter recovery, a privacy-withheld care-gap snapshot and unavailable access after revocation. Fictional tier choices illustrate the controls and retained state; they do not teach clinical triage or grant clinical-note access.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

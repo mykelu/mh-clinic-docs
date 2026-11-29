@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [ABC Bank IHC & Case Management](../manuals/05-ihc-and-case-management.md) · [Helpline & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -73,6 +73,10 @@ flowchart LR
 ## 4. Practice & Verification
 - Complete **Lab 07** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full helpline & safety details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).
+
+## Operational readiness and explicitly assigned case episodes
+
+The [six case-coordination guides](../decks/04-persona-feature-library.md) separate coordinator readiness review from an explicitly assigned case-episode account. They illustrate fictional episode creation, retained tier/reason updates, empty-filter recovery, privacy-withheld care-gap review and the unavailable state after a separate assignment revocation. Use the clinic’s reviewed tier and follow-up process in real work; the examples do not teach clinical triage, confer clinical-note access or demonstrate shared care-plan and milestone actions.
 
 ---
 

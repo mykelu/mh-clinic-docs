@@ -277,6 +277,18 @@ The captured preparer’s drafts ask another company administrator to review and
 
 No. The [new terms guides](decks/04-persona-feature-library.md) separately demonstrate a fictional flat-rate proposal and fictional issuer, numbering and payment settings; each has its own draft and revision. Both accounts already have training access configured, and these examples do not establish real rates, tax treatment, invoice issuance or Accounting posting.
 
+## Case managers: are client preparation and case episodes the same workspace?
+
+No. The [case-coordination guides](decks/04-persona-feature-library.md) use a coordinator account for brand-scoped readiness and a different professional staff account with an explicit brand assignment for case episodes. The captured episode account has no clinical case-note access.
+
+## Case managers: does an empty filter or withheld summary mean no cases exist?
+
+No. The [queue and care-gap guides](decks/04-persona-feature-library.md) separately recover an existing episode through its matching follow-up filter and show a summary with counts **Withheld for privacy**. A withheld value is not zero, and a current summary is not a historical snapshot.
+
+## Case managers: what does the unavailable page show after revocation?
+
+In the [revoked-assignment example](decks/04-persona-feature-library.md), reload removes case-record readback and offers **Go to home page**. The general page wording can have other causes; review the account and assignment with the responsible administrator, and do not treat this guide as restored access or deleted records.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
