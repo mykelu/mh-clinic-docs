@@ -3818,6 +3818,167 @@
     "exported": true
   },
   {
+    "plan_key": "ff1e08e32b9bc026cf78",
+    "id": "MHD-DCK-170",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Prepare and save an acupuncture protocol draft",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0170-company-administrator-prepare-and-save-an-acupuncture-protocol-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bddaf12ecb9538c59c51",
+    "id": "MHD-DCK-171",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Recognize preparation-only protocol controls",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0171-company-administrator-recognize-preparation-only-protocol-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "aa85d9821e04cfb7047d",
+    "id": "MHD-DCK-172",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Review and publish an exact protocol draft",
+    "route": "/professional/acupuncture-protocols",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0172-acupuncturist-review-and-publish-an-exact-protocol-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c73a6766d596f4f905e5",
+    "id": "MHD-DCK-173",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Recognize review-only protocol controls",
+    "route": "/professional/acupuncture-protocols",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0173-acupuncturist-recognize-review-only-protocol-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1ddcc7d8d2757c928456",
+    "id": "MHD-DCK-174",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Choose a published reference without recording a procedure",
+    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0174-acupuncturist-choose-a-published-reference-without-recording-a-procedure.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "181d37026261ede54907",
+    "id": "MHD-DCK-175",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Retire a published acupuncture protocol release",
+    "route": "/professional/acupuncture-protocols",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0175-acupuncturist-retire-a-published-acupuncture-protocol-release.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6e0c426ef0d6120acb52",
+    "id": "MHD-DCK-176",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Versioned acupuncture protocol references",
+    "feature": "Check new chart choices after protocol retirement",
+    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0176-acupuncturist-check-new-chart-choices-after-protocol-retirement.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -4604,85 +4765,6 @@
     "area": "Administration and configuration",
     "feature": "Download encrypted trust pack — Compliance exports",
     "route": "/admin/compliance-exports",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d5893816b3a76e35a9ac",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review acupuncture protocols",
-    "route": "/admin/configuration/acupuncture-protocols",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b3be3b907945bf870e65",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save protocol draft — Review acupuncture protocols",
-    "route": "/admin/configuration/acupuncture-protocols",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bd2c2480214f13b86b79",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Retire protocol — Review acupuncture protocols",
-    "route": "/admin/configuration/acupuncture-protocols",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -11622,85 +11704,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d4234e5b1efa9e6abfeb",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review acupuncture protocols",
-    "route": "/professional/acupuncture-protocols",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "37b1382bda6391300a27",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save protocol draft — Review acupuncture protocols",
-    "route": "/professional/acupuncture-protocols",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f70df970f62d98fd1d85",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Retire protocol — Review acupuncture protocols",
-    "route": "/professional/acupuncture-protocols",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

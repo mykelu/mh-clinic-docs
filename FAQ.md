@@ -193,6 +193,10 @@ No. The [nutrition chart examples](decks/04-persona-feature-library.md) show an 
 
 No. The [neurology and acupuncture draft examples](decks/04-persona-feature-library.md) retain fictional entries after reload while incomplete-signing limits remain visible. Matching count values alone do not establish a reviewed screening decision, and these examples do not demonstrate clinical interpretation, chart signing or consultation completion.
 
+## Administrators and specialty reviewers: does saving a protocol draft make it available in charts?
+
+No. The [protocol-reference decks](decks/04-persona-feature-library.md) separate draft preparation from clinical publication and retirement; each workspace has its own controls. Selecting a published reference does not record consent or a procedure, and the retirement example checks future choices without demonstrating historical signed-chart behavior.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

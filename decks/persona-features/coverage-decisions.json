@@ -869,6 +869,107 @@
         "variant": "review"
       },
       "reason": "Native own-visit evidence groups the original page-entry candidate into this dedicated-chart entry and generic-notes boundary task only. Draft saving and incomplete-signing review are separate guides; interpretation, protocols, signatures, consultation completion and other specialties remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d5893816b3a76e35a9ac",
+          "route": "/admin/configuration/acupuncture-protocols",
+          "feature": "Review acupuncture protocols",
+          "variant": "review"
+        },
+        {
+          "plan_key": "b3be3b907945bf870e65",
+          "route": "/admin/configuration/acupuncture-protocols",
+          "feature": "Save protocol draft — Review acupuncture protocols",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/acupuncture-protocols",
+        "feature": "Prepare and save an acupuncture protocol draft",
+        "variant": "action"
+      },
+      "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bd2c2480214f13b86b79",
+          "route": "/admin/configuration/acupuncture-protocols",
+          "feature": "Retire protocol — Review acupuncture protocols",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/acupuncture-protocols",
+        "feature": "Recognize preparation-only protocol controls",
+        "variant": "review"
+      },
+      "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d4234e5b1efa9e6abfeb",
+          "route": "/professional/acupuncture-protocols",
+          "feature": "Review acupuncture protocols",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/acupuncture-protocols",
+        "feature": "Review and publish an exact protocol draft",
+        "variant": "action"
+      },
+      "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "37b1382bda6391300a27",
+          "route": "/professional/acupuncture-protocols",
+          "feature": "Save protocol draft — Review acupuncture protocols",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/acupuncture-protocols",
+        "feature": "Recognize review-only protocol controls",
+        "variant": "review"
+      },
+      "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f70df970f62d98fd1d85",
+          "route": "/professional/acupuncture-protocols",
+          "feature": "Retire protocol — Review acupuncture protocols",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/acupuncture-protocols",
+        "feature": "Retire a published acupuncture protocol release",
+        "variant": "action"
+      },
+      "reason": "Native mode-specific evidence replaces shared-component scanner guesses. Administrator preparation offers draft editing, without release controls; the clinical review view offers release decisions, without a draft-save editor. Boundary guides describe only those views, not every capability a dual-role account might hold. Positive native receipts and reloads separately establish staging, publication and retirement; client procedures and historical signed-chart behavior remain separate."
     }
   ]
 }

@@ -108,6 +108,10 @@ flowchart LR
 
 Use the [short deck library](../decks/04-persona-feature-library.md) to distinguish pending specialty types, reviewed neurologist credential references, a recent-verification stop and a retained revocation. Planned specialties do not activate permissions, verified qualifications or bookable hours. Credential review does not itself demonstrate scheduling, access grants or clinical signing; confirm professional requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
+## Protocol draft preparation
+
+Use the [protocol-reference decks](../decks/04-persona-feature-library.md) to prepare a fictional source-backed draft for separate clinical review. The administrator preparation view has a draft-save control; publication and retirement use the separate authorized clinical review workflow. These workspace examples do not infer every permission a dual-role account may have.
+
 ---
 
 ← Previous: [Getting Started](../GETTING_STARTED.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 02: Front Desk Coordinator](02-front-desk-coordinator.md) →

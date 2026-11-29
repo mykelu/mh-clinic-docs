@@ -72,6 +72,10 @@ The [short deck library](../decks/04-persona-feature-library.md) separates openi
 
 Separate [short decks](../decks/04-persona-feature-library.md) show the assigned neurological exam and acupuncture chart, their fictional saved drafts and their incomplete-signing limits. A neurological zero remains an explicit recorded value; this example does not interpret it clinically. The acupuncture example retains a fictional count discrepancy after saving, then shows a separate unsaved screening review state: matching counts alone do not establish a reviewed clinical decision. These examples do not teach assessment, procedure technique, clinical reconciliation, chart signing or consultation completion.
 
+## Versioned protocol references
+
+The [protocol-reference decks](../decks/04-persona-feature-library.md) separate exact-draft publication, retirement and current chart reference choices. They use fictional source evidence and do not establish treatment suitability, consent or a performed procedure. The retirement example checks removal from future choices; historical signed-chart behavior remains outside that example.
+
 ---
 
 ← Previous: [Persona Guide 05: Counselor & IHC Specialist](05-counselor-and-ihc-specialist.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 07: Case Manager & Safety Responder](07-case-manager-and-safety-responder.md) →

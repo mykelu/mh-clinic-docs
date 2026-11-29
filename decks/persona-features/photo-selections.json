@@ -9209,5 +9209,721 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e341de035f5aaf069a293280008a640b5b61fea8fdf9cec6dfbea00d6fdb4279",
+    "alt": "Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft",
+      "Recognize preparation-only protocol controls"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 1,
+      "Recognize preparation-only protocol controls": 1
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "entry"
+      ],
+      "Recognize preparation-only protocol controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-brand-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a73acf9732f3d543f1b6af68075b014c00336646fd0a92a2b34a43c8b1010305",
+    "alt": "The administrator preparation view has the intended brand selected.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft",
+      "Recognize preparation-only protocol controls"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 1,
+      "Recognize preparation-only protocol controls": 1
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "entry"
+      ],
+      "Recognize preparation-only protocol controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-protocol-key-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7b1697268312b54cc3b043dcbe6c10c4c90e92f161cff557433b9fa80e989543",
+    "alt": "Protocol key contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-protocol-name-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "45e113564919d934d9dd6311d0d28cb2e6cadcb0134669945e0215bc714e0e68",
+    "alt": "Protocol name contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-source-reference-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c9e3ec87112b54b06a1742bd52616c69163995c8fe3efcf8470bb017a5f0308b",
+    "alt": "Source reference contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-source-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "11fee9eab3706260ad7c2248e03060816a910bf17e3284c3df6311a6e86237b7",
+    "alt": "Source version contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-intended-use-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "49a320a467b9fb444abcdd39e9b12b23f4a2cda243ff9d38672d4cfeab27f7f8",
+    "alt": "Intended use contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-reference-point-1-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "00d27a19dfdda9ad184f695d617748d9282522ffdb318b2e4ac045332de7c6a1",
+    "alt": "Reference point 1 contains the fictional protocol evidence before draft saving.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-admin-save-control-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9254280352558133d914ff91cf616c65d19deef3fb3ba2cb865367a31ae13eec",
+    "alt": "The administrator preparation view offers Save protocol draft as its save control.",
+    "guide_features": [
+      "Recognize preparation-only protocol controls",
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Recognize preparation-only protocol controls": 2,
+      "Prepare and save an acupuncture protocol draft": 2
+    },
+    "guide_phases": {
+      "Recognize preparation-only protocol controls": [
+        "entry"
+      ],
+      "Prepare and save an acupuncture protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-draft-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2f8367b9d42c357afab968609a125b450cafb920aaae13dba4b181409a5b2941",
+    "alt": "The native receipt confirms Protocol draft saved for clinical review.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft",
+      "Recognize preparation-only protocol controls"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 3,
+      "Recognize preparation-only protocol controls": 2
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "result"
+      ],
+      "Recognize preparation-only protocol controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-draft-readback-heading-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "601f697f5ca927b331aac0082925e40e1615ea53d2f9fd3e40725a137cf738fc",
+    "alt": "After reload and reselecting the protocol, Edit protocol draft is available.",
+    "guide_features": [
+      "Recognize preparation-only protocol controls"
+    ],
+    "guide_steps": {
+      "Recognize preparation-only protocol controls": 3
+    },
+    "guide_phases": {
+      "Recognize preparation-only protocol controls": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-draft-source-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/acupuncture-protocols",
+    "guide_routes": [
+      "/admin/configuration/acupuncture-protocols"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c9e3ec87112b54b06a1742bd52616c69163995c8fe3efcf8470bb017a5f0308b",
+    "alt": "The reloaded draft retains Synthetic owned reference as its source reference.",
+    "guide_features": [
+      "Prepare and save an acupuncture protocol draft"
+    ],
+    "guide_steps": {
+      "Prepare and save an acupuncture protocol draft": 3
+    },
+    "guide_phases": {
+      "Prepare and save an acupuncture protocol draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1d8d63c5a149f89b5d8d7abf7766d694bff4e0b47504bd96f3d7a8865c8a097b",
+    "alt": "Review acupuncture protocols asks the clinician to review the source and intended use.",
+    "guide_features": [
+      "Review and publish an exact protocol draft",
+      "Recognize review-only protocol controls"
+    ],
+    "guide_steps": {
+      "Review and publish an exact protocol draft": 1,
+      "Recognize review-only protocol controls": 3
+    },
+    "guide_phases": {
+      "Review and publish an exact protocol draft": [
+        "entry"
+      ],
+      "Recognize review-only protocol controls": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-draft-for-review-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5fdcd205321a0c290029d12608e196cfd61ccadf0150235d25e3f09bd1efca53",
+    "alt": "The clinical review view displays fictional Draft 1 evidence and its publication form.",
+    "guide_features": [
+      "Review and publish an exact protocol draft",
+      "Recognize review-only protocol controls"
+    ],
+    "guide_steps": {
+      "Review and publish an exact protocol draft": 1,
+      "Recognize review-only protocol controls": 2
+    },
+    "guide_phases": {
+      "Review and publish an exact protocol draft": [
+        "entry"
+      ],
+      "Recognize review-only protocol controls": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-publish-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9e9a82c6897f0a1008148a9f2c2842af15fbeaf935322086d60b80784d90059c",
+    "alt": "Clinical signature contains the fictional account name, exact publication confirmation and Publish protocol control.",
+    "guide_features": [
+      "Review and publish an exact protocol draft"
+    ],
+    "guide_steps": {
+      "Review and publish an exact protocol draft": 2
+    },
+    "guide_phases": {
+      "Review and publish an exact protocol draft": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-published-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cae5bc81aabb37e789a527e0e2d783fade1df7f1aeeea895b6658e7a0bbb3451",
+    "alt": "The native protocol publication receipt confirms Protocol published.",
+    "guide_features": [
+      "Review and publish an exact protocol draft"
+    ],
+    "guide_steps": {
+      "Review and publish an exact protocol draft": 3
+    },
+    "guide_phases": {
+      "Review and publish an exact protocol draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-published-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4a99882be2b7656a72528a6a7d66cdf69b4786e22a5851f2d1fe4b2b0af1ab15",
+    "alt": "Reloaded review shows Published release 1, based on draft 1.",
+    "guide_features": [
+      "Review and publish an exact protocol draft",
+      "Retire a published acupuncture protocol release"
+    ],
+    "guide_steps": {
+      "Review and publish an exact protocol draft": 3,
+      "Retire a published acupuncture protocol release": 1
+    },
+    "guide_phases": {
+      "Review and publish an exact protocol draft": [
+        "result"
+      ],
+      "Retire a published acupuncture protocol release": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-published-chart-reference-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68f2c999f71b8d82e10498d95a0cf9cad5d1eab0f229aa68c42b8e4a93d45544",
+    "alt": "The assigned chart shows the exact fictional published protocol revision and reference evidence.",
+    "guide_features": [
+      "Choose a published reference without recording a procedure",
+      "Choose a published reference without recording a procedure"
+    ],
+    "guide_steps": {
+      "Choose a published reference without recording a procedure": 2
+    },
+    "guide_phases": {
+      "Choose a published reference without recording a procedure": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-reference-empty-count-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1d81813517f82118e2d1145119b9d76391a52c4f0c355c39eb3d496f61ef7961",
+    "alt": "Selecting the published reference leaves Needles inserted blank.",
+    "guide_features": [
+      "Choose a published reference without recording a procedure"
+    ],
+    "guide_steps": {
+      "Choose a published reference without recording a procedure": 3
+    },
+    "guide_phases": {
+      "Choose a published reference without recording a procedure": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-reference-unchecked-consent-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "372f9fbeb45ae1e252f4cef2251a359624e6871f5e5b1b5814026556ce304a90",
+    "alt": "Selecting the published reference leaves Procedure consent recorded unchecked.",
+    "guide_features": [
+      "Choose a published reference without recording a procedure"
+    ],
+    "guide_steps": {
+      "Choose a published reference without recording a procedure": 3
+    },
+    "guide_phases": {
+      "Choose a published reference without recording a procedure": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-retire-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4b03279811ad119a63ad429e569efd2f1f4c4de2f725226529618d273c573401",
+    "alt": "Clinical signature includes the fictional retirement reason, account name, confirmation and Retire protocol control.",
+    "guide_features": [
+      "Retire a published acupuncture protocol release"
+    ],
+    "guide_steps": {
+      "Retire a published acupuncture protocol release": 2
+    },
+    "guide_phases": {
+      "Retire a published acupuncture protocol release": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-retired-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "005a162dd3ece2ba584408b3f1f0d2af7256049acd738d15cde926d1ea587006",
+    "alt": "The native protocol retirement receipt confirms Protocol retired.",
+    "guide_features": [
+      "Retire a published acupuncture protocol release"
+    ],
+    "guide_steps": {
+      "Retire a published acupuncture protocol release": 3
+    },
+    "guide_phases": {
+      "Retire a published acupuncture protocol release": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-retired-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-protocols",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart",
+      "/professional/acupuncture-protocols"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2c3eae6cc076ae9dd35c6a6c98fbb5adb78f9bbf8282afed87320186cbb2dc40",
+    "alt": "Reloaded review shows Retired release 2, based on draft 1.",
+    "guide_features": [
+      "Retire a published acupuncture protocol release",
+      "Check new chart choices after protocol retirement"
+    ],
+    "guide_steps": {
+      "Retire a published acupuncture protocol release": 3,
+      "Check new chart choices after protocol retirement": 1
+    },
+    "guide_phases": {
+      "Retire a published acupuncture protocol release": [
+        "result"
+      ],
+      "Check new chart choices after protocol retirement": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-protocol-retired-chart-choices-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in a fictional brand protocol workflow",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3348a35f1ecc615fdba3ef0fbb07c947688bf05409bd3eb6a9c1c74eda5d864a",
+    "alt": "The scoped new chart selector no longer offers the retired fictional protocol.",
+    "guide_features": [
+      "Check new chart choices after protocol retirement",
+      "Check new chart choices after protocol retirement"
+    ],
+    "guide_steps": {
+      "Check new chart choices after protocol retirement": 3
+    },
+    "guide_phases": {
+      "Check new chart choices after protocol retirement": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
