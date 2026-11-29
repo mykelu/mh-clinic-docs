@@ -15003,5 +15003,1397 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake",
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The native book access card identifies the actual grants used for the fictional workflow.",
+    "guide_features": [
+      "Map a fictional finance source to a configured branch",
+      "Stage a fictional sale event for independent review",
+      "Recognize preparation controls without independent review access",
+      "Prepare a reversal draft for the exact evidence journal",
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Map a fictional finance source to a configured branch": 0,
+      "Stage a fictional sale event for independent review": 0,
+      "Recognize preparation controls without independent review access": 0,
+      "Prepare a reversal draft for the exact evidence journal": 0,
+      "Post the prepared reversal as a separate journal": 0
+    },
+    "guide_phases": {
+      "Map a fictional finance source to a configured branch": [
+        "entry"
+      ],
+      "Stage a fictional sale event for independent review": [
+        "entry"
+      ],
+      "Recognize preparation controls without independent review access": [
+        "entry"
+      ],
+      "Prepare a reversal draft for the exact evidence journal": [
+        "entry"
+      ],
+      "Post the prepared reversal as a separate journal": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake",
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The workspace names the fictional book receiving or reviewing source events.",
+    "guide_features": [
+      "Map a fictional finance source to a configured branch",
+      "Stage a fictional sale event for independent review",
+      "Recognize preparation controls without independent review access",
+      "Prepare a reversal draft for the exact evidence journal",
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Map a fictional finance source to a configured branch": 0,
+      "Stage a fictional sale event for independent review": 0,
+      "Recognize preparation controls without independent review access": 0,
+      "Prepare a reversal draft for the exact evidence journal": 0,
+      "Post the prepared reversal as a separate journal": 0
+    },
+    "guide_phases": {
+      "Map a fictional finance source to a configured branch": [
+        "detail"
+      ],
+      "Stage a fictional sale event for independent review": [
+        "detail"
+      ],
+      "Recognize preparation controls without independent review access": [
+        "detail"
+      ],
+      "Prepare a reversal draft for the exact evidence journal": [
+        "detail"
+      ],
+      "Post the prepared reversal as a separate journal": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The native book access card identifies the actual grants used for the fictional workflow.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal",
+      "Reject a separate fictional staged finance receipt",
+      "Recognize accepted work with no matching posted evidence",
+      "Find an exact staged source within the selected receipt view",
+      "Interpret an empty source search and clear its filter",
+      "Link accepted finance intake to reviewed posted evidence",
+      "Inspect a receipt whose linked journal has been reversed",
+      "Replace reversed receipt evidence with a recorded reason",
+      "Review current and superseded receipt evidence history"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 0,
+      "Reject a separate fictional staged finance receipt": 0,
+      "Recognize accepted work with no matching posted evidence": 0,
+      "Find an exact staged source within the selected receipt view": 0,
+      "Interpret an empty source search and clear its filter": 0,
+      "Link accepted finance intake to reviewed posted evidence": 0,
+      "Inspect a receipt whose linked journal has been reversed": 0,
+      "Replace reversed receipt evidence with a recorded reason": 0,
+      "Review current and superseded receipt evidence history": 0
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "entry"
+      ],
+      "Reject a separate fictional staged finance receipt": [
+        "entry"
+      ],
+      "Recognize accepted work with no matching posted evidence": [
+        "entry"
+      ],
+      "Find an exact staged source within the selected receipt view": [
+        "entry"
+      ],
+      "Interpret an empty source search and clear its filter": [
+        "entry"
+      ],
+      "Link accepted finance intake to reviewed posted evidence": [
+        "entry"
+      ],
+      "Inspect a receipt whose linked journal has been reversed": [
+        "entry"
+      ],
+      "Replace reversed receipt evidence with a recorded reason": [
+        "entry"
+      ],
+      "Review current and superseded receipt evidence history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The workspace names the fictional book receiving or reviewing source events.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal",
+      "Reject a separate fictional staged finance receipt",
+      "Recognize accepted work with no matching posted evidence",
+      "Find an exact staged source within the selected receipt view",
+      "Interpret an empty source search and clear its filter",
+      "Link accepted finance intake to reviewed posted evidence",
+      "Inspect a receipt whose linked journal has been reversed",
+      "Replace reversed receipt evidence with a recorded reason",
+      "Review current and superseded receipt evidence history"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 0,
+      "Reject a separate fictional staged finance receipt": 0,
+      "Recognize accepted work with no matching posted evidence": 0,
+      "Find an exact staged source within the selected receipt view": 0,
+      "Interpret an empty source search and clear its filter": 0,
+      "Link accepted finance intake to reviewed posted evidence": 0,
+      "Inspect a receipt whose linked journal has been reversed": 0,
+      "Replace reversed receipt evidence with a recorded reason": 0,
+      "Review current and superseded receipt evidence history": 0
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "detail"
+      ],
+      "Reject a separate fictional staged finance receipt": [
+        "detail"
+      ],
+      "Recognize accepted work with no matching posted evidence": [
+        "detail"
+      ],
+      "Find an exact staged source within the selected receipt view": [
+        "detail"
+      ],
+      "Interpret an empty source search and clear its filter": [
+        "detail"
+      ],
+      "Link accepted finance intake to reviewed posted evidence": [
+        "detail"
+      ],
+      "Inspect a receipt whose linked journal has been reversed": [
+        "detail"
+      ],
+      "Replace reversed receipt evidence with a recorded reason": [
+        "detail"
+      ],
+      "Review current and superseded receipt evidence history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-mapping-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fa5c35e3feef78090a9953ed556d1586e0e7e668ca5e117083839efb53ff514b",
+    "alt": "Add source mapping contains the fictional company, brand and already configured destination branch.",
+    "guide_features": [
+      "Map a fictional finance source to a configured branch"
+    ],
+    "guide_steps": {
+      "Map a fictional finance source to a configured branch": 2
+    },
+    "guide_phases": {
+      "Map a fictional finance source to a configured branch": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-mapping-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native source-mapping action confirms Record saved.",
+    "guide_features": [
+      "Map a fictional finance source to a configured branch"
+    ],
+    "guide_steps": {
+      "Map a fictional finance source to a configured branch": 3
+    },
+    "guide_phases": {
+      "Map a fictional finance source to a configured branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-mapping-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8fac8d25e9b3e4c045e5472c46c0b58e0b9c2a63d07aa1cccda29b75eb0d79a6",
+    "alt": "After reload, Source mappings retains the fictional company, brand, branch and Open intake state.",
+    "guide_features": [
+      "Map a fictional finance source to a configured branch",
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Map a fictional finance source to a configured branch": 0,
+      "Stage a fictional sale event for independent review": 1
+    },
+    "guide_phases": {
+      "Map a fictional finance source to a configured branch": [
+        "result"
+      ],
+      "Stage a fictional sale event for independent review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-stage-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a622afd8a127516ad7ca8e3e00a8f405c389c945e7ce3448b73faac4da119809",
+    "alt": "The first fictional sale event has its source identifier, mapping, date, PHP currency and 100 minor units with PHP 1.00 preview.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 2
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-stage-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native first-event staging action confirms Record saved.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 3
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-stage-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6822ce4f6a0f357de3f9d2e6bfdf37c63a2cdea51c5210c5454e1f9b1b5e466a",
+    "alt": "The first staged source event remains Pending after reload with its fictional mapping and amount.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review",
+      "Recognize preparation controls without independent review access"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 0,
+      "Recognize preparation controls without independent review access": 2
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "result"
+      ],
+      "Recognize preparation controls without independent review access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-preparation-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "63d4326876a2c68ad4eb2b734cd8fc59fad21b10ba7124cb7c71bfcf5da4a3d9",
+    "alt": "The Operator actions card lists the available preparation forms under the captured grants; independent-review controls remain separate.",
+    "guide_features": [
+      "Recognize preparation controls without independent review access"
+    ],
+    "guide_steps": {
+      "Recognize preparation controls without independent review access": 3
+    },
+    "guide_phases": {
+      "Recognize preparation controls without independent review access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-review-filter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3480c962b47574f2e26ba8ff57102b9058edc727375512ee4b89c28831d08078",
+    "alt": "Receipt view selects work awaiting the actor’s independent review.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 1
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-review-pending-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "09a8939930571885f1f0b811be6552987c565930d89dac7773d5abf6e6556081",
+    "alt": "The first fictional source event is Pending in the independent review queue.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 0
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-accept-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2643eeb856faf47db5a42dbfed2154c128e8915bcd8d3dceaada4c340eff10e",
+    "alt": "Review staged receipt selects the intended first event and Accept verified source decision.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 2
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-accept-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native independent acceptance action confirms Record saved.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 3
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-accepted-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c13fe98b500035b48a02b58e78a9a377d9fab0204487093f75fe637855feac2a",
+    "alt": "The first source event is accepted while still awaiting posted journal evidence.",
+    "guide_features": [
+      "Accept a staged finance receipt without posting a journal",
+      "Recognize accepted work with no matching posted evidence"
+    ],
+    "guide_steps": {
+      "Accept a staged finance receipt without posting a journal": 0,
+      "Recognize accepted work with no matching posted evidence": 1
+    },
+    "guide_phases": {
+      "Accept a staged finance receipt without posting a journal": [
+        "result"
+      ],
+      "Recognize accepted work with no matching posted evidence": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-no-matching-journal-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1f827f8767206c36c99ea049131cc736fce6a83a83d69e490a61ae574eabfd4f",
+    "alt": "Link posted journal reports no matching posted evidence and keeps its submit button disabled.",
+    "guide_features": [
+      "Recognize accepted work with no matching posted evidence"
+    ],
+    "guide_steps": {
+      "Recognize accepted work with no matching posted evidence": 2
+    },
+    "guide_phases": {
+      "Recognize accepted work with no matching posted evidence": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e51b32c26c2c7e8c4e05c7749647a4e9a5dc61b18339be22ac84e9e737e354b2",
+    "alt": "The Exact Crew source ID field holds the query; this focused native input shows only the end of the long identifier.",
+    "guide_features": [
+      "Find an exact staged source within the selected receipt view"
+    ],
+    "guide_steps": {
+      "Find an exact staged source within the selected receipt view": 2
+    },
+    "guide_phases": {
+      "Find an exact staged source within the selected receipt view": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-found-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c13fe98b500035b48a02b58e78a9a377d9fab0204487093f75fe637855feac2a",
+    "alt": "The selected accepted source is returned by the exact-identifier query in the chosen receipt scope.",
+    "guide_features": [
+      "Find an exact staged source within the selected receipt view",
+      "Interpret an empty source search and clear its filter"
+    ],
+    "guide_steps": {
+      "Find an exact staged source within the selected receipt view": 3,
+      "Interpret an empty source search and clear its filter": 1
+    },
+    "guide_phases": {
+      "Find an exact staged source within the selected receipt view": [
+        "result"
+      ],
+      "Interpret an empty source search and clear its filter": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-filter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3480c962b47574f2e26ba8ff57102b9058edc727375512ee4b89c28831d08078",
+    "alt": "Receipt view changes to pending review while retaining the accepted source’s exact query.",
+    "guide_features": [
+      "Interpret an empty source search and clear its filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty source search and clear its filter": 0
+    },
+    "guide_phases": {
+      "Interpret an empty source search and clear its filter": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2747cac9030b00aa523a540d39173784cd05560937dec9c9011e5f4532ff7f7f",
+    "alt": "The native message says no receipt matched that source ID in the current view.",
+    "guide_features": [
+      "Interpret an empty source search and clear its filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty source search and clear its filter": 2
+    },
+    "guide_phases": {
+      "Interpret an empty source search and clear its filter": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-clear-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e31eceb27423f897acd9023676bbe67a380ee7ce3080bb707d098da526bba5ce",
+    "alt": "Clear receipt search is available for the scoped exact-source query.",
+    "guide_features": [
+      "Interpret an empty source search and clear its filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty source search and clear its filter": 0
+    },
+    "guide_phases": {
+      "Interpret an empty source search and clear its filter": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-source-search-cleared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "48e057a187144e1dc7e0bb8db05234475ebf07a7077e2cb621c1dc7bc487aea2",
+    "alt": "After clearing the search, the Exact Crew source ID field is empty.",
+    "guide_features": [
+      "Interpret an empty source search and clear its filter"
+    ],
+    "guide_steps": {
+      "Interpret an empty source search and clear its filter": 3
+    },
+    "guide_phases": {
+      "Interpret an empty source search and clear its filter": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-link-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a53d1052c105e616f5a00ef6d5acc1d01400bf5ca2b5e123f1b5a02c0f9beeb6",
+    "alt": "Link posted journal selects the accepted event and its matching already-posted journal after exact lookup; the identifier is masked.",
+    "guide_features": [
+      "Link accepted finance intake to reviewed posted evidence"
+    ],
+    "guide_steps": {
+      "Link accepted finance intake to reviewed posted evidence": 2
+    },
+    "guide_phases": {
+      "Link accepted finance intake to reviewed posted evidence": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-link-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native posted-evidence link action confirms Record saved.",
+    "guide_features": [
+      "Link accepted finance intake to reviewed posted evidence"
+    ],
+    "guide_steps": {
+      "Link accepted finance intake to reviewed posted evidence": 3
+    },
+    "guide_phases": {
+      "Link accepted finance intake to reviewed posted evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-linked-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7866749056490e589a5aef8f568b857805e3129fa1d6e7ebc97f9aa8356195dd",
+    "alt": "The recent source record retains its accepted review and View posted journal relationship.",
+    "guide_features": [
+      "Link accepted finance intake to reviewed posted evidence"
+    ],
+    "guide_steps": {
+      "Link accepted finance intake to reviewed posted evidence": 0
+    },
+    "guide_phases": {
+      "Link accepted finance intake to reviewed posted evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "843aee31435ed331631b60af84ffe98985cf26a7876c8d50651c3aaba425def7",
+    "alt": "Prepare reversal contains the exact original journal context, fictional date and reversal reason.",
+    "guide_features": [
+      "Prepare a reversal draft for the exact evidence journal"
+    ],
+    "guide_steps": {
+      "Prepare a reversal draft for the exact evidence journal": 2
+    },
+    "guide_phases": {
+      "Prepare a reversal draft for the exact evidence journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-draft-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8122d36233140aa0500b8fae0b29646d37534124b310f2ff72b9ee7e6c3a42cc",
+    "alt": "The native reversal-preparation action confirms Reversal draft saved.",
+    "guide_features": [
+      "Prepare a reversal draft for the exact evidence journal"
+    ],
+    "guide_steps": {
+      "Prepare a reversal draft for the exact evidence journal": 3
+    },
+    "guide_phases": {
+      "Prepare a reversal draft for the exact evidence journal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-draft-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5d2695fd710d0649e22835a643540a63d4d1942eaac0061c62597849ed220893",
+    "alt": "The saved reversal draft retains its original-journal relationship and still offers a separate posting action.",
+    "guide_features": [
+      "Prepare a reversal draft for the exact evidence journal",
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Prepare a reversal draft for the exact evidence journal": 0,
+      "Post the prepared reversal as a separate journal": 1
+    },
+    "guide_phases": {
+      "Prepare a reversal draft for the exact evidence journal": [
+        "result"
+      ],
+      "Post the prepared reversal as a separate journal": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-post-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fe9b868219095b11d307e0fe8a378ddc75ebffb46a34ac49259db1ada261d9b9",
+    "alt": "The posting confirmation identifies the intended fictional reversal and its amount.",
+    "guide_features": [
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Post the prepared reversal as a separate journal": 2
+    },
+    "guide_phases": {
+      "Post the prepared reversal as a separate journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-post-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The native reversal posting confirms Journal posted.",
+    "guide_features": [
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Post the prepared reversal as a separate journal": 3
+    },
+    "guide_phases": {
+      "Post the prepared reversal as a separate journal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversal-posted-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1cfa2d6e09fe00bfd8c7f620196eb41efd60f287ae58595fea547b82293c646d",
+    "alt": "The reloaded posted reversal retains Open original journal and no longer offers posting.",
+    "guide_features": [
+      "Post the prepared reversal as a separate journal"
+    ],
+    "guide_steps": {
+      "Post the prepared reversal as a separate journal": 0
+    },
+    "guide_phases": {
+      "Post the prepared reversal as a separate journal": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversed-filter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "06d337c7a693facd59a5f1ea834178656cf797b4f8d1b0035a573f22cae65323",
+    "alt": "Receipt view selects receipts whose linked journal evidence has been reversed.",
+    "guide_features": [
+      "Inspect a receipt whose linked journal has been reversed"
+    ],
+    "guide_steps": {
+      "Inspect a receipt whose linked journal has been reversed": 1
+    },
+    "guide_phases": {
+      "Inspect a receipt whose linked journal has been reversed": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-reversed-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "36ef65f0da405c759e589eb0926449ec40ddc57ae3d1286a0644efb58f0aec74",
+    "alt": "The accepted fictional receipt retains its original posted link and the separate reversal-journal relationship.",
+    "guide_features": [
+      "Inspect a receipt whose linked journal has been reversed",
+      "Replace reversed receipt evidence with a recorded reason"
+    ],
+    "guide_steps": {
+      "Inspect a receipt whose linked journal has been reversed": 2,
+      "Replace reversed receipt evidence with a recorded reason": 1
+    },
+    "guide_phases": {
+      "Inspect a receipt whose linked journal has been reversed": [
+        "entry",
+        "result"
+      ],
+      "Replace reversed receipt evidence with a recorded reason": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-replace-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0885f0b227dcdfb0a7242cec801f423deaa9570ecb389aa4a61870b6e37ee343",
+    "alt": "Replace reversed journal evidence contains the intended source, matching replacement journal and fictional correction reason.",
+    "guide_features": [
+      "Replace reversed receipt evidence with a recorded reason"
+    ],
+    "guide_steps": {
+      "Replace reversed receipt evidence with a recorded reason": 2
+    },
+    "guide_phases": {
+      "Replace reversed receipt evidence with a recorded reason": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-replace-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native evidence-replacement action confirms Record saved.",
+    "guide_features": [
+      "Replace reversed receipt evidence with a recorded reason"
+    ],
+    "guide_steps": {
+      "Replace reversed receipt evidence with a recorded reason": 3
+    },
+    "guide_phases": {
+      "Replace reversed receipt evidence with a recorded reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-replaced-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b51833001f6daa971f416de1cd34e745c332d36263d4ae22c13e2a16dcc6fb5e",
+    "alt": "The corrected source row retains current and superseded journal links with the replacement reason.",
+    "guide_features": [
+      "Replace reversed receipt evidence with a recorded reason",
+      "Review current and superseded receipt evidence history"
+    ],
+    "guide_steps": {
+      "Replace reversed receipt evidence with a recorded reason": 0,
+      "Review current and superseded receipt evidence history": 1
+    },
+    "guide_phases": {
+      "Replace reversed receipt evidence with a recorded reason": [
+        "result"
+      ],
+      "Review current and superseded receipt evidence history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-evidence-history-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b1f561315964ef00366c64c9133c4d64e4a84db3643fe40efb21f69d63394694",
+    "alt": "Receipt journal history retains the original Superseded entry with its reversal link and the Current replacement with correction reason.",
+    "guide_features": [
+      "Review current and superseded receipt evidence history"
+    ],
+    "guide_steps": {
+      "Review current and superseded receipt evidence history": 2
+    },
+    "guide_phases": {
+      "Review current and superseded receipt evidence history": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-decline-stage-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership staging a separate fictional record for the rejection example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c9f6e677aafe68bdb20da1d162d4aff933f1af953435b684611a3d91fe8049d1",
+    "alt": "The separate fictional record for rejection is staged with its own source identifier and PHP 1.00 example amount.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 0
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-decline-stage-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership staging a separate fictional record for the rejection example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native staging receipt belongs to the separate fictional record prepared for rejection.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 0
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-decline-stage-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership staging a separate fictional record for the rejection example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ad7d56f7b6f8161b39840b85bea11c59752fc1a39f6b7ea7d91e1ccc5e137832",
+    "alt": "The separate rejection-path source record is Pending after reload.",
+    "guide_features": [
+      "Stage a fictional sale event for independent review"
+    ],
+    "guide_steps": {
+      "Stage a fictional sale event for independent review": 0
+    },
+    "guide_phases": {
+      "Stage a fictional sale event for independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-decline-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "af6ea9d549419e06a31fba418cb8b3a96206b5f1d14d9036349907e3a06fe17d",
+    "alt": "Review staged receipt selects the separate rejection-path source and Reject invalid source decision.",
+    "guide_features": [
+      "Reject a separate fictional staged finance receipt"
+    ],
+    "guide_steps": {
+      "Reject a separate fictional staged finance receipt": 2
+    },
+    "guide_phases": {
+      "Reject a separate fictional staged finance receipt": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-decline-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native rejection review confirms Record saved.",
+    "guide_features": [
+      "Reject a separate fictional staged finance receipt"
+    ],
+    "guide_steps": {
+      "Reject a separate fictional staged finance receipt": 3
+    },
+    "guide_phases": {
+      "Reject a separate fictional staged finance receipt": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-finance-intake-declined-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eef52b818c8117682ea1e2f7862e2fea00588e2ee9971c01aded3ba7c2ef5ee6",
+    "alt": "The separate fictional source remains rejected when reopened by exact identifier.",
+    "guide_features": [
+      "Reject a separate fictional staged finance receipt"
+    ],
+    "guide_steps": {
+      "Reject a separate fictional staged finance receipt": 0
+    },
+    "guide_phases": {
+      "Reject a separate fictional staged finance receipt": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

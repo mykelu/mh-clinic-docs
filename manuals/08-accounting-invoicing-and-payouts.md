@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](02-scheduling-and-hmo-operations.md) · [BI & Reports](06-reporting-and-analytics-guide.md) · [Finance Persona Guide](../personas/08-hmo-billing-and-finance-officer.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -117,6 +117,10 @@ The [short deck library](../decks/04-persona-feature-library.md) distinguishes r
 ## Saved settlement allocations and rejected attempts
 
 The [settlement decks](../decks/04-persona-feature-library.md) show a fictional PHP 2.00 credit, PHP 10.00 receipt and PHP 3.00 refund against a PHP 17.00 receivable, leaving PHP 8.00 open. A separate PHP 5.00 supplier payment leaves PHP 10.00 of a PHP 15.00 payable. Native rejection examples distinguish an amount above a posted journal line’s availability from a refund without recorded cash settlements. Exhausted receipt choices, actor-specific history and the unchanged original internal invoice total have separate guides. These actions allocate posted evidence; they do not initiate external transfers or establish customer issuance.
+
+## Finance Intake review and retained journal evidence
+
+The [Finance Intake decks](../decks/04-persona-feature-library.md) distinguish mapping a fictional source to an existing branch, manually staging its event, independent acceptance or rejection and linking matching posted evidence. Exact-source queries retain the selected receipt-view scope; an accepted receipt can be absent from the pending-review view or have no eligible journal match. Separate guides prepare and post a native reversal, inspect both evidence links, save a reasoned replacement and review two retained history entries. The separate rejection example uses another fictional source record. Staging, acceptance and evidence linking do not demonstrate an external delivery or cash collection.
 
 ---
 

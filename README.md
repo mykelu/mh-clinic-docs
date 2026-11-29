@@ -2,7 +2,7 @@
 
 > **Navigation:** [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Welcome to the official public documentation, knowledge base, role-based training manuals, and presentation decks for **MH-Clinic** — an enterprise mental health, integrative medicine, and institutional counseling (`IHC`) scheduling, clinical documentation, billing, and BI platform.
 
@@ -59,6 +59,8 @@ Accounting obligation guides distinguish owner and finance administrator record 
 Receivable/payable guides separate posted-document registration, unissued invoice review, cancelled numbering and a saved internal invoice number. Dated aging and empty-cutoff views have their own guides; settlement-type guidance does not demonstrate an allocation or external issuance.
 
 Settlement decks separately show saved credit, offered receipt, supplier-payment and refund allocations, journal-availability and refundable-cash rejections, exhausted receipt choices and retained history. A further comparison keeps an original internal invoice total distinct from the changing open balance.
+
+Finance Intake decks distinguish source mapping, manual staging, independent acceptance or rejection, exact-source searches, empty evidence matches and saved journal links. Native reversal preparation/posting, reversed-evidence review, reasoned replacement and a two-entry evidence history have separate guides; a staged receipt does not prove cash collection.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 

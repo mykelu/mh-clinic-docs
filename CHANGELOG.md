@@ -2,9 +2,16 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 30 November 2026: Finance Intake evidence guides
+
+- Added 14 Finance Intake and journal-reversal guides with 44 individually reviewed synthetic captures. Native mapping, staging, independent acceptance/rejection, exact-source scope, disabled empty matches and saved links remain separate from journal reversal preparation/posting and reasoned evidence replacement. Two retained history entries preserve Current/Superseded context; the rejected source is a separate fictional record.
+- Recorded five additional source-entry consolidations into four user tasks, bringing the reviewed totals to 91 source entries and 65 checked tasks.
+- Preserved each deck’s revision and capture date across the Philippine Time date change.
+- Updated the wiki Finance Intake front door, FAQ, sidebar and changelog in wiki commit `f587fbca4d6a`.
 
 ## 29 November 2026: persona and feature short-deck library
 

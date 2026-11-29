@@ -5152,6 +5152,328 @@
     "exported": true
   },
   {
+    "plan_key": "b6d3b71135124686a097",
+    "id": "MHD-DCK-228",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Map a fictional finance source to a configured branch",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0228-bookkeeper-map-a-fictional-finance-source-to-a-configured-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9cbd14e12db80936708c",
+    "id": "MHD-DCK-229",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Stage a fictional sale event for independent review",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0229-bookkeeper-stage-a-fictional-sale-event-for-independent-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9eda74b2555b8f904b26",
+    "id": "MHD-DCK-230",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Recognize preparation controls without independent review access",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0230-bookkeeper-recognize-preparation-controls-without-independent-review-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b437e90f523191d0bdb1",
+    "id": "MHD-DCK-231",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Accept a staged finance receipt without posting a journal",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0231-finance-approver-accept-a-staged-finance-receipt-without-posting-a-journal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d1f901000c3da8cc2e19",
+    "id": "MHD-DCK-232",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Reject a separate fictional staged finance receipt",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0232-finance-approver-reject-a-separate-fictional-staged-finance-receipt.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dec4fa8f6938172a218b",
+    "id": "MHD-DCK-233",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Recognize accepted work with no matching posted evidence",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0233-finance-approver-recognize-accepted-work-with-no-matching-posted-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d82020e456a5ea2737ff",
+    "id": "MHD-DCK-234",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Find an exact staged source within the selected receipt view",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0234-finance-approver-find-an-exact-staged-source-within-the-selected-receipt-view.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ce108e2b8faabe9ac0d6",
+    "id": "MHD-DCK-235",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Interpret an empty source search and clear its filter",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0235-finance-approver-interpret-an-empty-source-search-and-clear-its-filter.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "395ff2da8ee06f657d71",
+    "id": "MHD-DCK-236",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Link accepted finance intake to reviewed posted evidence",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0236-finance-approver-link-accepted-finance-intake-to-reviewed-posted-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5f160fa0e11ccc689407",
+    "id": "MHD-DCK-237",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Prepare a reversal draft for the exact evidence journal",
+    "route": "/ledger",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0237-bookkeeper-prepare-a-reversal-draft-for-the-exact-evidence-journal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dcab879e72386d21a3c5",
+    "id": "MHD-DCK-238",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Post the prepared reversal as a separate journal",
+    "route": "/ledger",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0238-bookkeeper-post-the-prepared-reversal-as-a-separate-journal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c8a9ba5b2f18233feef9",
+    "id": "MHD-DCK-239",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Inspect a receipt whose linked journal has been reversed",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0239-finance-approver-inspect-a-receipt-whose-linked-journal-has-been-reversed.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "925ede4fcacb49bed626",
+    "id": "MHD-DCK-240",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Replace reversed receipt evidence with a recorded reason",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0240-finance-approver-replace-reversed-receipt-evidence-with-a-recorded-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "91ab73b0d0c60eb27152",
+    "id": "MHD-DCK-241",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Staged finance receipts and journal evidence",
+    "feature": "Review current and superseded receipt evidence history",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0241-finance-approver-review-current-and-superseded-receipt-evidence-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -31388,56 +31710,6 @@
     "exported": false
   },
   {
-    "plan_key": "40cbd993db5ef4c082e6",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Finance intake",
-    "route": "/finance-intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "559a3e8fb73f08ff5aee",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Finance intake",
-    "route": "/finance-intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6aea14e23bb37aa9c329",
     "id": null,
     "persona": "auditor",
@@ -32872,60 +33144,6 @@
     "exported": false
   },
   {
-    "plan_key": "cfa617ce94a342cc1864",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Add source mapping",
-    "route": "/finance-intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3382e372a08e1973bd66",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Stage a finance event",
-    "route": "/finance-intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "87c8d93932132ce40f1c",
     "id": null,
     "persona": "bookkeeper",
@@ -32960,33 +33178,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Reconcile posted opening balances",
-    "route": "/finance-intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4e05915704dfd492d4f5",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Review staged receipt",
     "route": "/finance-intake",
     "variant": "action",
     "content_review": "pending",

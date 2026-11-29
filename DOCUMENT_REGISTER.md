@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 >
-> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 This is the master list of documents in this public knowledge base. IDs use the prefix `MHD-` (MH-Clinic Docs): `DCK` decks, `MAN` manuals, `PER` persona guides, `TRN` training, `REF` reference, `HOW` how-to guides, `POL` policy, `HOM` home.
 
@@ -11,7 +11,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-01` | MH-Clinic: Executive Introduction Deck | [`decks/01-executive-introduction-deck.md`](decks/01-executive-introduction-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-02` | MH-Clinic: Engineering & Developer Architecture Deck | [`decks/02-engineering-and-developer-deck.md`](decks/02-engineering-and-developer-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-03` | MH-Clinic: Clinical & Operations User Walkthrough Deck | [`decks/03-clinical-and-operations-user-deck.md`](decks/03-clinical-and-operations-user-deck.md) | Explanation | 2026-11-25 |
-| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-11-29 |
+| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-11-30 |
 | `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-29 |
 | `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
@@ -23,7 +23,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-MAN-05` | Manual 05: ABC Bank In-House Counseling (`IHC`) & MDT Case Management (`WP-29`) | [`manuals/05-ihc-and-case-management.md`](manuals/05-ihc-and-case-management.md) | Reference | 2026-11-25 |
 | `MHD-MAN-06` | Manual 06: BI Dashboards, `R01`–`R30` Turnkey Reports & Report Studio (`WP-30`) | [`manuals/06-reporting-and-analytics-guide.md`](manuals/06-reporting-and-analytics-guide.md) | Reference | 2026-11-25 |
 | `MHD-MAN-07` | Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`) | [`manuals/07-helpline-learning-hub-and-ai-coordinator.md`](manuals/07-helpline-learning-hub-and-ai-coordinator.md) | Reference | 2026-11-25 |
-| `MHD-MAN-08` | Manual 08: Accounting, Invoicing & Journal Mapping | [`manuals/08-accounting-invoicing-and-payouts.md`](manuals/08-accounting-invoicing-and-payouts.md) | Reference | 2026-11-29 |
+| `MHD-MAN-08` | Manual 08: Accounting, Invoicing & Journal Mapping | [`manuals/08-accounting-invoicing-and-payouts.md`](manuals/08-accounting-invoicing-and-payouts.md) | Reference | 2026-11-30 |
 | `MHD-MAN-09` | Manual 09: CRM, Inquiries, Outreach & Corporate Events | [`manuals/09-crm-inquiries-and-outreach.md`](manuals/09-crm-inquiries-and-outreach.md) | Reference | 2026-11-25 |
 | `MHD-MAN-10` | Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding | [`manuals/10-saas-clients-and-tenant-onboarding.md`](manuals/10-saas-clients-and-tenant-onboarding.md) | Reference | 2026-11-25 |
 | `MHD-MAN-11` | Manual 11: System Configurations & Technical Reference | [`manuals/11-configurations-and-reference.md`](manuals/11-configurations-and-reference.md) | Reference | 2026-11-25 |
@@ -41,17 +41,17 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
 | `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-11-29 |
 | `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-11-29 |
-| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-11-29 |
+| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-11-30 |
 | `MHD-REF-04` | Accessibility Statement and Checklist | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) | Reference | 2026-11-25 |
-| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-11-29 |
-| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-11-29 |
+| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-11-30 |
+| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-11-30 |
 | `MHD-REF-07` | Documentation Standards (for every contributor and AI agent) | [`STANDARDS.md`](STANDARDS.md) | Reference | 2026-11-25 |
 | `MHD-TRN-01` | Training Labs 01: Role-Based Exercises & Hands-On Labs | [`training/01-role-exercises-and-labs.md`](training/01-role-exercises-and-labs.md) | Tutorial | 2026-11-25 |
 | `MHD-TRN-02` | Training Checklist 02: Content & Data Onboarding (Go-Live Readiness) | [`training/02-content-and-data-onboarding-checklist.md`](training/02-content-and-data-onboarding-checklist.md) | How-to guide | 2026-11-25 |
 | `MHD-TRN-03` | Training 03: Company & Branch Administrator Curriculum | [`training/03-admin-training-curriculum.md`](training/03-admin-training-curriculum.md) | Tutorial | 2026-11-25 |
 
-| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-11-29 |
-| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-11-29 |
+| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-11-30 |
+| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-11-30 |
 | `MHD-DCK-04` | Helpline not available in the January 2027 pilot — Prospective client or visitor | [`decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-05` | Choose a staff sign-in method — Company administrator | [`decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md`](decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-06` | Choose a staff sign-in method — Front desk coordinator | [`decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md`](decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
@@ -280,11 +280,25 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-225` | Review retained credit, payment and refund allocation history — Accounting bookkeeper | [`decks/persona-features/0225-bookkeeper-review-retained-credit-payment-and-refund-allocation-history.md`](decks/persona-features/0225-bookkeeper-review-retained-credit-payment-and-refund-allocation-history.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-226` | Review retained credit, payment and refund allocation history — Accounting finance approver | [`decks/persona-features/0226-finance-approver-review-retained-credit-payment-and-refund-allocation-history.md`](decks/persona-features/0226-finance-approver-review-retained-credit-payment-and-refund-allocation-history.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-227` | Distinguish original invoice total from the settled open balance — Accounting bookkeeper | [`decks/persona-features/0227-bookkeeper-distinguish-original-invoice-total-from-the-settled-open-balance.md`](decks/persona-features/0227-bookkeeper-distinguish-original-invoice-total-from-the-settled-open-balance.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-228` | Map a fictional finance source to a configured branch — Accounting bookkeeper | [`decks/persona-features/0228-bookkeeper-map-a-fictional-finance-source-to-a-configured-branch.md`](decks/persona-features/0228-bookkeeper-map-a-fictional-finance-source-to-a-configured-branch.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-229` | Stage a fictional sale event for independent review — Accounting bookkeeper | [`decks/persona-features/0229-bookkeeper-stage-a-fictional-sale-event-for-independent-review.md`](decks/persona-features/0229-bookkeeper-stage-a-fictional-sale-event-for-independent-review.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-230` | Recognize preparation controls without independent review access — Accounting bookkeeper | [`decks/persona-features/0230-bookkeeper-recognize-preparation-controls-without-independent-review-access.md`](decks/persona-features/0230-bookkeeper-recognize-preparation-controls-without-independent-review-access.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-231` | Accept a staged finance receipt without posting a journal — Accounting finance approver | [`decks/persona-features/0231-finance-approver-accept-a-staged-finance-receipt-without-posting-a-journal.md`](decks/persona-features/0231-finance-approver-accept-a-staged-finance-receipt-without-posting-a-journal.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-232` | Reject a separate fictional staged finance receipt — Accounting finance approver | [`decks/persona-features/0232-finance-approver-reject-a-separate-fictional-staged-finance-receipt.md`](decks/persona-features/0232-finance-approver-reject-a-separate-fictional-staged-finance-receipt.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-233` | Recognize accepted work with no matching posted evidence — Accounting finance approver | [`decks/persona-features/0233-finance-approver-recognize-accepted-work-with-no-matching-posted-evidence.md`](decks/persona-features/0233-finance-approver-recognize-accepted-work-with-no-matching-posted-evidence.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-234` | Find an exact staged source within the selected receipt view — Accounting finance approver | [`decks/persona-features/0234-finance-approver-find-an-exact-staged-source-within-the-selected-receipt-view.md`](decks/persona-features/0234-finance-approver-find-an-exact-staged-source-within-the-selected-receipt-view.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-235` | Interpret an empty source search and clear its filter — Accounting finance approver | [`decks/persona-features/0235-finance-approver-interpret-an-empty-source-search-and-clear-its-filter.md`](decks/persona-features/0235-finance-approver-interpret-an-empty-source-search-and-clear-its-filter.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-236` | Link accepted finance intake to reviewed posted evidence — Accounting finance approver | [`decks/persona-features/0236-finance-approver-link-accepted-finance-intake-to-reviewed-posted-evidence.md`](decks/persona-features/0236-finance-approver-link-accepted-finance-intake-to-reviewed-posted-evidence.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-237` | Prepare a reversal draft for the exact evidence journal — Accounting bookkeeper | [`decks/persona-features/0237-bookkeeper-prepare-a-reversal-draft-for-the-exact-evidence-journal.md`](decks/persona-features/0237-bookkeeper-prepare-a-reversal-draft-for-the-exact-evidence-journal.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-238` | Post the prepared reversal as a separate journal — Accounting bookkeeper | [`decks/persona-features/0238-bookkeeper-post-the-prepared-reversal-as-a-separate-journal.md`](decks/persona-features/0238-bookkeeper-post-the-prepared-reversal-as-a-separate-journal.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-239` | Inspect a receipt whose linked journal has been reversed — Accounting finance approver | [`decks/persona-features/0239-finance-approver-inspect-a-receipt-whose-linked-journal-has-been-reversed.md`](decks/persona-features/0239-finance-approver-inspect-a-receipt-whose-linked-journal-has-been-reversed.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-240` | Replace reversed receipt evidence with a recorded reason — Accounting finance approver | [`decks/persona-features/0240-finance-approver-replace-reversed-receipt-evidence-with-a-recorded-reason.md`](decks/persona-features/0240-finance-approver-replace-reversed-receipt-evidence-with-a-recorded-reason.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-241` | Review current and superseded receipt evidence history — Accounting finance approver | [`decks/persona-features/0241-finance-approver-review-current-and-superseded-receipt-evidence-history.md`](decks/persona-features/0241-finance-approver-review-current-and-superseded-receipt-evidence-history.md) | Explanation | 2026-11-30 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
-| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-11-29 |
-| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-11-29 |
-| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-11-29 |
+| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-11-30 |
+| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-11-30 |
+| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-11-30 |
 
 **25 November 2026 visual-availability revision:** `MHD-HOW-01`, `MHD-MAN-07`, `MHD-PER-09` and `MHD-TRN-01` clarify enabled and unavailable helpline views; document IDs and revision dates are unchanged.
 

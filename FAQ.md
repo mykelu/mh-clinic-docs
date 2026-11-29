@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ## About the platform
 
@@ -208,6 +208,10 @@ No. The [invoice and posted-evidence decks](decks/04-persona-feature-library.md)
 ## Accounting users: why can a refund increase the open receivable?
 
 A refund allocation adds its amount back to the document’s open balance after a recorded cash settlement. The [settlement decks](decks/04-persona-feature-library.md) separate a credit, receipt, refund, supplier payment and two rejected attempts; the original internal invoice total remains distinct from the current balance. These examples allocate already-posted evidence rather than initiating cash transfers.
+
+## Accounting users: does accepting a Finance Intake receipt post its journal?
+
+No. The [Finance Intake decks](decks/04-persona-feature-library.md) separate manual staging, independent acceptance or rejection and a saved link to eligible posted evidence. A staged source event is not proof of cash collection, and reversal or replacement retains earlier journal relationships.
 
 ---
 

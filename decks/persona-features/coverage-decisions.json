@@ -1310,6 +1310,88 @@
         "variant": "action"
       },
       "reason": "Native offered-receipt selection, saved allocation and reload establish this concrete partial-settlement task. Supplier payments, credits, refunds, rejection states, exhausted choices and history reviews have separate guides; this is not a blanket claim about every settlement combination. Actual captured grants include ownership and Payroll operator alongside Bookkeeper."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cfa617ce94a342cc1864",
+          "route": "/finance-intake",
+          "feature": "Add source mapping",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Map a fictional finance source to a configured branch",
+        "variant": "action"
+      },
+      "reason": "Native selected-book grants and actual form outcomes establish this concrete task or preparation boundary. The source-scanned Bookkeeper review control is unavailable in the captured preparation case; independent acceptance/rejection and evidence linking use another account with Finance approver access. Source lookup, empty filters, reversals and replacements remain distinct outcomes. These captures include additional actual grants and are not isolated-role tests."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3382e372a08e1973bd66",
+          "route": "/finance-intake",
+          "feature": "Stage a finance event",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Stage a fictional sale event for independent review",
+        "variant": "action"
+      },
+      "reason": "Native selected-book grants and actual form outcomes establish this concrete task or preparation boundary. The source-scanned Bookkeeper review control is unavailable in the captured preparation case; independent acceptance/rejection and evidence linking use another account with Finance approver access. Source lookup, empty filters, reversals and replacements remain distinct outcomes. These captures include additional actual grants and are not isolated-role tests."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "40cbd993db5ef4c082e6",
+          "route": "/finance-intake",
+          "feature": "Finance intake",
+          "variant": "review"
+        },
+        {
+          "plan_key": "4e05915704dfd492d4f5",
+          "route": "/finance-intake",
+          "feature": "Review staged receipt",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Recognize preparation controls without independent review access",
+        "variant": "review"
+      },
+      "reason": "Native selected-book grants and actual form outcomes establish this concrete task or preparation boundary. The source-scanned Bookkeeper review control is unavailable in the captured preparation case; independent acceptance/rejection and evidence linking use another account with Finance approver access. Source lookup, empty filters, reversals and replacements remain distinct outcomes. These captures include additional actual grants and are not isolated-role tests."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "559a3e8fb73f08ff5aee",
+          "route": "/finance-intake",
+          "feature": "Finance intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Recognize accepted work with no matching posted evidence",
+        "variant": "review"
+      },
+      "reason": "Native selected-book grants and actual form outcomes establish this concrete task or preparation boundary. The source-scanned Bookkeeper review control is unavailable in the captured preparation case; independent acceptance/rejection and evidence linking use another account with Finance approver access. Source lookup, empty filters, reversals and replacements remain distinct outcomes. These captures include additional actual grants and are not isolated-role tests."
     }
   ]
 }

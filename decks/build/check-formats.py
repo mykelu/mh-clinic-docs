@@ -1,5 +1,5 @@
 """Check offline deck files, editable PowerPoint parts and screenshot integrity."""
-import argparse,hashlib,json,pathlib,posixpath,re,subprocess,urllib.parse,xml.etree.ElementTree as ET,zipfile
+import datetime,argparse,hashlib,json,pathlib,posixpath,re,subprocess,urllib.parse,xml.etree.ElementTree as ET,zipfile
 p=argparse.ArgumentParser();p.add_argument('root',type=pathlib.Path);p.add_argument('--wiki',type=pathlib.Path);a=p.parse_args();root=a.root.resolve();lib=root/'decks/persona-features'
 generated=json.loads((lib/'generated.json').read_text());photos=json.loads((lib/'photo-selections.json').read_text());failures=[]
 def check(value,label):
@@ -19,9 +19,12 @@ def check_document(file,base):
  text=file.read_text();lines=text.splitlines();label=str(file.relative_to(base))
  check(len(re.findall(r'^# ',text,re.M))==1,'document H1: '+label)
  check(len(lines)>4 and lines[2].startswith('> **Navigation:**'),'navigation order: '+label)
- match=re.search(r'^> \*\*Doc ID:\*\* `(MHD-[A-Z]+-\d+)` · \*\*Type:\*\* (?:Tutorial|How-to guide|Reference|Explanation) · \*\*Audience:\*\* .+ · \*\*Revised:\*\* 29 November 2026 · All examples use synthetic data\.$',text,re.M)
+ match=re.search(r'^> \*\*Doc ID:\*\* `(MHD-[A-Z]+-\d+)` · \*\*Type:\*\* (?:Tutorial|How-to guide|Reference|Explanation) · \*\*Audience:\*\* .+ · \*\*Revised:\*\* (\d{1,2} [A-Za-z]+ \d{4}) · All examples use synthetic data\.$',text,re.M)
  check(bool(match),'document metadata: '+label)
- if match:check(len(re.findall(r'^\| `'+re.escape(match[1])+r'` \|.*\| 2026-11-29 \|$',register,re.M))==1,'register row and revision: '+label)
+ if match:
+  try: revision=datetime.datetime.strptime(match[2],'%d %B %Y').strftime('%Y-%m-%d')
+  except ValueError: revision='invalid';check(False,'invalid revision date: '+label)
+  check(len(re.findall(r'^\| `'+re.escape(match[1])+r'` \|.*\| '+revision+r' \|$',register,re.M))==1,'register row and revision: '+label)
  check('← Previous:' in text and 'Next:' in text,'navigation footer: '+label)
  last=1
  for heading in re.finditer(r'^(#{1,6}) ',text,re.M):
@@ -45,7 +48,7 @@ for guide in generated:
  check(len(re.findall(r'^# ',text,re.M))==1,'one H1: '+stem)
  check('## Agenda' in text and text.index('## Agenda')<text.index('## Slide 1:'),'agenda order: '+stem)
  check('## Summary & Next Steps' in text and text.index('## Summary & Next Steps')>text.index('## Slide 6:'),'summary order: '+stem)
- check(re.search(r'> \*\*Doc ID:\*\* `'+re.escape(guide['id'])+r'` · \*\*Type:\*\* Explanation · \*\*Audience:\*\* .+ · \*\*Revised:\*\* 29 November 2026 · All examples use synthetic data\.',text),'header metadata: '+stem)
+ check(re.search(r'> \*\*Doc ID:\*\* `'+re.escape(guide['id'])+r'` · \*\*Type:\*\* Explanation · \*\*Audience:\*\* .+ · \*\*Revised:\*\* (\d{1,2} [A-Za-z]+ \d{4}) · All examples use synthetic data\.',text),'header metadata: '+stem)
  for target in re.findall(r'\]\(([^)]+)\)',text):
   if urllib.parse.urlsplit(target).scheme or target.startswith('#'):continue
   target=urllib.parse.unquote(target.split('#')[0]);check((md.parent/target).resolve().is_file(),'broken Markdown link: '+stem+' -> '+target)
