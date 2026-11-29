@@ -44,7 +44,7 @@ Staff standard operating procedures live in the internal operator documentation.
 
 For one persona and one task, start with the [Persona and Feature Short Deck Library](decks/04-persona-feature-library.md). It provides browser presentations, PDFs, editable PowerPoint files and Markdown, with an explicit tracker for missing screenshots and pending guides.
 
-Clinic note guides separate saving a draft, saving changes, finalizing and appending a reasoned correction for the assigned psychotherapist, counselor and coach. Each uses its own fictional appointment and saved version history; note finalization does not attest that a consultation occurred.
+Clinic note guides separate saving a draft, saving changes, finalizing and appending a reasoned correction for six professional personas with authorized assignments. Each uses its own fictional appointment and saved version history; note finalization does not attest that a consultation occurred.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
 

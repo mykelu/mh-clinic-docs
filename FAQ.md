@@ -177,6 +177,10 @@ No. **Save current draft** and **Save changes** retain draft versions; **Finaliz
 
 Use **Add correction** on your own finalized note, enter **New addendum** and a specific **Correction reason**, then select **Append addendum**. Reload and inspect the new **Amended · addendum** version; earlier versions remain in history. See the [separate correction decks](decks/04-persona-feature-library.md).
 
+## Psychometricians: does a note control establish interpretation or report-release authority?
+
+No. The [basic note examples](decks/04-persona-feature-library.md) show record states for an authorized assignment; they do not demonstrate psychotherapy, diagnostic interpretation, evaluation signoff or report release. Read the [combined role guide](personas/04-psychologist-and-psychometrician.md) for the separate evaluation workflow and confirm professional scope with a lawyer or the [Data Protection Officer](GLOSSARY.md).
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

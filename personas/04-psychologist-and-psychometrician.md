@@ -2,11 +2,13 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 ---
 
 ## 1. Role Summary & Scope
+
+Confirm legal requirements and professional scope with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
 This guide covers the **Registered Psychologist (`RPsy`)** and **Registered Psychometrician (`RPm`)** under **RA 10029 (Philippine Psychology Act of 2009)**. MH-Clinic enforces dual-role boundaries: `RPm` clinicians administer and score standardized instruments, while `RPsy` clinicians conduct psychotherapy, interpret psychological batteries, and co-sign final psychological evaluation reports.
 
@@ -50,6 +52,10 @@ sequenceDiagram
 ### 2.3 Psychotherapy Documentation (`RPsy`)
 - Use `MHCLINIC-SOAP/3` therapy templates with modality tags (`CBT`, `DBT`, `ACT`, `EMDR`, `Supportive`).
 - Mark sensitive process notes as **Psychotherapy-Protected** under RA 10173 so non-treating staff cannot view raw session reflections.
+
+### 2.4 Basic assigned-appointment record examples
+
+The [short deck library](../decks/04-persona-feature-library.md) separates saving a draft, saving changes, finalizing and appending a reasoned correction for an authorized assignment. Psychologist and psychometrician examples use separate fictional accounts and records. These basic record states do not demonstrate psychotherapy, diagnostic interpretation, evaluation signoff or report release.
 
 ---
 

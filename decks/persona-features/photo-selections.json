@@ -6822,5 +6822,800 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3199a4783f24c2e0a5e1f826a051da92ea8a4209bee49ef2c2b00867efab168e",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "35b1aa60f5f5235bba6d146b4ebdbde3669c8507718a0107fd4c47025841a968",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fc72374d7855eeadc2b2d7e8bccf224955f589136d918ae97a74c5419e392de5",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a1d4713de9aa1b850ea85797098e34f345194a74e189636a31f2a67d7ef5ecc8",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3e270a7af61e34592aebbf029dcbdc95cc2c8ff30ba12902ce0a5fa4bca0dbd4",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "19dd59f9e768910b0cbcd7ff1b5481ac63a4de4b342ad072c73de3fc11a3bb3e",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from the assigned fictional psychologist draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "dbbb874e706a7179a25506410d862fe2bd24cd5659e2fcfc3a97a6bb44826703",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c0a7e050a3e7f48980963294cd1e0db219ac5555680c90d637fcf658de3027ad",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychologist-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "71b4016002f0e7760314d6975c7eb951f221e9da1aef718812f6a4a2a061bd66",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3c5e0de309492d1bec3e0855db49d40414943bb1b99efecc2d61e0ee3c3483d4",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7dd3c8191db5cdf5cdfabc24b8def9731e93587f74189d385bafffe27c6ae6a8",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ad96e02b7dc22519c0ffc8d2b84bc6411c22a9e1101ca1fa420bc14c7a8b54d6",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "dfd7893dfb73672ccc401f78296a1f6559753eb84e7d70f7dba06c0cc9c67830",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3e270a7af61e34592aebbf029dcbdc95cc2c8ff30ba12902ce0a5fa4bca0dbd4",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c3b6368c6dc77561a61763ed283dac667291f54a1ed8d09d69d58227ec58bf82",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from the assigned fictional psychometrician draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "89264b23e109c65d09a3e31888be43aae8920d80f086480336b4baa4a578a5cd",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c0a7e050a3e7f48980963294cd1e0db219ac5555680c90d637fcf658de3027ad",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychometrician-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "210f6d285e57ce1851a64821fcded0d00038449ba2d4eec3435783105c755b38",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5c6795efc5c5f3221b0025f13048612ee574ecee3075ab52cc3ef25c3224c30f",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "deca6fd4ed57f41652904bef2f8d0d4915b146e6b917a202f5fd4c26dd041baa",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5a5edf72fc682b1d646847dcb5a66ef877e29299968c49354f6580f50cd2a135",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "25a781bb80c3490896057ba6d124fd45281440bb95c06e455605d3fdca31a4f5",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3e270a7af61e34592aebbf029dcbdc95cc2c8ff30ba12902ce0a5fa4bca0dbd4",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f4c053b3fe1fc1034e121cd51f8759ee1154bc484f110adf607b7f9801b95902",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from the assigned fictional psychiatrist draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "80897308b77360124aa328d30233c82dd88311a0e8032f5214544a46abfd3a03",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c0a7e050a3e7f48980963294cd1e0db219ac5555680c90d637fcf658de3027ad",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychiatrist-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2f4dc546a8b4e94215a8a74b9d9a6032d1934ca0ce42b3829921041d9847941f",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
