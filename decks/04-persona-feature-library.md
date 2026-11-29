@@ -16,7 +16,7 @@ Choose a short guide for one persona, task and outcome. Each exported guide has 
 
 ## Coverage and completion
 
-This is an expanding library. **109 short decks are exported in four formats.** The current authoring plan lists **1293 persona/task paths**. This source-derived plan still requires content and access review for pending rows. A planned row is not a completed guide. The coverage files identify missing entry, form or result screenshots. New paths may be added when another meaningful user choice is identified.
+This is an expanding library. **109 short decks are exported in four formats.** The current authoring plan lists **1289 persona/task paths**. This source-derived plan still requires content and access review for pending rows. A planned row is not a completed guide. The coverage files identify missing entry, form or result screenshots. New paths may be added when another meaningful user choice is identified.
 
 A separate deck is planned when a persona, task, access boundary or outcome changes the instructions. Arbitrary dates and record IDs are examples within a path. The route shown in each guide is a workspace pattern, not a public login address. Open the workspace supplied by your organization.
 

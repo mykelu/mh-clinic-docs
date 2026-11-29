@@ -208,6 +208,82 @@
         "variant": "action"
       },
       "reason": "The authored guide covers this source control with its actual entry, reviewed form and resulting preview or request receipt. Import commitment, merge commitment and retention outcomes remain separate guides."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f073a401995bc64a2364",
+          "route": "/controls",
+          "feature": "Import statement \u2014 Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Import a bank statement from CSV",
+        "variant": "action"
+      },
+      "reason": "The source import button is the same native CSV task now illustrated with reviewed period/balance fields, import receipt and saved movement. Rejected-header recovery remains a separate exported outcome; alternative paste input remains outside this demonstrated route."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ba1a85d3a218a160f1c5",
+          "route": "/controls",
+          "feature": "Match posted line \u2014 Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Match a bank movement to an offered posted line",
+        "variant": "action"
+      },
+      "reason": "The source match button is the verified offered posted-movement task, including the exact form and saved link. The unlisted-journal alternative remains outside this demonstrated path."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0caeb14ecc2fde68b02e",
+          "route": "/controls",
+          "feature": "Approve reconciliation \u2014 Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Independently reconcile a matched bank statement",
+        "variant": "action"
+      },
+      "reason": "The source reconciliation button is the independent review task now illustrated with reviewer reason, successful receipt and saved Reconciled state. It is separate from preparation, matching, corrections and export authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d0f6f0ea1bf92151339a",
+          "route": "/controls",
+          "feature": "Record correction \u2014 Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Remove an incorrect bank-statement match",
+        "variant": "action"
+      },
+      "reason": "For the source Bookkeeper persona, the verified correction action removes a match on an unreconciled statement. Reviewer-only reopening is a separate exported persona/task. Timing decisions remain separate pending work."
     }
   ]
 }
