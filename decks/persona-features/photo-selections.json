@@ -130,8 +130,9 @@
     "phase": "entry",
     "reviewed": true,
     "captured": "29 November 2026",
-    "sha256": "58a665dae73986f8785a64d2817ce9f4e397d830cb009a0f523eac1ee649ce37",
-    "alt": "Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination."
+    "sha256": "db5178a5dab2b86ddd5a734e1b971094d489c6e862e3abe91de7a994fa49effb",
+    "alt": "Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.",
+    "layout": "wide"
   },
   {
     "file": "assets/screenshots/short-guides/helpline-l1-queue-card-2026-11-29.png",
@@ -377,6 +378,264 @@
     "guide_features": [
       "Check an empty anonymous queue"
     ],
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3c19f5e994ababd8e5137cadc86b61b49b2fcee8e77eeebaa2929fb55610ae81",
+    "alt": "Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.",
+    "guide_features": [
+      "Services",
+      "Create a service after reviewed confirmation",
+      "Keep a service draft after duplicate-code conflict"
+    ],
+    "guide_steps": {
+      "Services": 1,
+      "Create a service after reviewed confirmation": 0,
+      "Keep a service draft after duplicate-code conflict": 1
+    },
+    "guide_phases": {
+      "Services": [
+        "entry",
+        "result"
+      ],
+      "Create a service after reviewed confirmation": [
+        "result"
+      ],
+      "Keep a service draft after duplicate-code conflict": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-valid-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "251e954ad2c56258ab1adce2be7ad1674db5454a8fee7af4b4682e8941543c70",
+    "alt": "Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.",
+    "guide_features": [
+      "Review a service draft without saving",
+      "Correct service duration validation"
+    ],
+    "guide_steps": {
+      "Review a service draft without saving": 1,
+      "Correct service duration validation": 2
+    },
+    "guide_phases": {
+      "Review a service draft without saving": [
+        "entry",
+        "form"
+      ],
+      "Correct service duration validation": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "10b13933693ac42833e593af0996cdb06fa6f8b77c0d1e5c539f4be6176efd52",
+    "alt": "First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.",
+    "guide_features": [
+      "Review a service draft without saving",
+      "Correct service duration validation",
+      "Review again after changing a service draft"
+    ],
+    "guide_steps": {
+      "Review a service draft without saving": 2,
+      "Correct service duration validation": 3,
+      "Review again after changing a service draft": 1
+    },
+    "guide_phases": {
+      "Review a service draft without saving": [
+        "result"
+      ],
+      "Correct service duration validation": [
+        "result"
+      ],
+      "Review again after changing a service draft": [
+        "entry"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-edit-invalidated-review-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4f95b5022a646a1cc2b8bbc34bddae06734244d8f0fe32d004132367c50f309c",
+    "alt": "Edited service name now includes reviewed; prior comparison is gone and the draft needs fresh review.",
+    "guide_features": [
+      "Create a service after reviewed confirmation",
+      "Review again after changing a service draft"
+    ],
+    "guide_steps": {
+      "Create a service after reviewed confirmation": 1,
+      "Review again after changing a service draft": 2
+    },
+    "guide_phases": {
+      "Create a service after reviewed confirmation": [
+        "entry",
+        "form"
+      ],
+      "Review again after changing a service draft": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-fresh-reviewed-comparison-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d4958119046ef086589d51b6b627d59ad06595ad14932c1d663032a0a41aa25d",
+    "alt": "Fresh comparison includes Synthetic training consultation reviewed, duration 60 and PHP 100.00.",
+    "guide_features": [
+      "Create a service after reviewed confirmation",
+      "Review again after changing a service draft"
+    ],
+    "guide_steps": {
+      "Create a service after reviewed confirmation": 2,
+      "Review again after changing a service draft": 3
+    },
+    "guide_phases": {
+      "Create a service after reviewed confirmation": [
+        "form"
+      ],
+      "Review again after changing a service draft": [
+        "result"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-confirm-controls-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6c3d4799ed8e6c4b7bc4b7aed56e4192843e000d882bc685f897b49c72ea5ad2",
+    "alt": "Cancel and Confirm reviewed service change controls after a fresh comparison.",
+    "guide_features": [
+      "Create a service after reviewed confirmation"
+    ],
+    "guide_steps": {
+      "Create a service after reviewed confirmation": 3
+    },
+    "guide_phases": {
+      "Create a service after reviewed confirmation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-validation-summary-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d4dfb7c0c608889e246f78c752013703761133840e9cd0776dd261402ea737a7",
+    "alt": "Duration validation summary linking to its field and retaining entered values; allowed whole minutes 10–480.",
+    "guide_features": [
+      "Correct service duration validation"
+    ],
+    "guide_steps": {
+      "Correct service duration validation": 1
+    },
+    "guide_phases": {
+      "Correct service duration validation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-conflict-retained-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "bd6689dce0c495ed9d99577e5399995331be6ae0f1421fa37f24adbb4d7fcbac",
+    "alt": "Retained conflicting draft using the existing brand and training code, with Review service change available again.",
+    "guide_features": [
+      "Keep a service draft after duplicate-code conflict"
+    ],
+    "guide_steps": {
+      "Keep a service draft after duplicate-code conflict": 2
+    },
+    "guide_phases": {
+      "Keep a service draft after duplicate-code conflict": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/service-conflict-notice-detail-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/services",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator service training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fd33ea4c43f51758d9dd525abf1ebcd3acc04ec02f84b4604795e4fe250d76eb",
+    "alt": "Duplicate brand-and-code conflict notice explicitly says the draft is retained and must be checked and reviewed again.",
+    "guide_features": [
+      "Keep a service draft after duplicate-code conflict"
+    ],
+    "guide_steps": {
+      "Keep a service draft after duplicate-code conflict": 3
+    },
+    "guide_phases": {
+      "Keep a service draft after duplicate-code conflict": [
+        "result"
+      ]
+    },
     "layout": "wide"
   }
 ]

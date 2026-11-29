@@ -28,14 +28,14 @@ function uiText(d,value,html=false){
  const rx=new RegExp(labels.map(v=>(html?esc(v):v).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
  return input.replace(rx,v=>html?'<strong>'+v+'</strong>':'**'+v+'**');
 }
-function hasPhase(p,name){return p.phase===name||(Array.isArray(p.phases)&&p.phases.includes(name));}
+function hasPhase(p,name,d){const phases=d&&p.guide_phases?.[d.feature];return phases?phases.includes(name):p.phase===name||(Array.isArray(p.phases)&&p.phases.includes(name));}
 function caption(p){return `Synthetic ${p.capture_persona||'training workspace'} capture, ${p.captured||date}. Contact details anonymized; setup values hidden. ${p.shared?'Shared interface example; role-specific access still applies.':''}`;}
 function figure(p){if(!p)return '<div class="pending"><strong>Screenshot capture pending</strong><span>This view is not yet illustrated with a checked capture.</span></div>';const href=path.posix.relative('decks/persona-features/formats',p.file);return `<figure class="capture"><img src="${esc(href)}" alt="${esc(p.alt||'Synthetic workspace showing the selected task and available controls')}" data-zoom role="button" tabindex="0" aria-label="Open full-size screenshot"><figcaption>${esc(caption(p))}</figcaption></figure>`;}
 function selectPhotos(d){return photos.filter(p=>p.reviewed&&p.application===d.application&&p.route===d.route&&(p.persona===d.persona||p.shared)&&(!p.guide_features||p.guide_features.includes(d.feature))).sort((a,b)=>(a.persona===d.persona?-1:1)-(b.persona===d.persona?-1:1));}
 function slides(d,ps){return [
  {title:d.feature,tag:'Your goal',body:`Use this short guide as ${d.persona_name.toLowerCase()}.`,extra:`Work within ${d.scope}. The page and action must already be available to your account.`,photo:ps[0]},
- ...d.steps.map((s,i)=>({title:(i+1)+'. '+(d.step_titles?.[i]||['Open the right workspace','Review the required details',d.variant==='action'?'Take the permitted action':'Choose the supported next step'][i]),tag:d.variant==='action'?'Action walkthrough':'Workspace walkthrough',body:s,photo:ps.find(p=>p.slide_step===i+1)||ps.find(p=>hasPhase(p,['entry','form','action'][i]))||ps[Math.min(i,ps.length-1)]})),
- {title:'Check the result',tag:'Expected check',body:d.result,extra:'If the intended result is not shown, read the message and keep the current record until the outcome is clear.',photo:ps.find(p=>hasPhase(p,'result'))||ps.at(-1)},
+ ...d.steps.map((s,i)=>({title:(i+1)+'. '+(d.step_titles?.[i]||['Open the right workspace','Review the required details',d.variant==='action'?'Take the permitted action':'Choose the supported next step'][i]),tag:d.variant==='action'?'Action walkthrough':'Workspace walkthrough',body:s,photo:ps.find(p=>p.guide_steps?.[d.feature]===i+1)||ps.find(p=>p.slide_step===i+1)||ps.find(p=>hasPhase(p,['entry','form','action'][i],d))||ps[Math.min(i,ps.length-1)]})),
+ {title:'Check the result',tag:'Expected check',body:d.result,extra:'If the intended result is not shown, read the message and keep the current record until the outcome is clear.',photo:ps.find(p=>hasPhase(p,'result',d))||ps.at(-1)},
  {title:'Continue from here',tag:'Summary & next steps',body:`You have followed ${d.feature.toLowerCase()} in the correct scope.`,extra:'Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.',photo:ps[0]}
  ];}
 function markdown(d,id,name,ss){
@@ -85,7 +85,7 @@ let count=0;
 for(const d of catalog.decks){
  const identity=crypto.createHash('sha256').update(JSON.stringify([d.application,d.route,d.persona,d.feature,d.variant])).digest('hex').slice(0,20);
  const ps=selectPhotos(d);const phases=d.variant==='action'?['entry','form','result']:['entry'];
- const missingPhases=phases.filter(p=>!ps.some(x=>(hasPhase(x,p)||(p==='entry'&&hasPhase(x,'overview')))&&(d.variant!=='action'||p==='entry'||x.guide_features?.includes(d.feature))));
+ const missingPhases=phases.filter(p=>!ps.some(x=>(hasPhase(x,p,d)||(p==='entry'&&hasPhase(x,'overview',d)))&&(d.variant!=='action'||p==='entry'||x.guide_features?.includes(d.feature))));
  const status=missingPhases.length?'capture-pending':'screenshots-complete';
  const eligible=!d.content_review_required&&!(args.readyOnly==='true'&&missingPhases.length)&&!(args.limit&&count>=Number(args.limit));
  if(eligible&&!registry[identity])registry[identity]=next++;

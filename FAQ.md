@@ -86,6 +86,11 @@ Drafts are available for [Getting Started](GETTING_STARTED_FIL.md) and the [Clie
 The [short deck library](decks/04-persona-feature-library.md) includes a privacy-withheld headache-report example and separate L1–L4 responder closeouts. **Withheld for privacy** is not zero. An empty queue applies only to the selected brand and refresh time. Responder guides require actual desk access and your organization’s clinical protocol; they do not enable the public helpline. Telehealth guides show the current pilot limitation.
 
 
+## Does reviewing a service draft save it?
+
+No. **Review service change** prepares a comparison. Saving requires **Confirm reviewed service change** and a successful notice/catalog readback. Editing invalidates the earlier review. A duplicate brand-and-code conflict retains the draft; it does not create another service. Separate short decks illustrate each outcome.
+
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

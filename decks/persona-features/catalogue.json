@@ -1179,6 +1179,240 @@
         "Refresh the selected scope",
         "Read the empty state"
       ]
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "guide-0153",
+      "feature": "Services",
+      "steps": [
+        "Open Services with company-administrator access. Confirm the company and Brand before reading the catalog.",
+        "Read a service card: code, duration, Client charge, billing, modes, professional types, cancellation settings and Active status.",
+        "Use Add service or Edit only for your authorized task. Professional qualification and appointment eligibility still apply even when a card says Any verified professional type."
+      ],
+      "result": "The fictional saved card shows 60 minutes and PHP 100.00. This describes the service catalog; it does not prove a booking, prescription or professional grant.",
+      "step_titles": [
+        "Open your scoped catalog",
+        "Read the selected service",
+        "Choose the permitted next task"
+      ],
+      "variant": "review"
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and access",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "services-outcome-1",
+      "feature": "Review a service draft without saving",
+      "steps": [
+        "Open Add service for the intended Brand. Enter a unique Service code, Service name and valid duration, price, currency, billing, modes and any required professional types.",
+        "Select Review service change. Compare the target brand and each before/after value. This example has a 60-minute in-person service and PHP 100.00 charge.",
+        "Use Back to draft if a value is wrong, or Cancel to leave without confirming. The visible review is not a saved service."
+      ],
+      "result": "The comparison is ready for inspection. No save is claimed by this review-only guide; Confirm reviewed service change is a separate action.",
+      "step_titles": [
+        "Prepare the draft",
+        "Read the comparison",
+        "Return or cancel without saving"
+      ],
+      "variant": "review"
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and access",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "services-outcome-2",
+      "feature": "Create a service after reviewed confirmation",
+      "steps": [
+        "Open Add service in the correct Brand and prepare a valid draft. This example uses Synthetic training consultation reviewed, 60 minutes, PHP 100.00 and in-person delivery.",
+        "Select Review service change and compare the target brand, unique code and all proposed values. Catalog changes apply to future bookings; existing appointments keep their recorded snapshots.",
+        "Select Confirm reviewed service change once. Wait for the saved notice and catalog card. Compare its name, code, duration and charge with the reviewed draft."
+      ],
+      "result": "The saved card confirms Synthetic training consultation reviewed with 60 minutes and PHP 100.00. This saves catalog configuration; it does not book a consultation.",
+      "step_titles": [
+        "Prepare the correct draft",
+        "Review the proposed values",
+        "Confirm and read back the card"
+      ],
+      "variant": "action"
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and access",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "services-outcome-3",
+      "feature": "Correct service duration validation",
+      "steps": [
+        "If Review service change shows a duration error, read its summary. The example started with 7 minutes, outside the allowed whole-minute range of 10–480.",
+        "Choose the linked Duration error to focus its field. Correct Duration (minutes) to a permitted whole number; this example uses 60. Keep the other retained values under review.",
+        "Select Review service change again. Confirm that the comparison now shows duration 60. A corrected field alone does not complete review or save."
+      ],
+      "result": "The corrected draft reaches the comparison with 60 minutes. This example demonstrates validation recovery to review; no save is claimed in this guide.",
+      "step_titles": [
+        "Read the validation summary",
+        "Correct the retained field",
+        "Review the corrected draft"
+      ],
+      "variant": "action"
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and access",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "services-outcome-4",
+      "feature": "Review again after changing a service draft",
+      "steps": [
+        "Prepare a draft and select Review service change. Read the comparison before making any decision.",
+        "Change Service name from Synthetic training consultation to Synthetic training consultation reviewed. The previous comparison and confirmation are invalidated.",
+        "Select Review service change again. Check the fresh comparison includes the changed name before deciding whether to confirm."
+      ],
+      "result": "The fresh comparison shows the updated name. Earlier review does not authorize saving changed values; this guide ends at fresh review.",
+      "step_titles": [
+        "Read the first comparison",
+        "Edit and invalidate the review",
+        "Inspect the fresh comparison"
+      ],
+      "variant": "action"
+    },
+    {
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your authorized company and the selected service brand",
+      "application": "Clinic",
+      "route": "/admin/services",
+      "area": "Administration and access",
+      "availability": "illustrated",
+      "fields": [],
+      "content_review_required": false,
+      "ui_labels": [
+        "Services",
+        "Add service",
+        "Brand",
+        "Service code",
+        "Service name",
+        "Duration (minutes)",
+        "Client charge",
+        "Review service change",
+        "Confirm reviewed service change",
+        "Back to draft",
+        "Cancel"
+      ],
+      "key": "services-outcome-5",
+      "feature": "Keep a service draft after duplicate-code conflict",
+      "steps": [
+        "Check the existing catalog card and service code before creating another service in the same Brand. The training exercise deliberately reuses an existing code.",
+        "If a reviewed create returns the duplicate-code conflict, keep the retained draft. Compare its Service code and conflicting name with the existing catalog entry.",
+        "Read the message that the brand and code already exist. Check the current catalog, resolve the intended configuration and review again before another confirmation."
+      ],
+      "result": "The conflict notice and retained draft are shown. A second service was not created, and a successful recovery save is not demonstrated.",
+      "step_titles": [
+        "Check the existing code",
+        "Keep the conflicting draft",
+        "Read the conflict and review next steps"
+      ],
+      "variant": "action"
     }
   ]
 }

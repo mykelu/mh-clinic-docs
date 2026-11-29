@@ -20,7 +20,7 @@ Use this short guide as medical acupuncturist.
 
 Work within your assigned acupuncture consultation. The page and action must already be available to your account.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
@@ -28,7 +28,7 @@ Work within your assigned acupuncture consultation. The page and action must alr
 
 Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
@@ -36,7 +36,7 @@ Use only an appointment entry provided by your organization. Do not guess appoin
 
 Read **Not available in the January 2027 pilot**. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
@@ -44,7 +44,7 @@ Read **Not available in the January 2027 pilot**. The captured interface states 
 
 Use **Staff workspace** only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
@@ -54,7 +54,7 @@ You have identified the pilot limitation. No video connection, clinical triage o
 
 If the intended result is not shown, read the message and keep the current record until the outcome is clear.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
@@ -64,7 +64,7 @@ You have followed not available in the january 2027 pilot in the correct scope.
 
 Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
 
-![Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
+![Authenticated pilot notice: telehealth and AI coordinator unavailable; fictional appointment 1 has no live room.](../../assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png)
 
 *Synthetic fictional authorized shared workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
