@@ -1430,6 +1430,25 @@
         "variant": "review"
       },
       "reason": "Native row checks and exact posted-batch reconciliation establish the concrete source-control task. Header/formula errors, changed-input invalidation, draft saving, not-posted and different-source outcomes, export and independent signoff have separate guides and evidence. Preview does not save a journal; equal totals do not prove original-source identity."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4350c7853d4ca044a98e",
+          "route": "/finance-intake",
+          "feature": "Reconcile Crew receipts by period",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Review current receipt states for one event-date period",
+        "variant": "review"
+      },
+      "reason": "Native repeated comparison of the same event-date period establishes the current-status grouping task. Separate guides retain collection/refund amounts, empty periods, reversed-range recovery, review-only export boundary, combined-grant export and preparation-only unavailability. Current status is not an as-of snapshot and source events do not prove settlement."
     }
   ]
 }

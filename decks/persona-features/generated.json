@@ -2518,5 +2518,75 @@
     "area": "Opening import checks and independent reconciliation",
     "photo_count": 7,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-256",
+    "name": "0256-finance-approver-review-current-receipt-states-for-one-event-date-period",
+    "persona": "finance-approver",
+    "feature": "Review current receipt states for one event-date period",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 7,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-257",
+    "name": "0257-finance-approver-read-collection-and-refund-totals-as-separate-receipt-events",
+    "persona": "finance-approver",
+    "feature": "Read collection and refund totals as separate receipt events",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-258",
+    "name": "0258-finance-approver-recognize-an-empty-receipt-reconciliation-period",
+    "persona": "finance-approver",
+    "feature": "Recognize an empty receipt reconciliation period",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-259",
+    "name": "0259-finance-approver-recognize-receipt-review-without-a-reconciliation-export",
+    "persona": "finance-approver",
+    "feature": "Recognize receipt review without a reconciliation export",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-260",
+    "name": "0260-finance-approver-download-a-scoped-receipt-report-with-review-and-export-grants",
+    "persona": "finance-approver",
+    "feature": "Download a scoped receipt report with review and export grants",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-261",
+    "name": "0261-bookkeeper-recognize-receipt-preparation-without-period-reconciliation",
+    "persona": "bookkeeper",
+    "feature": "Recognize receipt preparation without period reconciliation",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-262",
+    "name": "0262-finance-approver-correct-a-reversed-date-range-before-rerunning-receipt-reconciliation",
+    "persona": "finance-approver",
+    "feature": "Correct a reversed date range before rerunning receipt reconciliation",
+    "application": "Accounting",
+    "area": "Receipt period status and export scope",
+    "photo_count": 5,
+    "slide_count": 6
   }
 ]

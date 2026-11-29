@@ -221,6 +221,10 @@ No. The [source-control decks](decks/04-persona-feature-library.md) show a pause
 
 No. The [opening-import guides](decks/04-persona-feature-library.md) separate checking rows, saving a draft, independent approval, posting and reconciliation evidence. Even zero account differences do not establish that changed source rows match the original batch.
 
+## Accounting users: is a receipt-period report a historical cash snapshot?
+
+No. The [receipt-period guides](decks/04-persona-feature-library.md) use event dates with current receipt review states and keep collection and refund events separate. Review access does not automatically offer the reconciliation download, and staged amounts do not prove completed cash settlement.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

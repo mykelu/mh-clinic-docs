@@ -8,6 +8,9 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added seven receipt-period guides with 23 reviewed synthetic captures: current-state grouping, separate collection/refund amounts, empty and reversed ranges, preparation/review boundaries and scoped export under combined grants. The exported file’s five group rows and period were checked.
+- Updated the wiki receipt-period front door, FAQ, sidebar and changelog in wiki commit `3da4d6d7dfec`.
+- Consolidated the period-reconciliation source control into a checked user task, bringing the reviewed totals to 94 source entries and 68 checked tasks.
 - Added ten opening-import and independent reconciliation guides with 32 reviewed synthetic captures. Unsaved checks, file errors, input changes, saved drafts, missing posted batches, equal-total source mismatches, checked downloads and retained signoff remain distinct outcomes. Added file-format glossary terms.
 - Updated the wiki opening-import front door, FAQ, sidebar and changelog in wiki commit `99756a258ea1`.
 - Consolidated two additional source controls into checked tasks, bringing the reviewed totals to 93 source entries and 67 checked tasks.

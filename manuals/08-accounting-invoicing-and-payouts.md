@@ -130,6 +130,10 @@ The [source-control decks](../decks/04-persona-feature-library.md) separate a re
 
 The [opening-import guides](../decks/04-persona-feature-library.md) distinguish pasted-row checks, file-header recovery, formula replacement and changed-input invalidation from saving a checked opening draft. A successful check explicitly saves no journal. Reconciliation requires the original batch reference and verified source rows against a posted opening journal; a draft alone is not enough. Equal totals with changed source rows have their own warning and no independent-signoff control. Separate guides check the downloaded reconciliation’s scope and record independent evidence that remains visible after a fresh comparison and in the posted journal. The examples do not demonstrate external filing or audit certification.
 
+## Receipt periods, current status and export scope
+
+The [receipt-period guides](../decks/04-persona-feature-library.md) compare the same event-date range before and after separate source reviews, while retaining collection and refund amounts as distinct groups. Empty periods and reversed-range recovery have separate guides. A review-only account can read the comparison without its download control; the export example begins with both Finance approver and Auditor grants already configured. The checked file names the book and period, preserves all five fictional group rows and states that status is current at export. These source-event totals are not a historical status snapshot or proof of external cash settlement.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

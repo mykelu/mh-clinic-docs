@@ -13991,6 +13991,349 @@
         "UTC"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-current",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Review current receipt states for one event-date period",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended book and event-date range",
+        "Read the initial pending groups",
+        "Rerun after separate authorized receipt reviews"
+      ],
+      "steps": [
+        "With the captured Finance approver grant, open Finance intake and expand Reconcile Crew receipts by period. Enter the fictional event date in both Receipt period from and Receipt period through, then run the comparison.",
+        "Read Current receipt status. Initially the three fictional sale events are grouped as Pending review: 3 receipts and 600 minor units. Collection and refund events have their own rows; these are staged source records, not demonstrated cash movements.",
+        "After separate authorized reviews accept one sale and reject another, rerun the same dates. Sale rows now show Pending review 100, Awaiting journal evidence 200 and Rejected 300 minor units, each with one receipt. The event-date period is unchanged."
+      ],
+      "result": "The same date period reflects current review states. Running this report does not accept, reject, post or link a receipt; it is not an as-of status snapshot.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-amounts",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Read collection and refund totals as separate receipt events",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Run the current-state period comparison",
+        "Read the collection group in minor units",
+        "Read the refund group without netting the rows"
+      ],
+      "steps": [
+        "Reconcile the fictional event date in the intended book. Check the source company, brand, destination, event, currency and Current status for each group rather than treating every amount as cash already received.",
+        "Read the collection row: QA-PERIOD / QA-RECON, Book level, PHP, Pending review, 1 receipt and amount 400 minor units. This is the staged collection event’s amount, not a posted-cash confirmation.",
+        "Read the separate refund row with the same source, PHP and Pending review: 1 receipt and amount 150 minor units. Keep the two groups distinct; subtracting them into 250 does not demonstrate a cash balance or completed settlement."
+      ],
+      "result": "Collections and refunds remain separate event totals in the report. Currency, review state and event kind are part of each group; this example contains only PHP source events.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-empty",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Recognize an empty receipt reconciliation period",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the earlier fictional period",
+        "Run the requested event-date scope",
+        "Check the empty-result message and intended dates"
+      ],
+      "steps": [
+        "In Reconcile Crew receipts by period, choose the day before the fictional events for both Receipt period from and Receipt period through. The events in this example belong to the following book date.",
+        "Run the comparison. Read No crew receipt reconciliation recorded. for this requested period; the result does not establish that the book has no receipts on other dates.",
+        "Confirm the intended dates before retrying. Use the separate current-period guide to compare the event date containing the five fictional records; an empty result is not proof of a delivery failure."
+      ],
+      "result": "The selected earlier period returns no groups. Other dates, sources or grant combinations are outside this empty-result example.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-no-export",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Recognize receipt review without a reconciliation export",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Inspect the captured review grant",
+        "Run and read the current-state comparison",
+        "Keep review access separate from export access"
+      ],
+      "steps": [
+        "Inspect Your access to this book. This captured case has Finance approver without ownership or an Auditor grant. It can run the period comparison; it is not a complete permission matrix for other grant combinations.",
+        "Run the fictional event-date period and read the current receipt-state groups and minor-unit amounts. Review access permits this comparison in the shown case.",
+        "Download Crew receipt reconciliation CSV is absent from this result. Do not infer export permission from the visible report. The separate export guide starts with both review and export grants already assigned; it does not teach assigning them."
+      ],
+      "result": "The reviewer can read the report without an export control. This boundary is specific to the captured grant set and does not mean the period has no receipts.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-export",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Download a scoped receipt report with review and export grants",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm both grants are already assigned",
+        "Run the intended book and date range",
+        "Download and check the file’s scope and grouped values"
+      ],
+      "steps": [
+        "Inspect Your access to this book. This separate capture has Finance approver and Auditor grants without ownership. The additional grant is an already configured prerequisite; this guide does not demonstrate assigning access or an isolated Auditor role.",
+        "Open Reconcile Crew receipts by period and enter the intended fictional event date in both date fields. Run the comparison and verify the current receipt-state groups before selecting the export.",
+        "Select Download Crew receipt reconciliation CSV. Check the date-bearing filename, book name and Receipt period line in the file. In this checked example, all five group rows match the displayed kinds, currencies, current states, receipt counts and exact minor-unit amounts. Import amount columns as text to preserve exact values."
+      ],
+      "result": "The download was checked for the selected book scope, requested dates and all five synthetic group rows. The file states that status is current at export; it is not a historical status snapshot or proof of external cash settlement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-preparation-boundary",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Recognize receipt preparation without period reconciliation",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the preparation account’s grants",
+        "Inspect the available Finance Intake controls",
+        "Keep the retained receipt distinct from period-review access"
+      ],
+      "steps": [
+        "Inspect the intended book’s access card. This case has organization ownership plus a Bookkeeper grant, without Finance approver access; it does not isolate Bookkeeper permissions from ownership.",
+        "Open Finance intake and inspect Operator actions. Source mapping and manual staging are offered in this preparation case, while Reconcile Crew receipts by period is absent.",
+        "The fictional SYNTHETIC-RECON-PENDING receipt remains Pending and readable. Use an independently authorized review account for the period comparison; a visible receipt or ownership does not establish this captured review capability."
+      ],
+      "result": "The preparation workspace retains its receipt without offering period reconciliation. This is an unavailable-control example, not a failed submission or evidence that no receipt exists.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "receipt-period-task-range-recovery",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected fictional book, event-date range and captured grants",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Correct a reversed date range before rerunning receipt reconciliation",
+      "area": "Receipt period status and export scope",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter an end date earlier than the start date",
+        "Read the broad native validation message",
+        "Correct the range and rerun the comparison"
+      ],
+      "steps": [
+        "In Reconcile Crew receipts by period, set Receipt period from to the fictional event date and Receipt period through to the preceding day. This example intentionally reverses the date range; no receipt values are changed.",
+        "Run the comparison. Read Check the submitted fields, current status, and review requirements. This is a broad message; the checked cause here is the reversed range, not a demonstrated change to access or receipt review state.",
+        "Set both fields to the intended fictional event date and run the comparison again. Read Crew receipt reconciliation ready. and inspect the current-state groups for that corrected scope."
+      ],
+      "result": "The corrected range produces the intended comparison. The rejected attempt does not create, review or post receipts; a prior displayed report should not be treated as the failed range’s result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended book. This example manually stages five events for QA-PERIOD / QA-RECON at Book level; it does not demonstrate external delivery or cash settlement. The period uses event dates with current receipt states, not a historical status snapshot. Comma-separated values (CSV) downloads require the grants shown in that guide. Native book dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "Finance intake",
+        "Reconcile Crew receipts by period",
+        "Receipt period from",
+        "Receipt period through",
+        "Crew receipt reconciliation ready.",
+        "Crew receipt reconciliation",
+        "Current receipt status",
+        "Pending review",
+        "Awaiting journal evidence",
+        "Rejected",
+        "Download Crew receipt reconciliation CSV",
+        "Operator actions",
+        "Stage a finance event",
+        "No crew receipt reconciliation recorded."
+      ],
+      "glossary_terms": [
+        "CSV",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

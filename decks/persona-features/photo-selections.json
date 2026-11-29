@@ -17972,5 +17972,708 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ccb6c556dfbb2a772796c751089e84af69313b301bf138a566cf7ec9432aa72b",
+    "alt": "The access card identifies the actual preparation, review or combined review/export grants used for this case.",
+    "guide_features": [
+      "Recognize receipt preparation without period reconciliation"
+    ],
+    "guide_steps": {
+      "Recognize receipt preparation without period reconciliation": 1
+    },
+    "guide_phases": {
+      "Recognize receipt preparation without period reconciliation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7b26c37a9bd20204a2bf1880d25d7fe256ae28e84b771e9808c82c895b6de52",
+    "alt": "The native context identifies the fictional book used for this receipt period.",
+    "guide_features": [
+      "Recognize receipt preparation without period reconciliation"
+    ],
+    "guide_steps": {
+      "Recognize receipt preparation without period reconciliation": 0
+    },
+    "guide_phases": {
+      "Recognize receipt preparation without period reconciliation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "74ea76d81b908c700e0e78558c3735d3d22025975893851b4fa2de3f3d17f330",
+    "alt": "The access card identifies the actual preparation, review or combined review/export grants used for this case.",
+    "guide_features": [
+      "Review current receipt states for one event-date period",
+      "Read collection and refund totals as separate receipt events",
+      "Recognize an empty receipt reconciliation period",
+      "Recognize receipt review without a reconciliation export",
+      "Correct a reversed date range before rerunning receipt reconciliation"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 0,
+      "Read collection and refund totals as separate receipt events": 0,
+      "Recognize an empty receipt reconciliation period": 0,
+      "Recognize receipt review without a reconciliation export": 1,
+      "Correct a reversed date range before rerunning receipt reconciliation": 0
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "entry"
+      ],
+      "Read collection and refund totals as separate receipt events": [
+        "entry"
+      ],
+      "Recognize an empty receipt reconciliation period": [
+        "entry"
+      ],
+      "Recognize receipt review without a reconciliation export": [
+        "entry"
+      ],
+      "Correct a reversed date range before rerunning receipt reconciliation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "381e627a90555ff3b1eab64b0c8ef367272e37a1dcbb68c2b0764de60e7cda56",
+    "alt": "The native context identifies the fictional book used for this receipt period.",
+    "guide_features": [
+      "Review current receipt states for one event-date period",
+      "Read collection and refund totals as separate receipt events",
+      "Recognize an empty receipt reconciliation period",
+      "Recognize receipt review without a reconciliation export",
+      "Correct a reversed date range before rerunning receipt reconciliation"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 0,
+      "Read collection and refund totals as separate receipt events": 0,
+      "Recognize an empty receipt reconciliation period": 0,
+      "Recognize receipt review without a reconciliation export": 0,
+      "Correct a reversed date range before rerunning receipt reconciliation": 0
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "detail"
+      ],
+      "Read collection and refund totals as separate receipt events": [
+        "detail"
+      ],
+      "Recognize an empty receipt reconciliation period": [
+        "detail"
+      ],
+      "Recognize receipt review without a reconciliation export": [
+        "detail"
+      ],
+      "Correct a reversed date range before rerunning receipt reconciliation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-export-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Auditor grants without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "519f043d2dc3383569c8086a8d3af3adb464c6d288632f0d4e8383355465aa94",
+    "alt": "The access card identifies the actual preparation, review or combined review/export grants used for this case.",
+    "guide_features": [
+      "Download a scoped receipt report with review and export grants"
+    ],
+    "guide_steps": {
+      "Download a scoped receipt report with review and export grants": 1
+    },
+    "guide_phases": {
+      "Download a scoped receipt report with review and export grants": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-export-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Auditor grants without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "381e627a90555ff3b1eab64b0c8ef367272e37a1dcbb68c2b0764de60e7cda56",
+    "alt": "The native context identifies the fictional book used for this receipt period.",
+    "guide_features": [
+      "Download a scoped receipt report with review and export grants"
+    ],
+    "guide_steps": {
+      "Download a scoped receipt report with review and export grants": 0
+    },
+    "guide_phases": {
+      "Download a scoped receipt report with review and export grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-operator-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "69a2fdd8d1eb428f1483c5e1c2b1c09f2293f1552c148eae00c8ff7171434a24",
+    "alt": "The preparation account’s actions offer mapping and staging but omit period reconciliation.",
+    "guide_features": [
+      "Recognize receipt preparation without period reconciliation"
+    ],
+    "guide_steps": {
+      "Recognize receipt preparation without period reconciliation": 2
+    },
+    "guide_phases": {
+      "Recognize receipt preparation without period reconciliation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-operator-pending-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e8f212f62951b0d383ce1857cad66677502837424ba94a1f119fb7bb57ca88f",
+    "alt": "The earlier manually staged fictional sale remains Pending and readable to the preparer.",
+    "guide_features": [
+      "Recognize receipt preparation without period reconciliation"
+    ],
+    "guide_steps": {
+      "Recognize receipt preparation without period reconciliation": 3
+    },
+    "guide_phases": {
+      "Recognize receipt preparation without period reconciliation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-period-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3dc6c08322de5b92d94c17b65cfc2cc9c09d39d8ee3a4cf7c38eab34fd97e915",
+    "alt": "The independent reviewer selects the same fictional event date as the start and end of the period.",
+    "guide_features": [
+      "Review current receipt states for one event-date period",
+      "Read collection and refund totals as separate receipt events"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 1,
+      "Read collection and refund totals as separate receipt events": 1
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "entry"
+      ],
+      "Read collection and refund totals as separate receipt events": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-before-review-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "59b3a154f1d93173216f39bf4bc45e8ca80a974221c475e225bb5d289e916902",
+    "alt": "Before the separate reviews, all three sale events appear together as Pending review, 3 receipts and 600 minor units.",
+    "guide_features": [
+      "Review current receipt states for one event-date period"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 2
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-accept-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "A separate native acceptance review confirms Record saved before the period report is rerun.",
+    "guide_features": [
+      "Review current receipt states for one event-date period"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 0
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-reject-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "A separate native rejection review confirms Record saved before the period report is rerun.",
+    "guide_features": [
+      "Review current receipt states for one event-date period"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 0
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-current-state-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c418faae59cf3c8578aca6c2b099fcddc2ff81ead95309d67f5b683a4708a3a",
+    "alt": "The unchanged event-date period now shows distinct pending, awaiting-journal and rejected sale groups, with collection and refund still separate.",
+    "guide_features": [
+      "Review current receipt states for one event-date period",
+      "Recognize receipt review without a reconciliation export",
+      "Read collection and refund totals as separate receipt events"
+    ],
+    "guide_steps": {
+      "Review current receipt states for one event-date period": 3,
+      "Recognize receipt review without a reconciliation export": 2,
+      "Read collection and refund totals as separate receipt events": 0
+    },
+    "guide_phases": {
+      "Review current receipt states for one event-date period": [
+        "result"
+      ],
+      "Recognize receipt review without a reconciliation export": [
+        "entry",
+        "result"
+      ],
+      "Read collection and refund totals as separate receipt events": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "slide_step": 3
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-collection-row-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4338e1ae8324fb60d37ce6811b1da33419f554c8ea568c2d3803c202db03a094",
+    "alt": "The Pending review PHP collection group has 1 receipt and 400 minor units.",
+    "guide_features": [
+      "Read collection and refund totals as separate receipt events"
+    ],
+    "guide_steps": {
+      "Read collection and refund totals as separate receipt events": 2
+    },
+    "guide_phases": {
+      "Read collection and refund totals as separate receipt events": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-refund-row-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1a5b7835412ea772b969c943b720da36ad0411bf719830fa07329ec28ad4306b",
+    "alt": "The separate Pending review PHP refund group has 1 receipt and 150 minor units.",
+    "guide_features": [
+      "Read collection and refund totals as separate receipt events"
+    ],
+    "guide_steps": {
+      "Read collection and refund totals as separate receipt events": 3
+    },
+    "guide_phases": {
+      "Read collection and refund totals as separate receipt events": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-empty-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e4ddc4dd08cdaaaf87fe3f019395640372da156a30a35aea18749c05d01c35d7",
+    "alt": "The reviewer selects the earlier day that contains none of the fictional staged events.",
+    "guide_features": [
+      "Recognize an empty receipt reconciliation period"
+    ],
+    "guide_steps": {
+      "Recognize an empty receipt reconciliation period": 1
+    },
+    "guide_phases": {
+      "Recognize an empty receipt reconciliation period": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-empty-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d59d00ba3665e11d258c21614a8d09ad2c7504970f108ca1d3ec8f53a0542d6a",
+    "alt": "The native comparison reports no crew receipt reconciliation for the requested earlier period.",
+    "guide_features": [
+      "Recognize an empty receipt reconciliation period"
+    ],
+    "guide_steps": {
+      "Recognize an empty receipt reconciliation period": 2
+    },
+    "guide_phases": {
+      "Recognize an empty receipt reconciliation period": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "slide_step": 3
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-invalid-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "db6fcea73604f9a3df205a4a21cae27455d87e9764d06a0268dda8c883f35cb6",
+    "alt": "The intentionally reversed range has its end date before its start date.",
+    "guide_features": [
+      "Correct a reversed date range before rerunning receipt reconciliation"
+    ],
+    "guide_steps": {
+      "Correct a reversed date range before rerunning receipt reconciliation": 1
+    },
+    "guide_phases": {
+      "Correct a reversed date range before rerunning receipt reconciliation": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-invalid-message-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "96eb2ac428153b9948afe40fde70b5076d4d1a0310fa28736260ceded988b381",
+    "alt": "The rejected reversed range produces the broad native submitted-fields, status and review-requirements message.",
+    "guide_features": [
+      "Correct a reversed date range before rerunning receipt reconciliation"
+    ],
+    "guide_steps": {
+      "Correct a reversed date range before rerunning receipt reconciliation": 2
+    },
+    "guide_phases": {
+      "Correct a reversed date range before rerunning receipt reconciliation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-recovered-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c418faae59cf3c8578aca6c2b099fcddc2ff81ead95309d67f5b683a4708a3a",
+    "alt": "After correcting the dates and rerunning, the report returns the intended current-state groups.",
+    "guide_features": [
+      "Correct a reversed date range before rerunning receipt reconciliation"
+    ],
+    "guide_steps": {
+      "Correct a reversed date range before rerunning receipt reconciliation": 3
+    },
+    "guide_phases": {
+      "Correct a reversed date range before rerunning receipt reconciliation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-export-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Auditor grants without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3dc6c08322de5b92d94c17b65cfc2cc9c09d39d8ee3a4cf7c38eab34fd97e915",
+    "alt": "With the combined review/export grants, the intended event-date range is entered before running the comparison.",
+    "guide_features": [
+      "Download a scoped receipt report with review and export grants"
+    ],
+    "guide_steps": {
+      "Download a scoped receipt report with review and export grants": 2
+    },
+    "guide_phases": {
+      "Download a scoped receipt report with review and export grants": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-export-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Auditor grants without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e8bf0f1447b4c3c2d89fbbcea040264e5ada6ffe3fe444b2af903905f335a8ed",
+    "alt": "The combined-grant result retains the same five current-state groups and offers the CSV download.",
+    "guide_features": [
+      "Download a scoped receipt report with review and export grants"
+    ],
+    "guide_steps": {
+      "Download a scoped receipt report with review and export grants": 0
+    },
+    "guide_phases": {
+      "Download a scoped receipt report with review and export grants": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-receipt-period-export-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Auditor grants without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4331477fb133178f3219fe4c6eac37ce7ded1ad644ddca08b2ff37d21fe6370a",
+    "alt": "The native CSV download link belongs to the selected book and the requested event-date period.",
+    "guide_features": [
+      "Download a scoped receipt report with review and export grants"
+    ],
+    "guide_steps": {
+      "Download a scoped receipt report with review and export grants": 3
+    },
+    "guide_phases": {
+      "Download a scoped receipt report with review and export grants": [
+        "action"
+      ]
+    },
+    "layout": "wide"
   }
 ]
