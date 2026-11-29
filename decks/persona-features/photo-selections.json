@@ -23416,5 +23416,826 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-professional-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "treating psychologist account with a fictional training qualification",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b8093f0d2b3984215e2efd6baf43e53b26d782c782849d9add018750af74ef2",
+    "alt": "The intended client’s native clinical-history page links to Shared care plans.",
+    "guide_features": [
+      "Check the client’s shared-plan view before plan membership exists"
+    ],
+    "guide_steps": {
+      "Check the client’s shared-plan view before plan membership exists": 1
+    },
+    "guide_phases": {
+      "Check the client’s shared-plan view before plan membership exists": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-professional-unshared-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "treating psychologist account with a fictional training qualification before plan membership",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18ff6f26279c3324782c98af3fdbe1b8e43dab8d30dced234b335914056e455b",
+    "alt": "Before plan membership exists, the native recipient view has no shared plans for the selected client.",
+    "guide_features": [
+      "Check the client’s shared-plan view before plan membership exists"
+    ],
+    "guide_steps": {
+      "Check the client’s shared-plan view before plan membership exists": 2
+    },
+    "guide_phases": {
+      "Check the client’s shared-plan view before plan membership exists": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-plan-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f89d09851ee3843b17a97a40cc48bf7449e2942d909306248bf72d2f63461ff6",
+    "alt": "The intended assigned case episode links to its own Shared care plan.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 0
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-goal-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba38712715e67340379f2142f7c781402e83de1ad0faa0c4c273b489b9f3dddf",
+    "alt": "The unsaved coordination goal contains a fictional operational follow-up objective.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 1
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-sharing-checked-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c3782b7347c9bca5be5a2e9cb33e759de9cc41b3668e0f7503dcef3cdee63bea",
+    "alt": "The native plan draft selects the intended existing professional as a member.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 2
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-hardship-stage-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e2f7871e09fa358766f3c1c53626a1168633310d8696f5ace49202e3862bc919",
+    "alt": "The native plan draft selects the fictional During-assignment check-in coordination stage.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 0
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-return-work-stage-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d99692ada5c08374960dfb3c6ea4f4b0e76494c19875cfb314cfd81a626b388b",
+    "alt": "The native plan draft selects Ongoing reintegration as a fictional coordination status.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 0
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4851252d61c964c3a091b445aacea30cba16b6656a0f2dfd97b40aeb04112102",
+    "alt": "The unsaved task contains the fictional title, status, recipient and due date.",
+    "guide_features": [
+      "Prepare fictional coordination goals and tasks without saving",
+      "Save a fictional shared care plan and verify its retained tasks"
+    ],
+    "guide_steps": {
+      "Prepare fictional coordination goals and tasks without saving": 3,
+      "Save a fictional shared care plan and verify its retained tasks": 1
+    },
+    "guide_phases": {
+      "Prepare fictional coordination goals and tasks without saving": [
+        "action",
+        "result"
+      ],
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-save-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d1a69d4ea2ddd826efdeac523e46d1d39ad0937dcafba0b9bb8f27b43a7e8c4",
+    "alt": "Save care plan remains a separate explicit action after editing the draft.",
+    "guide_features": [
+      "Save a fictional shared care plan and verify its retained tasks"
+    ],
+    "guide_steps": {
+      "Save a fictional shared care plan and verify its retained tasks": 2
+    },
+    "guide_phases": {
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-saved-check-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff3a160973b49e3ac456be5f43849abbe468cbe0ae317c563fa8727462959f31",
+    "alt": "After saving and refreshing, the native plan displays its persistent Last saved time.",
+    "guide_features": [
+      "Save a fictional shared care plan and verify its retained tasks"
+    ],
+    "guide_steps": {
+      "Save a fictional shared care plan and verify its retained tasks": 0
+    },
+    "guide_phases": {
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-professional-shared-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "treating psychologist account with a fictional training qualification",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "801f2297e0b037486774e5f729c02079d17a9180e335001b84319c1970b2e4a4",
+    "alt": "The selected recipient’s native shared section shows the fictional coordination goal, stages and task without editing controls.",
+    "guide_features": [
+      "Read an explicitly shared coordination plan without editing it",
+      "Recognize the empty shared-plan view after membership withdrawal"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared coordination plan without editing it": 1,
+      "Recognize the empty shared-plan view after membership withdrawal": 1
+    },
+    "guide_phases": {
+      "Read an explicitly shared coordination plan without editing it": [
+        "entry"
+      ],
+      "Recognize the empty shared-plan view after membership withdrawal": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-professional-task-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "treating psychologist account with a fictional training qualification",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "64874dccb49b748c1e2b401ac9f5d169dec22e04dcfc6ebf815914cb1b239bf5",
+    "alt": "The recipient’s task is marked Assigned to you with its retained status and fictional due date.",
+    "guide_features": [
+      "Read an explicitly shared coordination plan without editing it"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared coordination plan without editing it": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared coordination plan without editing it": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-retained-save-time-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff3a160973b49e3ac456be5f43849abbe468cbe0ae317c563fa8727462959f31",
+    "alt": "The manager’s reloaded plan retains its Last saved observation.",
+    "guide_features": [
+      "Save a fictional shared care plan and verify its retained tasks"
+    ],
+    "guide_steps": {
+      "Save a fictional shared care plan and verify its retained tasks": 0
+    },
+    "guide_phases": {
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-retained-goal-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a1c35bc5263cccc4e5bcd9808f17cae81c2ca050b4a386dfd1b7e1429a4edca1",
+    "alt": "After reload, the manager sees the retained fictional coordination goal.",
+    "guide_features": [
+      "Save a fictional shared care plan and verify its retained tasks"
+    ],
+    "guide_steps": {
+      "Save a fictional shared care plan and verify its retained tasks": 0
+    },
+    "guide_phases": {
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-retained-task-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f6eac09ab5e1cae5a628a0a308d59c95e03d1e444282e6bb26cc37e1e4a11e89",
+    "alt": "After reload, the manager’s task retains its title, status, assignee and fictional due date.",
+    "guide_features": [
+      "Save a fictional shared care plan and verify its retained tasks",
+      "Remove a draft plan member and inspect the unassigned task"
+    ],
+    "guide_steps": {
+      "Save a fictional shared care plan and verify its retained tasks": 3,
+      "Remove a draft plan member and inspect the unassigned task": 1
+    },
+    "guide_phases": {
+      "Save a fictional shared care plan and verify its retained tasks": [
+        "action"
+      ],
+      "Remove a draft plan member and inspect the unassigned task": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f319d58cf4ae062b92eb514f7780fbf4abe24f0811d5a961e313857119bc42e7",
+    "alt": "The saved-stage milestone panel starts with No milestones recorded.",
+    "guide_features": [
+      "Record a fictional hardship milestone and verify its dated history"
+    ],
+    "guide_steps": {
+      "Record a fictional hardship milestone and verify its dated history": 1
+    },
+    "guide_phases": {
+      "Record a fictional hardship milestone and verify its dated history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9346f99e5548bef18dd954f6606ac88dbb1a8f5cfb1dc378024155cbf8cba2a0",
+    "alt": "The native milestone form contains the fictional occurrence date and separate Record milestone action.",
+    "guide_features": [
+      "Record a fictional hardship milestone and verify its dated history"
+    ],
+    "guide_steps": {
+      "Record a fictional hardship milestone and verify its dated history": 2
+    },
+    "guide_phases": {
+      "Record a fictional hardship milestone and verify its dated history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a91e309b32fb2ac8e96ff02dd3e8c816618e0e1771195f61ceae4f61f8f03998",
+    "alt": "The native milestone action returns Milestone recorded before the dated history check.",
+    "guide_features": [
+      "Record a fictional hardship milestone and verify its dated history"
+    ],
+    "guide_steps": {
+      "Record a fictional hardship milestone and verify its dated history": 0
+    },
+    "guide_phases": {
+      "Record a fictional hardship milestone and verify its dated history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-completed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c2ff419e47d294c19866fc473272f737617a3886655c1d7e4b5345e83a463faf",
+    "alt": "After reload, the native history retains the selected stage and date marked Completed.",
+    "guide_features": [
+      "Record a fictional hardship milestone and verify its dated history",
+      "Void a fictional milestone while retaining its dated history"
+    ],
+    "guide_steps": {
+      "Record a fictional hardship milestone and verify its dated history": 3,
+      "Void a fictional milestone while retaining its dated history": 1
+    },
+    "guide_phases": {
+      "Record a fictional hardship milestone and verify its dated history": [
+        "action",
+        "result"
+      ],
+      "Void a fictional milestone while retaining its dated history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-void-confirm-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "79e3426e3b2358498b6ed1b8c6c6c73441a6eead11d11999ed019a16ff2a4dc2",
+    "alt": "The native correction asks for Confirm void and says the record will remain in history.",
+    "guide_features": [
+      "Void a fictional milestone while retaining its dated history"
+    ],
+    "guide_steps": {
+      "Void a fictional milestone while retaining its dated history": 2
+    },
+    "guide_phases": {
+      "Void a fictional milestone while retaining its dated history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-void-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fd8e9c58418c21815ed16b1984057619f573204ad9e421de369c9a79a5b14a09",
+    "alt": "The native confirmation returns Milestone voided.",
+    "guide_features": [
+      "Void a fictional milestone while retaining its dated history"
+    ],
+    "guide_steps": {
+      "Void a fictional milestone while retaining its dated history": 3
+    },
+    "guide_phases": {
+      "Void a fictional milestone while retaining its dated history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-milestone-voided-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f52c1df2affb954ec70e6d2f05e833c8e7207fc0c4b31d95b6d3a0b1dca6424",
+    "alt": "After reload, the native row retains the original stage and date marked Voided without another void control.",
+    "guide_features": [
+      "Void a fictional milestone while retaining its dated history"
+    ],
+    "guide_steps": {
+      "Void a fictional milestone while retaining its dated history": 0
+    },
+    "guide_phases": {
+      "Void a fictional milestone while retaining its dated history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-sharing-unchecked-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1a1104126f54335818f5a09e127df9786d7359ef6312212a3596ac4df4ddf4a7",
+    "alt": "The unsaved plan draft has the intended participant’s membership unchecked.",
+    "guide_features": [
+      "Remove a draft plan member and inspect the unassigned task",
+      "Save withdrawn plan sharing and verify the retained membership"
+    ],
+    "guide_steps": {
+      "Remove a draft plan member and inspect the unassigned task": 2,
+      "Save withdrawn plan sharing and verify the retained membership": 1
+    },
+    "guide_phases": {
+      "Remove a draft plan member and inspect the unassigned task": [
+        "form"
+      ],
+      "Save withdrawn plan sharing and verify the retained membership": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-task-unassigned-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2ffefd622ab50e0adc77a2237070a2518bdc0d38c6e4be37dd1cb7fb154eded3",
+    "alt": "Removing that draft member clears Task assignee to Unassigned while retaining the task’s other fields.",
+    "guide_features": [
+      "Remove a draft plan member and inspect the unassigned task",
+      "Save withdrawn plan sharing and verify the retained membership"
+    ],
+    "guide_steps": {
+      "Remove a draft plan member and inspect the unassigned task": 3,
+      "Save withdrawn plan sharing and verify the retained membership": 0
+    },
+    "guide_phases": {
+      "Remove a draft plan member and inspect the unassigned task": [
+        "action",
+        "result"
+      ],
+      "Save withdrawn plan sharing and verify the retained membership": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-withdraw-save-check-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0d6266b1e755a075eef23c8b951c27fca467cad9529f9489dc7d8ae441742433",
+    "alt": "After saving withdrawn membership, the refreshed plan displays Last saved.",
+    "guide_features": [
+      "Save withdrawn plan sharing and verify the retained membership"
+    ],
+    "guide_steps": {
+      "Save withdrawn plan sharing and verify the retained membership": 2
+    },
+    "guide_phases": {
+      "Save withdrawn plan sharing and verify the retained membership": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-withdraw-retained-member-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e03d5b59939e4eedb4c7ca39dcbe9541b5ca913b910373052b1faa5bc1cedf7d",
+    "alt": "After reload, the saved plan retains the unchecked membership.",
+    "guide_features": [
+      "Save withdrawn plan sharing and verify the retained membership"
+    ],
+    "guide_steps": {
+      "Save withdrawn plan sharing and verify the retained membership": 3
+    },
+    "guide_phases": {
+      "Save withdrawn plan sharing and verify the retained membership": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-withdraw-retained-task-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/shared-care-plan",
+    "guide_routes": [
+      "/case-manager/episodes/shared-care-plan"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "professional staff account with an explicit brand case-management assignment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2ffefd622ab50e0adc77a2237070a2518bdc0d38c6e4be37dd1cb7fb154eded3",
+    "alt": "After reload, the retained coordination task remains Unassigned with its other fields available.",
+    "guide_features": [
+      "Save withdrawn plan sharing and verify the retained membership"
+    ],
+    "guide_steps": {
+      "Save withdrawn plan sharing and verify the retained membership": 0
+    },
+    "guide_phases": {
+      "Save withdrawn plan sharing and verify the retained membership": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-case-plan-professional-withdrawn-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "treating psychologist account with a fictional training qualification after plan membership withdrawal",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18ff6f26279c3324782c98af3fdbe1b8e43dab8d30dced234b335914056e455b",
+    "alt": "After saved membership withdrawal, the same recipient’s native view has no shared plan readback for the client.",
+    "guide_features": [
+      "Recognize the empty shared-plan view after membership withdrawal"
+    ],
+    "guide_steps": {
+      "Recognize the empty shared-plan view after membership withdrawal": 2
+    },
+    "guide_phases": {
+      "Recognize the empty shared-plan view after membership withdrawal": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

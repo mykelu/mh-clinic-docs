@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Shared-plan and milestone guides
+
+- Updated the wiki shared-plan front door, FAQ, sidebar and changelog in wiki commit `3beca5ca8793c12f7b1fe4dd0b5ef14261b76058`.
+- Added nine unsaved-preparation, saved-readback, recipient-view, dated-milestone, void-history and sharing-withdrawal guides with 28 reviewed synthetic captures. Member removal clears the dependent task assignee before save; reload retains the changed membership. Separate case and psychologist account scopes and fictional qualification records remain explicit.
+- Consolidated three source paths into three checked tasks, bringing reviewed totals to 116 source entries and 89 checked tasks. The library now contains 320 checked decks and 850 reviewed captures; the 1,403-path plan retains 1,083 pending candidates. These operational examples do not establish clinical treatment, real-world care delivery, real licensure or restored sharing.
+
 ## 30 November 2026: Case-episode and readiness guides
 
 - Updated the wiki case-library front door, FAQ, sidebar and changelog in wiki commit `33bed4cb59f8714098ea490fa89969c4cc5f8792`.

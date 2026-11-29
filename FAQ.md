@@ -289,6 +289,22 @@ No. The [queue and care-gap guides](decks/04-persona-feature-library.md) separat
 
 In the [revoked-assignment example](decks/04-persona-feature-library.md), reload removes case-record readback and offers **Go to home page**. The general page wording can have other causes; review the account and assignment with the responsible administrator, and do not treat this guide as restored access or deleted records.
 
+## Case managers: does editing or unchecking a plan member save the change?
+
+No. The [shared-plan guides](decks/04-persona-feature-library.md) separate unsaved fields from **Save care plan**, the persistent **Last saved** check and reloaded values. Clearing a member also clears that person’s task assignee in the draft; saved withdrawal is a separate action.
+
+## Psychologists: can a shared-plan recipient edit the plan or its milestone evidence?
+
+The [recipient guides](decks/04-persona-feature-library.md) show the selected treating psychologist reading coordination stages and a task without a **Save care plan** control or milestone-evidence panel. That view is separate from the person’s existing clinical-history access and does not establish a real licence.
+
+## Case managers: does voiding a milestone delete it or complete a task?
+
+No. The [milestone guides](decks/04-persona-feature-library.md) retain the original date and stage in history marked **Voided** after explicit confirmation. A support milestone and a coordination task are separate records, and the fictional example does not verify real-world care delivery.
+
+## Psychologists: what changes after a case manager saves withdrawn membership?
+
+In the [withdrawal example](decks/04-persona-feature-library.md), the recipient’s refreshed page shows no shared plan for that client. The manager retains the changed plan and an unassigned task; this does not demonstrate revoked clinical-history access, deleted tasks or restored sharing.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

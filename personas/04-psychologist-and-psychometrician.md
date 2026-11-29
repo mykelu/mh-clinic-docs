@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -84,6 +84,10 @@ The [short deck library](../decks/04-persona-feature-library.md) separates savin
 ## 5. Practice & Verification
 - Complete **Lab 04** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full assessment catalog details in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).
+
+## Reading an explicitly shared coordination plan
+
+Three [psychologist recipient guides](../decks/04-persona-feature-library.md) show an initial empty view, an explicitly shared goal/task/stage view and the empty state after saved membership withdrawal. The captured account has a fictional verified psychologist qualification and an existing client care relationship; it reads the selected plan without **Save care plan** or milestone-evidence controls. Plan membership is separate from clinical-history access, and the training qualification does not establish a real licence or another profession’s permissions.
 
 ---
 

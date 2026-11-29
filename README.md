@@ -84,6 +84,8 @@ Eight terms guides distinguish service-rate and document-setting proposals, inpu
 
 Six case-coordination guides distinguish coordinator readiness review from explicitly assigned case episodes, saved tier updates, empty-filter recovery, a privacy-withheld care-gap snapshot and unavailable access after revocation. Fictional tier choices illustrate the controls and retained state; they do not teach clinical triage or grant clinical-note access.
 
+Nine shared-plan and milestone guides distinguish unsaved preparation, persistent saved readback, a psychologist’s read-only recipient view, dated Completed/Voided history, dependent task unassignment and saved membership withdrawal. Plan membership, task assignment, milestone evidence and clinical-history access remain separate; all coordination examples and qualification records are fictional.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

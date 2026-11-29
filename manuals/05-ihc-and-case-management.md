@@ -62,6 +62,14 @@ Six [case-coordination guides](../decks/04-persona-feature-library.md) distingui
 
 The fictional episode is opened at Tier 2 and retained at revision 1, then updated to Tier 4 with a revised operational reason and retained at revision 2 after reload. These selections illustrate native fields and saved follow-up windows, not clinical triage decisions. An empty overdue filter is recovered by selecting the matching upcoming queue without another save. The brand-scoped care-gap summary retains its Manila observation time and withholds small-cohort counts; withheld is not zero. A separate administrator’s background revocation leaves the episode account with an unavailable page and no record readback. Assignment administration, restored access, shared care plans and milestones are separate workflows.
 
+## Shared plans, recipients and dated milestone history
+
+Nine [shared-plan and milestone guides](../decks/04-persona-feature-library.md) separate preparation from saving. A case account with an explicit brand assignment enters a fictional coordination goal, selected participant, hardship and return-to-work stages, and a dated assigned task. Before **Save care plan**, the native preparation sends no write. The refreshed and reloaded plan retains **Last saved**, the goal and task fields. The recipient is a different professional staff account with a fictional verified psychologist qualification and an existing client care relationship; that qualification is not a real licence.
+
+The selected recipient reads the shared goal, stages and task marked **Assigned to you**, without plan-editing controls or a milestone-evidence panel. An initial empty shared view and the empty view after saved withdrawal have separate guides. Clearing a member in the manager’s unsaved draft immediately clears that person’s task assignee. After explicit save and reload, membership remains unchecked and the task remains **Unassigned**; the recipient has no plan readback. This does not revoke the underlying clinical-history relationship or demonstrate restored sharing.
+
+Milestone examples start after a hardship stage is saved. A dated fictional completion is retained as **Completed**. The separate **Void milestone** and **Confirm void** steps retain the original stage and date marked **Voided**, rather than deleting history. These records are distinct from care-plan task status and do not authenticate real-world support or clinical treatment.
+
 ---
 
 ← Previous: [Manual 04: Psychological Assessments (`DSM-5-TR`), `Lifestyle Rx` & Specialty Tracks](04-assessments-and-specialty-tracks.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 06: BI Dashboards, `R01`–`R30` Turnkey Reports & Report Studio (`WP-30`)](06-reporting-and-analytics-guide.md) →

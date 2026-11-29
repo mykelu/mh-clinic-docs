@@ -78,6 +78,10 @@ flowchart LR
 
 The [six case-coordination guides](../decks/04-persona-feature-library.md) separate coordinator readiness review from an explicitly assigned case-episode account. They illustrate fictional episode creation, retained tier/reason updates, empty-filter recovery, privacy-withheld care-gap review and the unavailable state after a separate assignment revocation. Use the clinic’s reviewed tier and follow-up process in real work; the examples do not teach clinical triage, confer clinical-note access or demonstrate shared care-plan and milestone actions.
 
+## Shared-plan editing and milestone corrections
+
+The [nine shared-plan guides](../decks/04-persona-feature-library.md) distinguish unsaved preparation, explicit save, retained data, recipient read-only access and membership withdrawal. Clearing a member also clears the dependent task assignee in the draft; save and reload establish the retained change. Separate milestone guides record a fictional dated completion and preserve its stage/date as **Voided** after confirmation. These examples do not teach clinical treatment or verify external support events.
+
 ---
 
 ← Previous: [Persona Guide 06: Specialty Clinicians (Neurologist, RND & CMA)](06-specialty-clinicians-neuro-rnd-cma.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 08: HMO Billing & Finance Officer](08-hmo-billing-and-finance-officer.md) →

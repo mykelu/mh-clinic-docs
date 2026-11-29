@@ -1797,6 +1797,63 @@
         "variant": "review"
       },
       "reason": "The native source workspace is documented as a concrete scoped readiness, episode-opening or privacy-withheld-summary task. Coordinator contact preparation and explicitly assigned case-episode access use different accounts and grants. Separate update, empty-filter recovery and revoked-access guides preserve distinct outcomes; shared care plans and milestones remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ffce51c9b65730f9a47c",
+          "route": "/case-manager/episodes/shared-care-plan",
+          "feature": "Shared care plan",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/case-manager/episodes/shared-care-plan",
+        "feature": "Save a fictional shared care plan and verify its retained tasks",
+        "variant": "action"
+      },
+      "reason": "The native source path is documented as a concrete plan-save, dated-milestone or explicitly shared recipient-review task. Separate unsaved preparation, void history, dependent assignment removal and membership-withdrawal guides preserve distinct outcomes. The case account and treating psychologist have separate scopes; training qualifications and coordination records do not establish real clinical authority or care delivery."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "444facd41d73daad8c15",
+          "route": "/case-manager/episodes/shared-care-plan",
+          "feature": "Record milestone — Shared care plan",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/case-manager/episodes/shared-care-plan",
+        "feature": "Record a fictional hardship milestone and verify its dated history",
+        "variant": "action"
+      },
+      "reason": "The native source path is documented as a concrete plan-save, dated-milestone or explicitly shared recipient-review task. Separate unsaved preparation, void history, dependent assignment removal and membership-withdrawal guides preserve distinct outcomes. The case account and treating psychologist have separate scopes; training qualifications and coordination records do not establish real clinical authority or care delivery."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b9365e70b5803baf4cce",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared coordination plan without editing it",
+        "variant": "review"
+      },
+      "reason": "The native source path is documented as a concrete plan-save, dated-milestone or explicitly shared recipient-review task. Separate unsaved preparation, void history, dependent assignment removal and membership-withdrawal guides preserve distinct outcomes. The case account and treating psychologist have separate scopes; training qualifications and coordination records do not establish real clinical authority or care delivery."
     }
   ]
 }
