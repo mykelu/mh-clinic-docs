@@ -97,6 +97,12 @@ Seven [outreach-request guides](../decks/04-persona-feature-library.md) separate
 
 Confirm **Appointment brand** and the intended appointment before recording. Keep contact details and clinical notes in their own records. **Recorded in Clinic** does not establish downstream delivery, attempted contact or client contact, and these examples leave appointment fields unchanged. A separate unavailable-scope recheck preserves the denied state rather than demonstrating restored access; exported training references are minimized and are not values to copy.
 
+## Current outreach status and closed-appointment boundaries
+
+Nine [separate current-status guides](../decks/04-persona-feature-library.md) extend the earlier request-record examples with a different account combination: administrator, coordinator and professional staff grants. They distinguish unconfirmed delivery, destination receipt, a recorded contact attempt with an exact fictional next follow-up date, and a recorded client-reached outcome with CRM task closure. These are not isolated-role tests or independent proof of contact or clinical care.
+
+A held read replaces the earlier result and date with **Checking CRM status**. A simulated failed browser read clears the old result and recovers through the same existing request’s status control; it is distinct from retrying an uncertain record save. Separate brand setup-required and preconfigured cancelled-appointment examples preserve their boundaries. The cancelled appointment retains history without a new-record control, while reading that existing request’s status does not reopen it.
+
 ---
 
 ← Previous: [Persona Guide 01: Company & Branch Administrator](01-company-and-branch-administrator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 03: Psychiatrist & Prescriber](03-psychiatrist-and-prescriber.md) →

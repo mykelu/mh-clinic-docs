@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Outreach-status and closed-appointment guides
+
+- Updated the wiki outreach-status front door, FAQ, sidebar and changelog in wiki commit `7b0c70ce8e1a118aca7cbca547518be8bbc66e51`.
+- Added nine current-outcome, pending-read, simulated client-read recovery, setup-required and closed-appointment guides with 15 reviewed synthetic captures. Combined administrator, coordinator and professional grants remain explicit; recorded outcomes are distinct from contact, clinical care and appointment closure.
+- The library now contains 348 checked decks and 908 reviewed captures. Its 1,428-path plan retains 1,080 pending candidates; existing consolidations remain 119 source entries into 92 checked tasks. The separately cancelled example retains history without a new-record control and permits an existing-request status read without reopening the appointment.
+
 ## 30 November 2026: Appointment-outreach request guides
 
 - Updated the wiki appointment-outreach front door, FAQ, sidebar and changelog in wiki commit `d24527f092a47d2e8e945a540cbfcba46735e751`.

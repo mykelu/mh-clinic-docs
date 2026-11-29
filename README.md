@@ -90,6 +90,8 @@ Twelve current integration-status guides distinguish collection, refund and refe
 
 Seven appointment-outreach guides distinguish missing appointment context, empty history, unsaved preparation, retained follow-up and other-contact requests, same-request recovery after a simulated lost response and unavailable scope rechecking. Recording a request in Clinic remains distinct from downstream delivery, attempted contact and client contact.
 
+Nine separate outreach-status guides cover unconfirmed delivery, receipt, recorded contact outcomes, a held status read, simulated browser-read recovery, setup-required status and retained history on a separately closed appointment. Their combined administrator, coordinator and professional grants are explicit; current status reads remain distinct from recording requests, contact or clinical care.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

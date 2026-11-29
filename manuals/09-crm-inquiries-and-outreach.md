@@ -91,6 +91,14 @@ Follow-up and other-contact examples retain their **Recorded in Clinic** entries
 
 A separately scoped appointment becomes unavailable after a background access change. Reload hides its brand and opening link; **Check current access** remains denied in this example. The general wording can have other causes, and the guide does not illustrate grant administration, restored access or deletion of the appointment or requests.
 
+## Current outreach-status reads and separately closed appointments
+
+Nine [outreach-status guides](../decks/04-persona-feature-library.md) illustrate the workflows kept separate from the seven request-record guides above. Their captured account combines administrator, coordinator and professional grants. Existing requests, CRM outcomes and dates are fictional prerequisites; the status-read steps do not perform contact, record an outcome or verify treatment. Unconfirmed delivery, destination receipt, **Contact attempted** with an exact next follow-up date, and **Client reached** with CRM task closure have separate guides. CRM task closure is distinct from appointment closure.
+
+The pending-read example deliberately holds a response: **Checking CRM status** replaces the previous outcome and date until a current response arrives. A different example simulates a browser-side read failure, then recovers through the same request’s **Check CRM status** control. This is not evidence of an actual destination outage and is separate from **Retry same request** after an uncertain record save.
+
+A separately scoped brand returns the instruction to ask the Clinic administrator to set up CRM status; configuration is not illustrated. A different appointment is preconfigured as cancelled with an existing request. Its native view says it is closed to new outreach requests, has no new-record control, rejects another record attempt and retains the prior history. The existing request remains readable and returns unconfirmed delivery. This does not demonstrate cancellation, reopening, deletion or delivery.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

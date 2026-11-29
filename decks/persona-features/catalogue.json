@@ -18617,6 +18617,375 @@
         "CRM"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-unconfirmed",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read unconfirmed delivery for an existing outreach request",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Identify the intended existing request",
+        "Check its current status separately from Clinic recording",
+        "Read the outcome and its specific meaning"
+      ],
+      "steps": [
+        "Open the intended appointment’s outreach history and identify the existing request. Recorded in Clinic is the earlier Clinic record, not the current destination outcome.",
+        "Select that request’s Check CRM status control. The native lookup checks the exact appointment and request; it does not record a new outreach request.",
+        "Read Delivery to CRM is unconfirmed. Check again later. The current connection has no confirmed delivery for this request. The Clinic history entry alone does not prove receipt or contact, and this lookup does not deliver it."
+      ],
+      "result": "The selected fictional request has the illustrated current outcome. The current connection has no confirmed delivery for this request. The Clinic history entry alone does not prove receipt or contact, and this lookup does not deliver it.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-received",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read a received outreach request while contact remains pending",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Identify the intended existing request",
+        "Check its current status separately from Clinic recording",
+        "Read the outcome and its specific meaning"
+      ],
+      "steps": [
+        "Open the intended appointment’s outreach history and identify the existing request. Recorded in Clinic is the earlier Clinic record, not the current destination outcome.",
+        "Select that request’s Check CRM status control. The native lookup checks the exact appointment and request; it does not record a new outreach request.",
+        "Read CRM received the request. Outreach is pending. The destination has received this request and outreach is pending. Receipt does not establish attempted contact, client contact or care delivery."
+      ],
+      "result": "The selected fictional request has the illustrated current outcome. The destination has received this request and outreach is pending. Receipt does not establish attempted contact, client contact or care delivery.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-attempted",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read a recorded contact attempt and its next follow-up date",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Identify the intended existing request",
+        "Check its current status separately from Clinic recording",
+        "Read the outcome and its specific meaning"
+      ],
+      "steps": [
+        "Open the intended appointment’s outreach history and identify the existing request. Recorded in Clinic is the earlier Clinic record, not the current destination outcome.",
+        "Select that request’s Check CRM status control. The native lookup checks the exact appointment and request; it does not record a new outreach request.",
+        "Read Contact attempted. Read the displayed Next follow-up date and the instruction that the task stays open for the CRM assignee. The date and outcome are fictional recorded coordination evidence, not independent proof that real contact or care occurred."
+      ],
+      "result": "The selected fictional request has the illustrated current outcome. Read the displayed Next follow-up date and the instruction that the task stays open for the CRM assignee. The date and outcome are fictional recorded coordination evidence, not independent proof that real contact or care occurred.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-pending",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Recognize a pending status check without using the earlier outcome",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the previously displayed contact-attempt result",
+        "Read Checking CRM status while the new read is held",
+        "Wait for the new current result"
+      ],
+      "steps": [
+        "This sequence starts from a previously read fictional Contact attempted outcome and next follow-up date. A separate fictional CRM outcome changes before the next read.",
+        "Select Check CRM status. The training sequence deliberately holds the read response. Checking CRM status replaces the old outcome and date; do not treat the previous display as the current result.",
+        "After the held response is released, read Client reached. CRM closed the outreach task. The pending view itself did not establish that result; the separate current response supplies it."
+      ],
+      "result": "The new result replaces the pending state, while the old outcome and date remain absent during checking. The held response is simulated; this guide does not record an outcome or prove real-world client contact.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-reached",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read a recorded client-reached outcome without inferring clinical care",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Keep the earlier result distinct from the current outcome",
+        "Refresh the intended request’s status",
+        "Read the returned client-reached and task-closure wording"
+      ],
+      "steps": [
+        "Identify the intended request and recognize any earlier displayed contact-attempt result. The fictional client-reached outcome is recorded separately in CRM; this guide does not perform that action.",
+        "Select Check CRM status and wait while the new read is checking. The native sequence clears the earlier outcome and follow-up date during this read.",
+        "Read Client reached. CRM closed the outreach task. This describes the recorded coordination outcome and CRM task state; it does not establish a completed consultation, treatment, discharge or appointment closure."
+      ],
+      "result": "The current fictional read displays Client reached and CRM task closure. The lookup does not perform contact, record the outcome or verify a real clinical event.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-read-retry",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Retry an outreach status read after a simulated client-side failure",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the intended request’s readable current result",
+        "Read the failure message with the old result cleared",
+        "Retry the same request’s status control"
+      ],
+      "steps": [
+        "The intended fictional request initially displays Client reached. This sequence then simulates a failed browser read; it is not evidence of an actual destination outage.",
+        "Select Check CRM status and read Could not verify the current CRM status. Try again. The native failure clears the prior client-reached wording rather than displaying it as current.",
+        "Select the same request’s Check CRM status control again. The native retry recovers Client reached for the same existing request, without recording another request or outcome."
+      ],
+      "result": "The simulated client-side read failure recovers the same request’s current result. This is distinct from retrying an uncertain record save or proving a real destination failure.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-setup",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Recognize setup-required status for an existing outreach request",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the appointment brand and existing request",
+        "Check that request’s current status",
+        "Read the setup instruction without assuming delivery"
+      ],
+      "steps": [
+        "This fictional appointment belongs to a separate brand with an existing Clinic request. Its CRM status connection is not configured in this training sequence.",
+        "Select the existing request’s Check CRM status control. Its earlier Recorded in Clinic history remains a separate fact.",
+        "Read Ask your Clinic administrator to set up CRM status for this brand. This guide shows the setup-required boundary, not connection configuration, delivery or client contact."
+      ],
+      "result": "The request remains recorded in Clinic, while its current lookup asks for brand-specific CRM setup. The example does not perform setup or establish that the destination received the request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-closed",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read retained outreach history when an appointment is closed to new requests",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended separately closed training appointment",
+        "Read the closed-to-new-requests message",
+        "Inspect the retained history without a new-record control"
+      ],
+      "steps": [
+        "This sequence uses a different fictional appointment with an existing outreach request and a preconfigured cancelled state. Closing or cancelling an appointment is not an illustrated action in this guide.",
+        "Read This appointment is closed to new outreach requests. The native view has no Record outreach request button, and a new-record attempt is rejected in the training check.",
+        "Read the retained existing request in Recent requests. The closed-to-new-requests boundary does not delete the history or itself establish a contact outcome."
+      ],
+      "result": "The separately closed fictional appointment retains its request history without a new-record form. This does not demonstrate cancelling an appointment, deleting requests or CRM task closure.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-status-task-closed-read",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the selected fictional appointment, appointment brand and exact existing outreach request",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Check an existing request’s status on a closed appointment",
+      "area": "Current outreach status and recording boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the closed-to-new-requests boundary",
+        "Use the existing request’s separate status control",
+        "Read the current unconfirmed-delivery result"
+      ],
+      "steps": [
+        "Open the intended closed training appointment and read its closed-to-new-requests message. Its existing request remains in history; a new record action is not available.",
+        "Select Check CRM status on that existing request. Reading its status is separate from recording a new outreach request.",
+        "Read Delivery to CRM is unconfirmed. Check again later. This current result concerns the existing request and connection, not the reason that the appointment is closed."
+      ],
+      "result": "The closed appointment’s existing fictional request remains readable and returns unconfirmed delivery. The lookup does not reopen the appointment, create a new request, deliver it or prove contact.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Existing requests and customer relationship management (CRM) outcomes are fictional prerequisites. Checking status reads the current connected record; it does not contact a client, record an outcome or demonstrate treatment. Exported images minimize opaque request references; do not copy the placeholder.",
+      "ui_labels": [
+        "Check CRM status",
+        "Recorded in Clinic",
+        "Checking CRM status…",
+        "Contact attempted.",
+        "Client reached.",
+        "Next follow-up",
+        "This appointment is closed to new outreach requests."
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

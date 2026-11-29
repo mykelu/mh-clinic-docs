@@ -337,6 +337,22 @@ The native form asks for a short operational reason and keeps contact details an
 
 The [unavailable-scope guide](decks/04-persona-feature-library.md) shows the same general unavailable message after the native recheck remains denied. Review the intended appointment and current assignment with the responsible administrator; the example does not demonstrate restored access or deleted requests.
 
+## Front desk coordinators: does Client reached mean a consultation was completed?
+
+No. The [current outreach-status guides](decks/04-persona-feature-library.md) show a fictional recorded CRM outcome and CRM task closure. That read does not establish treatment, consultation completion, discharge or appointment closure.
+
+## Front desk coordinators: can I use the earlier outcome while a new status check is pending?
+
+The [pending-read guide](decks/04-persona-feature-library.md) shows **Checking CRM status** replacing the earlier outcome and follow-up date until the new response arrives. The held response is simulated; the pending view does not establish the eventual result.
+
+## Front desk coordinators: is a failed status read the same as an uncertain request save?
+
+No. The [status retry guide](decks/04-persona-feature-library.md) simulates a failed browser read and retries **Check CRM status** on the same existing request. The separate record-recovery guide uses **Retry same request** after an uncertain save; neither action proves real-world contact.
+
+## Front desk coordinators: does a closed appointment lose its earlier outreach history?
+
+The [closed-appointment guides](decks/04-persona-feature-library.md) show a separately cancelled training appointment retaining its earlier request without a new-record control. Its existing request’s **Check CRM status** read remains available and returns unconfirmed delivery in the example; the lookup does not reopen the appointment or deliver the request.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

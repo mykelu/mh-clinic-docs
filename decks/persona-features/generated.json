@@ -3388,5 +3388,95 @@
     "area": "Appointment outreach requests",
     "photo_count": 4,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-343",
+    "name": "0343-coordinator-read-unconfirmed-delivery-for-an-existing-outreach-request",
+    "persona": "coordinator",
+    "feature": "Read unconfirmed delivery for an existing outreach request",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 2,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-344",
+    "name": "0344-coordinator-read-a-received-outreach-request-while-contact-remains-pending",
+    "persona": "coordinator",
+    "feature": "Read a received outreach request while contact remains pending",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 2,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-345",
+    "name": "0345-coordinator-read-a-recorded-contact-attempt-and-its-next-follow-up-date",
+    "persona": "coordinator",
+    "feature": "Read a recorded contact attempt and its next follow-up date",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 2,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-346",
+    "name": "0346-coordinator-recognize-a-pending-status-check-without-using-the-earlier-outcome",
+    "persona": "coordinator",
+    "feature": "Recognize a pending status check without using the earlier outcome",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-347",
+    "name": "0347-coordinator-read-a-recorded-client-reached-outcome-without-inferring-clinical-care",
+    "persona": "coordinator",
+    "feature": "Read a recorded client-reached outcome without inferring clinical care",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-348",
+    "name": "0348-coordinator-retry-an-outreach-status-read-after-a-simulated-client-side-failure",
+    "persona": "coordinator",
+    "feature": "Retry an outreach status read after a simulated client-side failure",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-349",
+    "name": "0349-coordinator-recognize-setup-required-status-for-an-existing-outreach-request",
+    "persona": "coordinator",
+    "feature": "Recognize setup-required status for an existing outreach request",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-350",
+    "name": "0350-coordinator-read-retained-outreach-history-when-an-appointment-is-closed-to-new-requests",
+    "persona": "coordinator",
+    "feature": "Read retained outreach history when an appointment is closed to new requests",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-351",
+    "name": "0351-coordinator-check-an-existing-request-s-status-on-a-closed-appointment",
+    "persona": "coordinator",
+    "feature": "Check an existing request’s status on a closed appointment",
+    "application": "Clinic",
+    "area": "Current outreach status and recording boundaries",
+    "photo_count": 3,
+    "slide_count": 6
   }
 ]

@@ -25588,5 +25588,482 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-recorded-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a8cef0d32e98465373fc0aa2ca10e0d64b4e853e32994cc7734167591f663557",
+    "alt": "The intended existing Clinic request has a separate Check CRM status control; its opaque training reference is minimized.",
+    "guide_features": [
+      "Read unconfirmed delivery for an existing outreach request",
+      "Read a received outreach request while contact remains pending",
+      "Read a recorded contact attempt and its next follow-up date"
+    ],
+    "guide_steps": {
+      "Read unconfirmed delivery for an existing outreach request": 1,
+      "Read a received outreach request while contact remains pending": 1,
+      "Read a recorded contact attempt and its next follow-up date": 1
+    },
+    "guide_phases": {
+      "Read unconfirmed delivery for an existing outreach request": [
+        "entry",
+        "form"
+      ],
+      "Read a received outreach request while contact remains pending": [
+        "entry",
+        "form"
+      ],
+      "Read a recorded contact attempt and its next follow-up date": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-delivery-unconfirmed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "214c94ce2977e2bbb5da6a2b8b6d536a21afdabd22467ece9761f77e908a873b",
+    "alt": "The native existing-request status shows unconfirmed delivery; the opaque training reference is minimized.",
+    "guide_features": [
+      "Read unconfirmed delivery for an existing outreach request"
+    ],
+    "guide_steps": {
+      "Read unconfirmed delivery for an existing outreach request": 3
+    },
+    "guide_phases": {
+      "Read unconfirmed delivery for an existing outreach request": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-received-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3a11f9934e57c32d696115c50bf853dd9cf30d98f0fa8fb70a0318874674d55",
+    "alt": "The native existing-request status shows destination receipt with outreach pending; the opaque training reference is minimized.",
+    "guide_features": [
+      "Read a received outreach request while contact remains pending"
+    ],
+    "guide_steps": {
+      "Read a received outreach request while contact remains pending": 3
+    },
+    "guide_phases": {
+      "Read a received outreach request while contact remains pending": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-contact-attempted-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2336fdccfdc9e972781c607955eeb843e09681799beb8587b2c175144c1a9bf5",
+    "alt": "The native existing-request status shows a recorded contact attempt, its exact fictional follow-up date and an open task; the opaque training reference is minimized.",
+    "guide_features": [
+      "Read a recorded contact attempt and its next follow-up date",
+      "Recognize a pending status check without using the earlier outcome",
+      "Read a recorded client-reached outcome without inferring clinical care"
+    ],
+    "guide_steps": {
+      "Read a recorded contact attempt and its next follow-up date": 3,
+      "Recognize a pending status check without using the earlier outcome": 1,
+      "Read a recorded client-reached outcome without inferring clinical care": 1
+    },
+    "guide_phases": {
+      "Read a recorded contact attempt and its next follow-up date": [
+        "action",
+        "result"
+      ],
+      "Recognize a pending status check without using the earlier outcome": [
+        "entry"
+      ],
+      "Read a recorded client-reached outcome without inferring clinical care": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-checking-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1080be4f351335b504cb5c0e4aeb7c88c9d6236481bf14e82102a572cd2141ca",
+    "alt": "The held native status read shows Checking CRM status with the prior outcome and date absent.",
+    "guide_features": [
+      "Recognize a pending status check without using the earlier outcome",
+      "Read a recorded client-reached outcome without inferring clinical care"
+    ],
+    "guide_steps": {
+      "Recognize a pending status check without using the earlier outcome": 2,
+      "Read a recorded client-reached outcome without inferring clinical care": 2
+    },
+    "guide_phases": {
+      "Recognize a pending status check without using the earlier outcome": [
+        "form"
+      ],
+      "Read a recorded client-reached outcome without inferring clinical care": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dd38735da81fc7466154ef65a2a82b8d8481b13dc05e9446190add15d4f48887",
+    "alt": "The released native read shows Client reached and CRM task closure, with a minimized training reference.",
+    "guide_features": [
+      "Recognize a pending status check without using the earlier outcome",
+      "Read a recorded client-reached outcome without inferring clinical care",
+      "Retry an outreach status read after a simulated client-side failure"
+    ],
+    "guide_steps": {
+      "Recognize a pending status check without using the earlier outcome": 3,
+      "Read a recorded client-reached outcome without inferring clinical care": 3,
+      "Retry an outreach status read after a simulated client-side failure": 1
+    },
+    "guide_phases": {
+      "Recognize a pending status check without using the earlier outcome": [
+        "action",
+        "result"
+      ],
+      "Read a recorded client-reached outcome without inferring clinical care": [
+        "action",
+        "result"
+      ],
+      "Retry an outreach status read after a simulated client-side failure": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-read-error-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "47431692bd361878f781696cbddc4e79be2fab7c97a426fcde1c26cecaf3a554",
+    "alt": "A simulated client-side read failure replaces the earlier outcome with the native retry message.",
+    "guide_features": [
+      "Retry an outreach status read after a simulated client-side failure"
+    ],
+    "guide_steps": {
+      "Retry an outreach status read after a simulated client-side failure": 2
+    },
+    "guide_phases": {
+      "Retry an outreach status read after a simulated client-side failure": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-read-recovered-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dd38735da81fc7466154ef65a2a82b8d8481b13dc05e9446190add15d4f48887",
+    "alt": "Retrying the same existing request restores its current client-reached result; the training reference is minimized.",
+    "guide_features": [
+      "Retry an outreach status read after a simulated client-side failure"
+    ],
+    "guide_steps": {
+      "Retry an outreach status read after a simulated client-side failure": 3
+    },
+    "guide_phases": {
+      "Retry an outreach status read after a simulated client-side failure": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-setup-brand-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9b5365267be3665659181663c6970dbeecc506667e47ef57742afd8106679063",
+    "alt": "The setup-required example identifies the separately scoped appointment brand.",
+    "guide_features": [
+      "Recognize setup-required status for an existing outreach request"
+    ],
+    "guide_steps": {
+      "Recognize setup-required status for an existing outreach request": 1
+    },
+    "guide_phases": {
+      "Recognize setup-required status for an existing outreach request": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-setup-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a8cef0d32e98465373fc0aa2ca10e0d64b4e853e32994cc7734167591f663557",
+    "alt": "The separate-brand request already exists in Clinic before its status is checked; its training reference is minimized.",
+    "guide_features": [
+      "Recognize setup-required status for an existing outreach request"
+    ],
+    "guide_steps": {
+      "Recognize setup-required status for an existing outreach request": 2
+    },
+    "guide_phases": {
+      "Recognize setup-required status for an existing outreach request": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-setup-required-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8cccbd92c19357aa79868cf9c8cf09a9f77ab9c6e4d2ca35f4fd794c88f73376",
+    "alt": "The native request lookup asks the Clinic administrator to set up CRM status for this brand.",
+    "guide_features": [
+      "Recognize setup-required status for an existing outreach request"
+    ],
+    "guide_steps": {
+      "Recognize setup-required status for an existing outreach request": 3
+    },
+    "guide_phases": {
+      "Recognize setup-required status for an existing outreach request": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-closed-brand-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "981541363b19b083f020738715f8514d697df62ee836468f7936019603c3f5e0",
+    "alt": "The separately closed training appointment still has its intended appointment brand.",
+    "guide_features": [
+      "Read retained outreach history when an appointment is closed to new requests"
+    ],
+    "guide_steps": {
+      "Read retained outreach history when an appointment is closed to new requests": 1
+    },
+    "guide_phases": {
+      "Read retained outreach history when an appointment is closed to new requests": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-closed-message-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "24eecd3fab73b8d4a4869989722b041abd48829fe773105923386ec2a5e3a612",
+    "alt": "The native closed-appointment view explicitly says it is closed to new outreach requests.",
+    "guide_features": [
+      "Read retained outreach history when an appointment is closed to new requests",
+      "Check an existing request’s status on a closed appointment"
+    ],
+    "guide_steps": {
+      "Read retained outreach history when an appointment is closed to new requests": 2,
+      "Check an existing request’s status on a closed appointment": 1
+    },
+    "guide_phases": {
+      "Read retained outreach history when an appointment is closed to new requests": [
+        "form"
+      ],
+      "Check an existing request’s status on a closed appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-closed-history-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3b95981168e6acde82dabc6cca6d5f00b4b5a1c4ea972971308a9a4dbb770f89",
+    "alt": "The closed appointment retains its earlier request and separate status-read control, with a minimized training reference.",
+    "guide_features": [
+      "Read retained outreach history when an appointment is closed to new requests",
+      "Check an existing request’s status on a closed appointment"
+    ],
+    "guide_steps": {
+      "Read retained outreach history when an appointment is closed to new requests": 3,
+      "Check an existing request’s status on a closed appointment": 2
+    },
+    "guide_phases": {
+      "Read retained outreach history when an appointment is closed to new requests": [
+        "action",
+        "result"
+      ],
+      "Check an existing request’s status on a closed appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-status-closed-unconfirmed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with administrator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "214c94ce2977e2bbb5da6a2b8b6d536a21afdabd22467ece9761f77e908a873b",
+    "alt": "The existing closed-appointment request returns native unconfirmed-delivery status; its opaque training reference is minimized.",
+    "guide_features": [
+      "Check an existing request’s status on a closed appointment"
+    ],
+    "guide_steps": {
+      "Check an existing request’s status on a closed appointment": 3
+    },
+    "guide_phases": {
+      "Check an existing request’s status on a closed appointment": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
