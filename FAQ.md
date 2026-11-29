@@ -141,6 +141,14 @@ No. Import, matching an existing posted line and independent reconciliation are 
 
 Reopening records a correction reason and reopens reconciliation; the existing match can remain. A bookkeeper removes an incorrect match through its separate correction action, which does not reverse the posted journal. Review the [separate bank correction decks](decks/04-persona-feature-library.md) and check the saved statement after each action.
 
+## Book owners: can ownership alone close a period?
+
+The illustrated close and reopen paths use both book-configuration authority and ledger access: the owner also has a **Bookkeeper** grant. Check the exact book and ended-period readiness before entering an **Audit reason** and using **Close period**. The [period decks](decks/04-persona-feature-library.md) separate configuration, readiness and the saved close result.
+
+## Finance reviewers: do saved close checks show current readiness?
+
+**View saved close checks** shows the snapshot from the selected historical close. A later reopening remains in history, so compare that snapshot with the current period state and readiness checks. See the [separate history and reopening decks](decks/04-persona-feature-library.md).
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

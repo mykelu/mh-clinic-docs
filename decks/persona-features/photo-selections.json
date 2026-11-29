@@ -4361,5 +4361,443 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-open-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1cd59b7b7e1320ef57354da0d566e58192a25b88271723247fc14fecb6acca69",
+    "alt": "Period starts on and Period ends on are both the fictional 28 November 2026, with Open period available.",
+    "guide_features": [
+      "Open a configured accounting period"
+    ],
+    "guide_steps": {
+      "Open a configured accounting period": 2
+    },
+    "guide_phases": {
+      "Open a configured accounting period": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-opened-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8d0b32012a041382880bf6422a52104da240f48a2b74af54aeae05d1d4810598",
+    "alt": "The actual period-configuration receipt says Accounting period opened.",
+    "guide_features": [
+      "Open a configured accounting period"
+    ],
+    "guide_steps": {
+      "Open a configured accounting period": 0
+    },
+    "guide_phases": {
+      "Open a configured accounting period": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-opened-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "559677092db2167ef22d0af007db7c97e7983d87227cd59c73f1bdd7638bd85f",
+    "alt": "Accounting periods lists the newly configured 28 November range as Open with Review close readiness, alongside the separate 29 November period.",
+    "guide_features": [
+      "Open a configured accounting period"
+    ],
+    "guide_steps": {
+      "Open a configured accounting period": 3
+    },
+    "guide_phases": {
+      "Open a configured accounting period": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-blocked-selection-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ae0d19f71cc8233c1a7e453445d510adcd6d9828d252247cf38cbbc139faae67",
+    "alt": "The owner with Bookkeeper access selects the fictional 29 November accounting period for readiness review.",
+    "guide_features": [
+      "Review accounting-period close blockers"
+    ],
+    "guide_steps": {
+      "Review accounting-period close blockers": 1
+    },
+    "guide_phases": {
+      "Review accounting-period close blockers": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-blocking-checks-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e7902c0b400d137efba94a6ff3b9555c1c6f5867b70071ef47ceccde3d998942",
+    "alt": "Current-day readiness says Period ended No, one unmatched posted bank movement and one blocking statement, with specific statement, journal and subledger links.",
+    "guide_features": [
+      "Review accounting-period close blockers"
+    ],
+    "guide_steps": {
+      "Review accounting-period close blockers": 3
+    },
+    "guide_phases": {
+      "Review accounting-period close blockers": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-ready-selection-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "89b83a6a9782f0600cd6306d2a2f0f1c32702164e63787fb7a4f3d4f848ce04b",
+    "alt": "The selected accounting period is the fictional ended 28 November range, distinct from the current-day blocked period.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 1
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-ready-state-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "98aad50d73963f7743590f7b211fe5b2d8756f5e5cf724bec8d065738b54ad2d",
+    "alt": "Before the close, the selected period reads Open ready to close; readiness alone is not a completed close.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 0
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-ready-checks-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5e6ea10ebf234bc47c8a661c9c99efdf03427ad55b39f72467a66ab6b0f6147a",
+    "alt": "Ended-period readiness shows Yes, zero unposted journals and bank blockers, and receivables and payables agreeing with the ledger.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 0
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-close-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "777ab632540cb7a23b671382eccb9aa2d6f60dd7055f8bd4db53b9524a139c02",
+    "alt": "Audit reason contains Synthetic month end and the exact available action is Close period.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 2
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-closed-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ddaaf4644be262b3c8dc985260a06ef1da4e764c04971a059c3a5a9574d88c3f",
+    "alt": "Actual close receipt says Period closed.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 0
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-closed-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a99fc192dafa101c8738ed94ae38666cec845ae400c080b64d94672dae193b28",
+    "alt": "After reloading the selected period, its saved state reads Closed posting is locked.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review",
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 3,
+      "Reopen a closed accounting period with an audit reason": 1
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "result"
+      ],
+      "Reopen a closed accounting period with an audit reason": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-closed-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0bc4e8ef8d06e3e3e3d4e89f6053d88d70a68ba1b991ba49609c14416b9acce7",
+    "alt": "Saved Closed history retains Synthetic month end and offers View saved close checks.",
+    "guide_features": [
+      "Close an ended accounting period after readiness review",
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Close an ended accounting period after readiness review": 0,
+      "Reopen a closed accounting period with an audit reason": 0
+    },
+    "guide_phases": {
+      "Close an ended accounting period after readiness review": [
+        "detail"
+      ],
+      "Reopen a closed accounting period with an audit reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-reopen-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ecff5e24850cb9b72479e29d05ac50927ebe4d7aebd5a59c713c501613d05738",
+    "alt": "Audit reason contains Synthetic reopen and the exact available action is Reopen period.",
+    "guide_features": [
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Reopen a closed accounting period with an audit reason": 2
+    },
+    "guide_phases": {
+      "Reopen a closed accounting period with an audit reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-reopened-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c4a42284041a72f8d34ee7792acb1c5b415c4fcc58510a9f941bea25c6fe96fb",
+    "alt": "Actual reopening receipt says Period reopened.",
+    "guide_features": [
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Reopen a closed accounting period with an audit reason": 0
+    },
+    "guide_phases": {
+      "Reopen a closed accounting period with an audit reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-reopened-state-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "98aad50d73963f7743590f7b211fe5b2d8756f5e5cf724bec8d065738b54ad2d",
+    "alt": "After reopening, the period reads Open ready to close, rather than Closed posting is locked.",
+    "guide_features": [
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Reopen a closed accounting period with an audit reason": 0
+    },
+    "guide_phases": {
+      "Reopen a closed accounting period with an audit reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-reopened-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Book owner with Bookkeeper access",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3e0d64f2f0c9b8b82c686182dfe4ea779244899b080ea1baadf815131da1dbd9",
+    "alt": "Saved history retains both Reopened Synthetic reopen and the earlier Closed Synthetic month end with saved-close-check access.",
+    "guide_features": [
+      "Reopen a closed accounting period with an audit reason"
+    ],
+    "guide_steps": {
+      "Reopen a closed accounting period with an audit reason": 3
+    },
+    "guide_phases": {
+      "Reopen a closed accounting period with an audit reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-period-reviewer-saved-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver reading saved close checks",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0faa467f54b67774277647c41acc8953b5c36098e5862005396cdeb95787677f",
+    "alt": "Finance reviewer expands the historical Closed entry after reopening, showing ended Yes, zero journal and bank blockers, and subledger agreement at that close.",
+    "guide_features": [
+      "Review saved accounting-period close checks"
+    ],
+    "guide_steps": {
+      "Review saved accounting-period close checks": 2
+    },
+    "guide_phases": {
+      "Review saved accounting-period close checks": [
+        "entry",
+        "detail",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

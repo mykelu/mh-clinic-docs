@@ -217,7 +217,7 @@
         {
           "plan_key": "f073a401995bc64a2364",
           "route": "/controls",
-          "feature": "Import statement \u2014 Reconciliation and close",
+          "feature": "Import statement — Reconciliation and close",
           "variant": "action"
         }
       ],
@@ -236,7 +236,7 @@
         {
           "plan_key": "ba1a85d3a218a160f1c5",
           "route": "/controls",
-          "feature": "Match posted line \u2014 Reconciliation and close",
+          "feature": "Match posted line — Reconciliation and close",
           "variant": "action"
         }
       ],
@@ -255,7 +255,7 @@
         {
           "plan_key": "0caeb14ecc2fde68b02e",
           "route": "/controls",
-          "feature": "Approve reconciliation \u2014 Reconciliation and close",
+          "feature": "Approve reconciliation — Reconciliation and close",
           "variant": "action"
         }
       ],
@@ -274,7 +274,7 @@
         {
           "plan_key": "d0f6f0ea1bf92151339a",
           "route": "/controls",
-          "feature": "Record correction \u2014 Reconciliation and close",
+          "feature": "Record correction — Reconciliation and close",
           "variant": "action"
         }
       ],
@@ -284,6 +284,44 @@
         "variant": "action"
       },
       "reason": "For the source Bookkeeper persona, the verified correction action removes a match on an unreconciled statement. Reviewer-only reopening is a separate exported persona/task. Timing decisions remain separate pending work."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "662bbf35e29675305afd",
+          "route": "/ledger",
+          "feature": "Open period — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Open a configured accounting period",
+        "variant": "action"
+      },
+      "reason": "The source period-configuration button is the verified date-entry and saved-open-period task. The illustrated owner also holds Bookkeeper access; ownership alone does not supply ledger access."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4d7495cca6fe5081e470",
+          "route": "/controls",
+          "feature": "Save period status — Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Close an ended accounting period after readiness review",
+        "variant": "action"
+      },
+      "reason": "The source status-save control resolves to Close period for an eligible open period and Reopen period for a closed period. Its principal close path is mapped here; reopening remains a separately exported task with its own form, reason and saved history. Both need configuration authority plus ledger access."
     }
   ]
 }

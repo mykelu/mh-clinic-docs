@@ -9,10 +9,11 @@ Dates are in Philippine Time (PHT).
 ## 29 November 2026: persona and feature short-deck library
 
 - Added a searchable persona/task library with Markdown, browser presentation, PDF and editable PowerPoint exports. The coverage tracker keeps pending content, screenshot gaps and exports distinct.
+- Added five accounting-period guides with 17 synthetic close-ups, separating configuration, unresolved readiness checks, closing, reopening and historical close snapshots. Owner examples explicitly require additional ledger access.
 - Added six bank-statement task guides with 16 synthetic close-ups: CSV import, header recovery, offered posted-line matching, independent reconciliation, reopening and match removal. Each separates the action receipt from the saved statement outcome.
 - Added separate opening-journal preview, validation recovery, draft save, independent approval, posting and empty-queue guides, plus payroll preparation, independent review and matching posted-journal linkage with explicit minor-unit examples.
 - Added standalone Accounting password-entry and book-access guides for seven personas, plus separate first-book creation and reviewed Bookkeeper-grant examples. Captured roles distinguish ownership, configuration, ledger, payroll and independent review authority.
-- Recorded 19 reviewed source-path consolidations into 13 user tasks, preserving the original candidate identities and reasons. Work-area actions and other outcomes remain separately pending.
+- Recorded 21 reviewed source-path consolidations into 15 user tasks, preserving the original candidate identities and reasons. Work-area actions and other outcomes remain separately pending.
 - Added native CRM sign-in and workspace-access guides for Administrator, Manager, Member and Read-only, plus separate administrator access grant, import preview/import, merge preview/merge, retention request/declined outcome and mobile follow-up paths.
 - Added separate booking consent, pending reservation, rescheduling, changed-confirmation and reviewed-confirmation paths, plus assessment assignment, submission, professional observations and persona-specific status checks.
 - Added checked incremental exports that reuse unchanged files and recover an interrupted PDF build without accepting stale output.
@@ -21,7 +22,7 @@ Dates are in Philippine Time (PHT).
 - Added separate L1–L4 responder closeout guides, the empty-queue check, closed-month headache-report guides with a privacy-withheld outcome, and persona-specific telehealth availability guides. All four export formats use checked fictional captures.
 - Added checked synthetic sign-in close-ups and current availability notices, with dated captions and image integrity records. Updated the README, index, visual guide, FAQ and document register.
 - Added offline export and validation tools, including editable PowerPoint checks and browser navigation, zoom, mobile-layout and PDF checks.
-- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, intake paths in `3344a1d`, booking/assessment journeys in `284f8e4dbfa7`, native CRM roles/outcomes in `41b39aa2ca83`, Accounting book-access examples in `31593696b7f5`, journal/payroll outcomes in `611e4673d681`, and bank reconciliation/correction guidance in `9fac36ffb6dd`.
+- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, intake paths in `3344a1d`, booking/assessment journeys in `284f8e4dbfa7`, native CRM roles/outcomes in `41b39aa2ca83`, Accounting book-access examples in `31593696b7f5`, journal/payroll outcomes in `611e4673d681`, bank reconciliation/correction guidance in `9fac36ffb6dd`, and period workflows in `3a2dd77`.
 
 
 ## 26 November 2026: private vulnerability reporting enabled
