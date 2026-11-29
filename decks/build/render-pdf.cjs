@@ -26,6 +26,9 @@ const fs=require('node:fs/promises');const path=require('node:path');const {chro
    await page.locator('.slide.active img[data-zoom]').click();
    if(!await page.locator('#zoom').evaluate(e=>e.open))throw new Error('Screenshot zoom failed');
    await page.keyboard.press('Escape');
+   await page.locator('.slide.active img[data-zoom]').focus();await page.keyboard.press('Enter');
+   if(!await page.locator('#zoom').evaluate(e=>e.open))throw new Error('Keyboard screenshot zoom failed');
+   await page.keyboard.press('Escape');
    await page.setViewportSize({width:360,height:800});
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2))throw new Error('Mobile horizontal overflow: '+name);
    await page.setViewportSize({width:1440,height:1000});

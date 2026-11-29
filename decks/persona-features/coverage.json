@@ -391,6 +391,420 @@
     "exported": true
   },
   {
+    "plan_key": "fe061d8a17dddefab796",
+    "id": "MHD-DCK-21",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recorded headache days",
+    "route": "/professional/headache-diary-months",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0021-neurologist-recorded-headache-days.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "46e65118308a03218461",
+    "id": "MHD-DCK-22",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Run report — Recorded headache days",
+    "route": "/professional/headache-diary-months",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0022-neurologist-run-report-recorded-headache-days.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6de933bdab7de346904b",
+    "id": "MHD-DCK-23",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0023-adult-client-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "163f5455df1c20b73b3c",
+    "id": "MHD-DCK-24",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0024-psychiatrist-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1f7038c1c27a71a04c85",
+    "id": "MHD-DCK-25",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0025-psychologist-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cbeb0c38a4ec90b9e1e8",
+    "id": "MHD-DCK-26",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0026-counselor-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "74a1a2d3dc4333d9a1db",
+    "id": "MHD-DCK-27",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0027-ihc-professional-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ef799a758cbf46799171",
+    "id": "MHD-DCK-28",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0028-neurologist-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "78bfe8474a39053d7aaa",
+    "id": "MHD-DCK-29",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0029-dietitian-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "786ba783c0b531917e4e",
+    "id": "MHD-DCK-30",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0030-acupuncturist-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bd918bb51f67fefe5cd2",
+    "id": "MHD-DCK-31",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0031-psychotherapist-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d97c7d9c94031c107451",
+    "id": "MHD-DCK-32",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0032-coach-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3422ad00ce0ec59814a6",
+    "id": "MHD-DCK-33",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Not available in the January 2027 pilot",
+    "route": "/telehealth/[appointmentId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0033-lifestyle-medicine-physician-not-available-in-the-january-2027-pilot.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "60912ce4c30694c67f69",
+    "id": "MHD-DCK-34",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Close an anonymous session — L1",
+    "route": "/staff/helpline-desk",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0034-helpline-responder-close-an-anonymous-session-l1.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e7f24bdcba6773fcf658",
+    "id": "MHD-DCK-35",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Close an anonymous session — L2",
+    "route": "/staff/helpline-desk",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0035-helpline-responder-close-an-anonymous-session-l2.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a2e773e82ba20fa6a529",
+    "id": "MHD-DCK-36",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Close an anonymous session — L3",
+    "route": "/staff/helpline-desk",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0036-helpline-responder-close-an-anonymous-session-l3.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0b7575920de681a33b6e",
+    "id": "MHD-DCK-37",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Close an anonymous session — L4",
+    "route": "/staff/helpline-desk",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0037-helpline-responder-close-an-anonymous-session-l4.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "46cfba4a1ab85f0744b1",
+    "id": "MHD-DCK-38",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Check an empty anonymous queue",
+    "route": "/staff/helpline-desk",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/0038-helpline-responder-check-an-empty-anonymous-queue.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -17440,58 +17854,6 @@
     "exported": false
   },
   {
-    "plan_key": "fe061d8a17dddefab796",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Recorded headache days",
-    "route": "/professional/headache-diary-months",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "46e65118308a03218461",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Recorded headache days",
-    "route": "/professional/headache-diary-months",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "654b1271097112ef3c1e",
     "id": null,
     "persona": "neurologist",
@@ -21306,206 +21668,6 @@
     "exported": false
   },
   {
-    "plan_key": "6de933bdab7de346904b",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "163f5455df1c20b73b3c",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1f7038c1c27a71a04c85",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cbeb0c38a4ec90b9e1e8",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "74a1a2d3dc4333d9a1db",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ef799a758cbf46799171",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "78bfe8474a39053d7aaa",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "786ba783c0b531917e4e",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "2e618534a111519719c9",
     "id": null,
     "persona": "adult-client",
@@ -22916,31 +23078,6 @@
     "exported": false
   },
   {
-    "plan_key": "bd918bb51f67fefe5cd2",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6a33a10dc6a40954301a",
     "id": null,
     "persona": "coach",
@@ -24284,31 +24421,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d97c7d9c94031c107451",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -25800,31 +25912,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3422ad00ce0ec59814a6",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Not available in the January 2027 pilot",
-    "route": "/telehealth/[appointmentId]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

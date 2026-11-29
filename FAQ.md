@@ -81,6 +81,11 @@ No. Your clinic's own standard operating procedures take precedence.
 Drafts are available for [Getting Started](GETTING_STARTED_FIL.md) and the [Client and Guardian Guide](personas/09-client-patient-and-guardian-fil.md). They need native-speaker review.
 
 
+## What do the new report and responder examples demonstrate?
+
+The [short deck library](decks/04-persona-feature-library.md) includes a privacy-withheld headache-report example and separate L1–L4 responder closeouts. **Withheld for privacy** is not zero. An empty queue applies only to the selected brand and refresh time. Responder guides require actual desk access and your organization’s clinical protocol; they do not enable the public helpline. Telehealth guides show the current pilot limitation.
+
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

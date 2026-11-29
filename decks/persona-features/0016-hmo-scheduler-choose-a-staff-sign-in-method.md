@@ -26,7 +26,7 @@ Work within your assigned payer contract and referral. The page and action must 
 
 ## Slide 2: 1. Open Staff sign-in
 
-Open Staff sign-in using the starting link provided by your organization.
+Open **Staff sign-in** using the starting link provided by your organization.
 
 ![Staff sign-in card with Google, passkey, clinic password and recovery choices; password entry is hidden.](../../assets/screenshots/short-guides/staff-sign-in-card-2026-11-29.png)
 
@@ -34,7 +34,7 @@ Open Staff sign-in using the starting link provided by your organization.
 
 ## Slide 3: 2. Choose the available method
 
-Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.
+Choose **Continue with Google**, **Sign in with a passkey**, or the clinic email and password form that is available to your account. A passkey must already be enrolled.
 
 ![Continue with Google and Sign in with a passkey buttons, with the reminder to use a passkey already enrolled on the account.](../../assets/screenshots/short-guides/staff-sign-in-methods-2026-11-29.png)
 
@@ -42,7 +42,7 @@ Choose Continue with Google, Sign in with a passkey, or the clinic email and pas
 
 ## Slide 4: 3. Use invitation or recovery when needed
 
-If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message.
+If you are new, use your private staff invitation. If you forgot your clinic password, use **Forgot your staff password?** and follow the private recovery message.
 
 ![Forgot your staff password link and reminder that the clinic administrator assigns access.](../../assets/screenshots/short-guides/staff-sign-in-recovery-entry-2026-11-29.png)
 

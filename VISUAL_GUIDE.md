@@ -112,7 +112,7 @@ Practice these workflows in the [role-based labs](training/01-role-exercises-and
 | **Source environment** | Isolated synthetic training tenant (`@example.test` accounts only; zero real PHI or live credentials) |
 | **Application baseline** | `mh-clinic` `main` baseline `cf52f970` (routes and features cross-checked against `fd45a889` on 25 November 2026) |
 | **Diagram assets** | 8 WCAG 2.2 AA-measured SVG diagrams in `assets/visuals/` (verified 25 November 2026 PHT; see [ACCESSIBILITY.md](ACCESSIBILITY.md)) |
-| **Current refresh** | The public helpline unavailable notice and AI coordinator pilot notice are in the short-deck library. Responder-desk, telehealth-preview and scoped headache-diary captures remain in the library’s capture and review tracker until their checked guides are exported. |
+| **Current refresh** | Checked short decks now illustrate all five original refresh topics: the public helpline unavailable notice, AI coordinator pilot notice, authorized responder closeouts, telehealth pilot limitation and scoped headache-diary report. The headache example is withheld for privacy; telehealth and AI examples demonstrate availability boundaries. Broader persona/task gaps remain in the library coverage tracker. |
 
 When a release changes a documented route or screen layout, re-capture affected screenshots from a synthetic training tenant only and update this provenance table in the same pull request (see [CONTRIBUTING.md](CONTRIBUTING.md#screenshots-and-diagrams)).
 

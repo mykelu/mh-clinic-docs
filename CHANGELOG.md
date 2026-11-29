@@ -9,6 +9,7 @@ Dates are in Philippine Time (PHT).
 ## 29 November 2026: persona and feature short-deck library
 
 - Added a searchable persona/task library with Markdown, browser presentation, PDF and editable PowerPoint exports. The coverage tracker keeps pending content, screenshot gaps and exports distinct.
+- Added separate L1–L4 responder closeout guides, the empty-queue check, closed-month headache-report guides with a privacy-withheld outcome, and persona-specific telehealth availability guides. All four export formats use checked fictional captures.
 - Added checked synthetic sign-in close-ups and current availability notices, with dated captions and image integrity records. Updated the README, index, visual guide, FAQ and document register.
 - Added offline export and validation tools, including editable PowerPoint checks and browser navigation, zoom, mobile-layout and PDF checks.
 - Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`.

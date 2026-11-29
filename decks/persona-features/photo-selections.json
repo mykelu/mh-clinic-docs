@@ -78,5 +78,305 @@
     "captured": "29 November 2026",
     "sha256": "d07beedeae900f64868f3b63c5505d262a30e46ba379e236489cc4fbdd61c6da",
     "alt": "Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable."
+  },
+  {
+    "file": "assets/screenshots/short-guides/headache-diary-closed-month-filters-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/headache-diary-months",
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "fictional authorized neurologist workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "37b3785b1f40913550ad3113fe9304b8f9d7fc0aa5216e959a4981acb1726782",
+    "alt": "Authorized Brand, Start month and End month controls set to September 2026, with Run report.",
+    "guide_features": [
+      "Recorded headache days",
+      "Run report — Recorded headache days"
+    ],
+    "layout": "wide",
+    "phases": [
+      "entry",
+      "form"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/headache-diary-withheld-result-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/headache-diary-months",
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "fictional authorized neurologist workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "54f0397bc4e249bd52f1f23110f9ee127fe1341467b6a8a00501392ed36c2b2a",
+    "alt": "September 2026 recorded headache days result showing Withheld for privacy rather than a numeric mean.",
+    "guide_features": [
+      "Recorded headache days",
+      "Run report — Recorded headache days"
+    ],
+    "slide_step": 3,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/telehealth-pilot-unavailable-example-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/telehealth/[appointmentId]",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "fictional authorized shared workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "58a665dae73986f8785a64d2817ce9f4e397d830cb009a0f523eac1ee649ce37",
+    "alt": "Pilot notice: native telehealth and AI care coordinator unavailable. Fictional appointment 1 has no room; Staff workspace is a staff-only destination."
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l1-queue-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c7a69078bf529fdafac7e87299dff2a088fe2d05217608837b151fb24ffe1038",
+    "alt": "Fictional alias ANON-DEMO01, L1 badge and Open triage & closeout control.",
+    "guide_features": [
+      "Close an anonymous session — L1"
+    ],
+    "slide_step": 1,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l1-closeout-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5a44a656114ff52be1112a804fa203a9e17497542c72fad89af8fcc0b4ea615a",
+    "alt": "L1 closeout form for ANON-DEMO01, fictional summary, scrubbed email preview and Close control.",
+    "guide_features": [
+      "Close an anonymous session — L1"
+    ],
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l1-closed-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4a66dc0fdd286933567a5c5e974bc36d7924ec2453ff8441e7eca4ec93674f38",
+    "alt": "Confirmation that ANON-DEMO01 closed as L1 with mandatory cooldown.",
+    "guide_features": [
+      "Close an anonymous session — L1"
+    ],
+    "slide_step": 3,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l1-cooldown-banner-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fdfd98623a72a76635837e1647b8ddf79c89c6788d0e6b90bbdb5d28f78c00e0",
+    "alt": "Mandatory post-L1 cooldown banner with example end time and decompression/debrief reminder.",
+    "guide_features": [
+      "Close an anonymous session — L1"
+    ],
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l2-queue-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8065fa3fcbc0825cf69d2e9182d038d09e57e627ba9be806b865b00c6a203424",
+    "alt": "Fictional alias ANON-DEMO02, L2 badge and Open triage & closeout control.",
+    "guide_features": [
+      "Close an anonymous session — L2"
+    ],
+    "slide_step": 1,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l2-closeout-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cf23d3f5f1f62f1e9d5e2c7066c8d663695f253ca31a981874eb5d7aaf85179e",
+    "alt": "L2 closeout form for ANON-DEMO02, fictional summary, scrubbed email preview and Close control.",
+    "guide_features": [
+      "Close an anonymous session — L2"
+    ],
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l2-closed-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "678420989cd6134bcaac66c9d76d1d09f15966248b1b2cd11db6e5d1127c1ec3",
+    "alt": "Confirmation that ANON-DEMO02 closed as L2 with scrubbed summary.",
+    "guide_features": [
+      "Close an anonymous session — L2"
+    ],
+    "slide_step": 3,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l3-queue-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "243b2f36f72b0c0b3792ac6ee72ede0bb0fbae8ca14e39219a82f631567c280c",
+    "alt": "Fictional alias ANON-DEMO03, L3 badge and Open triage & closeout control.",
+    "guide_features": [
+      "Close an anonymous session — L3"
+    ],
+    "slide_step": 1,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l3-closeout-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fac60b13f1b7d1a62c09f2a9ef3741efd82ac6dcb1974830282296d49b3c0aa1",
+    "alt": "L3 closeout form for ANON-DEMO03, fictional summary, scrubbed email preview and Close control.",
+    "guide_features": [
+      "Close an anonymous session — L3"
+    ],
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l3-closed-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8fd2ca7b9a34484a12b28ddef12f833867641d4c6500e8472d22b73933dd5403",
+    "alt": "Confirmation that ANON-DEMO03 closed as L3 with scrubbed summary.",
+    "guide_features": [
+      "Close an anonymous session — L3"
+    ],
+    "slide_step": 3,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l4-queue-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d0ef2dbe52d4985f694a5e35bbffc0ea6e75901bdb39ed0587af06390b1c633e",
+    "alt": "Fictional alias ANON-DEMO04, L4 badge and Open triage & closeout control.",
+    "guide_features": [
+      "Close an anonymous session — L4"
+    ],
+    "slide_step": 1,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l4-closeout-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5700a4a745d6bdbed8ac2fba8b5fb92e70ad380e8d0eec42487472ee25f5107b",
+    "alt": "L4 closeout form for ANON-DEMO04, fictional summary, scrubbed email preview and Close control.",
+    "guide_features": [
+      "Close an anonymous session — L4"
+    ],
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-l4-closed-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "result",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3fce6e50ef5ee5a353a2414730ab82e4f5f5504d9bb95d33b9c509d395d33dbf",
+    "alt": "Confirmation that ANON-DEMO04 closed as L4 with scrubbed summary.",
+    "guide_features": [
+      "Close an anonymous session — L4"
+    ],
+    "slide_step": 3,
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/helpline-desk",
+    "persona": "helpline-responder",
+    "shared": false,
+    "capture_persona": "fictional authorized helpline responder workspace",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "25bb266625f73c71b03e0a6df09078af68fe0b9c0710ccda8313a09dd53697fb",
+    "alt": "Settled queue shows zero open anonymous sessions in the selected fictional training workspace.",
+    "guide_features": [
+      "Check an empty anonymous queue"
+    ],
+    "layout": "wide"
   }
 ]

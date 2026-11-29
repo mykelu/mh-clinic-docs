@@ -80,6 +80,16 @@
       "Company oversight viewer",
       "personas/10-sponsor-and-hr-viewer.md",
       "your explicitly assigned company view"
+    ],
+    "adult-client": [
+      "Adult client",
+      "personas/09-client-patient-and-guardian.md",
+      "your own linked client record and chosen brand"
+    ],
+    "helpline-responder": [
+      "Helpline responder",
+      "personas/07-case-manager-and-safety-responder.md",
+      "the configured helpline workspace; availability must be confirmed first"
     ]
   },
   "decks": [
@@ -567,6 +577,608 @@
         "Use invitation or recovery when needed"
       ],
       "content_review_required": false
+    },
+    {
+      "key": "guide-0655",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "the brands authorized for your signed neurology charts",
+      "application": "Clinic",
+      "route": "/professional/headache-diary-months",
+      "feature": "Recorded headache days",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Recorded headache days from your professional workspace. Confirm that Brand is one you are authorized to report on.",
+        "Set Start month and End month to one or two consecutive closed Manila months. This fictional example uses September 2026 for both fields.",
+        "Select Run report. Read the selected month and Mean headache days cell. Withheld for privacy means the distinct-client threshold is not met; it is not a recorded zero."
+      ],
+      "result": "The example shows September 2026 as Withheld for privacy. Do not infer a mean, a zero or individual client values from a withheld cell.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your brand",
+        "Choose closed Manila months",
+        "Run and read the report"
+      ],
+      "ui_labels": [
+        "Recorded headache days",
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Mean headache days",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "key": "guide-0656",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "the brands authorized for your signed neurology charts",
+      "application": "Clinic",
+      "route": "/professional/headache-diary-months",
+      "feature": "Run report — Recorded headache days",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "steps": [
+        "Open Recorded headache days from your professional workspace. Confirm that Brand is one you are authorized to report on.",
+        "Set Start month and End month to one or two consecutive closed Manila months. This fictional example uses September 2026 for both fields.",
+        "Select Run report. Read the selected month and Mean headache days cell. Withheld for privacy means the distinct-client threshold is not met; it is not a recorded zero."
+      ],
+      "result": "The example shows September 2026 as Withheld for privacy. Do not infer a mean, a zero or individual client values from a withheld cell.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your brand",
+        "Choose closed Manila months",
+        "Run and read the report"
+      ],
+      "ui_labels": [
+        "Recorded headache days",
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Mean headache days",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "key": "guide-0818",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Return to your permitted workspace or contact the clinic for the supported appointment arrangement."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0819",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0820",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0821",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0822",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0823",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0824",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0825",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0881",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0935",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "guide-0994",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/telehealth/[appointmentId]",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Use only an appointment entry provided by your organization. Do not guess appointment numbers or treat the displayed number as proof of record access.",
+        "Read Not available in the January 2027 pilot. The captured interface states that native telehealth and the AI care coordinator are unavailable; it does not provide a live clinical video room.",
+        "Use Staff workspace only if it is available to your account, then follow the supported in-clinic workflow. Confirm the appointment arrangement with the clinic."
+      ],
+      "result": "You have identified the pilot limitation. No video connection, clinical triage or live AI session is demonstrated.",
+      "fields": [
+        "Telehealth preview limitations"
+      ],
+      "content_review_required": false,
+      "step_titles": [
+        "Use your provided entry",
+        "Read the pilot notice",
+        "Confirm the supported arrangement"
+      ],
+      "ui_labels": [
+        "Not available in the January 2027 pilot",
+        "Staff workspace"
+      ]
+    },
+    {
+      "key": "responder-closeout-l1",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Close an anonymous session — L1",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "steps": [
+        "Confirm the correct company and brand, then select Open triage & closeout on the intended anonymous alias. This example uses ANON-DEMO01; aliases identify training encounters, not caller names.",
+        "Following your clinical protocol, select Final triage level L1 — Imminent life safety. Write a brief de-identified summary without names or other identifying details. Check Zero-PII storage preview: contact-pattern scrubbing does not remove every possible identifier.",
+        "Select Close ANON-DEMO01 once. Wait for the closed confirmation and the refreshed queue; the closed alias should no longer be an open encounter. Read the mandatory 15-minute post-L1 cooldown before your next L1 intake assignment."
+      ],
+      "result": "The captured receipt confirms ANON-DEMO01 closed as L1. The post-L1 banner pauses the next L1 intake assignment for 15 minutes; follow its displayed end time and your supervisor’s debrief protocol.",
+      "fields": [
+        "Helpline desk scope",
+        "Active anonymous helpline queue",
+        "Session triage and zero-PII closeout"
+      ],
+      "content_review_required": false,
+      "ui_labels": [
+        "Open triage & closeout",
+        "Final triage level",
+        "Zero-PII storage preview",
+        "Refresh queue"
+      ],
+      "step_titles": [
+        "Open the matching alias",
+        "Review level and de-identified summary",
+        "Close and check the receipt"
+      ]
+    },
+    {
+      "key": "responder-closeout-l2",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Close an anonymous session — L2",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "steps": [
+        "Confirm the correct company and brand, then select Open triage & closeout on the intended anonymous alias. This example uses ANON-DEMO02; aliases identify training encounters, not caller names.",
+        "Following your clinical protocol, select Final triage level L2 — Acute distress / stabilization. Write a brief de-identified summary without names or other identifying details. Check Zero-PII storage preview: contact-pattern scrubbing does not remove every possible identifier.",
+        "Select Close ANON-DEMO02 once. Wait for the closed confirmation and the refreshed queue; the closed alias should no longer be an open encounter."
+      ],
+      "result": "The captured receipt confirms ANON-DEMO02 closed as L2. The stored summary has contact patterns scrubbed. This software outcome does not certify the clinical assessment.",
+      "fields": [
+        "Helpline desk scope",
+        "Active anonymous helpline queue",
+        "Session triage and zero-PII closeout"
+      ],
+      "content_review_required": false,
+      "ui_labels": [
+        "Open triage & closeout",
+        "Final triage level",
+        "Zero-PII storage preview",
+        "Refresh queue"
+      ],
+      "step_titles": [
+        "Open the matching alias",
+        "Review level and de-identified summary",
+        "Close and check the receipt"
+      ]
+    },
+    {
+      "key": "responder-closeout-l3",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Close an anonymous session — L3",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "steps": [
+        "Confirm the correct company and brand, then select Open triage & closeout on the intended anonymous alias. This example uses ANON-DEMO03; aliases identify training encounters, not caller names.",
+        "Following your clinical protocol, select Final triage level L3 — Urgent clinical support. Write a brief de-identified summary without names or other identifying details. Check Zero-PII storage preview: contact-pattern scrubbing does not remove every possible identifier.",
+        "Select Close ANON-DEMO03 once. Wait for the closed confirmation and the refreshed queue; the closed alias should no longer be an open encounter."
+      ],
+      "result": "The captured receipt confirms ANON-DEMO03 closed as L3. The stored summary has contact patterns scrubbed. This software outcome does not certify the clinical assessment.",
+      "fields": [
+        "Helpline desk scope",
+        "Active anonymous helpline queue",
+        "Session triage and zero-PII closeout"
+      ],
+      "content_review_required": false,
+      "ui_labels": [
+        "Open triage & closeout",
+        "Final triage level",
+        "Zero-PII storage preview",
+        "Refresh queue"
+      ],
+      "step_titles": [
+        "Open the matching alias",
+        "Review level and de-identified summary",
+        "Close and check the receipt"
+      ]
+    },
+    {
+      "key": "responder-closeout-l4",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Close an anonymous session — L4",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "steps": [
+        "Confirm the correct company and brand, then select Open triage & closeout on the intended anonymous alias. This example uses ANON-DEMO04; aliases identify training encounters, not caller names.",
+        "Following your clinical protocol, select Final triage level L4 — Informational / self-guided. Write a brief de-identified summary without names or other identifying details. Check Zero-PII storage preview: contact-pattern scrubbing does not remove every possible identifier.",
+        "Select Close ANON-DEMO04 once. Wait for the closed confirmation and the refreshed queue; the closed alias should no longer be an open encounter."
+      ],
+      "result": "The captured receipt confirms ANON-DEMO04 closed as L4. The stored summary has contact patterns scrubbed. This software outcome does not certify the clinical assessment.",
+      "fields": [
+        "Helpline desk scope",
+        "Active anonymous helpline queue",
+        "Session triage and zero-PII closeout"
+      ],
+      "content_review_required": false,
+      "ui_labels": [
+        "Open triage & closeout",
+        "Final triage level",
+        "Zero-PII storage preview",
+        "Refresh queue"
+      ],
+      "step_titles": [
+        "Open the matching alias",
+        "Review level and de-identified summary",
+        "Close and check the receipt"
+      ]
+    },
+    {
+      "key": "responder-empty-queue",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Check an empty anonymous queue",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open the responder desk only where your company and brand access have been configured. The public anonymous helpline remains unavailable in the pilot.",
+        "Confirm the selected company and brand. Select Refresh queue and wait until refreshing has finished.",
+        "Read Active anonymous queue (0) and No open anonymous sessions. This describes the selected brand and refresh time; it does not prove that no one needs help."
+      ],
+      "result": "The example has no open anonymous sessions in the selected brand. Continue your organization’s monitoring and handoff protocol.",
+      "fields": [
+        "Helpline desk scope",
+        "Active anonymous helpline queue",
+        "Session triage and zero-PII closeout"
+      ],
+      "content_review_required": false,
+      "ui_labels": [
+        "Open triage & closeout",
+        "Final triage level",
+        "Zero-PII storage preview",
+        "Refresh queue"
+      ],
+      "step_titles": [
+        "Open your assigned desk",
+        "Refresh the selected scope",
+        "Read the empty state"
+      ]
     }
   ]
 }
