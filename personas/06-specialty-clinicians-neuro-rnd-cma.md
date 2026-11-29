@@ -68,6 +68,10 @@ MH-Clinic supports integrated **whole-person behavioral health** through three s
 
 The [short deck library](../decks/04-persona-feature-library.md) separates opening an assigned nutrition visit’s dedicated chart, saving an unsigned draft and inspecting the incomplete-signing boundary. These fictional record examples do not demonstrate clinical interpretation, signing, consultation completion or client summary sharing. Confirm professional requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
+## Neurology and acupuncture draft examples
+
+Separate [short decks](../decks/04-persona-feature-library.md) show the assigned neurological exam and acupuncture chart, their fictional saved drafts and their incomplete-signing limits. A neurological zero remains an explicit recorded value; this example does not interpret it clinically. The acupuncture example retains a fictional count discrepancy after saving, then shows a separate unsaved screening review state: matching counts alone do not establish a reviewed clinical decision. These examples do not teach assessment, procedure technique, clinical reconciliation, chart signing or consultation completion.
+
 ---
 
 ← Previous: [Persona Guide 05: Counselor & IHC Specialist](05-counselor-and-ihc-specialist.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 07: Case Manager & Safety Responder](07-case-manager-and-safety-responder.md) →

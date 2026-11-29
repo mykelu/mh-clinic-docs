@@ -831,6 +831,44 @@
         "variant": "review"
       },
       "reason": "The native assigned-visit chart entry and generic-notes boundary demonstrate this page-entry task only. Draft saving and incomplete-signing review have separate guides. Medication review-context signing, chart signing, consultation completion and sharing remain separate and unproven here."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "74e97378db4a0735cabd",
+          "route": "/professional/appointments/[appointmentId]/neurology-chart",
+          "feature": "Neurological exam",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/neurology-chart",
+        "feature": "Open your assigned visit’s neurological exam",
+        "variant": "review"
+      },
+      "reason": "Native own-visit evidence groups the original page-entry candidate into this dedicated-chart entry and generic-notes boundary task only. Draft saving and incomplete-signing review are separate guides; interpretation, protocols, signatures, consultation completion and other specialties remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "13de5914fd3ad89ec32e",
+          "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+          "feature": "Acupuncture chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+        "feature": "Open your assigned acupuncture visit’s own chart",
+        "variant": "review"
+      },
+      "reason": "Native own-visit evidence groups the original page-entry candidate into this dedicated-chart entry and generic-notes boundary task only. Draft saving and incomplete-signing review are separate guides; interpretation, protocols, signatures, consultation completion and other specialties remain separate."
     }
   ]
 }

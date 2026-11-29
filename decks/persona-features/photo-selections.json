@@ -8344,5 +8344,870 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-schedule-entry-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "13e20603ba56029bf5279468f963324cf7cad8a7b5a881a74320aa4616109d9a",
+    "alt": "The assigned neurology visit offers the dedicated Neurological exam link.",
+    "guide_features": [
+      "Open your assigned visit’s neurological exam"
+    ],
+    "guide_steps": {
+      "Open your assigned visit’s neurological exam": 1
+    },
+    "guide_phases": {
+      "Open your assigned visit’s neurological exam": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "63a4a2da8fc4f2f073519e923b73084300f82c51768e9c4e6284a42385308e28",
+    "alt": "Neurological exam names the fictional client and neurology service.",
+    "guide_features": [
+      "Open your assigned visit’s neurological exam",
+      "Save and reopen a neurological exam draft",
+      "Inspect an incomplete neurological draft’s signing limit"
+    ],
+    "guide_steps": {
+      "Open your assigned visit’s neurological exam": 2,
+      "Save and reopen a neurological exam draft": 1,
+      "Inspect an incomplete neurological draft’s signing limit": 1
+    },
+    "guide_phases": {
+      "Open your assigned visit’s neurological exam": [
+        "entry"
+      ],
+      "Save and reopen a neurological exam draft": [
+        "entry"
+      ],
+      "Inspect an incomplete neurological draft’s signing limit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-language-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "07842931e75f714c07e1465153a27de5c2f1a76e5baa572a4f1970d5127747ff",
+    "alt": "Language is selected as a documented topic in the fictional draft.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-findings-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "75763b9d33482d6d204d27506c1f0b736b78a3e4feb64a90c9c8a605d9705e71",
+    "alt": "The findings field contains Synthetic documented language finding before saving.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-zero-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "06da3ea775aae8e8ad20266390bc8ee6cbc3e5fad73a401c56813af99ccc53c3",
+    "alt": "Right arm power records an explicit fictional zero before saving.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-incomplete-actions-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5adc13a3f1e2816f22d544b3f343daddf8b0b573d93e939908f4d5dd286cb23e",
+    "alt": "Review and sign is disabled and the page identifies missing findings, impression, plan or dates.",
+    "guide_features": [
+      "Inspect an incomplete neurological draft’s signing limit"
+    ],
+    "guide_steps": {
+      "Inspect an incomplete neurological draft’s signing limit": 2
+    },
+    "guide_phases": {
+      "Inspect an incomplete neurological draft’s signing limit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-draft-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "dd31c66caac7d7a1fc3b177d79249a838106710f897aa26dae439f843a7fce43",
+    "alt": "The neurological chart confirms Draft saved. for the fictional partial record.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-language-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit in a separate fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "07842931e75f714c07e1465153a27de5c2f1a76e5baa572a4f1970d5127747ff",
+    "alt": "Reloaded Language remains checked in the fictional neurological draft. This supporting view is a separate fictional replay of the same task.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-zero-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "df2ee00caabf4b77080035b71e5079050c348498d8c105e672f5c9321c495cf6",
+    "alt": "After reload, Right arm power retains the explicit fictional zero.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft",
+      "Inspect an incomplete neurological draft’s signing limit"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 3,
+      "Inspect an incomplete neurological draft’s signing limit": 1
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "result"
+      ],
+      "Inspect an incomplete neurological draft’s signing limit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-findings-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "412eb15a45c7edac2ffcd4a5d61507b222c3d78751d3a6f13fe662ffb941be3c",
+    "alt": "Reloaded findings retain Synthetic documented language finding.",
+    "guide_features": [
+      "Save and reopen a neurological exam draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a neurological exam draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen a neurological exam draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-actions-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5adc13a3f1e2816f22d544b3f343daddf8b0b573d93e939908f4d5dd286cb23e",
+    "alt": "After reload, the partial neurological chart still has Review and sign disabled.",
+    "guide_features": [
+      "Inspect an incomplete neurological draft’s signing limit"
+    ],
+    "guide_steps": {
+      "Inspect an incomplete neurological draft’s signing limit": 3
+    },
+    "guide_phases": {
+      "Inspect an incomplete neurological draft’s signing limit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/neurology-draft-generic-notes-unavailable-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8aed5b331df73043a833a287da8e4f0929df34b7c89e711edef739e58eb19bb",
+    "alt": "The generic notes page for this neurology visit is unavailable; use the dedicated chart.",
+    "guide_features": [
+      "Open your assigned visit’s neurological exam"
+    ],
+    "guide_steps": {
+      "Open your assigned visit’s neurological exam": 3
+    },
+    "guide_phases": {
+      "Open your assigned visit’s neurological exam": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-schedule-entry-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ae4a5c8decb3856c1c1bcadf0b237314ee4e3c28d432009b492d1960ee611333",
+    "alt": "The assigned acupuncture visit offers its dedicated Acupuncture chart link.",
+    "guide_features": [
+      "Open your assigned acupuncture visit’s own chart"
+    ],
+    "guide_steps": {
+      "Open your assigned acupuncture visit’s own chart": 1
+    },
+    "guide_phases": {
+      "Open your assigned acupuncture visit’s own chart": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-assigned-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "77ce3048e991fe030b48324b3778d910fcc791dcbea21a627a115453a82d07e7",
+    "alt": "Acupuncture chart names the fictional client and procedure service.",
+    "guide_features": [
+      "Open your assigned acupuncture visit’s own chart",
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Open your assigned acupuncture visit’s own chart": 2,
+      "Save and reopen an unreconciled acupuncture draft": 1
+    },
+    "guide_phases": {
+      "Open your assigned acupuncture visit’s own chart": [
+        "entry"
+      ],
+      "Save and reopen an unreconciled acupuncture draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-protocol-reference-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68f2c999f71b8d82e10498d95a0cf9cad5d1eab0f229aa68c42b8e4a93d45544",
+    "alt": "The fictional published protocol revision is a reference, with procedure documentation recorded separately.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-indication-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "bb316d21689983bbd80da410b29fb0b0f6d325fba18e78ab365b14bc3cca1994",
+    "alt": "Recorded indication contains the fictional wording before saving the draft.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-inserted-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d351daa13cafd72d4cd3e65bd2be07661ad4fab49f678f1165b16072069a073d",
+    "alt": "Needles inserted contains the fictional validation value 2 before draft saving.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-removed-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0375020b4a76abc4b86b91b6a3cb324a9f526ea0e0f3f0525e3aeb07efd36986",
+    "alt": "Needles removed and accounted for contains the fictional discrepant value 1 before draft saving.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-count-mismatch-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8923eaaf87810ba8f9a86047e812021cfaa67d32fee18a8711d3b05427143777",
+    "alt": "The chart explicitly says the needle counts differ and must be reconciled before signing.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 1
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-incomplete-actions-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a727f88dd482644d5022e076d24f985ba6895847eaf1f6561d53fa30ab219c6e",
+    "alt": "The fictional partial acupuncture record has Review and sign disabled with screening guidance.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 1
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-draft-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "dd31c66caac7d7a1fc3b177d79249a838106710f897aa26dae439f843a7fce43",
+    "alt": "The acupuncture chart confirms Draft saved. without resolving the fictional discrepancy.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-removed-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9c02fc9bbce9afe41d48f4324cbdaefa6909377fdf8218be70683329cc3b5803",
+    "alt": "Reloaded draft retains the fictional removed count of 1.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-protocol-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68f2c999f71b8d82e10498d95a0cf9cad5d1eab0f229aa68c42b8e4a93d45544",
+    "alt": "Reloaded draft retains the same fictional published protocol revision.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-mismatch-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8923eaaf87810ba8f9a86047e812021cfaa67d32fee18a8711d3b05427143777",
+    "alt": "The count discrepancy remains visible after draft save and reload.",
+    "guide_features": [
+      "Save and reopen an unreconciled acupuncture draft",
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Save and reopen an unreconciled acupuncture draft": 3,
+      "Inspect count and screening stops before chart signing": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unreconciled acupuncture draft": [
+        "result"
+      ],
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-unresolved-screening-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "bc5506998ecee25882c08c1c184120b5dd1048554d55496e647bb5f67bc0084f",
+    "alt": "The later unsaved review example records Implanted device as Unresolved.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 3
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-reconciled-count-review-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit in a separate fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "83129c36e374b324138851a39eaeeb379ded3341cfa6ad8b7bbd7de87bd610ed",
+    "alt": "The later unsaved fictional count example records 2 removed, matching the inserted count of 2. This supporting view is a separate fictional replay of the same task.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 2
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-screening-disposition-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit in a separate fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5c73f2f8c5298a0a550be1ef67acffe3297c43e45e3335846f9caaa22218deb0",
+    "alt": "The later unsaved screening disposition is Needs clinical review. This supporting view is a separate fictional replay of the same task.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 3
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-pending-review-note-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "28b2e65ecd85029bb16f04e9e52e408c469251e2ae22176731d50d3b88f6bd74",
+    "alt": "The later unsaved clinical decision note contains the fictional pending review wording.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 3
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-screening-boundary-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/acupuncture-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a727f88dd482644d5022e076d24f985ba6895847eaf1f6561d53fa30ab219c6e",
+    "alt": "Review and sign remains disabled for the later unsaved unresolved-screening example.",
+    "guide_features": [
+      "Inspect count and screening stops before chart signing"
+    ],
+    "guide_steps": {
+      "Inspect count and screening stops before chart signing": 3
+    },
+    "guide_phases": {
+      "Inspect count and screening stops before chart signing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/acupuncture-draft-generic-notes-unavailable-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an assigned fictional specialty visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8aed5b331df73043a833a287da8e4f0929df34b7c89e711edef739e58eb19bb",
+    "alt": "The generic notes page for this acupuncture visit is unavailable; use the dedicated chart.",
+    "guide_features": [
+      "Open your assigned acupuncture visit’s own chart"
+    ],
+    "guide_steps": {
+      "Open your assigned acupuncture visit’s own chart": 3
+    },
+    "guide_phases": {
+      "Open your assigned acupuncture visit’s own chart": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

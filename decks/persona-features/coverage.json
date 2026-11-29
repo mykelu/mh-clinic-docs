@@ -3680,6 +3680,144 @@
     "exported": true
   },
   {
+    "plan_key": "4b180d8a6c26067ea4a4",
+    "id": "MHD-DCK-164",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Open your assigned visit’s neurological exam",
+    "route": "/professional/appointments/[appointmentId]/neurology-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0164-neurologist-open-your-assigned-visit-s-neurological-exam.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7edc7275c4819b936393",
+    "id": "MHD-DCK-165",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Save and reopen a neurological exam draft",
+    "route": "/professional/appointments/[appointmentId]/neurology-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0165-neurologist-save-and-reopen-a-neurological-exam-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1e64993eb18036a25e66",
+    "id": "MHD-DCK-166",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Inspect an incomplete neurological draft’s signing limit",
+    "route": "/professional/appointments/[appointmentId]/neurology-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0166-neurologist-inspect-an-incomplete-neurological-draft-s-signing-limit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1f9094180365b2e693a1",
+    "id": "MHD-DCK-167",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Open your assigned acupuncture visit’s own chart",
+    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0167-acupuncturist-open-your-assigned-acupuncture-visit-s-own-chart.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2a063806dfeea3133c8c",
+    "id": "MHD-DCK-168",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Save and reopen an unreconciled acupuncture draft",
+    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0168-acupuncturist-save-and-reopen-an-unreconciled-acupuncture-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "75a28b0b4c5aa79f05bd",
+    "id": "MHD-DCK-169",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Assigned specialty chart drafts and boundaries",
+    "feature": "Inspect count and screening stops before chart signing",
+    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0169-acupuncturist-inspect-count-and-screening-stops-before-chart-signing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -11627,31 +11765,6 @@
     "exported": false
   },
   {
-    "plan_key": "13de5914fd3ad89ec32e",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Acupuncture chart",
-    "route": "/professional/appointments/[appointmentId]/acupuncture-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "a3aaa0d1a12db963ab43",
     "id": null,
     "persona": "psychiatrist",
@@ -12155,31 +12268,6 @@
     "area": "Professional and clinical work",
     "feature": "Neurological diagnostic orders",
     "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "74e97378db4a0735cabd",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Neurological exam",
-    "route": "/professional/appointments/[appointmentId]/neurology-chart",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -189,6 +189,10 @@ No. The [specialty prerequisite decks](decks/04-persona-feature-library.md) sepa
 
 No. The [nutrition chart examples](decks/04-persona-feature-library.md) show an unsigned saved draft with recall and weight retained after reload, while incomplete signing remains disabled. They do not demonstrate consultation completion or portal summary sharing.
 
+## Specialty clinicians: does a saved chart draft mean the chart is ready to sign?
+
+No. The [neurology and acupuncture draft examples](decks/04-persona-feature-library.md) retain fictional entries after reload while incomplete-signing limits remain visible. Matching count values alone do not establish a reviewed screening decision, and these examples do not demonstrate clinical interpretation, chart signing or consultation completion.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
