@@ -96,6 +96,12 @@ The evidence examples separate expected amounts, chosen synthetic training files
 
 
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
+## Separate service-rate and document-terms proposals
+
+Eight [terms guides](../decks/04-persona-feature-library.md) demonstrate native service-rate and invoice-document proposals independently. The flat-rate example corrects an incompatible contract-term date without sending a proposal, then saves fictional PHP 4,150.00 and PHP 50.00 revenue share per visit with a reason. It includes only the intended service in this example; it does not demonstrate tier pricing or calculate a final invoice quote. The author sees the separate-administrator requirement without an exact-review control. Another administrator supplies an independent reason, acts on the exact draft and reloads revision 1 with its retained values.
+
+The document-terms example rejects an out-of-range 101-percent input without a save, then uses a fictional ten-percent training value. It separately proposes a fictional issuer/address, DEMO- invoice series, SYN-SOA statement series, continuous company numbering and seven-day payment term. Another administrator reviews that draft; reload retains its own document revision 1. Optional cutoff, payment/signatory details and real tax treatment are outside these examples. Earlier invoice guides still use configured terms as a prerequisite; these new guides separately illustrate native proposal and review, with both accounts’ access already configured. The preparer has combined administrator, coordinator and professional grants; the separate reviewer has administrator-only active staff grants.
+
 ---
 
 ← Previous: [Manual 01: Getting Started, Authentication & Mandatory MFA](01-getting-started-and-mfa.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 03: Clinical Workflows, 14-Domain MSE, `eRx` & Certificates](03-clinical-workflows-and-prescribing.md) →

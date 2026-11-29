@@ -22177,5 +22177,754 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-contract-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "de5d5107190ee586fc0f744f1010cdceffb6902520965cfdf27a250e23121051",
+    "alt": "The native contract selector identifies the fictional contract for both terms workspaces.",
+    "guide_features": [
+      "Save a fictional service-rate proposal for another administrator",
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save a fictional service-rate proposal for another administrator": 0,
+      "Save fictional invoice and statement document terms for review": 0
+    },
+    "guide_phases": {
+      "Save a fictional service-rate proposal for another administrator": [
+        "detail"
+      ],
+      "Save fictional invoice and statement document terms for review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-inputs-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "998525c680c5303bd3bdbded973fcd48212b94b899045814ff5db604ec6c06ab",
+    "alt": "The native service fields contain the fictional flat rate and revenue share before proposing.",
+    "guide_features": [
+      "Save a fictional service-rate proposal for another administrator"
+    ],
+    "guide_steps": {
+      "Save a fictional service-rate proposal for another administrator": 1
+    },
+    "guide_phases": {
+      "Save a fictional service-rate proposal for another administrator": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-reason-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "75a5b136e0616409eb369809af3b5e07a689dd722e5eec5dc2989f24e30377c2",
+    "alt": "The proposal reason is entered separately from the fictional service amounts.",
+    "guide_features": [
+      "Save a fictional service-rate proposal for another administrator"
+    ],
+    "guide_steps": {
+      "Save a fictional service-rate proposal for another administrator": 2
+    },
+    "guide_phases": {
+      "Save a fictional service-rate proposal for another administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-flat-with-date-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ca3a40a1b3eecd90a28cbfdd7c63f9f6d18d50945f6666ccc30e0e8e2597d6b5",
+    "alt": "The native flat-rate group also contains a contract-term date, the input combination being corrected.",
+    "guide_features": [
+      "Correct contract-date inputs on a fictional flat-rate proposal"
+    ],
+    "guide_steps": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": 1
+    },
+    "guide_phases": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-validation-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "82278afa1e505e540c38378dbc15da975a721b3a113e6ce218641a808913c22d",
+    "alt": "The native validation asks for contract dates only with a contract-term tier schedule and performs no save.",
+    "guide_features": [
+      "Correct contract-date inputs on a fictional flat-rate proposal"
+    ],
+    "guide_steps": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": 2
+    },
+    "guide_phases": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-corrected-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7a5339dd765ea464dc02179885ace32c47969e0d973167900dab43dab3dceb00",
+    "alt": "The fictional flat-rate fields retain their amounts after clearing the incompatible contract date.",
+    "guide_features": [
+      "Correct contract-date inputs on a fictional flat-rate proposal"
+    ],
+    "guide_steps": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": 3
+    },
+    "guide_phases": {
+      "Correct contract-date inputs on a fictional flat-rate proposal": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-saved-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "22003f3178b1e9d72f5351a65a1a2b4e37fc1e7931c77efbf34a8a6061b778e2",
+    "alt": "The native receipt says the rate draft was saved for another administrator to review.",
+    "guide_features": [
+      "Save a fictional service-rate proposal for another administrator"
+    ],
+    "guide_steps": {
+      "Save a fictional service-rate proposal for another administrator": 3
+    },
+    "guide_phases": {
+      "Save a fictional service-rate proposal for another administrator": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-author-draft-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "503f7c57276f3ddc476ee96e14dd5030ccac840de613f3faa27170315b8bb8d1",
+    "alt": "The saved rate draft retains the fictional values, reason and separate-review requirement.",
+    "guide_features": [
+      "Save a fictional service-rate proposal for another administrator",
+      "Recognize the preparer’s service-rate review restriction"
+    ],
+    "guide_steps": {
+      "Save a fictional service-rate proposal for another administrator": 0,
+      "Recognize the preparer’s service-rate review restriction": 1
+    },
+    "guide_phases": {
+      "Save a fictional service-rate proposal for another administrator": [
+        "result"
+      ],
+      "Recognize the preparer’s service-rate review restriction": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-author-stop-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1e0d4c573c13f9ce593525806665f9eddbad5b5129f4d0867ae3d79d1ff2daa1",
+    "alt": "The author’s draft asks another company administrator to review and has no exact-review control.",
+    "guide_features": [
+      "Recognize the preparer’s service-rate review restriction"
+    ],
+    "guide_steps": {
+      "Recognize the preparer’s service-rate review restriction": 2
+    },
+    "guide_phases": {
+      "Recognize the preparer’s service-rate review restriction": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-reviewer-draft-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc630f86900a15eded4159559d0e8a7239d0d4451582f64ad3ad63587fc1f3b2",
+    "alt": "The separate administrator can inspect the exact other person’s rate draft and independent-review control.",
+    "guide_features": [
+      "Independently review a fictional service-rate revision and reload it"
+    ],
+    "guide_steps": {
+      "Independently review a fictional service-rate revision and reload it": 1
+    },
+    "guide_phases": {
+      "Independently review a fictional service-rate revision and reload it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-reviewer-reason-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3ec01791e6e5e55384f9e6aed5ee1910eff07865b337b54ef4b4706efd01fbe",
+    "alt": "The separate rate reviewer enters an independent reason before the exact action.",
+    "guide_features": [
+      "Independently review a fictional service-rate revision and reload it"
+    ],
+    "guide_steps": {
+      "Independently review a fictional service-rate revision and reload it": 2
+    },
+    "guide_phases": {
+      "Independently review a fictional service-rate revision and reload it": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-review-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "298732bbaddcc5a079dc47816397526bd3c1b8d5abca9ed4193f59cdce784141",
+    "alt": "The native terms-review action returns its recorded revision receipt.",
+    "guide_features": [
+      "Independently review a fictional service-rate revision and reload it"
+    ],
+    "guide_steps": {
+      "Independently review a fictional service-rate revision and reload it": 0
+    },
+    "guide_phases": {
+      "Independently review a fictional service-rate revision and reload it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-retained-revision-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c66715cbfbb4d8257c8d682984ec9e558c7241f2a9cde9e997765185e0c45465",
+    "alt": "After reload, the contract-rate heading retains revision 1.",
+    "guide_features": [
+      "Independently review a fictional service-rate revision and reload it"
+    ],
+    "guide_steps": {
+      "Independently review a fictional service-rate revision and reload it": 0
+    },
+    "guide_phases": {
+      "Independently review a fictional service-rate revision and reload it": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-rate-retained-values-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d92f13e36bec22bdf0d37023a05192c13b6f197bf1b93b7e8ea289a7c8bc4b9f",
+    "alt": "After reload, the current service-rate terms retain the fictional flat rate and revenue share.",
+    "guide_features": [
+      "Independently review a fictional service-rate revision and reload it"
+    ],
+    "guide_steps": {
+      "Independently review a fictional service-rate revision and reload it": 3
+    },
+    "guide_phases": {
+      "Independently review a fictional service-rate revision and reload it": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-issuer-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a61a859d4f50bcb54a744c3cb6bab5bfeec2f0d165b52339dc9873ba1da412c7",
+    "alt": "The native document proposal uses an explicitly fictional legal issuer name.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 0
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-address-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "725f29d825e576b9b5f8e487cf5e69d2e45cbf83fb06700d57987ad19884e37c",
+    "alt": "The native issuer-address field contains a fictional training address.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 0
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-invalid-withholding-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ce715a030cb260057be1462094964cf632a4fcf99ea17b5edbdcc16a52329299",
+    "alt": "The native invoice settings show the out-of-range 101 percent input before saving.",
+    "guide_features": [
+      "Correct an out-of-range fictional withholding percentage before saving"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range fictional withholding percentage before saving": 1
+    },
+    "guide_phases": {
+      "Correct an out-of-range fictional withholding percentage before saving": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-validation-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c688b8ea056fa5fee4dd2d694db4a45145ab2fbf14fb0bc8e18908506a6b4eb6",
+    "alt": "The native document validation asks to check issuer, numbering, payment terms and reason without saving.",
+    "guide_features": [
+      "Correct an out-of-range fictional withholding percentage before saving"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range fictional withholding percentage before saving": 2
+    },
+    "guide_phases": {
+      "Correct an out-of-range fictional withholding percentage before saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-invoice-settings-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1f49bcb6d3803522a5fe0b3f0cca657fd33d202932e5dab81bc15c3725771ccc",
+    "alt": "The corrected fictional invoice proposal shows numbering, ten-percent withholding and seven-day payment settings.",
+    "guide_features": [
+      "Correct an out-of-range fictional withholding percentage before saving",
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range fictional withholding percentage before saving": 3,
+      "Save fictional invoice and statement document terms for review": 1
+    },
+    "guide_phases": {
+      "Correct an out-of-range fictional withholding percentage before saving": [
+        "action",
+        "result"
+      ],
+      "Save fictional invoice and statement document terms for review": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-statement-settings-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "889d1671a7bb1a147052ed8ab368ca90fe8f6ff88e6d7b5bcb000858eb66f76f",
+    "alt": "The native statement proposal shows fictional SYN-SOA numbering and the unused optional cutoff date.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 2
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-reason-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1005ca4a835a46fc0afaeb08f281cc7cb7c3f9bd3b47bbb4b36398354cc33f06",
+    "alt": "The native document-change reason records why the fictional settings are proposed.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 0
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-saved-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d23d2403ffff580ec3a37c52ca77c95dece34f90999ffc1479d2966e9872b6af",
+    "alt": "The native receipt says document terms were saved for independent review.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 3
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-author-draft-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c28aaaa66b5c65100dbfbcd2a5ca70fcf591cccd7656639a9bb4ab99bbc9cd3",
+    "alt": "The saved document-terms draft retains the fictional issuer and settings for another administrator.",
+    "guide_features": [
+      "Save fictional invoice and statement document terms for review",
+      "Recognize the preparer’s document-terms review restriction"
+    ],
+    "guide_steps": {
+      "Save fictional invoice and statement document terms for review": 0,
+      "Recognize the preparer’s document-terms review restriction": 1
+    },
+    "guide_phases": {
+      "Save fictional invoice and statement document terms for review": [
+        "result"
+      ],
+      "Recognize the preparer’s document-terms review restriction": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-author-stop-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic preparer with administrator, coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc4f5cf4727f44e534d0e60f847f37461fefb3468e856efae90ae1e6b56b858d",
+    "alt": "The document-draft author sees the separate-administrator requirement without an exact-review control.",
+    "guide_features": [
+      "Recognize the preparer’s document-terms review restriction"
+    ],
+    "guide_steps": {
+      "Recognize the preparer’s document-terms review restriction": 2
+    },
+    "guide_phases": {
+      "Recognize the preparer’s document-terms review restriction": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-reviewer-draft-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dccb021659f8a3b935faf8544b6bdeedfaecc320e050b30f01a39f98733857bc",
+    "alt": "The separate administrator can read the exact document proposal and its independent-review control.",
+    "guide_features": [
+      "Independently review fictional document terms and reload the revision"
+    ],
+    "guide_steps": {
+      "Independently review fictional document terms and reload the revision": 1
+    },
+    "guide_phases": {
+      "Independently review fictional document terms and reload the revision": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-reviewer-reason-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "092b398711781538847a1a5e80bdd8f72f4fc8543793ca330626f481b8cfacbc",
+    "alt": "The separate document reviewer enters an independent reason before acting on the exact draft.",
+    "guide_features": [
+      "Independently review fictional document terms and reload the revision"
+    ],
+    "guide_steps": {
+      "Independently review fictional document terms and reload the revision": 2
+    },
+    "guide_phases": {
+      "Independently review fictional document terms and reload the revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-review-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7ec745cc28ec91c2dcbf105c61e21b876a7286f2bb07ad9512fd003c30b030bc",
+    "alt": "The native document-review action returns its recorded-revision receipt.",
+    "guide_features": [
+      "Independently review fictional document terms and reload the revision"
+    ],
+    "guide_steps": {
+      "Independently review fictional document terms and reload the revision": 0
+    },
+    "guide_phases": {
+      "Independently review fictional document terms and reload the revision": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-retained-revision-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aee0f5aa369248743a43c2ed91532ac01b06b1b0e9ade9c188163921f6a5a36f",
+    "alt": "After reload, the document-terms heading retains revision 1.",
+    "guide_features": [
+      "Independently review fictional document terms and reload the revision"
+    ],
+    "guide_steps": {
+      "Independently review fictional document terms and reload the revision": 0
+    },
+    "guide_phases": {
+      "Independently review fictional document terms and reload the revision": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-terms-document-retained-values-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "separate company administrator with no other active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f41c2601d457669f9fb24d08d69a35a0b92b16b3fef7a517991e82186baed68f",
+    "alt": "After reload, the document terms retain the fictional issuer, numbering, withholding and payment settings.",
+    "guide_features": [
+      "Independently review fictional document terms and reload the revision"
+    ],
+    "guide_steps": {
+      "Independently review fictional document terms and reload the revision": 3
+    },
+    "guide_phases": {
+      "Independently review fictional document terms and reload the revision": [
+        "action"
+      ]
+    },
+    "layout": "split"
   }
 ]

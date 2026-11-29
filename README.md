@@ -80,6 +80,8 @@ Nine statement guides cover an empty completed-visit period, fictional invoice p
 
 Seven invoice and remittance guides distinguish missing terms, review before issuance, one retained fictional invoice, its native download, and separate evidence preparation, recording and file downloads. The synthetic files illustrate retention; they do not authenticate financial documents or establish bank settlement or Accounting posting.
 
+Eight terms guides distinguish service-rate and document-setting proposals, input validation, the preparer’s absent review controls and another administrator’s retained revision after review. Flat-rate values, issuer details, numbering and percentages are fictional. These guides do not establish real commercial or tax approval, issue invoices or post to Accounting.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

@@ -269,6 +269,14 @@ No. The [invoice guides](decks/04-persona-feature-library.md) show the missing-t
 
 No. The [remittance guides](decks/04-persona-feature-library.md) separate unsaved input review, explicit recording and retained document downloads. Their fictional amounts and illustrative files establish the demonstrated saved state and file retention only, not authenticity, bank settlement, tax eligibility or an Accounting posting; readable PDF contents are not illustrated by the simplified upload fixtures.
 
+## Clinic administrators: can I review my own rate or document-terms draft?
+
+The captured preparer’s drafts ask another company administrator to review and offer no exact-review control to their author. The [terms guides](decks/04-persona-feature-library.md) show separate proposal and reviewer steps for service rates and invoice-document settings, with retained revisions after reload.
+
+## Clinic administrators: are service-rate terms the same as invoice-document terms?
+
+No. The [new terms guides](decks/04-persona-feature-library.md) separately demonstrate a fictional flat-rate proposal and fictional issuer, numbering and payment settings; each has its own draft and revision. Both accounts already have training access configured, and these examples do not establish real rates, tax treatment, invoice issuance or Accounting posting.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: HMO service-rate and document-terms guides
+
+- Updated the wiki terms-library front door, FAQ, sidebar and changelog in wiki commit `42496773ffd3ce258937b754304a93292f81d2cf`.
+
+- Added eight separate validation, proposal, author-boundary and independent-review guides with 29 reviewed synthetic captures. Both terms workflows retain revision 1 and fictional values after the separate administrator’s review and reload. Captured preparer and reviewer grants remain explicit; account setup, tier pricing, actual tax treatment and invoice issuance are outside these examples.
+- Consolidated four source controls into four checked tasks, bringing reviewed totals to 110 source entries and 83 checked tasks. The library now contains 305 checked decks and 805 reviewed captures; the 1,394-path plan retains 1,089 pending candidates.
+
 ## 30 November 2026: HMO invoice and remittance guides
 
 - Updated the wiki invoice-library front door, FAQ, sidebar and changelog in wiki commit `26a1d312c373af255c6bfeea79a04035198035e0`.

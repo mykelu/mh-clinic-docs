@@ -1664,6 +1664,82 @@
         "variant": "review"
       },
       "reason": "Native selected-period preview, explicit no-write review, and exact contract-assigned payer statement read establish these concrete tasks. Separate guides retain the empty-completed-visit result, printable draft download, exact save-retry recovery, submission, payer download and retained confirmation. Captured clinic grants are combined, not isolated. Fictional rates and payer confirmation do not establish real pricing approval, invoice issuance or payment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f6bd3a39b1015eccabb0",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Save terms for review — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Save a fictional service-rate proposal for another administrator",
+        "variant": "action"
+      },
+      "reason": "The native source control is documented as a concrete proposal or separate-review task with retained values and revision readback. Separate validation and author-boundary guides preserve distinct outcomes. Preparer combined grants and separate reviewer administrator-only staff grants are explicit; fictional settings do not establish real commercial or tax approval."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f8352cb196e3ba245638",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Approve exact terms — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Independently review a fictional service-rate revision and reload it",
+        "variant": "action"
+      },
+      "reason": "The native source control is documented as a concrete proposal or separate-review task with retained values and revision readback. Separate validation and author-boundary guides preserve distinct outcomes. Preparer combined grants and separate reviewer administrator-only staff grants are explicit; fictional settings do not establish real commercial or tax approval."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0ffe878a01f9ea996a2f",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Save document terms for review — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Save fictional invoice and statement document terms for review",
+        "variant": "action"
+      },
+      "reason": "The native source control is documented as a concrete proposal or separate-review task with retained values and revision readback. Separate validation and author-boundary guides preserve distinct outcomes. Preparer combined grants and separate reviewer administrator-only staff grants are explicit; fictional settings do not establish real commercial or tax approval."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2d775bbd9743c6c7ec54",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Approve exact document terms — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Independently review fictional document terms and reload the revision",
+        "variant": "action"
+      },
+      "reason": "The native source control is documented as a concrete proposal or separate-review task with retained values and revision readback. Separate validation and author-boundary guides preserve distinct outcomes. Preparer combined grants and separate reviewer administrator-only staff grants are explicit; fictional settings do not establish real commercial or tax approval."
     }
   ]
 }

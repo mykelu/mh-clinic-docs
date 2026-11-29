@@ -6831,6 +6831,190 @@
     "exported": true
   },
   {
+    "plan_key": "8ef5df16b982fb86905d",
+    "id": "MHD-DCK-301",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Correct contract-date inputs on a fictional flat-rate proposal",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0301-company-administrator-correct-contract-date-inputs-on-a-fictional-flat-rate-proposal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e2f8abaaa2138743e0dd",
+    "id": "MHD-DCK-302",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Save a fictional service-rate proposal for another administrator",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0302-company-administrator-save-a-fictional-service-rate-proposal-for-another-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c6344e708cd4767bf80c",
+    "id": "MHD-DCK-303",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Recognize the preparer’s service-rate review restriction",
+    "route": "/admin/hmo-payer-review",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0303-company-administrator-recognize-the-preparer-s-service-rate-review-restriction.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ed7cf93e417a35ccad8f",
+    "id": "MHD-DCK-304",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Independently review a fictional service-rate revision and reload it",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0304-company-administrator-independently-review-a-fictional-service-rate-revision-and-reload-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "881a5a142f767e416e69",
+    "id": "MHD-DCK-305",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Correct an out-of-range fictional withholding percentage before saving",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0305-company-administrator-correct-an-out-of-range-fictional-withholding-percentage-before-saving.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "354c9e228f3f5f756508",
+    "id": "MHD-DCK-306",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Save fictional invoice and statement document terms for review",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0306-company-administrator-save-fictional-invoice-and-statement-document-terms-for-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "81187d5329b2d12d7ef1",
+    "id": "MHD-DCK-307",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Recognize the preparer’s document-terms review restriction",
+    "route": "/admin/hmo-payer-review",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0307-company-administrator-recognize-the-preparer-s-document-terms-review-restriction.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b390c45e920c1a96f313",
+    "id": "MHD-DCK-308",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO commercial rates and invoice-document terms",
+    "feature": "Independently review fictional document terms and reload the revision",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0308-company-administrator-independently-review-fictional-document-terms-and-reload-the-revision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -8799,114 +8983,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f8352cb196e3ba245638",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Approve exact terms — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f6bd3a39b1015eccabb0",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save terms for review — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2d775bbd9743c6c7ec54",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Approve exact document terms — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0ffe878a01f9ea996a2f",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save document terms for review — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
