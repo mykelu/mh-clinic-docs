@@ -1,0 +1,79 @@
+# Choose a staff sign-in method — Registered nutritionist-dietitian
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
+>
+> **Doc ID:** `MHD-DCK-12` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 29 November 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/sign-in` · **Path:** review
+
+[HTML presentation](formats/0012-dietitian-choose-a-staff-sign-in-method.html) · [PDF](formats/0012-dietitian-choose-a-staff-sign-in-method.pdf) · [PowerPoint](formats/0012-dietitian-choose-a-staff-sign-in-method.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Choose a staff sign-in method
+
+Use this short guide as registered nutritionist-dietitian.
+
+Work within your assigned nutrition consultation. The page and action must already be available to your account.
+
+![Staff sign-in card with Google, passkey, clinic password and recovery choices; password entry is hidden.](../../assets/screenshots/short-guides/staff-sign-in-card-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 2: 1. Open Staff sign-in
+
+Open Staff sign-in using the starting link provided by your organization.
+
+![Staff sign-in card with Google, passkey, clinic password and recovery choices; password entry is hidden.](../../assets/screenshots/short-guides/staff-sign-in-card-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 3: 2. Choose the available method
+
+Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.
+
+![Continue with Google and Sign in with a passkey buttons, with the reminder to use a passkey already enrolled on the account.](../../assets/screenshots/short-guides/staff-sign-in-methods-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 4: 3. Use invitation or recovery when needed
+
+If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message.
+
+![Forgot your staff password link and reminder that the clinic administrator assigns access.](../../assets/screenshots/short-guides/staff-sign-in-recovery-entry-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 5: Check the result
+
+You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Forgot your staff password link and reminder that the clinic administrator assigns access.](../../assets/screenshots/short-guides/staff-sign-in-recovery-entry-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 6: Continue from here
+
+You have followed choose a staff sign-in method in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Staff sign-in card with Google, passkey, clinic password and recovery choices; password entry is hidden.](../../assets/screenshots/short-guides/staff-sign-in-card-2026-11-29.png)
+
+*Synthetic staff sign-in capture, 29 November 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md) →

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 >
-> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 25 November 2026
+> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 This is the master list of documents in this public knowledge base. IDs use the prefix `MHD-` (MH-Clinic Docs): `DCK` decks, `MAN` manuals, `PER` persona guides, `TRN` training, `REF` reference, `HOW` how-to guides, `POL` policy, `HOM` home.
 
@@ -11,8 +11,8 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-01` | MH-Clinic: Executive Introduction Deck | [`decks/01-executive-introduction-deck.md`](decks/01-executive-introduction-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-02` | MH-Clinic: Engineering & Developer Architecture Deck | [`decks/02-engineering-and-developer-deck.md`](decks/02-engineering-and-developer-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-03` | MH-Clinic: Clinical & Operations User Walkthrough Deck | [`decks/03-clinical-and-operations-user-deck.md`](decks/03-clinical-and-operations-user-deck.md) | Explanation | 2026-11-25 |
-| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-11-25 |
-| `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-25 |
+| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-11-29 |
+| `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-29 |
 | `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-04` | Pagsisimula sa MH-Clinic Knowledge Base (Filipino / Taglish Draft — needs native-speaker review) | [`GETTING_STARTED_FIL.md`](GETTING_STARTED_FIL.md) | How-to guide | 2026-11-25 |
@@ -40,17 +40,42 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-PER-11` | Gabay ng Persona 09: Client, Pasyente at Guardian (Filipino / Taglish Draft — needs native-speaker review) | [`personas/09-client-patient-and-guardian-fil.md`](personas/09-client-patient-and-guardian-fil.md) | How-to guide | 2026-11-25 |
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
 | `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-11-25 |
-| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-11-25 |
-| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-11-25 |
+| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-11-29 |
+| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-11-29 |
 | `MHD-REF-04` | Accessibility Statement and Checklist | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) | Reference | 2026-11-25 |
-| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-11-25 |
-| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-11-25 |
+| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-11-29 |
+| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-11-29 |
 | `MHD-REF-07` | Documentation Standards (for every contributor and AI agent) | [`STANDARDS.md`](STANDARDS.md) | Reference | 2026-11-25 |
 | `MHD-TRN-01` | Training Labs 01: Role-Based Exercises & Hands-On Labs | [`training/01-role-exercises-and-labs.md`](training/01-role-exercises-and-labs.md) | Tutorial | 2026-11-25 |
 | `MHD-TRN-02` | Training Checklist 02: Content & Data Onboarding (Go-Live Readiness) | [`training/02-content-and-data-onboarding-checklist.md`](training/02-content-and-data-onboarding-checklist.md) | How-to guide | 2026-11-25 |
 | `MHD-TRN-03` | Training 03: Company & Branch Administrator Curriculum | [`training/03-admin-training-curriculum.md`](training/03-admin-training-curriculum.md) | Tutorial | 2026-11-25 |
 
+| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-11-29 |
+| `MHD-DCK-04` | Helpline not available in the January 2027 pilot — Prospective client or visitor | [`decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-05` | Choose a staff sign-in method — Company administrator | [`decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md`](decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-06` | Choose a staff sign-in method — Front desk coordinator | [`decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md`](decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-07` | Choose a staff sign-in method — Psychiatrist | [`decks/persona-features/0007-psychiatrist-choose-a-staff-sign-in-method.md`](decks/persona-features/0007-psychiatrist-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-08` | Choose a staff sign-in method — Psychologist | [`decks/persona-features/0008-psychologist-choose-a-staff-sign-in-method.md`](decks/persona-features/0008-psychologist-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-09` | Choose a staff sign-in method — Counselor | [`decks/persona-features/0009-counselor-choose-a-staff-sign-in-method.md`](decks/persona-features/0009-counselor-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-10` | Choose a staff sign-in method — Institutional counselor | [`decks/persona-features/0010-ihc-professional-choose-a-staff-sign-in-method.md`](decks/persona-features/0010-ihc-professional-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-11` | Choose a staff sign-in method — Neurologist | [`decks/persona-features/0011-neurologist-choose-a-staff-sign-in-method.md`](decks/persona-features/0011-neurologist-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-12` | Choose a staff sign-in method — Registered nutritionist-dietitian | [`decks/persona-features/0012-dietitian-choose-a-staff-sign-in-method.md`](decks/persona-features/0012-dietitian-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-13` | Choose a staff sign-in method — Medical acupuncturist | [`decks/persona-features/0013-acupuncturist-choose-a-staff-sign-in-method.md`](decks/persona-features/0013-acupuncturist-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-14` | Choose a staff sign-in method — Case manager | [`decks/persona-features/0014-case-manager-choose-a-staff-sign-in-method.md`](decks/persona-features/0014-case-manager-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-15` | Choose a staff sign-in method — Company oversight viewer | [`decks/persona-features/0015-oversight-viewer-choose-a-staff-sign-in-method.md`](decks/persona-features/0015-oversight-viewer-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-16` | Choose a staff sign-in method — HMO scheduler | [`decks/persona-features/0016-hmo-scheduler-choose-a-staff-sign-in-method.md`](decks/persona-features/0016-hmo-scheduler-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-17` | Not available in the January 2027 pilot — Front desk coordinator | [`decks/persona-features/0017-coordinator-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0017-coordinator-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-18` | Choose a staff sign-in method — Psychotherapist | [`decks/persona-features/0018-psychotherapist-choose-a-staff-sign-in-method.md`](decks/persona-features/0018-psychotherapist-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-19` | Choose a staff sign-in method — Coach | [`decks/persona-features/0019-coach-choose-a-staff-sign-in-method.md`](decks/persona-features/0019-coach-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+| `MHD-DCK-20` | Choose a staff sign-in method — Lifestyle medicine physician | [`decks/persona-features/0020-lifestyle-medicine-physician-choose-a-staff-sign-in-method.md`](decks/persona-features/0020-lifestyle-medicine-physician-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
+
+| `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
+| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-11-29 |
+| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-11-29 |
+| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-11-29 |
+
 **25 November 2026 visual-availability revision:** `MHD-HOW-01`, `MHD-MAN-07`, `MHD-PER-09` and `MHD-TRN-01` clarify enabled and unavailable helpline views; document IDs and revision dates are unchanged.
+
 
 ---
 

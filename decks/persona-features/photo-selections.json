@@ -1,0 +1,82 @@
+[
+  {
+    "file": "assets/screenshots/short-guides/staff-sign-in-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "staff sign-in",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cc8818d8f730ff9dcde09d665959331ea85566dae9a986df4fdd662b2cccba93",
+    "alt": "Staff sign-in card with Google, passkey, clinic password and recovery choices; password entry is hidden."
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-sign-in-methods-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "staff sign-in",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "68db8a586abcc7bea9803bf1bec7b25edd1f6421184896a6bf27701a9a01a1a9",
+    "alt": "Continue with Google and Sign in with a passkey buttons, with the reminder to use a passkey already enrolled on the account.",
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-sign-in-password-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "staff sign-in",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e9597f4ff3165b974e24ac72df2adef262a5bf161d74ef9b691e65da58dc8770",
+    "alt": "Clinic email and password form with an empty email and hidden password entry."
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-sign-in-recovery-entry-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "staff sign-in",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c9302d33cd35ad5ada37bbc5847e248f39e363c3fdaf985c34fcdd975d33616f",
+    "alt": "Forgot your staff password link and reminder that the clinic administrator assigns access.",
+    "slide_step": 3
+  },
+  {
+    "file": "assets/screenshots/short-guides/helpline-unavailable-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/helpline",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "public availability notice",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9cb9404ad249bbbdd70324e0f50b2a8e6a26e7a03e4d97a00de437ef5744ebfb",
+    "alt": "Notice stating that the anonymous clinic helpline is unavailable in the January 2027 pilot; the separate hotline panel is excluded."
+  },
+  {
+    "file": "assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/ai-coordinator",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator",
+    "phase": "entry",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d07beedeae900f64868f3b63c5505d262a30e46ba379e236489cc4fbdd61c6da",
+    "alt": "Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable."
+  }
+]

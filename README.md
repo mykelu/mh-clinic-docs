@@ -1,6 +1,8 @@
 # MH-Clinic Knowledge Base, Training Manuals & Architecture Decks
 
-> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 25 November 2026
+> **Navigation:** [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md) · [Getting Started](GETTING_STARTED.md)
+>
+> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Welcome to the official public documentation, knowledge base, role-based training manuals, and presentation decks for **MH-Clinic** — an enterprise mental health, integrative medicine, and institutional counseling (`IHC`) scheduling, clinical documentation, billing, and BI platform.
 
@@ -39,6 +41,8 @@ Staff standard operating procedures live in the internal operator documentation.
 [**Start with the Visual Guide**](VISUAL_GUIDE.md) for screenshots organized by task. Each example comes from synthetic training.
 
 ### 1. Presentation Decks (`decks/`)
+
+For one persona and one task, start with the [Persona and Feature Short Deck Library](decks/04-persona-feature-library.md). It provides browser presentations, PDFs, editable PowerPoint files and Markdown, with an explicit tracker for missing screenshots and pending guides.
 | Audience | Document | What It Covers |
 | :--- | :--- | :--- |
 | **Executives, Sponsors & Clinical Directors** | [Executive Introduction Deck](decks/01-executive-introduction-deck.md) | Platform vision, 3-brand architecture (`MindWell.PH`, `Aventus`, `ABC Bank`), 6-wave capabilities (`WP-01`–`WP-32`), Philippine regulatory compliance, and ROI. |
@@ -108,10 +112,10 @@ flowchart LR
 | :---: | :---: |
 | ![DSM-5-TR Catalog](assets/screenshots/assessments-dsm5tr-catalog.png) | ![ABC Bank IHC Workplan](assets/screenshots/abc-bank-ihc-workplan.png) |
 
-Browse all **59 synthetic screenshots** and **8 architecture diagrams** in the [**Visual Guide**](VISUAL_GUIDE.md).
+Browse the original **59 synthetic screenshots** and **8 architecture diagrams**, plus the new short-deck captures, in the [**Visual Guide**](VISUAL_GUIDE.md).
 
 **License:** Copyright (c) 2026 CML and MindMatters.asia. All rights reserved. See [LICENSE](LICENSE).
 
 ---
 
-[FAQ](FAQ.md) · [Documentation Standards](STANDARDS.md) · Next: [Getting Started](GETTING_STARTED.md) →
+← Previous: [Master Index](INDEX.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Getting Started](GETTING_STARTED.md) →

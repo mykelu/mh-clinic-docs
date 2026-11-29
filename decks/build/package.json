@@ -1,0 +1,15 @@
+{
+  "name": "mh-clinic-short-deck-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline persona and feature documentation exports",
+  "scripts": {
+    "render": "node render-library.mjs",
+    "pdf": "node render-pdf.cjs",
+    "index": "node render-index.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.56.1",
+    "pptxgenjs": "3.12.0"
+  }
+}

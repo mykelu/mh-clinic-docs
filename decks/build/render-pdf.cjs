@@ -1,0 +1,39 @@
+const fs=require('node:fs/promises');const path=require('node:path');const {chromium}=require('playwright');
+(async()=>{
+ const root=path.resolve(process.argv[2]);
+ const files=(await fs.readdir(path.join(root,'decks/persona-features/formats'))).filter(n=>n.endsWith('.html'));
+ const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+ try{
+  const page=await browser.newPage({viewport:{width:1440,height:1000}});
+  for(const name of files){
+   const full=path.join(root,'decks/persona-features/formats',name);
+   await page.goto('file://'+full,{waitUntil:'load'});await page.evaluate(()=>document.fonts.ready);
+   const broken=await page.locator('img[src]').evaluateAll(els=>els.filter(e=>!e.complete||e.naturalWidth===0).length);
+   if(broken)throw new Error('Broken screenshot in '+name);
+   const count=await page.locator('.slide').count();if(count!==6)throw new Error('Expected six short slides');
+   await page.getByRole('button',{name:'Next slide',exact:true}).click();
+   if(await page.locator('#count').innerText()!=='2 / 6')throw new Error('Presentation navigation failed');
+   await page.keyboard.press('Home');
+   if(await page.locator('#count').innerText()!=='1 / 6')throw new Error('Presentation Home shortcut failed');
+   const report=[];
+   for(let i=0;i<count;i++){
+    if(i)await page.getByRole('button',{name:'Next slide',exact:true}).click();
+    const geometry=await page.locator('.slide.active').evaluate(el=>({title:el.querySelector('h1,h2').textContent,copyOverflow:[...el.querySelectorAll('.copy')].some(n=>n.scrollHeight>n.clientHeight+2||n.scrollWidth>n.clientWidth+2),footerOverlap:el.querySelector('.layout').getBoundingClientRect().bottom>el.querySelector('.slide-footer').getBoundingClientRect().top}));
+    if(geometry.copyOverflow||geometry.footerOverlap)throw new Error('Slide content does not fit: '+name+' slide '+(i+1));
+    report.push(geometry);
+   }
+   await page.keyboard.press('Home');
+   await page.locator('.slide.active img[data-zoom]').click();
+   if(!await page.locator('#zoom').evaluate(e=>e.open))throw new Error('Screenshot zoom failed');
+   await page.keyboard.press('Escape');
+   await page.setViewportSize({width:360,height:800});
+   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2))throw new Error('Mobile horizontal overflow: '+name);
+   await page.setViewportSize({width:1440,height:1000});
+   // PDF copies contain no local filesystem hyperlinks.
+   await page.locator('a').evaluateAll(els=>els.forEach(e=>e.removeAttribute('href')));
+   await page.pdf({path:full.replace(/\.html$/,'.pdf'),printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+   if(process.env.GUIDE_RENDER_SAMPLE==='true')await page.screenshot({path:full.replace(/\.html$/,'.preview.png'),fullPage:false});
+   console.log(JSON.stringify({file:name,slides:count,brokenScreenshots:broken,checks:report}));
+  }
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e.message);process.exitCode=1});

@@ -1,0 +1,572 @@
+{
+  "edition": "29 November 2026",
+  "personas": {
+    "psychiatrist": [
+      "Psychiatrist",
+      "personas/03-psychiatrist-and-prescriber.md",
+      "your assigned client and verified professional capabilities"
+    ],
+    "coordinator": [
+      "Front desk coordinator",
+      "personas/02-front-desk-coordinator.md",
+      "your assigned brand and the selected client"
+    ],
+    "ihc-professional": [
+      "Institutional counselor",
+      "personas/05-counselor-and-ihc-specialist.md",
+      "your assigned institutional program and client"
+    ],
+    "neurologist": [
+      "Neurologist",
+      "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "your assigned consultation and verified specialty"
+    ],
+    "psychotherapist": [
+      "Psychotherapist",
+      "manuals/03-clinical-workflows-and-prescribing.md",
+      "your assigned client and verified psychotherapy capabilities"
+    ],
+    "dietitian": [
+      "Registered nutritionist-dietitian",
+      "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "your assigned nutrition consultation"
+    ],
+    "lifestyle-medicine-physician": [
+      "Lifestyle medicine physician",
+      "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "your assigned consultation and verified medical capabilities"
+    ],
+    "company-administrator": [
+      "Company administrator",
+      "personas/01-company-and-branch-administrator.md",
+      "your assigned company and brand"
+    ],
+    "psychologist": [
+      "Psychologist",
+      "personas/04-psychologist-and-psychometrician.md",
+      "your assigned client and verified professional capabilities"
+    ],
+    "counselor": [
+      "Counselor",
+      "personas/05-counselor-and-ihc-specialist.md",
+      "your assigned client and permitted care pathway"
+    ],
+    "acupuncturist": [
+      "Medical acupuncturist",
+      "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "your assigned acupuncture consultation"
+    ],
+    "hmo-scheduler": [
+      "HMO scheduler",
+      "personas/08-hmo-billing-and-finance-officer.md",
+      "your assigned payer contract and referral"
+    ],
+    "coach": [
+      "Coach",
+      "personas/05-counselor-and-ihc-specialist.md",
+      "your assigned coaching client and explicitly permitted records"
+    ],
+    "case-manager": [
+      "Case manager",
+      "personas/07-case-manager-and-safety-responder.md",
+      "the case episode assigned to you"
+    ],
+    "visitor": [
+      "Prospective client or visitor",
+      "personas/09-client-patient-and-guardian.md",
+      "the public brand page you selected"
+    ],
+    "oversight-viewer": [
+      "Company oversight viewer",
+      "personas/10-sponsor-and-hr-viewer.md",
+      "your explicitly assigned company view"
+    ]
+  },
+  "decks": [
+    {
+      "key": "guide-0244",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/helpline",
+      "feature": "Helpline not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "availability-check",
+      "variant": "review",
+      "steps": [
+        "Open Helpline not available in the January 2027 pilot from the entry available to your account.",
+        "Read the availability notice before entering any information.",
+        "If unavailable or marked as a preview, return to the supported workspace or contact your organization for the supported service."
+      ],
+      "result": "You have identified the available entry or preview boundary without treating it as an active clinical service.",
+      "fields": [
+        "National crisis hotlines",
+        "Helpline access verification",
+        "Active anonymous session"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0709",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0710",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0711",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0712",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0713",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0714",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0715",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0716",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0717",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0718",
+      "persona": "case-manager",
+      "persona_name": "Case manager",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "the case episode assigned to you",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0719",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "personas/10-sponsor-and-hr-viewer.md",
+      "scope": "your explicitly assigned company view",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0720",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "your assigned payer contract and referral",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0723",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/ai-coordinator",
+      "feature": "Not available in the January 2027 pilot",
+      "area": "Clinic operations",
+      "availability": "preview",
+      "variant": "review",
+      "steps": [
+        "Open Not available in the January 2027 pilot from the entry available to your account.",
+        "Read the availability notice before entering any information.",
+        "If unavailable or marked as a preview, return to the supported workspace or contact your organization for the supported service."
+      ],
+      "result": "You have identified the available entry or preview boundary without treating it as an active clinical service.",
+      "fields": [
+        "AI coordinator brand scope",
+        "Omnichannel communication threads",
+        "AG-UI event stream simulator"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0880",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0934",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    },
+    {
+      "key": "guide-0993",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Choose a staff sign-in method",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open Staff sign-in using the starting link provided by your organization.",
+        "Choose Continue with Google, Sign in with a passkey, or the clinic email and password form that is available to your account. A passkey must already be enrolled.",
+        "If you are new, use your private staff invitation. If you forgot your clinic password, use Forgot your staff password? and follow the private recovery message."
+      ],
+      "result": "You can identify the right sign-in method. Signing in does not grant a company, brand, professional role or client assignment.",
+      "fields": [
+        "signIn.authenticatorCode",
+        "signIn.email"
+      ],
+      "step_titles": [
+        "Open Staff sign-in",
+        "Choose the available method",
+        "Use invitation or recovery when needed"
+      ],
+      "content_review_required": false
+    }
+  ]
+}

@@ -2,9 +2,17 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Revised:** 26 November 2026
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 29 November 2026: persona and feature short-deck library
+
+- Added a searchable persona/task library with Markdown, browser presentation, PDF and editable PowerPoint exports. The coverage tracker keeps pending content, screenshot gaps and exports distinct.
+- Added checked synthetic sign-in close-ups and current availability notices, with dated captions and image integrity records. Updated the README, index, visual guide, FAQ and document register.
+- Added offline export and validation tools, including editable PowerPoint checks and browser navigation, zoom, mobile-layout and PDF checks.
+- Wiki front-door updates accompany the library.
+
 
 ## 26 November 2026: private vulnerability reporting enabled
 
@@ -55,6 +63,7 @@ Dates are in Philippine Time (PHT).
 
 - Published the manuals, persona guides, training labs, decks, synthetic screenshots and architecture diagrams.
 
+
 ---
 
-← Previous: [Document Register](DOCUMENT_REGISTER.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md)
+← Previous: [Document Register](DOCUMENT_REGISTER.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Knowledge Base Home](README.md) →

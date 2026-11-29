@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
-> **Navigation:** [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [Glossary](GLOSSARY.md)
+> **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 ## About the platform
 
@@ -59,6 +59,18 @@ Thirty turnkey reports (`R01`–`R30`), role-scoped dashboards and a no-code Rep
 
 ## Training
 
+**Can I choose a short guide for my persona and task?**
+Yes. Open the [Short Deck Library](decks/04-persona-feature-library.md), then select a persona and task. Exported guides have HTML, PDF, editable PowerPoint and Markdown versions.
+
+**How do I use the browser decks offline?**
+Download and extract the repository, then open `decks/persona-features/index.html`. Keep the extracted folders together so the presentation can load its screenshots.
+
+**Does every planned row already have a finished deck?**
+No. The library separates exported guides from paths that still need content review, screenshots or export checks. See the [coverage tracker](decks/persona-features/coverage.csv).
+
+**Why does a guide show a preview or an unavailable screen?**
+It documents the boundary shown by the application. Do not treat a preview as a live clinical service or an unavailable metric as zero; see the [Short Deck Library](decks/04-persona-feature-library.md).
+
 **Where do I practise?**
 In a synthetic training tenant, using the [Role Exercises & Labs](training/01-role-exercises-and-labs.md). Administrators have their own [curriculum](training/03-admin-training-curriculum.md).
 
@@ -66,8 +78,9 @@ In a synthetic training tenant, using the [Role Exercises & Labs](training/01-ro
 No. Your clinic's own standard operating procedures take precedence.
 
 **Is there a Filipino or Taglish version?**
-Not yet in this public knowledge base.
+Drafts are available for [Getting Started](GETTING_STARTED_FIL.md) and the [Client and Guardian Guide](personas/09-client-patient-and-guardian-fil.md). They need native-speaker review.
+
 
 ---
 
-← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · Next: [Glossary](GLOSSARY.md) →
+← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
