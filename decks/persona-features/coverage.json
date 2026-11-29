@@ -6233,6 +6233,121 @@
     "exported": true
   },
   {
+    "plan_key": "58c68b8e6f83c16204e8",
+    "id": "MHD-DCK-275",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "HMO entry and program selection",
+    "feature": "Read the corporate-care information and choose the appropriate entrance",
+    "route": "/aventus",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0275-visitor-read-the-corporate-care-information-and-choose-the-appropriate-entrance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "11eabf4e2ac8e9ad5da6",
+    "id": "MHD-DCK-276",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "HMO entry and program selection",
+    "feature": "Open coordinator sign-in from a published fictional branch page",
+    "route": "/aventus",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0276-visitor-open-coordinator-sign-in-from-a-published-fictional-branch-page.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "67dd25b34d5d2ababbe5",
+    "id": "MHD-DCK-277",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO entry and program selection",
+    "feature": "Choose another coordinator sign-in method while retaining the branch",
+    "route": "/hmo/sign-in",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0277-hmo-scheduler-choose-another-coordinator-sign-in-method-while-retaining-the-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c81f061d9cd72d0af52a",
+    "id": "MHD-DCK-278",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO entry and program selection",
+    "feature": "Check the assigned program before entering a consultation request",
+    "route": "/hmo",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0278-hmo-scheduler-check-the-assigned-program-before-entering-a-consultation-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "11f3075a8c1d207092d1",
+    "id": "MHD-DCK-279",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO entry and program selection",
+    "feature": "Recover from an unavailable branch without using another program",
+    "route": "/hmo",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0279-hmo-scheduler-recover-from-an-unavailable-branch-without-using-another-program.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -10509,31 +10624,6 @@
     "exported": false
   },
   {
-    "plan_key": "b7075082478da1ca6045",
-    "id": null,
-    "persona": "visitor",
-    "persona_name": "Prospective client or visitor",
-    "application": "Clinic",
-    "area": "HMO and corporate care",
-    "feature": "A clear next step for your care.",
-    "route": "/aventus",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "1bcdd5ccaa1d2df6eec1",
     "id": null,
     "persona": "branch-administrator",
@@ -12346,31 +12436,6 @@
     "area": "HMO and corporate care",
     "feature": "Review HMO consultation requests",
     "route": "/hmo",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0c6a39952f7faab0d280",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
-    "application": "Clinic",
-    "area": "HMO and corporate care",
-    "feature": "HMO coordinator sign-in",
-    "route": "/hmo/sign-in",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

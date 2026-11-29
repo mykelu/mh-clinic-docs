@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: HMO entrance guides
+
+- Added five entry and program-selection guides with 13 reviewed synthetic captures. Public information, a published branch link, alternative sign-in options, an assigned program and unmatched-branch recovery remain separate outcomes. These entry examples do not submit or confirm a consultation request.
+- Consolidated two source entry pages into checked tasks, bringing reviewed totals to 101 source entries and 75 checked tasks.
+- Updated the wiki entrance guides, FAQ, sidebar and changelog in wiki commit `4bcb7e64369d`.
+
 ## 30 November 2026: Finance Intake evidence guides
 
 - Added three separate no-withholding HMO settlement guides with 16 reviewed synthetic captures. Preparation, independent reason-only review and posting with two journal lines and one payment allocation remain distinct steps. The matching file is fictional and does not establish real deposit evidence or legal withholding treatment.

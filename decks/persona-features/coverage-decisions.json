@@ -1544,6 +1544,44 @@
         "variant": "review"
       },
       "reason": "Native HMO preparation and the preparer’s absent independent-review control establish separate tasks. The source-scanned Bookkeeper approval control is unavailable under the captured preparer grants; independent evidence review is demonstrated with another Finance approver account. Missing receivables, mismatched files and posting/retained allocations are distinct outcomes. Synthetic fixture files are not represented as Clinic exports or genuine financial evidence."
+    },
+    {
+      "application": "Clinic",
+      "persona": "visitor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b7075082478da1ca6045",
+          "route": "/aventus",
+          "feature": "A clear next step for your care.",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/aventus",
+        "feature": "Read the corporate-care information and choose the appropriate entrance",
+        "variant": "review"
+      },
+      "reason": "Native synthetic entry navigation establishes this specific information or sign-in-method task. Separate guides retain published branch navigation, authorized program inspection and unmatched-branch recovery. No completed authentication, request submission or confirmed consultation is inferred from an entry-page capture."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0c6a39952f7faab0d280",
+          "route": "/hmo/sign-in",
+          "feature": "HMO coordinator sign-in",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/hmo/sign-in",
+        "feature": "Choose another coordinator sign-in method while retaining the branch",
+        "variant": "review"
+      },
+      "reason": "Native synthetic entry navigation establishes this specific information or sign-in-method task. Separate guides retain published branch navigation, authorized program inspection and unmatched-branch recovery. No completed authentication, request submission or confirmed consultation is inferred from an entry-page capture."
     }
   ]
 }

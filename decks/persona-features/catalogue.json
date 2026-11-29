@@ -14991,6 +14991,231 @@
         "UTC"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-entry-task-fallback",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "fictional public branch information or an account with an assigned synthetic HMO contract",
+      "application": "Clinic",
+      "route": "/aventus",
+      "feature": "Read the corporate-care information and choose the appropriate entrance",
+      "area": "HMO entry and program selection",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the program information and its limits",
+        "Distinguish coordinator access from client access",
+        "Use the entrance that matches your assigned role"
+      ],
+      "steps": [
+        "Open the corporate-care information page supplied by the clinic. This captured fallback page describes psychological and psychiatric consultations; eligibility and availability still require clinic confirmation. The page does not reserve an appointment or send an invitation.",
+        "Read the separate coordinator and client cards. Manage consultation requests is for an assigned coordinator whose contract access has been granted. Client access is a separate entrance for the person seeking care.",
+        "Identify the matching entrance before continuing. The captured page shows Open secure HMO workspace and Open secure client access as separate links. This guide stops at the information page; it does not follow either public destination or verify a real program’s availability."
+      ],
+      "result": "You can distinguish the two entrances and the page’s stated limits. Reading this information does not establish eligibility, create a request, sign in or confirm an appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Health maintenance organization (HMO) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.",
+      "ui_labels": [
+        "Manage consultation requests",
+        "Open secure HMO workspace",
+        "Open secure client access",
+        "HMO coordinator sign-in",
+        "Client login",
+        "Other sign-in options",
+        "Consultation requests",
+        "HMO program",
+        "Choose an authorized program",
+        "Choose an authorized HMO program before entering a request.",
+        "New consultation request"
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-entry-task-branch",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "fictional public branch information or an account with an assigned synthetic HMO contract",
+      "application": "Clinic",
+      "route": "/aventus",
+      "feature": "Open coordinator sign-in from a published fictional branch page",
+      "area": "HMO entry and program selection",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the published branch identity",
+        "Choose the coordinator entrance rather than client login",
+        "Verify the coordinator sign-in destination"
+      ],
+      "steps": [
+        "Open the branch page supplied by the clinic and check its displayed identity. This separate example uses a published fictional branch page; its coordinator entrance differs from the fallback information page.",
+        "Select HMO coordinator sign-in when you are the assigned coordinator. Client login is a separate destination for clients. The captured published link preserves this exact fictional branch in its destination.",
+        "Read HMO coordinator sign-in at the destination and the notice that access is limited to clinic-approved contracts. Stop before attempting authentication if the supplied branch or account is not yours. This path demonstrates the native link destination, not a completed sign-in."
+      ],
+      "result": "The published branch link reaches coordinator sign-in with the intended branch context. It does not authenticate the user, grant a contract or submit a consultation request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Health maintenance organization (HMO) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.",
+      "ui_labels": [
+        "Manage consultation requests",
+        "Open secure HMO workspace",
+        "Open secure client access",
+        "HMO coordinator sign-in",
+        "Client login",
+        "Other sign-in options",
+        "Consultation requests",
+        "HMO program",
+        "Choose an authorized program",
+        "Choose an authorized HMO program before entering a request.",
+        "New consultation request"
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-entry-task-alternate",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "fictional public branch information or an account with an assigned synthetic HMO contract",
+      "application": "Clinic",
+      "route": "/hmo/sign-in",
+      "feature": "Choose another coordinator sign-in method while retaining the branch",
+      "area": "HMO entry and program selection",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the intended coordinator entrance",
+        "Open Other sign-in options",
+        "Check the destination before authenticating"
+      ],
+      "steps": [
+        "Open the intended branch’s HMO coordinator sign-in entrance. Read the assigned-account and contract-access notice. This example starts anonymously and does not perform Google authentication.",
+        "Select Other sign-in options. In the captured configuration this opens the native sign-in page while retaining the exact branch-bound return target. Available methods depend on the clinic configuration.",
+        "Read the coordinator heading and available methods on the resulting sign-in page. Use your assigned account through the clinic’s supported method. This guide stops at method selection; no password, passkey or Google authentication is completed by these captured steps."
+      ],
+      "result": "The alternative sign-in page retains the intended branch-bound return target. Reaching this page does not establish a successful login or an HMO contract grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Health maintenance organization (HMO) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.",
+      "ui_labels": [
+        "Manage consultation requests",
+        "Open secure HMO workspace",
+        "Open secure client access",
+        "HMO coordinator sign-in",
+        "Client login",
+        "Other sign-in options",
+        "Consultation requests",
+        "HMO program",
+        "Choose an authorized program",
+        "Choose an authorized HMO program before entering a request.",
+        "New consultation request"
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-entry-task-program",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "fictional public branch information or an account with an assigned synthetic HMO contract",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Check the assigned program before entering a consultation request",
+      "area": "HMO entry and program selection",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start in the signed-in consultation workspace",
+        "Read the selected HMO program",
+        "Keep the request separate from clinic confirmation"
+      ],
+      "steps": [
+        "After signing in with an assigned account, open the clinic-provided branch link. This captured synthetic account has an explicitly assigned active contract; the branch-specific entry selects that authorized program. The sign-in sequence itself is outside this guide.",
+        "Inspect HMO program and its payer and branch names before entering patient details. A successful sign-in alone does not grant contract access. The example inspects the selected program without submitting a new request.",
+        "Read New consultation request and the stated online-session and clinic-confirmation limits. Continue with data entry only after confirming the intended program and authorization. This example leaves the request unsubmitted and does not search for or reserve a slot."
+      ],
+      "result": "The selected authorized program is visible for this assigned synthetic account. No consultation request is submitted or confirmed, and the guide does not establish another account’s permissions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Health maintenance organization (HMO) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.",
+      "ui_labels": [
+        "Manage consultation requests",
+        "Open secure HMO workspace",
+        "Open secure client access",
+        "HMO coordinator sign-in",
+        "Client login",
+        "Other sign-in options",
+        "Consultation requests",
+        "HMO program",
+        "Choose an authorized program",
+        "Choose an authorized HMO program before entering a request.",
+        "New consultation request"
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-entry-task-unknown",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "fictional public branch information or an account with an assigned synthetic HMO contract",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Recover from an unavailable branch without using another program",
+      "area": "HMO entry and program selection",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the unavailable-branch instruction",
+        "Keep the program unselected",
+        "Return through the intended authorized branch link"
+      ],
+      "steps": [
+        "If a supplied branch cannot be matched, read Choose an authorized HMO program before entering a request. In this separate fictional unmatched-branch example, the HMO program field is empty despite the account having another authorized contract.",
+        "Keep patient details unentered and do not treat another contract as an automatic substitute. The captured program field says Choose an authorized program; the unknown branch does not silently select the other assigned contract.",
+        "Return using the original clinic-provided authorized branch link. Check that HMO program now shows the intended payer and branch before entering details. The native replay verifies recovery to that exact assigned contract without submitting a request."
+      ],
+      "result": "An unmatched branch leaves the program empty; returning through the intended authorized branch restores its selection. This is entry recovery, not a request submission, contract grant or appointment confirmation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Health maintenance organization (HMO) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.",
+      "ui_labels": [
+        "Manage consultation requests",
+        "Open secure HMO workspace",
+        "Open secure client access",
+        "HMO coordinator sign-in",
+        "Client login",
+        "Other sign-in options",
+        "Consultation requests",
+        "HMO program",
+        "Choose an authorized program",
+        "Choose an authorized HMO program before entering a request.",
+        "New consultation request"
+      ],
+      "glossary_terms": [
+        "HMO"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Coordinator Guide](../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-MAN-02` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-02` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Referral-to-Settlement Lifecycle](../assets/visuals/eight-gate-booking-flow.svg)
 
@@ -73,6 +73,10 @@ Administrators can promote draft planned hours to bookable calendar capacity in 
 ## 4. Self-Pay Memberships, Bundles & Senior/PWD Statutory Discounts (`WP-25`)
 - `/staff/clients/[clientId]/memberships` manages recurring memberships and prepaid care bundles (deferred revenue rollforward in `R27`).
 - **PH Senior Citizen (`RA 9994`) & PWD (`RA 10754`):** Built-in statutory calculator applies **20% discount + 12% VAT exemption** with verified ID evidence at checkout.
+
+## Coordinator entry and program selection
+
+The [five entrance guides](../decks/04-persona-feature-library.md) distinguish the fallback corporate-care information page, a published fictional branch’s coordinator link, alternative sign-in options, an assigned program and recovery from an unmatched branch. Published coordinator and client entrances remain separate. In the synthetic replay, an unmatched branch leaves **HMO program** empty; returning through the intended authorized branch link restores its exact contract selection. These examples do not complete Google authentication, submit a request, reserve a slot or confirm a consultation. Public branch configuration and the account’s assigned active contracts determine the available path.
 
 ---
 

@@ -237,6 +237,10 @@ No. The [HMO settlement guides](decks/04-persona-feature-library.md) separate dr
 
 The [separate no-withholding guides](decks/04-persona-feature-library.md) show preparation without a selected withholding account, independent review without certificate fields and posting with one payment allocation. Their matching file is synthetic; the example does not decide legal withholding treatment or authenticate real deposit evidence.
 
+## HMO coordinators: does signing in select any available contract?
+
+No. The [entry and program-selection guides](decks/04-persona-feature-library.md) distinguish a branch-bound assigned program from an unmatched branch that leaves the program empty. Check the clinic-provided branch link and displayed program before entering patient details; sign-in alone does not grant contract access or confirm a consultation.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
