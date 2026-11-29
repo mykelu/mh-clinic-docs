@@ -124,6 +124,14 @@ No. Check **Your access to this book** and the available work areas. Ownership a
 
 The illustrated reviewer holds both **Finance approver** and **Payroll operator** in the selected book. Payroll reading and journal approval are both required for the review workflow, and a preparer cannot approve their own pay run. A role label or an empty queue does not prove that a review has been completed.
 
+## Bookkeepers: does a balanced preview post my opening journal?
+
+**Preview journal**, **Save balanced draft**, independent **Approve journal**, and **Confirm posting** are separate actions. Read the saved receipt and journal state after each action; a journal can still display **draft** after its required approval. The [short deck library](decks/04-persona-feature-library.md) separates these steps and the missing-line and unequal-total outcomes.
+
+## Payroll users: are the example amounts whole pesos?
+
+The payroll preparation rows use **minor units**: in the PHP example, salary `1000` plus allowance `250`, less deduction `100`, produces net `1150`—PHP 11.50. Review the employee and journal details before independent approval; linking requires a matching journal that has already been posted. Use your team’s reviewed figures for the selected period.
+
 
 ---
 

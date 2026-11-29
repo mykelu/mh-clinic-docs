@@ -9,6 +9,7 @@ Dates are in Philippine Time (PHT).
 ## 29 November 2026: persona and feature short-deck library
 
 - Added a searchable persona/task library with Markdown, browser presentation, PDF and editable PowerPoint exports. The coverage tracker keeps pending content, screenshot gaps and exports distinct.
+- Added separate opening-journal preview, validation recovery, draft save, independent approval, posting and empty-queue guides, plus payroll preparation, independent review and matching posted-journal linkage with explicit minor-unit examples.
 - Added standalone Accounting password-entry and book-access guides for seven personas, plus separate first-book creation and reviewed Bookkeeper-grant examples. Captured roles distinguish ownership, configuration, ledger, payroll and independent review authority.
 - Recorded 15 reviewed source-path consolidations into nine user tasks, preserving the original candidate identities and reasons. Work-area actions and other outcomes remain separately pending.
 - Added native CRM sign-in and workspace-access guides for Administrator, Manager, Member and Read-only, plus separate administrator access grant, import preview/import, merge preview/merge, retention request/declined outcome and mobile follow-up paths.
@@ -19,7 +20,7 @@ Dates are in Philippine Time (PHT).
 - Added separate L1–L4 responder closeout guides, the empty-queue check, closed-month headache-report guides with a privacy-withheld outcome, and persona-specific telehealth availability guides. All four export formats use checked fictional captures.
 - Added checked synthetic sign-in close-ups and current availability notices, with dated captions and image integrity records. Updated the README, index, visual guide, FAQ and document register.
 - Added offline export and validation tools, including editable PowerPoint checks and browser navigation, zoom, mobile-layout and PDF checks.
-- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, intake paths in `3344a1d`, booking/assessment journeys in `284f8e4dbfa7`, native CRM roles/outcomes in `41b39aa2ca83`, and Accounting book-access examples in `31593696b7f5`.
+- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, intake paths in `3344a1d`, booking/assessment journeys in `284f8e4dbfa7`, native CRM roles/outcomes in `41b39aa2ca83`, Accounting book-access examples in `31593696b7f5`, and journal/payroll outcomes in `611e4673d681`.
 
 
 ## 26 November 2026: private vulnerability reporting enabled

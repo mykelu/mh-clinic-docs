@@ -43,6 +43,9 @@ Staff standard operating procedures live in the internal operator documentation.
 ### 1. Presentation Decks (`decks/`)
 
 For one persona and one task, start with the [Persona and Feature Short Deck Library](decks/04-persona-feature-library.md). It provides browser presentations, PDFs, editable PowerPoint files and Markdown, with an explicit tracker for missing screenshots and pending guides.
+
+Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check.
+
 | Audience | Document | What It Covers |
 | :--- | :--- | :--- |
 | **Executives, Sponsors & Clinical Directors** | [Executive Introduction Deck](decks/01-executive-introduction-deck.md) | Platform vision, 3-brand architecture (`MindWell.PH`, `Aventus`, `ABC Bank`), 6-wave capabilities (`WP-01`–`WP-32`), Philippine regulatory compliance, and ROI. |
