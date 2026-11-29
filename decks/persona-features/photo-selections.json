@@ -13669,5 +13669,1339 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/invoice-preview",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The selected-book access card shows the actual grants for these fictional examples.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable",
+      "Recognize a refund blocked by missing cash settlements",
+      "Allocate an offered posted receipt to a receivable",
+      "Correct an allocation above the available posted receipt",
+      "Allocate an offered supplier payment to a payable",
+      "Allocate a posted refund after a cash settlement",
+      "Recognize an exhausted posted-receipt choice list",
+      "Review retained credit, payment and refund allocation history",
+      "Distinguish original invoice total from the settled open balance"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 0,
+      "Recognize a refund blocked by missing cash settlements": 0,
+      "Allocate an offered posted receipt to a receivable": 0,
+      "Correct an allocation above the available posted receipt": 0,
+      "Allocate an offered supplier payment to a payable": 0,
+      "Allocate a posted refund after a cash settlement": 0,
+      "Recognize an exhausted posted-receipt choice list": 0,
+      "Review retained credit, payment and refund allocation history": 0,
+      "Distinguish original invoice total from the settled open balance": 0
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "entry"
+      ],
+      "Recognize a refund blocked by missing cash settlements": [
+        "entry"
+      ],
+      "Allocate an offered posted receipt to a receivable": [
+        "entry"
+      ],
+      "Correct an allocation above the available posted receipt": [
+        "entry"
+      ],
+      "Allocate an offered supplier payment to a payable": [
+        "entry"
+      ],
+      "Allocate a posted refund after a cash settlement": [
+        "entry"
+      ],
+      "Recognize an exhausted posted-receipt choice list": [
+        "entry"
+      ],
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ],
+      "Distinguish original invoice total from the settled open balance": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The selected-book access card shows the actual grants for these fictional examples.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-posted-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The prerequisite fictional receipt journal has the native Journal posted. receipt.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 0
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-supplier-posted-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The prerequisite fictional supplier journal has the native Journal posted. receipt.",
+    "guide_features": [
+      "Allocate an offered supplier payment to a payable"
+    ],
+    "guide_steps": {
+      "Allocate an offered supplier payment to a payable": 0
+    },
+    "guide_phases": {
+      "Allocate an offered supplier payment to a payable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-credit-posted-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The prerequisite fictional credit journal has the native Journal posted. receipt.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 0
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-posted-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The prerequisite fictional refund journal has the native Journal posted. receipt.",
+    "guide_features": [
+      "Allocate a posted refund after a cash settlement"
+    ],
+    "guide_steps": {
+      "Allocate a posted refund after a cash settlement": 0
+    },
+    "guide_phases": {
+      "Allocate a posted refund after a cash settlement": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-credit-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cb56dff70da0784856d2e4c252823d109c2fed86d362b91c7c96f9d6bd8cf2fa",
+    "alt": "The credit allocation form contains the intended document, amount and posted-source relationship before saving.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 2
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-credit-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native credit allocation confirms Posted evidence recorded.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 3
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-credit-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "daf787c6de77d93e11e27ed27d42556e0521e858d6233cf574509f981b20d631",
+    "alt": "After reload, the fictional credit allocation leaves the documented remaining balance.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 0
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-credit-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ea2745f9923e0add99a84621ce2ff1e53fa01b6a1a141d37220c40720c56d262",
+    "alt": "The reloaded settlement details retain the fictional credit entry and its posted Journal line link.",
+    "guide_features": [
+      "Allocate posted customer credit to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate posted customer credit to a receivable": 0
+    },
+    "guide_phases": {
+      "Allocate posted customer credit to a receivable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "aaba282ef744d27d149d06f16b58283d2205ed35a9cd264e0f9be1229559a051",
+    "alt": "The receipt allocation form contains the intended document, amount and posted-source relationship before saving.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable",
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 2,
+      "Correct an allocation above the available posted receipt": 3
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "form"
+      ],
+      "Correct an allocation above the available posted receipt": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native receipt allocation confirms Posted evidence recorded.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable",
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 3,
+      "Correct an allocation above the available posted receipt": 0
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "action"
+      ],
+      "Correct an allocation above the available posted receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "81f2bafe4f306604e0d6f720297756ef21e41b00f1fd9c45dffd7f38e515d71a",
+    "alt": "After reload, the fictional receipt allocation leaves the documented remaining balance.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable",
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 0,
+      "Correct an allocation above the available posted receipt": 3
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "result"
+      ],
+      "Correct an allocation above the available posted receipt": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "26e08679bec7704f85becec139eac8365a794fa6b020544b38b90039cf94d092",
+    "alt": "The reloaded settlement details retain the fictional receipt entry and its posted Journal line link.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 0
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-supplier-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5f2485f361fc2b568bc459e0362f6abb0abe429ad2f4b117ca6f755ccd2a8597",
+    "alt": "The supplier allocation form contains the intended document, amount and posted-source relationship before saving.",
+    "guide_features": [
+      "Allocate an offered supplier payment to a payable"
+    ],
+    "guide_steps": {
+      "Allocate an offered supplier payment to a payable": 2
+    },
+    "guide_phases": {
+      "Allocate an offered supplier payment to a payable": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-supplier-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native supplier allocation confirms Posted evidence recorded.",
+    "guide_features": [
+      "Allocate an offered supplier payment to a payable"
+    ],
+    "guide_steps": {
+      "Allocate an offered supplier payment to a payable": 3
+    },
+    "guide_phases": {
+      "Allocate an offered supplier payment to a payable": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-supplier-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cc966ea07c2d71c3b90b436062a242e1cc1b68d45eba69978424a70c3c0172c3",
+    "alt": "After reload, the fictional supplier allocation leaves the documented remaining balance.",
+    "guide_features": [
+      "Allocate an offered supplier payment to a payable"
+    ],
+    "guide_steps": {
+      "Allocate an offered supplier payment to a payable": 0
+    },
+    "guide_phases": {
+      "Allocate an offered supplier payment to a payable": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-supplier-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "62158b4951feb0fdac8b6dcc4c9648aaa379f95fa847b98da76b36ca37cec8c4",
+    "alt": "The reloaded settlement details retain the fictional supplier entry and its posted Journal line link.",
+    "guide_features": [
+      "Allocate an offered supplier payment to a payable"
+    ],
+    "guide_steps": {
+      "Allocate an offered supplier payment to a payable": 0
+    },
+    "guide_phases": {
+      "Allocate an offered supplier payment to a payable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a14714456587977a76b688c32f3fac6a7381993bc036aac54bd7fa7c2b07be56",
+    "alt": "The refund allocation form contains the intended document, amount and posted-source relationship before saving.",
+    "guide_features": [
+      "Allocate a posted refund after a cash settlement"
+    ],
+    "guide_steps": {
+      "Allocate a posted refund after a cash settlement": 2
+    },
+    "guide_phases": {
+      "Allocate a posted refund after a cash settlement": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native refund allocation confirms Posted evidence recorded.",
+    "guide_features": [
+      "Allocate a posted refund after a cash settlement"
+    ],
+    "guide_steps": {
+      "Allocate a posted refund after a cash settlement": 3
+    },
+    "guide_phases": {
+      "Allocate a posted refund after a cash settlement": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d012b69adb57a5fa5d24ee2b78850e47202d58b940cac7b6ad547fa434d19b82",
+    "alt": "After reload, the fictional refund allocation leaves the documented remaining balance.",
+    "guide_features": [
+      "Allocate a posted refund after a cash settlement"
+    ],
+    "guide_steps": {
+      "Allocate a posted refund after a cash settlement": 0
+    },
+    "guide_phases": {
+      "Allocate a posted refund after a cash settlement": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3cc804b04b8cfa6963ad4baa9a6cc5dde5b61fb82c93e3ef151a275232eb26af",
+    "alt": "The reloaded settlement details retain the fictional refund entry and its posted Journal line link.",
+    "guide_features": [
+      "Allocate a posted refund after a cash settlement"
+    ],
+    "guide_steps": {
+      "Allocate a posted refund after a cash settlement": 0
+    },
+    "guide_phases": {
+      "Allocate a posted refund after a cash settlement": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-no-cash-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "60800de860ddde8d5e19e32410320415e981f9816d0fb934a7ff8c78312c6a99",
+    "alt": "The attempted PHP 1.00 refund uses posted refund evidence before any cash settlement has been allocated to this document.",
+    "guide_features": [
+      "Recognize a refund blocked by missing cash settlements"
+    ],
+    "guide_steps": {
+      "Recognize a refund blocked by missing cash settlements": 2
+    },
+    "guide_phases": {
+      "Recognize a refund blocked by missing cash settlements": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-no-cash-feedback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f439fbfb825516d5c9a46efc244a872c78e92bbcee367f0b9e9d4c87eedb4aea",
+    "alt": "The native form gives the broad posted-control-line/date/remaining-balance validation message for this no-cash refund attempt.",
+    "guide_features": [
+      "Recognize a refund blocked by missing cash settlements"
+    ],
+    "guide_steps": {
+      "Recognize a refund blocked by missing cash settlements": 3
+    },
+    "guide_phases": {
+      "Recognize a refund blocked by missing cash settlements": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-no-cash-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "daf787c6de77d93e11e27ed27d42556e0521e858d6233cf574509f981b20d631",
+    "alt": "After the rejected refund and reload, the receivable remains open at PHP 15.00.",
+    "guide_features": [
+      "Recognize a refund blocked by missing cash settlements"
+    ],
+    "guide_steps": {
+      "Recognize a refund blocked by missing cash settlements": 0
+    },
+    "guide_phases": {
+      "Recognize a refund blocked by missing cash settlements": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-refund-no-cash-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ea2745f9923e0add99a84621ce2ff1e53fa01b6a1a141d37220c40720c56d262",
+    "alt": "After rejection, the retained history still contains only the earlier PHP 2.00 credit.",
+    "guide_features": [
+      "Recognize a refund blocked by missing cash settlements"
+    ],
+    "guide_steps": {
+      "Recognize a refund blocked by missing cash settlements": 1
+    },
+    "guide_phases": {
+      "Recognize a refund blocked by missing cash settlements": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-offered-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b57450f45fa0c47a085adb2ace6659138b4d98cf2feb64dac9edda5cc33e53ef",
+    "alt": "The offered fictional posted receipt fills its source relationship and 1000 minor units, meaning PHP 10.00.",
+    "guide_features": [
+      "Allocate an offered posted receipt to a receivable",
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Allocate an offered posted receipt to a receivable": 1,
+      "Correct an allocation above the available posted receipt": 1
+    },
+    "guide_phases": {
+      "Allocate an offered posted receipt to a receivable": [
+        "entry"
+      ],
+      "Correct an allocation above the available posted receipt": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-excess-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a59d01fc4522cab1fa1edaae7f47bb9c23f07b839edd1c2b1d928c31f627e250",
+    "alt": "The attempted 1100 minor-unit allocation exceeds the offered PHP 10.00 receipt.",
+    "guide_features": [
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Correct an allocation above the available posted receipt": 2
+    },
+    "guide_phases": {
+      "Correct an allocation above the available posted receipt": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-excess-feedback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "09626de3c112ad1ec79e40b3b8a600bb26d00a06c0b4a07112357c2972f7548c",
+    "alt": "The native form gives the broad posted-control-line/date/remaining-balance validation message for the excess-amount receipt attempt.",
+    "guide_features": [
+      "Correct an allocation above the available posted receipt"
+    ],
+    "guide_steps": {
+      "Correct an allocation above the available posted receipt": 0
+    },
+    "guide_phases": {
+      "Correct an allocation above the available posted receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-receipt-fully-used-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d3e44acaee91afe724ebcc694ffc4ce6621eb8928c0a2bceca81a61cec8541e1",
+    "alt": "After the original receipt is fully allocated, Payment offers no eligible posted receipts and leaves manual evidence blank.",
+    "guide_features": [
+      "Recognize an exhausted posted-receipt choice list",
+      "Recognize an exhausted posted-receipt choice list"
+    ],
+    "guide_steps": {
+      "Recognize an exhausted posted-receipt choice list": 3
+    },
+    "guide_phases": {
+      "Recognize an exhausted posted-receipt choice list": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The native workspace names the fictional selected book.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 1
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8b0e7c2772162e4dcde5e96b4be9241ecf7297d1934d27678d75c5341feb3c9",
+    "alt": "The As of date scopes the retained settlement review.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-totals-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "de87f8e5c6c78c8036cb23a7915128d30d959bda7ecc3a9e8b17cd0856190dce",
+    "alt": "Final totals separate the PHP 8.00 receivable and PHP 10.00 payable from general-ledger comparisons and differences.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 3
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-receivable-balance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/invoice-preview",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d012b69adb57a5fa5d24ee2b78850e47202d58b940cac7b6ad547fa434d19b82",
+    "alt": "The fictional receivable row retains original amount and current remaining balance after settlement activity.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history",
+      "Distinguish original invoice total from the settled open balance",
+      "Recognize an exhausted posted-receipt choice list"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0,
+      "Distinguish original invoice total from the settled open balance": 1,
+      "Recognize an exhausted posted-receipt choice list": 1
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ],
+      "Distinguish original invoice total from the settled open balance": [
+        "entry"
+      ],
+      "Recognize an exhausted posted-receipt choice list": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-receivable-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3cc804b04b8cfa6963ad4baa9a6cc5dde5b61fb82c93e3ef151a275232eb26af",
+    "alt": "The expanded receivable history retains each allocation kind, amount and posted Journal link.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 2
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-payable-balance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1c926d8b2501b6f83caf4db17fb824b48530745e9ed52b51a1700b6a5ef4b755",
+    "alt": "The fictional payable row retains original amount and current remaining balance after settlement activity.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-operator-payable-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e58ea3f25e668b6bcad07129aba8ed33ef89e685e6075b0de1504bd5f39c74d7",
+    "alt": "The expanded payable history retains each allocation kind, amount and posted Journal link.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The native workspace names the fictional selected book.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 1
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fbf13cf5993b8f8d02aba6c2b5a69f5882e5deac5e870d51aa6d8385b4ccc87e",
+    "alt": "The As of date scopes the retained settlement review.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-totals-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7377c38948d9dd7ea5759cebe87bd2df8bfcc7e3e1733fd4c66e79c2c719f077",
+    "alt": "Final totals separate the PHP 8.00 receivable and PHP 10.00 payable from general-ledger comparisons and differences.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 3
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-receivable-balance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4066a359027e54e25879b42368cd134e8fd6259f6c5d2ec209ab8ac08dd0b21d",
+    "alt": "The fictional receivable row retains original amount and current remaining balance after settlement activity.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-receivable-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0aa4cc0991b3910fe594857aa2447a897162ce1ade7bf7016b96eadcddda4817",
+    "alt": "The expanded receivable history retains each allocation kind, amount and posted Journal link.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 2
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-payable-balance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "372a38e59830bdcb0df910a30ed6aae424991ee53f761df23715338294169ddd",
+    "alt": "The fictional payable row retains original amount and current remaining balance after settlement activity.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-reviewer-payable-history-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cea22ad94c62894d9f921c35652cf2f5f5e131e68a2d5c7a973bfaefefbeb935",
+    "alt": "The expanded payable history retains each allocation kind, amount and posted Journal link.",
+    "guide_features": [
+      "Review retained credit, payment and refund allocation history"
+    ],
+    "guide_steps": {
+      "Review retained credit, payment and refund allocation history": 0
+    },
+    "guide_phases": {
+      "Review retained credit, payment and refund allocation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-settlement-invoice-original-after-settlements-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1f5ad383e80a4a95fe101c635117c57b48905b25d498cf19c49eec27d3bc4240",
+    "alt": "The same internal invoice INV-0001 still shows Original total PHP 17.00 after the open receivable changes to PHP 8.00.",
+    "guide_features": [
+      "Distinguish original invoice total from the settled open balance"
+    ],
+    "guide_steps": {
+      "Distinguish original invoice total from the settled open balance": 2
+    },
+    "guide_phases": {
+      "Distinguish original invoice total from the settled open balance": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "split"
   }
 ]

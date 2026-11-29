@@ -1291,6 +1291,25 @@
         "variant": "review"
       },
       "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "39316715efdc5aa688f5",
+          "route": "/subledgers",
+          "feature": "Allocate settlement — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Allocate an offered posted receipt to a receivable",
+        "variant": "action"
+      },
+      "reason": "Native offered-receipt selection, saved allocation and reload establish this concrete partial-settlement task. Supplier payments, credits, refunds, rejection states, exhausted choices and history reviews have separate guides; this is not a blanket claim about every settlement combination. Actual captured grants include ownership and Payroll operator alongside Bookkeeper."
     }
   ]
 }

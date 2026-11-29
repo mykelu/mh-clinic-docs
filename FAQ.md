@@ -205,6 +205,10 @@ No. The [obligation calendar decks](decks/04-persona-feature-library.md) show ma
 
 No. The [invoice and posted-evidence decks](decks/04-persona-feature-library.md) separate document registration, an unissued draft, cancelling permanent numbering and a saved internal accounting copy. Customer issuance and statutory requirements remain separate; confirm legal requirements with a lawyer or the Data Protection Officer.
 
+## Accounting users: why can a refund increase the open receivable?
+
+A refund allocation adds its amount back to the document’s open balance after a recorded cash settlement. The [settlement decks](decks/04-persona-feature-library.md) separate a credit, receipt, refund, supplier payment and two rejected attempts; the original internal invoice total remains distinct from the current balance. These examples allocate already-posted evidence rather than initiating cash transfers.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

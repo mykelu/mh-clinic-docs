@@ -114,6 +114,10 @@ The [short deck library](../decks/04-persona-feature-library.md) separates owner
 
 The [short deck library](../decks/04-persona-feature-library.md) distinguishes registering a posted payable or receivable from reviewing an unissued draft and recording a permanent internal invoice number. A cancelled browser confirmation retains the unnumbered draft; confirmed numbering persists after reload as an internal accounting copy. Separate guides cover dated aging, empty earlier cutoffs, review-grant boundaries and unsaved credit/refund guidance. Those guidance views do not demonstrate a posted credit, refund or saved settlement allocation. Internal numbering is not proof of customer delivery or statutory issuance; confirm legal requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
+## Saved settlement allocations and rejected attempts
+
+The [settlement decks](../decks/04-persona-feature-library.md) show a fictional PHP 2.00 credit, PHP 10.00 receipt and PHP 3.00 refund against a PHP 17.00 receivable, leaving PHP 8.00 open. A separate PHP 5.00 supplier payment leaves PHP 10.00 of a PHP 15.00 payable. Native rejection examples distinguish an amount above a posted journal line’s availability from a refund without recorded cash settlements. Exhausted receipt choices, actor-specific history and the unchanged original internal invoice total have separate guides. These actions allocate posted evidence; they do not initiate external transfers or establish customer issuance.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →
