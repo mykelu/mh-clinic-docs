@@ -1911,6 +1911,234 @@
         "variant": "action"
       },
       "reason": "The source workspace and record control are decomposed into appointment-scoped history, unsaved preparation, exact request-kind records, same-command response-loss recovery and unavailable scope recheck. The captured account has coordinator and professional grants; Clinic recording is distinct from CRM delivery, contact outcomes and appointment changes."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0d07a5995f4af5bf9646",
+          "route": "/",
+          "feature": "Save book settings — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save fictional book settings and verify their reopened values",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "17a2477cf8ff53884da5",
+          "route": "/",
+          "feature": "Add branch — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional Accounting branch and verify its retained row",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6fbcaf5f8b02961b3578",
+          "route": "/",
+          "feature": "Save numbering — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional numbering format and verify its examples",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d388ac16e27ebcc0d03e",
+          "route": "/",
+          "feature": "Add dimension — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional reporting dimension and verify its values",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "937761697043b75891d5",
+          "route": "/",
+          "feature": "Save filing profile — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional declared filing profile and verify its summary",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f711ea4fc4373a81eba4",
+          "route": "/",
+          "feature": "Save book settings — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save fictional book settings and verify their reopened values",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "71a96fe58b0d1ebd0a4c",
+          "route": "/",
+          "feature": "Add branch — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional Accounting branch and verify its retained row",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a5a2caf5d64c90f265c4",
+          "route": "/",
+          "feature": "Save numbering — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional numbering format and verify its examples",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3492f973f049a8f9983d",
+          "route": "/",
+          "feature": "Add dimension — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional reporting dimension and verify its values",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e4c0af97df79fca1ab2a",
+          "route": "/",
+          "feature": "Save filing profile — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional declared filing profile and verify its summary",
+        "variant": "action"
+      },
+      "reason": "The raw configuration control is documented as a native prepared-form, explicit-save receipt and retained-value task for this exact owner-only or Finance-administrator-only scope. Unsaved preparation and time-zone rejection are separate guides. Training values do not verify registration, legal compliance or create financial transactions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7ef2549dfd5a5bbcd755",
+          "route": "/",
+          "feature": "Create organization and book — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create an organization and its first Accounting book",
+        "variant": "action"
+      },
+      "reason": "This same-persona raw control already has a checked native owner task and reviewed original screenshots in the existing library. Mapping the entry to that exact first-book creation or Bookkeeper-only grant example avoids a duplicate guide; it does not infer other role grants or the Finance administrator case."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "56e278b0f02e91728975",
+          "route": "/book",
+          "feature": "Review and grant role — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Grant Bookkeeper access to an Accounting member",
+        "variant": "action"
+      },
+      "reason": "This same-persona raw control already has a checked native owner task and reviewed original screenshots in the existing library. Mapping the entry to that exact first-book creation or Bookkeeper-only grant example avoids a duplicate guide; it does not infer other role grants or the Finance administrator case."
     }
   ]
 }

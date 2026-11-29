@@ -152,6 +152,16 @@ The [integration-status guides](../decks/04-persona-feature-library.md) read exa
 
 A refund uses its numeric source ID or `manual-refund:` reference; a collection uses its numeric ID or `manual-payment:` reference. Local prefix validation and recovery after a simulated temporary destination failure have separate guides. Lookup does not execute a refund, record payment, post or replace a journal, perform bank reconciliation or independently authenticate a real bank transfer. The captured account’s administrator, coordinator and professional grants are explicit.
 
+## Native book-configuration guides for two distinct access scopes
+
+Fourteen [configuration guides](../decks/04-persona-feature-library.md) use an organization owner without additional book-role grants and a different member with only a Finance administrator grant for the selected book. Both native access views permit configuration and have no ledger-reading grant in these examples. The owner saves the initial training configuration; the later Finance administrator sequence updates that same book. Their captured revisions are successive current states, not independent historical snapshots.
+
+Separate guides cover unsaved settings preparation, rejected time-zone feedback and explicit settings save/reopened values. The rejected attempt preserves its draft and current revision. Branches, future-reference numbering, reporting dimensions and the declared filing profile each have their own native prepared form, record receipt and retained-value check for each account scope.
+
+The owner example uses a July fiscal start and 1 July 2026 books start, while the administrator example uses January and 1 January 2026. Both retain PHP, Asia/Manila and English after reopening. Fictional branch, numbering and category values are configuration examples rather than choices for real books. Accounting branches are separate from Clinic brands. Numbering examples do not issue an invoice, dimensions do not classify existing transactions, and filing declarations do not independently verify registration, submission, acceptance or legal compliance.
+
+The library also maps the owner’s source-discovered creation and role-grant controls to the existing checked first-book creation and Bookkeeper-only grant tasks. That mapping does not infer Finance administrator creation or other role-grant scenarios.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

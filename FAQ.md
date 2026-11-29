@@ -353,6 +353,22 @@ No. The [status retry guide](decks/04-persona-feature-library.md) simulates a fa
 
 The [closed-appointment guides](decks/04-persona-feature-library.md) show a separately cancelled training appointment retaining its earlier request without a new-record control. Its existing request’s **Check CRM status** read remains available and returns unconfirmed delivery in the example; the lookup does not reopen the appointment or deliver the request.
 
+## Accounting owners and finance administrators: does preparing settings save them?
+
+No. The [configuration guides](decks/04-persona-feature-library.md) separate unsaved fields from **Save book settings**, its revision receipt and reopened values. The owner-only and Finance administrator-only examples use the same training book at successive revisions.
+
+## Accounting owners and finance administrators: does the settings error identify only a bad time zone?
+
+The [validation guides](decks/04-persona-feature-library.md) show the broad **Check the currency, time zone and dates** message after an unrecognized fictional time zone. That rejected attempt retains the draft and saved revision; restoring the intended zone is separate from saving the corrected fields.
+
+## Accounting owners and finance administrators: do numbering examples issue an invoice?
+
+No. The [numbering guides](decks/04-persona-feature-library.md) retain fictional future-reference formats and padded examples. They do not issue invoices, create journals or verify statutory numbering requirements.
+
+## Accounting owners and finance administrators: is Registered an independently verified filing status?
+
+The [filing-profile guides](decks/04-persona-feature-library.md) record declared fictional fields and a revision, not independent verification of registration, filing submission or acceptance. The examples do not determine the real status or channel for an organization.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

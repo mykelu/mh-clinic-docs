@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Accounting book-configuration guides
+
+- Updated the wiki configuration front door, FAQ, sidebar and changelog in wiki commit `6f2600b7ae3a103213f11944e1d0e060681d2da9`.
+- Added fourteen owner-only and Finance administrator-only configuration guides with 44 reviewed synthetic captures. Unsaved preparation, rejected time-zone feedback, explicit save receipts and reopened settings remain separate. Branch, numbering, reporting-dimension and declared filing-profile actions have distinct retained-value examples.
+- Consolidated twelve source entries into twelve checked tasks, including two mappings to existing owner creation and Bookkeeper-only grant guides. Reviewed totals are 131 source entries and 104 checked tasks. The library now contains 362 checked decks and 952 reviewed captures; the 1,430-path plan retains 1,068 pending candidates. Fictional configuration values do not establish real registration, filing acceptance, invoice issuance or journal posting.
+
 ## 30 November 2026: Outreach-status and closed-appointment guides
 
 - Updated the wiki outreach-status front door, FAQ, sidebar and changelog in wiki commit `7b0c70ce8e1a118aca7cbca547518be8bbc66e51`.
