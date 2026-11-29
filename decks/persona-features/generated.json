@@ -2588,5 +2588,35 @@
     "area": "Receipt period status and export scope",
     "photo_count": 5,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-263",
+    "name": "0263-book-owner-inspect-finance-intake-configuration-with-owner-only-access",
+    "persona": "book-owner",
+    "feature": "Inspect Finance Intake configuration with owner-only access",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-264",
+    "name": "0264-finance-administrator-inspect-finance-intake-configuration-with-finance-administrator-access",
+    "persona": "finance-administrator",
+    "feature": "Inspect Finance Intake configuration with finance administrator access",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-265",
+    "name": "0265-auditor-read-finance-intake-records-with-isolated-auditor-access",
+    "persona": "auditor",
+    "feature": "Read Finance Intake records with isolated auditor access",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "photo_count": 5,
+    "slide_count": 6
   }
 ]

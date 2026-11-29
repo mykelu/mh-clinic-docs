@@ -18675,5 +18675,425 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-owner-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "account with organization owner without assigned book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b88ff6e8731ebcef13d6baa9a156e96a130a5a9a143e574a9f424afe25324c61",
+    "alt": "The access card identifies only the ownership or isolated book role used for this guide.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with owner-only access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with owner-only access": 1
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with owner-only access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-owner-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "account with organization owner without assigned book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7b26c37a9bd20204a2bf1880d25d7fe256ae28e84b771e9808c82c895b6de52",
+    "alt": "The native context identifies the configured fictional import book.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with owner-only access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with owner-only access": 0
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with owner-only access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-owner-mappings-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "account with organization owner without assigned book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a6250dcd3eecda0b0de2814f869b6a6cea608bb361d020333eeac2ec2d665f6",
+    "alt": "Source mappings retains QA-ACCESS / QA-ROLE at Book level with intake Open.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with owner-only access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with owner-only access": 2
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with owner-only access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-owner-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "account with organization owner without assigned book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5fd1ed5ea470677fcb12905f077954c81e20f403fafe938a6aef47114e8a6b24",
+    "alt": "The earlier fictional sale receipt remains Pending under the captured access.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with owner-only access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with owner-only access": 0
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with owner-only access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-owner-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "account with organization owner without assigned book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f44901f9a9dce8949c49145ff6ddac470af452fefc0152b0c93384689cf7a782",
+    "alt": "Operator actions shows the controls offered under the exact captured grants; independent receipt review and period review are absent.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with owner-only access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with owner-only access": 3
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with owner-only access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-finance-admin-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "account with finance administrator grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d35b46449603ac1d4a0b1dd136a77a0d31d83a041fd74211ab848d834c655d6e",
+    "alt": "The access card identifies only the ownership or isolated book role used for this guide.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with finance administrator access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with finance administrator access": 1
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with finance administrator access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-finance-admin-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "account with finance administrator grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "188b1a220401cb86171dc1cbdc3b757f28037011dd96c2664f14c1e29a506626",
+    "alt": "The native context identifies the configured fictional import book.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with finance administrator access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with finance administrator access": 0
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with finance administrator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-finance-admin-mappings-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "account with finance administrator grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3bf47b4536db47f8fa4acfd8312f8ac04b51c25347f972ba2538d2043fb4a085",
+    "alt": "Source mappings retains QA-ACCESS / QA-ROLE at Book level with intake Open.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with finance administrator access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with finance administrator access": 2
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with finance administrator access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-finance-admin-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "account with finance administrator grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43017285d7d7ddd8aa3a5bc1a1e028da5b098f45c1d822789d78edf990cf07b6",
+    "alt": "The earlier fictional sale receipt remains Pending under the captured access.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with finance administrator access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with finance administrator access": 0
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with finance administrator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-finance-admin-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "account with finance administrator grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c157739e4e8525827e85076f71212f9f04483c405935dc3dcf8c176d6e3f2d45",
+    "alt": "Operator actions shows the controls offered under the exact captured grants; independent receipt review and period review are absent.",
+    "guide_features": [
+      "Inspect Finance Intake configuration with finance administrator access"
+    ],
+    "guide_steps": {
+      "Inspect Finance Intake configuration with finance administrator access": 3
+    },
+    "guide_phases": {
+      "Inspect Finance Intake configuration with finance administrator access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-auditor-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "account with auditor grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "89d9329ea7e1ab44a7c60481eccda43c2bbc847196714a4180e154deabc401db",
+    "alt": "The access card identifies only the ownership or isolated book role used for this guide.",
+    "guide_features": [
+      "Read Finance Intake records with isolated auditor access"
+    ],
+    "guide_steps": {
+      "Read Finance Intake records with isolated auditor access": 1
+    },
+    "guide_phases": {
+      "Read Finance Intake records with isolated auditor access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-auditor-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "account with auditor grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "188b1a220401cb86171dc1cbdc3b757f28037011dd96c2664f14c1e29a506626",
+    "alt": "The native context identifies the configured fictional import book.",
+    "guide_features": [
+      "Read Finance Intake records with isolated auditor access"
+    ],
+    "guide_steps": {
+      "Read Finance Intake records with isolated auditor access": 0
+    },
+    "guide_phases": {
+      "Read Finance Intake records with isolated auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-auditor-mappings-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "account with auditor grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3bf47b4536db47f8fa4acfd8312f8ac04b51c25347f972ba2538d2043fb4a085",
+    "alt": "Source mappings retains QA-ACCESS / QA-ROLE at Book level with intake Open.",
+    "guide_features": [
+      "Read Finance Intake records with isolated auditor access"
+    ],
+    "guide_steps": {
+      "Read Finance Intake records with isolated auditor access": 2
+    },
+    "guide_phases": {
+      "Read Finance Intake records with isolated auditor access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-auditor-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "account with auditor grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43017285d7d7ddd8aa3a5bc1a1e028da5b098f45c1d822789d78edf990cf07b6",
+    "alt": "The earlier fictional sale receipt remains Pending under the captured access.",
+    "guide_features": [
+      "Read Finance Intake records with isolated auditor access"
+    ],
+    "guide_steps": {
+      "Read Finance Intake records with isolated auditor access": 0
+    },
+    "guide_phases": {
+      "Read Finance Intake records with isolated auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-intake-role-auditor-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "account with auditor grant without ownership or other book roles for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ebd628b7b5317dc299bb50fd06bcbee0b3216beb9ab64a89fe5d8dda1c67dbdf",
+    "alt": "Operator actions shows the controls offered under the exact captured grants; independent receipt review and period review are absent.",
+    "guide_features": [
+      "Read Finance Intake records with isolated auditor access"
+    ],
+    "guide_steps": {
+      "Read Finance Intake records with isolated auditor access": 3
+    },
+    "guide_phases": {
+      "Read Finance Intake records with isolated auditor access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

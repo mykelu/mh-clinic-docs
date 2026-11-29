@@ -134,6 +134,10 @@ The [opening-import guides](../decks/04-persona-feature-library.md) distinguish 
 
 The [receipt-period guides](../decks/04-persona-feature-library.md) compare the same event-date range before and after separate source reviews, while retaining collection and refund amounts as distinct groups. Empty periods and reversed-range recovery have separate guides. A review-only account can read the comparison without its download control; the export example begins with both Finance approver and Auditor grants already configured. The checked file names the book and period, preserves all five fictional group rows and states that status is current at export. These source-event totals are not a historical status snapshot or proof of external cash settlement.
 
+## Isolated Finance Intake access
+
+The [access guides](../decks/04-persona-feature-library.md) separately verify owner-only, Finance administrator-only and Auditor-only access in the selected book. Owner and Finance administrator cases offer source-configuration controls without staging or independent receipt review; the Auditor case reads the existing mapping and Pending receipt without those controls. An offered opening-balance comparison is separate from source-review authority. Mapping creation and staging occur before these access examples and do not establish the current role’s authority to perform them.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

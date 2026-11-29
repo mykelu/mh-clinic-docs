@@ -1449,6 +1449,63 @@
         "variant": "review"
       },
       "reason": "Native repeated comparison of the same event-date period establishes the current-status grouping task. Separate guides retain collection/refund amounts, empty periods, reversed-range recovery, review-only export boundary, combined-grant export and preparation-only unavailability. Current status is not an as-of snapshot and source events do not prove settlement."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9c7085e9673d611522cf",
+          "route": "/finance-intake",
+          "feature": "Finance intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Inspect Finance Intake configuration with owner-only access",
+        "variant": "review"
+      },
+      "reason": "Native access cards and selected-book API capabilities verify this isolated ownership or book-role case, including the retained fictional source/receipt and actual controls. Combined owner-plus-Bookkeeper and Finance-approver-plus-Auditor cases are not used to infer isolated access. Fixture source creation/staging predates the current access walkthrough."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aa732adc81d19a845a90",
+          "route": "/finance-intake",
+          "feature": "Finance intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Inspect Finance Intake configuration with finance administrator access",
+        "variant": "review"
+      },
+      "reason": "Native access cards and selected-book API capabilities verify this isolated ownership or book-role case, including the retained fictional source/receipt and actual controls. Combined owner-plus-Bookkeeper and Finance-approver-plus-Auditor cases are not used to infer isolated access. Fixture source creation/staging predates the current access walkthrough."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6aea14e23bb37aa9c329",
+          "route": "/finance-intake",
+          "feature": "Finance intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Read Finance Intake records with isolated auditor access",
+        "variant": "review"
+      },
+      "reason": "Native access cards and selected-book API capabilities verify this isolated ownership or book-role case, including the retained fictional source/receipt and actual controls. Combined owner-plus-Bookkeeper and Finance-approver-plus-Auditor cases are not used to infer isolated access. Fixture source creation/staging predates the current access walkthrough."
     }
   ]
 }

@@ -225,6 +225,10 @@ No. The [opening-import guides](decks/04-persona-feature-library.md) separate ch
 
 No. The [receipt-period guides](decks/04-persona-feature-library.md) use event dates with current receipt review states and keep collection and refund events separate. Review access does not automatically offer the reconciliation download, and staged amounts do not prove completed cash settlement.
 
+## Accounting users: does owning a book give independent Finance Intake review access?
+
+The [isolated-access guides](decks/04-persona-feature-library.md) show owner-only source-configuration controls without journal preparation or independent receipt review. Separate Finance administrator and Auditor examples identify their own current grants and available controls. Reading an earlier Pending receipt does not accept it or prove cash collection.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

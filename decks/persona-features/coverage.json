@@ -5957,6 +5957,75 @@
     "exported": true
   },
   {
+    "plan_key": "6fd1380659f2ead31e87",
+    "id": "MHD-DCK-263",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "feature": "Inspect Finance Intake configuration with owner-only access",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0263-book-owner-inspect-finance-intake-configuration-with-owner-only-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d41cc2563efa4f5602b9",
+    "id": "MHD-DCK-264",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "feature": "Inspect Finance Intake configuration with finance administrator access",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0264-finance-administrator-inspect-finance-intake-configuration-with-finance-administrator-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bd7c63edde132df40160",
+    "id": "MHD-DCK-265",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Isolated Finance Intake access",
+    "feature": "Read Finance Intake records with isolated auditor access",
+    "route": "/finance-intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0265-auditor-read-finance-intake-records-with-isolated-auditor-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -32131,81 +32200,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9c7085e9673d611522cf",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Finance intake",
-    "route": "/finance-intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "aa732adc81d19a845a90",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Finance intake",
-    "route": "/finance-intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6aea14e23bb37aa9c329",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Finance intake",
-    "route": "/finance-intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

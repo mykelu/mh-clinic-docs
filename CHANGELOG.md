@@ -8,6 +8,9 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added three isolated Finance Intake access guides with 15 reviewed synthetic captures. Owner-only, Finance administrator-only and Auditor-only grants are checked independently; existing mapping and receipt records do not establish preparation or review authority.
+- Updated the wiki isolated-access front door, FAQ, sidebar and changelog in wiki commit `88b19fa722ea`.
+- Consolidated three source workspace entries into checked access tasks, bringing the reviewed totals to 97 source entries and 71 checked tasks.
 - Added seven receipt-period guides with 23 reviewed synthetic captures: current-state grouping, separate collection/refund amounts, empty and reversed ranges, preparation/review boundaries and scoped export under combined grants. The exported file’s five group rows and period were checked.
 - Updated the wiki receipt-period front door, FAQ, sidebar and changelog in wiki commit `3da4d6d7dfec`.
 - Consolidated the period-reconciliation source control into a checked user task, bringing the reviewed totals to 94 source entries and 68 checked tasks.

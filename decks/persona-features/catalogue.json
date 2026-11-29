@@ -14334,6 +14334,138 @@
         "UTC"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "intake-role-task-owner",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected book and the exact isolated access shown",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Inspect Finance Intake configuration with owner-only access",
+      "area": "Isolated Finance Intake access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact current access",
+        "Read the configured source and retained receipt",
+        "Inspect the controls offered for these grants"
+      ],
+      "steps": [
+        "Open the intended book and inspect Your access to this book. This case shows organization owner without assigned book roles; do not substitute the earlier combined-grant examples for this selected account.",
+        "Open Finance intake from the book’s work areas. Read Source mappings for QA-ACCESS / QA-ROLE at Book level, and the existing SYNTHETIC-ACCESS-RECEIPT sale with Pending review. The mapping and receipt were configured before this access example; the guide does not demonstrate creating or staging them with the current grants.",
+        "Inspect Operator actions. Add source mapping and Pause Crew intake are offered, while Stage a finance event, Check opening import, Review staged receipt and Reconcile Crew receipts by period are absent."
+      ],
+      "result": "Ownership opens this selected source-configuration workspace. It does not add journal preparation or independent receipt review in this captured case. Reading the earlier Pending receipt does not accept it, post a journal or prove cash collection.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended configured book. These guides show current isolated grants after fixture setup; mapping creation and manual staging are prerequisites, not actions demonstrated under the captured access. A visible comparison form is separate from receipt review and journal preparation. No configuration or receipt changes are made by the access walkthrough.",
+      "ui_labels": [
+        "Finance intake",
+        "Your access to this book",
+        "Source mappings",
+        "Operator actions",
+        "Add source mapping",
+        "Pause Crew intake",
+        "Stage a finance event",
+        "Review staged receipt",
+        "Reconcile Crew receipts by period",
+        "Reconcile posted opening balances",
+        "Check opening import",
+        "Pending"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "intake-role-task-finance-admin",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected book and the exact isolated access shown",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Inspect Finance Intake configuration with finance administrator access",
+      "area": "Isolated Finance Intake access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact current access",
+        "Read the configured source and retained receipt",
+        "Inspect the controls offered for these grants"
+      ],
+      "steps": [
+        "Open the intended book and inspect Your access to this book. This case shows finance administrator grant without ownership or other book roles; do not substitute the earlier combined-grant examples for this selected account.",
+        "Open Finance intake from the book’s work areas. Read Source mappings for QA-ACCESS / QA-ROLE at Book level, and the existing SYNTHETIC-ACCESS-RECEIPT sale with Pending review. The mapping and receipt were configured before this access example; the guide does not demonstrate creating or staging them with the current grants.",
+        "Inspect Operator actions. Add source mapping and Pause Crew intake are offered, while Stage a finance event, Check opening import, Review staged receipt and Reconcile Crew receipts by period are absent."
+      ],
+      "result": "The isolated Finance administrator grant opens source-configuration controls. It does not add journal preparation or independent receipt review in this captured case. Reading the earlier Pending receipt does not accept it, post a journal or prove cash collection.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended configured book. These guides show current isolated grants after fixture setup; mapping creation and manual staging are prerequisites, not actions demonstrated under the captured access. A visible comparison form is separate from receipt review and journal preparation. No configuration or receipt changes are made by the access walkthrough.",
+      "ui_labels": [
+        "Finance intake",
+        "Your access to this book",
+        "Source mappings",
+        "Operator actions",
+        "Add source mapping",
+        "Pause Crew intake",
+        "Stage a finance event",
+        "Review staged receipt",
+        "Reconcile Crew receipts by period",
+        "Reconcile posted opening balances",
+        "Check opening import",
+        "Pending"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "intake-role-task-auditor",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the selected book and the exact isolated access shown",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Read Finance Intake records with isolated auditor access",
+      "area": "Isolated Finance Intake access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact current access",
+        "Read the configured source and retained receipt",
+        "Inspect the controls offered for these grants"
+      ],
+      "steps": [
+        "Open the intended book and inspect Your access to this book. This case shows auditor grant without ownership or other book roles; do not substitute the earlier combined-grant examples for this selected account.",
+        "Open Finance intake from the book’s work areas. Read Source mappings for QA-ACCESS / QA-ROLE at Book level, and the existing SYNTHETIC-ACCESS-RECEIPT sale with Pending review. The mapping and receipt were configured before this access example; the guide does not demonstrate creating or staging them with the current grants.",
+        "Inspect Operator actions. Mapping changes, Stage a finance event, Review staged receipt and Reconcile Crew receipts by period are absent. The offered Reconcile posted opening balances form is a separate comparison; it does not establish independent source-review authority."
+      ],
+      "result": "The isolated Auditor grant reads the source mapping and existing receipt. It does not offer mapping changes, manual staging, independent receipt review or the period-review control in this captured case. Reading the earlier Pending receipt does not accept it, post a journal or prove cash collection.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use fictional records in the intended configured book. These guides show current isolated grants after fixture setup; mapping creation and manual staging are prerequisites, not actions demonstrated under the captured access. A visible comparison form is separate from receipt review and journal preparation. No configuration or receipt changes are made by the access walkthrough.",
+      "ui_labels": [
+        "Finance intake",
+        "Your access to this book",
+        "Source mappings",
+        "Operator actions",
+        "Add source mapping",
+        "Pause Crew intake",
+        "Stage a finance event",
+        "Review staged receipt",
+        "Reconcile Crew receipts by period",
+        "Reconcile posted opening balances",
+        "Check opening import",
+        "Pending"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"
