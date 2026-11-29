@@ -1159,6 +1159,138 @@
         "variant": "review"
       },
       "reason": "Native isolated-book grants and actual calendar controls establish the demonstrated operator task or read-only boundary. The bookkeeper completion-control guess maps to the current-calendar boundary because no operator forms are available with that grant. Applying a calendar cutoff changes a view, not stored obligation data. Other filters, history, record actions and external filing outcomes remain distinct."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "62cd567ad6d44fed1193",
+          "route": "/subledgers",
+          "feature": "Receivables and payables",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Review dated receivable and payable aging balances",
+        "variant": "review"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "96f0b51f89e76f1674b4",
+          "route": "/subledgers",
+          "feature": "Refresh balances — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Inspect an empty earlier document cutoff and restore today",
+        "variant": "review"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e7552924093d79343c82",
+          "route": "/subledgers",
+          "feature": "Register document — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Register posted payable evidence from its journal",
+        "variant": "action"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "353e1dfbeed87d17d223",
+          "route": "/invoice-preview",
+          "feature": "Sales invoice draft",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/invoice-preview",
+        "feature": "Review an unissued sales invoice draft",
+        "variant": "review"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f0569638148d9e798ff9",
+          "route": "/subledgers",
+          "feature": "Receivables and payables",
+          "variant": "review"
+        },
+        {
+          "plan_key": "9cf46175a5d659445c8a",
+          "route": "/subledgers",
+          "feature": "Link CRM party — Receivables and payables",
+          "variant": "action"
+        },
+        {
+          "plan_key": "55ef4296c67fa0b42656",
+          "route": "/subledgers",
+          "feature": "Register document — Receivables and payables",
+          "variant": "action"
+        },
+        {
+          "plan_key": "9082870e309194e64366",
+          "route": "/subledgers",
+          "feature": "Allocate settlement — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Read subledgers with review grants and no recording controls",
+        "variant": "review"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5cbfae70dd11960da02d",
+          "route": "/subledgers",
+          "feature": "Refresh balances — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Inspect an empty earlier document cutoff and restore today",
+        "variant": "review"
+      },
+      "reason": "Native posted-document evidence and actual book grants establish this task. Date refresh is a query, not a record change. The review-grant account has no registration, settlement-allocation or CRM-link write form; shared-source control guesses map to its demonstrated workspace boundary. Successful settlement allocations, CRM links, auditor views and unnumbered reviewer drafts remain separate."
     }
   ]
 }

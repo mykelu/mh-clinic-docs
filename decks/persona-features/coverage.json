@@ -4623,6 +4623,305 @@
     "exported": true
   },
   {
+    "plan_key": "76269a5c64fc30a58b1b",
+    "id": "MHD-DCK-205",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Register posted payable evidence from its journal",
+    "route": "/subledgers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0205-bookkeeper-register-posted-payable-evidence-from-its-journal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b1ab45d4fba69cc9f55b",
+    "id": "MHD-DCK-206",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Register posted receivable evidence from its journal",
+    "route": "/subledgers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0206-bookkeeper-register-posted-receivable-evidence-from-its-journal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "635d7fe7d1c61b10bbda",
+    "id": "MHD-DCK-207",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Review an unissued sales invoice draft",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0207-bookkeeper-review-an-unissued-sales-invoice-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5a591db521c43e6dbf4a",
+    "id": "MHD-DCK-208",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Cancel internal invoice numbering and retain the draft",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0208-bookkeeper-cancel-internal-invoice-numbering-and-retain-the-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fe3951871bee437a469e",
+    "id": "MHD-DCK-209",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Record and reopen a permanent internal invoice number",
+    "route": "/invoice-preview",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0209-bookkeeper-record-and-reopen-a-permanent-internal-invoice-number.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1bf6268f1a3bc9ff72c4",
+    "id": "MHD-DCK-210",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Review dated receivable and payable aging balances",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0210-bookkeeper-review-dated-receivable-and-payable-aging-balances.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2612bf04c9751aab2256",
+    "id": "MHD-DCK-211",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Inspect an empty earlier document cutoff and restore today",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0211-bookkeeper-inspect-an-empty-earlier-document-cutoff-and-restore-today.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9409fea0c256f7c66c0b",
+    "id": "MHD-DCK-212",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Review dated receivable and payable aging balances",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0212-finance-approver-review-dated-receivable-and-payable-aging-balances.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "271eeb2710eb6076ae4b",
+    "id": "MHD-DCK-213",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Inspect an empty earlier document cutoff and restore today",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0213-finance-approver-inspect-an-empty-earlier-document-cutoff-and-restore-today.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3f483ad6b7d082627ad4",
+    "id": "MHD-DCK-214",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Inspect credit-allocation guidance without saving a settlement",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0214-bookkeeper-inspect-credit-allocation-guidance-without-saving-a-settlement.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "60b4a2e84af669cee899",
+    "id": "MHD-DCK-215",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Inspect refund-allocation guidance without saving a settlement",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0215-bookkeeper-inspect-refund-allocation-guidance-without-saving-a-settlement.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a93db52198e9fc86403c",
+    "id": "MHD-DCK-216",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Read subledgers with review grants and no recording controls",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0216-finance-approver-read-subledgers-with-review-grants-and-no-recording-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "12e6cf95b0af4c0500c4",
+    "id": "MHD-DCK-217",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Posted document evidence and internal invoice records",
+    "feature": "Read a retained internal invoice as a finance reviewer",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0217-finance-approver-read-a-retained-internal-invoice-as-a-finance-reviewer.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -31194,31 +31493,6 @@
     "exported": false
   },
   {
-    "plan_key": "353e1dfbeed87d17d223",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Sales invoice draft",
-    "route": "/invoice-preview",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ebe493a604c2272f6ffc",
     "id": null,
     "persona": "finance-approver",
@@ -31269,56 +31543,6 @@
     "exported": false
   },
   {
-    "plan_key": "62cd567ad6d44fed1193",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Receivables and payables",
-    "route": "/subledgers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f0569638148d9e798ff9",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Receivables and payables",
-    "route": "/subledgers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "3dcb5b698537a3686071",
     "id": null,
     "persona": "auditor",
@@ -31332,60 +31556,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "96f0b51f89e76f1674b4",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Refresh balances — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5cbfae70dd11960da02d",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Refresh balances — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -31452,33 +31622,6 @@
     "exported": false
   },
   {
-    "plan_key": "9cf46175a5d659445c8a",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link CRM party — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c26994311ab9fee78c3b",
     "id": null,
     "persona": "auditor",
@@ -31486,60 +31629,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Link CRM party — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e7552924093d79343c82",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Register document — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "55ef4296c67fa0b42656",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Register document — Receivables and payables",
     "route": "/subledgers",
     "variant": "action",
     "content_review": "pending",
@@ -31591,33 +31680,6 @@
     "id": null,
     "persona": "bookkeeper",
     "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Allocate settlement — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9082870e309194e64366",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Allocate settlement — Receivables and payables",

@@ -110,6 +110,10 @@ These captures show the separate Accounting workspace, not the Clinic payer desk
 
 The [short deck library](../decks/04-persona-feature-library.md) separates owner and finance administrator scheduling, sourced deadline changes and internal completion records. Five additional grant combinations have their own read-only calendar, empty-overdue, completed-history and past-cutoff examples. Applying an earlier cutoff changes the view of recorded evidence and removes operator actions at that cutoff; returning to today retains the same book grants. These fictional examples do not calculate statutory deadlines, submit filings or verify agency acceptance. Confirm legal requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
+## Posted document evidence and internal invoices
+
+The [short deck library](../decks/04-persona-feature-library.md) distinguishes registering a posted payable or receivable from reviewing an unissued draft and recording a permanent internal invoice number. A cancelled browser confirmation retains the unnumbered draft; confirmed numbering persists after reload as an internal accounting copy. Separate guides cover dated aging, empty earlier cutoffs, review-grant boundaries and unsaved credit/refund guidance. Those guidance views do not demonstrate a posted credit, refund or saved settlement allocation. Internal numbering is not proof of customer delivery or statutory issuance; confirm legal requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

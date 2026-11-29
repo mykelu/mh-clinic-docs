@@ -201,6 +201,10 @@ No. The [protocol-reference decks](decks/04-persona-feature-library.md) separate
 
 No. The [obligation calendar decks](decks/04-persona-feature-library.md) show manually entered dates, sources and internal completion evidence, with separate role, filter and past-cutoff examples. The calendar does not calculate legal deadlines or submit filings, and an empty overdue filter is only a result for the selected book and date.
 
+## Accounting users: does an internal invoice number mean the customer invoice was issued?
+
+No. The [invoice and posted-evidence decks](decks/04-persona-feature-library.md) separate document registration, an unissued draft, cancelling permanent numbering and a saved internal accounting copy. Customer issuance and statutory requirements remain separate; confirm legal requirements with a lawyer or the Data Protection Officer.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -20,6 +20,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Brand portal** | White-label public site at `/sites/[company]/[target]`. Clients sign in at `/client-access/[brand]` and work in `/client/[brand]`. |
 | **C-SSRS** | Columbia-Suicide Severity Rating Scale. Positive screens feed `/staff/risk-triage` and `/professional/safety-followup`. |
 | **CAS / `expectedRevision`** | Compare-and-swap revision token used to prevent conflicting clinical writes. |
+| **CRM** | Customer relationship management. The separate CRM workspace can provide reviewed party references; a party link is distinct from registering posted document evidence in Accounting. |
 | **CMA** | Certified Medical Acupuncturist — the acupuncture specialty track (`WP-28`) in the specialty manuals. |
 
 ## D–I
@@ -30,6 +31,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **DSM-5-TR catalog** | The 68-measure APA Section III catalog at `/staff/assessments/dsm5tr`. Assignment and review use `/staff/assessments` and `/professional/assessments`. |
 | **Entitlement gate** | Helpline access control at `/helpline`. A corporate passcode or blinded member token opens an `ANON-xxxx` session. Unentitled visitors see the national crisis deflection card only. |
 | **eRx** | Electronic prescription under RA 6675 (Generics Act), prepared from the professional appointment note or `/staff/prescription-drafts`. |
+| **GL** | General ledger. Accounting subledger comparisons show posted control balances alongside recorded receivable/payable evidence at the selected cutoff. Agreement does not establish completeness of real-world records. |
 | **IHC** | In-house counseling (institutional, typically non-billable). Counselors use `/professional/ihc`; coordinators use `/staff/ihc`. |
 
 ## J–L

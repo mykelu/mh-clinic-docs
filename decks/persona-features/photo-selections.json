@@ -12481,5 +12481,1193 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/invoice-preview",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The native selected-book access card identifies the exact grants used for these examples.",
+    "guide_features": [
+      "Register posted payable evidence from its journal",
+      "Register posted receivable evidence from its journal",
+      "Review an unissued sales invoice draft",
+      "Cancel internal invoice numbering and retain the draft",
+      "Record and reopen a permanent internal invoice number",
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today",
+      "Inspect credit-allocation guidance without saving a settlement",
+      "Inspect refund-allocation guidance without saving a settlement"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 0,
+      "Register posted receivable evidence from its journal": 0,
+      "Review an unissued sales invoice draft": 0,
+      "Cancel internal invoice numbering and retain the draft": 0,
+      "Record and reopen a permanent internal invoice number": 0,
+      "Review dated receivable and payable aging balances": 0,
+      "Inspect an empty earlier document cutoff and restore today": 0,
+      "Inspect credit-allocation guidance without saving a settlement": 0,
+      "Inspect refund-allocation guidance without saving a settlement": 0
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "entry"
+      ],
+      "Register posted receivable evidence from its journal": [
+        "entry"
+      ],
+      "Review an unissued sales invoice draft": [
+        "entry"
+      ],
+      "Cancel internal invoice numbering and retain the draft": [
+        "entry"
+      ],
+      "Record and reopen a permanent internal invoice number": [
+        "entry"
+      ],
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ],
+      "Inspect credit-allocation guidance without saving a settlement": [
+        "entry"
+      ],
+      "Inspect refund-allocation guidance without saving a settlement": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/invoice-preview",
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The native selected-book access card identifies the exact grants used for these examples.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today",
+      "Read subledgers with review grants and no recording controls",
+      "Read a retained internal invoice as a finance reviewer"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 0,
+      "Inspect an empty earlier document cutoff and restore today": 0,
+      "Read subledgers with review grants and no recording controls": 0,
+      "Read a retained internal invoice as a finance reviewer": 0
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ],
+      "Read subledgers with review grants and no recording controls": [
+        "entry"
+      ],
+      "Read a retained internal invoice as a finance reviewer": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-payable-handoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ae51ba923a01c64d4fbb569cf266bf8ffcc674e39113784fa0e926c82c0cb596",
+    "alt": "The posted-journal handoff preselects document type and source control line; the fictional journal identifier is masked.",
+    "guide_features": [
+      "Register posted payable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 1
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-payable-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ee9e9337b2eca4b07a0a8981d075aa4befbb2a090d73b8871056abeb42f33318",
+    "alt": "Register a document contains the fictional reference, counterparty, date and prefilled posted-source relationship.",
+    "guide_features": [
+      "Register posted payable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 2
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-payable-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native registration action confirms Posted evidence recorded.",
+    "guide_features": [
+      "Register posted payable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 3
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-payable-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1740470a2914191aadb61b0aa5297fbad752cde44118ca040363c0902be26110",
+    "alt": "After reload, the fictional document retains its type, counterparty, original/open amount and posted Journal line link.",
+    "guide_features": [
+      "Register posted payable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 0
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-receivable-handoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0f51e843be2dbcc32701968d7707c1536ea675eec6ec5dea3ebb12ed976b3ec1",
+    "alt": "The posted-journal handoff preselects document type and source control line; the fictional journal identifier is masked.",
+    "guide_features": [
+      "Register posted receivable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted receivable evidence from its journal": 1
+    },
+    "guide_phases": {
+      "Register posted receivable evidence from its journal": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-receivable-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d9e07f130fd3869ad5fd4d4b8ed21d63aaf90302fa4b38e0fc8e4f5adfff87f9",
+    "alt": "Register a document contains the fictional reference, counterparty, date and prefilled posted-source relationship.",
+    "guide_features": [
+      "Register posted receivable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted receivable evidence from its journal": 2
+    },
+    "guide_phases": {
+      "Register posted receivable evidence from its journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-receivable-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2abde3a10465664a03444e947903fde70105b1ed828423f5a5060d8260dd7858",
+    "alt": "The native registration action confirms Posted evidence recorded.",
+    "guide_features": [
+      "Register posted receivable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted receivable evidence from its journal": 3
+    },
+    "guide_phases": {
+      "Register posted receivable evidence from its journal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-receivable-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6d21e8403a81f4e2372a0b49600107384f984bf39d035730c7ea2e96d8eaaa8a",
+    "alt": "After reload, the fictional document retains its type, counterparty, original/open amount and posted Journal line link.",
+    "guide_features": [
+      "Register posted receivable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted receivable evidence from its journal": 0
+    },
+    "guide_phases": {
+      "Register posted receivable evidence from its journal": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-book-context-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The native workspace identifies the fictional book receiving the posted evidence.",
+    "guide_features": [
+      "Register posted payable evidence from its journal",
+      "Register posted receivable evidence from its journal"
+    ],
+    "guide_steps": {
+      "Register posted payable evidence from its journal": 0,
+      "Register posted receivable evidence from its journal": 0
+    },
+    "guide_phases": {
+      "Register posted payable evidence from its journal": [
+        "detail"
+      ],
+      "Register posted receivable evidence from its journal": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-invoice-draft-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "038781d447bf6449ec438a2ba01c4835399ad979517a53ab024202ddd6118531",
+    "alt": "The unnumbered fictional Sales invoice draft shows its customer, PHP 17.00 total, posted evidence link and internal-record action.",
+    "guide_features": [
+      "Review an unissued sales invoice draft",
+      "Cancel internal invoice numbering and retain the draft",
+      "Record and reopen a permanent internal invoice number"
+    ],
+    "guide_steps": {
+      "Review an unissued sales invoice draft": 1,
+      "Cancel internal invoice numbering and retain the draft": 1,
+      "Record and reopen a permanent internal invoice number": 1
+    },
+    "guide_phases": {
+      "Review an unissued sales invoice draft": [
+        "entry"
+      ],
+      "Cancel internal invoice numbering and retain the draft": [
+        "entry"
+      ],
+      "Record and reopen a permanent internal invoice number": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-invoice-draft-purpose-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "99c96919b69b3ca708dff29f05e36349bdaf89a520fdcd3a66f21f02b49eb282",
+    "alt": "The native purpose says the draft is for review only and has not been issued.",
+    "guide_features": [
+      "Review an unissued sales invoice draft",
+      "Cancel internal invoice numbering and retain the draft",
+      "Record and reopen a permanent internal invoice number"
+    ],
+    "guide_steps": {
+      "Review an unissued sales invoice draft": 2,
+      "Cancel internal invoice numbering and retain the draft": 2,
+      "Record and reopen a permanent internal invoice number": 2
+    },
+    "guide_phases": {
+      "Review an unissued sales invoice draft": [
+        "entry"
+      ],
+      "Cancel internal invoice numbering and retain the draft": [
+        "entry"
+      ],
+      "Record and reopen a permanent internal invoice number": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-invoice-cancelled-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b14d2d258dc7f1558b26a16290eb92b83d886598365f136aa9f92038c641ce7b",
+    "alt": "After cancellation of the browser confirmation, the fictional record remains Sales invoice draft with its record action available.",
+    "guide_features": [
+      "Cancel internal invoice numbering and retain the draft",
+      "Review an unissued sales invoice draft"
+    ],
+    "guide_steps": {
+      "Cancel internal invoice numbering and retain the draft": 3,
+      "Review an unissued sales invoice draft": 3
+    },
+    "guide_phases": {
+      "Cancel internal invoice numbering and retain the draft": [
+        "result"
+      ],
+      "Review an unissued sales invoice draft": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-invoice-recorded-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1f5ad383e80a4a95fe101c635117c57b48905b25d498cf19c49eec27d3bc4240",
+    "alt": "The numbered fictional Internal sales invoice retains INV-0001 after reload.",
+    "guide_features": [
+      "Record and reopen a permanent internal invoice number"
+    ],
+    "guide_steps": {
+      "Record and reopen a permanent internal invoice number": 3
+    },
+    "guide_phases": {
+      "Record and reopen a permanent internal invoice number": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-invoice-internal-purpose-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c7f2489170e8f487e3312ebfd0f8428bcde8caf6f6b3aca838e5f037e5fc1145",
+    "alt": "The native purpose identifies an internal accounting copy and separates customer issuance.",
+    "guide_features": [
+      "Record and reopen a permanent internal invoice number"
+    ],
+    "guide_steps": {
+      "Record and reopen a permanent internal invoice number": 0
+    },
+    "guide_phases": {
+      "Record and reopen a permanent internal invoice number": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The workspace names the fictional selected book.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 1,
+      "Inspect an empty earlier document cutoff and restore today": 1
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-current-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8b0e7c2772162e4dcde5e96b4be9241ecf7297d1934d27678d75c5341feb3c9",
+    "alt": "As of shows the current date and Refresh balances queries that dated scope.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 0,
+      "Inspect an empty earlier document cutoff and restore today": 0
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "detail"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-reconciliation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8c52c172ed508c5b205b7a20238ed4527090df679ac53d17a10a9c77ccf772f",
+    "alt": "The native reconciliation message summarizes the current relation of subledger evidence and posted general-ledger balances.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 0
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-totals-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "19d90cb88c73ef3631a86fec9c419ee6a88c8567726b56c61a4e3a22b9199c7f",
+    "alt": "Current totals show receivables, payables, general-ledger comparisons and differences for the selected cutoff.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 2
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-aging-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "99e965c382bc7f6d8f4643d31a8813697b6c4febea6024d308c6fcbd0684ac5b",
+    "alt": "Aging by document type separates current and older receivable/payable buckets in the displayed date scope.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 3
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-documents-count-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0c13cb83a76351958f1939f6a237989e215b580f4f3240c534b5c68adf3745b0",
+    "alt": "The document note identifies the bounded visible records and explains that totals include all matching documents.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 1
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5f2653740c7f2cd717a5da6587735162398f328246d79a0f45c209c5020f9f99",
+    "alt": "The As of form contains the earlier fictional date after Refresh balances.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 2
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-past-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "739f12d839b6df0a88a4f68cb9e0f75841318c4a10cea78ec47f63c1cba3a95a",
+    "alt": "The earlier dated view explicitly says No documents are recorded through this cutoff.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 0
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-returned-count-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0c13cb83a76351958f1939f6a237989e215b580f4f3240c534b5c68adf3745b0",
+    "alt": "After restoring today and refreshing, the current document count returns.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 3
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-bookkeeper-invoice-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1f5ad383e80a4a95fe101c635117c57b48905b25d498cf19c49eec27d3bc4240",
+    "alt": "The actor reads the retained internal invoice INV-0001 without a second internal-number action.",
+    "guide_features": [
+      "Record and reopen a permanent internal invoice number"
+    ],
+    "guide_steps": {
+      "Record and reopen a permanent internal invoice number": 3
+    },
+    "guide_phases": {
+      "Record and reopen a permanent internal invoice number": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The workspace names the fictional selected book.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today",
+      "Read subledgers with review grants and no recording controls"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 1,
+      "Inspect an empty earlier document cutoff and restore today": 1,
+      "Read subledgers with review grants and no recording controls": 2
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ],
+      "Read subledgers with review grants and no recording controls": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-current-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fbf13cf5993b8f8d02aba6c2b5a69f5882e5deac5e870d51aa6d8385b4ccc87e",
+    "alt": "As of shows the current date and Refresh balances queries that dated scope.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 0,
+      "Inspect an empty earlier document cutoff and restore today": 0
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "detail"
+      ],
+      "Inspect an empty earlier document cutoff and restore today": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-reconciliation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b335ee9930f0aa12e7d2a0b194984b8104b2aef251d7c55e9b587fdf18fc9562",
+    "alt": "The native reconciliation message summarizes the current relation of subledger evidence and posted general-ledger balances.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 0
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-totals-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e3e0a3deed6e849594cd2780712a43314d6d71ad7b35c949e41fd8b1d35c5973",
+    "alt": "Current totals show receivables, payables, general-ledger comparisons and differences for the selected cutoff.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances",
+      "Read subledgers with review grants and no recording controls"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 2,
+      "Read subledgers with review grants and no recording controls": 3
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "entry"
+      ],
+      "Read subledgers with review grants and no recording controls": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-aging-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f1c6dbe84a4797c22183e5ae239dcba4f6bef8b7b9d19ef3ccb03e672dc6bf7f",
+    "alt": "Aging by document type separates current and older receivable/payable buckets in the displayed date scope.",
+    "guide_features": [
+      "Review dated receivable and payable aging balances"
+    ],
+    "guide_steps": {
+      "Review dated receivable and payable aging balances": 3
+    },
+    "guide_phases": {
+      "Review dated receivable and payable aging balances": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-documents-count-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fd237f333c34c574996f9df6832b9d76c4ee5466a8b8597174ced8c2b7c4ac89",
+    "alt": "The document note identifies the bounded visible records and explains that totals include all matching documents.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today",
+      "Read subledgers with review grants and no recording controls"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 1,
+      "Read subledgers with review grants and no recording controls": 0
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ],
+      "Read subledgers with review grants and no recording controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-past-cutoff-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f688631e412c10c2ab0b71d766d5f255c1cdd35fe6e4cd2bc6084deb02fea29b",
+    "alt": "The As of form contains the earlier fictional date after Refresh balances.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 2
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-past-empty-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e45a9cb0bf90301892a51b25258941338a4e779ddf2eb02708d1a9b830bff9e9",
+    "alt": "The earlier dated view explicitly says No documents are recorded through this cutoff.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 0
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-returned-count-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fd237f333c34c574996f9df6832b9d76c4ee5466a8b8597174ced8c2b7c4ac89",
+    "alt": "After restoring today and refreshing, the current document count returns.",
+    "guide_features": [
+      "Inspect an empty earlier document cutoff and restore today"
+    ],
+    "guide_steps": {
+      "Inspect an empty earlier document cutoff and restore today": 3
+    },
+    "guide_phases": {
+      "Inspect an empty earlier document cutoff and restore today": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-finance-approver-invoice-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "eb10deb3044c4a0bcf27ab38cb4afec0157d8fdbb5fa18f662f6d02b6b289e90",
+    "alt": "The actor reads the retained internal invoice INV-0001 without a second internal-number action.",
+    "guide_features": [
+      "Read a retained internal invoice as a finance reviewer"
+    ],
+    "guide_steps": {
+      "Read a retained internal invoice as a finance reviewer": 3
+    },
+    "guide_phases": {
+      "Read a retained internal invoice as a finance reviewer": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-credit-guidance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1edc1955056d27c2455b382f287be1fca56fd5acd37b8f669dc4f8f402e31330",
+    "alt": "The settlement form selects the fictional receivable and credit guidance while required posted settlement evidence remains blank.",
+    "guide_features": [
+      "Inspect credit-allocation guidance without saving a settlement",
+      "Inspect credit-allocation guidance without saving a settlement"
+    ],
+    "guide_steps": {
+      "Inspect credit-allocation guidance without saving a settlement": 3
+    },
+    "guide_phases": {
+      "Inspect credit-allocation guidance without saving a settlement": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-refund-guidance-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "31e2cf0c42f748b567c55cc6d11ecaf0ce477126ab2af095efdbd761f4ef54f6",
+    "alt": "The settlement form selects the fictional receivable and refund guidance while required posted settlement evidence remains blank.",
+    "guide_features": [
+      "Inspect refund-allocation guidance without saving a settlement",
+      "Inspect refund-allocation guidance without saving a settlement"
+    ],
+    "guide_steps": {
+      "Inspect refund-allocation guidance without saving a settlement": 3
+    },
+    "guide_phases": {
+      "Inspect refund-allocation guidance without saving a settlement": [
+        "result"
+      ]
+    },
+    "layout": "split"
   }
 ]
