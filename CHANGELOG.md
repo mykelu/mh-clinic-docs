@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Posting-rule author and reviewer guides
+
+- Updated the wiki posting-rule front door, FAQ, sidebar and changelog in wiki commit `31c2f45e8ea2c936f99aad49ab0c98d1402bbf52`.
+- Added twenty posting-rule guides with 54 reviewed synthetic captures across exact owner, Finance administrator and Finance approver scopes. Unsaved preparation, retained drafts, below/at comparisons, author publication boundaries, reasoned withdrawal, separate replacement publication, empty review queues and dated reads remain distinct.
+- Mapped eleven source controls to eleven checked tasks. Reviewed consolidations now cover 142 source entries and 115 tasks. The library contains 382 checked decks and 1,006 reviewed captures; the 1,439-path plan retains 1,057 pending candidates. Fictional policy values and internal publication do not certify real policies or post journals.
+
 ## 30 November 2026: Accounting book-configuration guides
 
 - Updated the wiki configuration front door, FAQ, sidebar and changelog in wiki commit `6f2600b7ae3a103213f11944e1d0e060681d2da9`.

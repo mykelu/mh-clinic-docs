@@ -94,6 +94,8 @@ Nine separate outreach-status guides cover unconfirmed delivery, receipt, record
 
 Fourteen Accounting configuration guides separate unsaved settings, rejected time-zone feedback and retained saves from branches, numbering, reporting dimensions and declared filing profiles. Owner-only and Finance administrator-only selected-book scopes have distinct native examples, with fictional configuration values and no invoice issuance, posting or compliance-verification claims.
 
+Twenty posting-rule guides separate unsaved proposals, saved drafts, below/at-threshold comparisons, author publication boundaries, reasoned withdrawal, independent publication, empty review queues and dated published-rule reads. Owner-only, Finance administrator-only and Finance approver-only grants have distinct checked examples; policy values are fictional.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

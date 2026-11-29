@@ -2139,6 +2139,215 @@
         "variant": "action"
       },
       "reason": "This same-persona raw control already has a checked native owner task and reviewed original screenshots in the existing library. Mapping the entry to that exact first-book creation or Bookkeeper-only grant example avoids a duplicate guide; it does not infer other role grants or the Finance administrator case."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ed885d91e87742c19a21",
+          "route": "/",
+          "feature": "View published rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the published rule for a selected as-of date",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6ffe2e4ef634b8b65925",
+          "route": "/",
+          "feature": "Save rule draft — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional posting-rule draft and reopen its version",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "236acf6a754133317e56",
+          "route": "/",
+          "feature": "Compare sample — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Compare a fictional sample below the draft approval threshold",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d20930ae25709133990f",
+          "route": "/",
+          "feature": "Withdraw draft — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Withdraw an authored rule draft and retain its reason",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "65e2290529360b891e2c",
+          "route": "/",
+          "feature": "View published rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the published rule for a selected as-of date",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6770b1ea95b10bb2e51c",
+          "route": "/",
+          "feature": "Save rule draft — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a fictional posting-rule draft and reopen its version",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7b2d36c8b6ce7b420a8f",
+          "route": "/",
+          "feature": "Compare sample — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Compare a fictional sample below the draft approval threshold",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9ba35ff3536c5ef1da72",
+          "route": "/",
+          "feature": "Withdraw draft — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Withdraw an authored rule draft and retain its reason",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9a12a733f639d4d2f129",
+          "route": "/",
+          "feature": "View published rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the published rule for a selected as-of date",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc357efb63f0cbb8c461",
+          "route": "/",
+          "feature": "Compare sample — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Compare a fictional sample below the draft approval threshold",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3fa323e51cfab73d95ed",
+          "route": "/",
+          "feature": "Publish rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Publish a separately authored fictional posting-rule proposal",
+        "variant": "action"
+      },
+      "reason": "This same-persona source control is documented by a checked native task with exact author or independent-review grants, explicit comparison/save/lookup outcomes and retained version evidence where applicable. Below-threshold and at-threshold comparisons have separate guides. Fictional policy values do not certify a real policy or post a journal."
     }
   ]
 }

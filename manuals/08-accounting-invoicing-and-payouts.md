@@ -162,6 +162,16 @@ The owner example uses a July fiscal start and 1 July 2026 books start, while th
 
 The library also maps the owner’s source-discovered creation and role-grant controls to the existing checked first-book creation and Bookkeeper-only grant tasks. That mapping does not infer Finance administrator creation or other role-grant scenarios.
 
+## Native posting-rule authorship and independent publication
+
+Twenty [posting-rule guides](../decks/04-persona-feature-library.md) verify an organization owner without additional book-role grants, a Finance administrator-only author on a separate book and a Finance approver-only reviewer without ownership. The author scopes permit drafts without ledger reading or publication; the reviewer permits independent publication and ledger reading without draft authorship. Book settings and access are configured as prerequisites. Native field close-ups use separate synthetic unsaved replays so the threshold/date and provenance/save regions stay legible.
+
+Each author prepares an unsaved fictional proposal, saves and reopens Draft, reads the independent-publication boundary, compares samples below and at the threshold, and withdraws the initial proposal with a retained reason. A separate later proposal with the same threshold is published by the reviewer. The owner and administrator examples use separate training books; neither initial withdrawn proposal becomes the published replacement.
+
+The owner examples use 5,000 PHP minor units (PHP 50.00), with samples of 4,999 and 5,000. The administrator examples use 7,000 PHP minor units (PHP 70.00), with samples of 6,999 and 7,000. At-threshold comparisons require draft approval, while below-threshold comparisons do not. All captured comparisons precede publication and report no published rule on the proposed date. These values are fictional policy examples and do not create or post journals.
+
+The reviewer’s own guides inspect withdrawn history, compare the owner-book replacement, publish it with a separate review reason, inspect retained Published evidence and distinguish the current empty review queue from All versions. Each author and the reviewer also load a dated published-rule summary. Those current reads are not immutable historical snapshots or external certification; dates, sources and reasons do not establish a real finance policy. Native version history labels recorded timestamps in [Coordinated Universal Time (UTC)](../GLOSSARY.md); guide revision and capture dates use Philippine Time.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

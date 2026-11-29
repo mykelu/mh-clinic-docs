@@ -369,6 +369,18 @@ No. The [numbering guides](decks/04-persona-feature-library.md) retain fictional
 
 The [filing-profile guides](decks/04-persona-feature-library.md) record declared fictional fields and a revision, not independent verification of registration, filing submission or acceptance. The examples do not determine the real status or channel for an organization.
 
+## Accounting rule authors: does Save rule draft publish the threshold?
+
+No. The [posting-rule guides](decks/04-persona-feature-library.md) retain **Draft** separately from **Published**. The owner-only and Finance administrator-only author examples have no publication grant and display the instruction for a different authorized Finance approver. Independent review and publication have their own guide.
+
+## Accounting rule reviewers: does a sample comparison post a journal?
+
+No. Separate [comparison guides](decks/04-persona-feature-library.md) show fictional amounts below and at a draft threshold. The captured examples have no published rule on the proposed date. They report draft approval requirements without publishing a rule or creating a journal.
+
+## Accounting rule reviewers: does an empty review queue mean history is gone?
+
+No. The [queue and history guides](decks/04-persona-feature-library.md) distinguish **Ready for my review** from **All versions**. Withdrawn and Published records remain in history while the current eligible-review queue is empty. A separate later proposal is published; the initial withdrawn proposal is not restored.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
