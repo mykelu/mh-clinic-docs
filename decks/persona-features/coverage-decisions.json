@@ -322,6 +322,82 @@
         "variant": "action"
       },
       "reason": "The source status-save control resolves to Close period for an eligible open period and Reopen period for a closed period. Its principal close path is mapped here; reopening remains a separately exported task with its own form, reason and saved history. Both need configuration authority plus ledger access."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "687de350509f292a4e75",
+          "route": "/statutory",
+          "feature": "Designate statutory reviewer",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Designate a separate statutory reviewer for a book",
+        "variant": "action"
+      },
+      "reason": "This source control is the same verified user task now illustrated with its exact form and retained result. Drafting, independent review, owner designation, current-designation signoff, acceptance and release are distinct; this mapping grants no additional authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3a1c279039d2068097e5",
+          "route": "/statutory",
+          "feature": "Revoke reviewer designation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Revoke a book’s statutory reviewer designation",
+        "variant": "action"
+      },
+      "reason": "This source control is the same verified user task now illustrated with its exact form and retained result. Drafting, independent review, owner designation, current-designation signoff, acceptance and release are distinct; this mapping grants no additional authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9e01e55d50975cd0cc5",
+          "route": "/statutory",
+          "feature": "Record module acceptance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Record module acceptance while release remains pending",
+        "variant": "action"
+      },
+      "reason": "This source control is the same verified user task now illustrated with its exact form and retained result. Drafting, independent review, owner designation, current-designation signoff, acceptance and release are distinct; this mapping grants no additional authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "accountant-signatory",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "58e923cb8aceef15e479",
+          "route": "/statutory",
+          "feature": "Record accountant signoff",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Record accountant signoff with a current statutory designation",
+        "variant": "action"
+      },
+      "reason": "This source control is the same verified user task now illustrated with its exact form and retained result. Drafting, independent review, owner designation, current-designation signoff, acceptance and release are distinct; this mapping grants no additional authority."
     }
   ]
 }

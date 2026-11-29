@@ -28,7 +28,13 @@ function uiText(d,value,html=false){
  const labels=[...new Set([...(d.ui_labels||[]),...defaults])].sort((a,b)=>b.length-a.length);
  const input=html?esc(value):String(value);if(!labels.length)return input;
  const rx=new RegExp(labels.map(v=>(html?esc(v):v).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
- return input.replace(rx,v=>html?'<strong>'+v+'</strong>':'**'+v+'**');
+ let formatted=input.replace(rx,v=>html?'<strong>'+v+'</strong>':'**'+v+'**');
+ for(const term of d.glossary_terms||[]){
+  const label=html?esc(term):term;
+  const printHref=esc(d.glossary_url||'https://github.com/mykelu/mh-clinic-docs/blob/main/GLOSSARY.md');
+  formatted=formatted.split(label).join(html?'<a href="../../../GLOSSARY.md" data-print-href="'+printHref+'">'+label+'</a>':'['+label+'](../../GLOSSARY.md)');
+ }
+ return formatted;
 }
 function hasPhase(p,name,d){const phases=d&&p.guide_phases?.[d.feature];return phases?phases.includes(name):p.phase===name||(Array.isArray(p.phases)&&p.phases.includes(name));}
 function caption(p){return `Synthetic ${p.capture_persona||'training workspace'} capture, ${p.captured||date}. Contact details anonymized; setup values hidden. ${p.shared?'Shared interface example; role-specific access still applies.':''}`;}

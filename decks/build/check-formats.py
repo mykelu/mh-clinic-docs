@@ -31,7 +31,7 @@ def check_document(file,base):
   target=urllib.parse.unquote(target.split('#')[0]);candidate=(file.parent/target).resolve()
   if base!=root and not candidate.suffix:candidate=candidate.with_suffix('.md')
   check(candidate.is_file(),'document link: '+label+' -> '+target)
-for name in ['README.md','INDEX.md','VISUAL_GUIDE.md','FAQ.md','DOCUMENT_REGISTER.md','CHANGELOG.md','decks/04-persona-feature-library.md']:
+for name in ['README.md','INDEX.md','VISUAL_GUIDE.md','FAQ.md','GLOSSARY.md','DOCUMENT_REGISTER.md','CHANGELOG.md','decks/04-persona-feature-library.md']:
  check_document(root/name,root)
 if a.wiki:
  for name in ['Home.md','FAQ.md','Changelog.md','Short-Deck-Library.md']:check_document(a.wiki/name,a.wiki)
@@ -56,6 +56,9 @@ for guide in generated:
   check(bool(re.search(r'^Pages:\s+6$',info,re.M)),'six PDF pages: '+stem)
   plaintext=subprocess.run(['pdftotext',str(pdf),'-'],capture_output=True,text=True,check=True).stdout
   check(guide['feature'] in re.sub(r'\s+',' ',plaintext),'PDF text: '+stem)
+  urls=subprocess.run(['pdfinfo','-url',str(pdf)],capture_output=True,text=True,check=True).stdout
+  check(not re.search(r'file:|/work/|/workspace/|/var/tmp/',urls),'local PDF hyperlink: '+stem)
+  if '](../../GLOSSARY.md)' in text:check('https://github.com/mykelu/mh-clinic-docs/blob/' in urls,'public PDF glossary reference: '+stem)
  with zipfile.ZipFile(lib/'formats'/(stem+'.pptx')) as z:
   names=set(z.namelist());slides=[n for n in names if re.fullmatch(r'ppt/slides/slide\d+\.xml',n)];check(len(slides)==6,'six editable PPTX slides: '+stem)
   runs=0

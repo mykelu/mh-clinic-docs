@@ -2622,6 +2622,167 @@
     "exported": true
   },
   {
+    "plan_key": "98ef5094feeaed71941e",
+    "id": "MHD-DCK-118",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Record a statutory configuration draft",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0118-book-owner-record-a-statutory-configuration-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "24e82f0bc4b39fab2e39",
+    "id": "MHD-DCK-119",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Attach and inspect a draft contribution schedule",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0119-book-owner-attach-and-inspect-a-draft-contribution-schedule.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b3e58a81d876e0715b58",
+    "id": "MHD-DCK-120",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Independently review a statutory configuration draft",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0120-statutory-reviewer-independently-review-a-statutory-configuration-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8f80e97533a0aaea5c82",
+    "id": "MHD-DCK-121",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Designate a separate statutory reviewer for a book",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0121-book-owner-designate-a-separate-statutory-reviewer-for-a-book.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "015d612a5909a82f9d08",
+    "id": "MHD-DCK-122",
+    "persona": "accountant-signatory",
+    "persona_name": "Designated accountant signatory",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Record accountant signoff with a current statutory designation",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0122-accountant-signatory-record-accountant-signoff-with-a-current-statutory-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cf4e9c3ae16d3ecd32a7",
+    "id": "MHD-DCK-123",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Record module acceptance while release remains pending",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0123-statutory-reviewer-record-module-acceptance-while-release-remains-pending.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "db489cf4fc58ab4b821d",
+    "id": "MHD-DCK-124",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Statutory configuration and review evidence",
+    "feature": "Revoke a book’s statutory reviewer designation",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0124-book-owner-revoke-a-book-s-statutory-reviewer-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -31210,33 +31371,6 @@
     "exported": false
   },
   {
-    "plan_key": "687de350509f292a4e75",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Designate statutory reviewer",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "cc767dafeb8d16e2d3c2",
     "id": null,
     "persona": "finance-administrator",
@@ -31244,33 +31378,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Designate statutory reviewer",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3a1c279039d2068097e5",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Revoke reviewer designation",
     "route": "/statutory",
     "variant": "action",
     "content_review": "pending",
@@ -31325,33 +31432,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Add statutory draft",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f9e01e55d50975cd0cc5",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Record module acceptance",
     "route": "/statutory",
     "variant": "action",
     "content_review": "pending",
@@ -31433,33 +31513,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Approve configuration",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "58e923cb8aceef15e479",
-    "id": null,
-    "persona": "accountant-signatory",
-    "persona_name": "Designated accountant signatory",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Record accountant signoff",
     "route": "/statutory",
     "variant": "action",
     "content_review": "pending",

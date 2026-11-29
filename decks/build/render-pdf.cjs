@@ -36,8 +36,12 @@ const crypto=require('node:crypto');const fs=require('node:fs/promises');const p
    await page.setViewportSize({width:360,height:800});
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2))throw new Error('Mobile horizontal overflow: '+name);
    await page.setViewportSize({width:1440,height:1000});
-   // PDF copies contain no local filesystem hyperlinks.
-   await page.locator('a').evaluateAll(els=>els.forEach(e=>e.removeAttribute('href')));
+   // Preserve explicit public documentation references without local file links.
+   await page.locator('a').evaluateAll(els=>els.forEach(e=>{
+    const target=e.dataset.printHref;
+    if(target?.startsWith('https://github.com/mykelu/mh-clinic-docs/blob/'))e.href=target;
+    else e.removeAttribute('href');
+   }));
    await page.pdf({path:full.replace(/\.html$/,'.pdf'),printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
    const fingerprint=await page.locator('meta[name="mh-deck-source"]').getAttribute('content').catch(()=>null);
    if(fingerprint){

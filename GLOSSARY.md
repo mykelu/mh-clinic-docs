@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Visual Guide](VISUAL_GUIDE.md)
 >
-> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Revised:** 25 November 2026
+> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Audience:** All platform personas · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Terms used across the manuals, persona guides, training labs, and decks. Route paths match the application on `mh-clinic` `main` (`cf52f970`).
 
@@ -12,6 +12,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | :--- | :--- |
 | **5Ps** | Formulation lens (presenting, precipitating, predisposing, perpetuating, protective) paired with `SOAP` in institutional notes. |
 | **8-Gate Simulator** | Pre-booking validator for hours, shift, room, credential match, buffer, double-booking, HMO eligibility, and age/consent. Administrators run it from `/admin/configuration#booking-simulator`; live booking is at `/staff/appointments`. |
+| **Accountant signatory** | A task persona using Finance approver access plus a current owner-recorded statutory reviewer designation in the selected book. The signoff example uses another person’s draft and current configuration review; the designation does not verify a real licence by itself. |
 | **ADIME** | Nutrition Care Process note: assessment, diagnosis, intervention, monitoring, and evaluation. Documented in `/professional/appointments/[appointmentId]/nutrition-chart`. |
 | **AG-UI** | Human-in-the-loop AI coordinator workspace at `/staff/ai-coordinator`. |
 | **ANON-xxxx** | Ephemeral helpline session identifier issued after a valid entitlement token. It is not a legal name or login account. |
@@ -25,10 +26,17 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 
 | Term | Meaning |
 | :--- | :--- |
+| **DPO** | Data Protection Officer. The privacy contact for this knowledge base is `dpo@cml-intl.com`; legal conclusions require confirmation with a lawyer or the DPO. |
 | **DSM-5-TR catalog** | The 68-measure APA Section III catalog at `/staff/assessments/dsm5tr`. Assignment and review use `/staff/assessments` and `/professional/assessments`. |
 | **Entitlement gate** | Helpline access control at `/helpline`. A corporate passcode or blinded member token opens an `ANON-xxxx` session. Unentitled visitors see the national crisis deflection card only. |
 | **eRx** | Electronic prescription under RA 6675 (Generics Act), prepared from the professional appointment note or `/staff/prescription-drafts`. |
 | **IHC** | In-house counseling (institutional, typically non-billable). Counselors use `/professional/ihc`; coordinators use `/staff/ihc`. |
+
+## J–L
+
+| Term | Meaning |
+| :--- | :--- |
+| **JSON** | JavaScript Object Notation, a structured text format. The statutory schedule input accepts a reviewed JSON object; amounts labeled minor units must use the selected currency’s minor units. |
 | **k-anonymity** | Disclosure floor for sponsor and institutional reports (`k ≥ 5` unless a higher clinic floor applies). Small cells are suppressed. |
 | **L1–L4** | Helpline acuity bands. `L1` is imminent life safety; `L4` is informational or self-guided. After an `L1` session the responder desk enforces a 15-minute cooldown. |
 | **LOA** | Letter of authorization from an HMO payer, tracked through `/staff/hmo-requests`. |
@@ -60,6 +68,9 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **SOAP** | Subjective, objective, assessment, plan. The versioned clinic note is `MHCLINIC-SOAP/3`. |
 | **SOA / SI / BIR 2307** | Statement of account, sales invoice, and withholding tax certificate in the HMO settlement path. |
 | **Sponsor portal** | Employer or HR aggregate view at `/sponsor-access/[company]/[brand]`. It does not expose individual clinical charts. |
+| **SSS** | Social Security System. The statutory-preparation examples use a fictional contribution schedule; they do not provide current official rates or demonstrate a completed filing. |
+| **Statutory configuration reviewer** | A task persona using Finance approver access in the selected book to review another author’s statutory configuration. Accountant signoff additionally requires a current statutory reviewer designation. |
+| **Statutory reviewer designation** | A book-scoped record made or ended by the book owner for a separate eligible reviewer, with qualification evidence. It is distinct from the reviewer’s Finance approver grant. |
 | **Staff SOP** | Day-to-day staff procedures live in the internal operator documentation. This public knowledge base is the showcase manual set. |
 | **Synthetic data** | Invented training records such as `patient.demo@example.test` or `ANON-9042`. Never use real patient or live credential data here. |
 | **Telehealth room** | Appointment-scoped session at `/telehealth/[appointmentId]`. Clients also prepare from `/client/[brand]/appointments/[appointmentId]/prepare`. |

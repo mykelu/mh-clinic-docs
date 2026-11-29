@@ -149,6 +149,14 @@ The illustrated close and reopen paths use both book-configuration authority and
 
 **View saved close checks** shows the snapshot from the selected historical close. A later reopening remains in history, so compare that snapshot with the current period state and readiness checks. See the [separate history and reopening decks](decks/04-persona-feature-library.md).
 
+## Statutory reviewers: which access does each example use?
+
+The configuration reviewer uses **Finance approver** access in the selected book; accountant signoff additionally requires a current owner-recorded statutory reviewer designation. Reviewers must be separate from the draft author, and only the book owner manages the designation. The [statutory-preparation decks](decks/04-persona-feature-library.md) separate these role combinations and use fictional qualification evidence.
+
+## Finance reviewers: does module acceptance release a statutory edition?
+
+No. **Acceptance recorded · awaiting release** retains acceptance evidence while release remains pending; it does not demonstrate activation or a completed external filing. The [short decks](decks/04-persona-feature-library.md) use fictional inputs; confirm legal requirements with a lawyer or the [Data Protection Officer](GLOSSARY.md).
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
