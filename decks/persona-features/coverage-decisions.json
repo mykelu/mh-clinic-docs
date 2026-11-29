@@ -1854,6 +1854,25 @@
         "variant": "review"
       },
       "reason": "The native source path is documented as a concrete plan-save, dated-milestone or explicitly shared recipient-review task. Separate unsaved preparation, void history, dependent assignment removal and membership-withdrawal guides preserve distinct outcomes. The case account and treating psychologist have separate scopes; training qualifications and coordination records do not establish real clinical authority or care delivery."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "32976fac53135e41f290",
+          "route": "/admin/integration-status",
+          "feature": "Integration status",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/integration-status",
+        "feature": "Read a collection source with no destination receipt",
+        "variant": "review"
+      },
+      "reason": "The source page is decomposed into exact current lookup outcomes for collection, refund and referral sources, with separate local-reference validation and simulated destination retry paths. Combined staff grants are explicit. The Review mapping candidate remains pending; no mapping control is inferred from this lookup."
     }
   ]
 }

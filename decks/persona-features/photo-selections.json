@@ -24237,5 +24237,687 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-brand-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dff2e162f075109df7110a1ec4c58e6721cbb7479d5181a0b6661f9a2c3297b5",
+    "alt": "The native lookup exposes Brand as a separate scope choice.",
+    "guide_features": [
+      "Read a collection source with no destination receipt",
+      "Read a received collection source before posted evidence exists",
+      "Read a posted collection status with bank reconciliation pending",
+      "Read a collection status backed by reconciled linked bank lines",
+      "Read a reversed collection status and its history instruction",
+      "Read a reconciled refund source using its correct reference",
+      "Read an unconfirmed referral delivery before assuming a receipt",
+      "Read a received referral and its verified destination reference",
+      "Read recorded referral follow-up without inferring clinical outcomes",
+      "Correct a refund lookup reference after local validation",
+      "Retry a referral status lookup after a temporary destination failure",
+      "Retry a refund status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Read a collection source with no destination receipt": 0,
+      "Read a received collection source before posted evidence exists": 0,
+      "Read a posted collection status with bank reconciliation pending": 0,
+      "Read a collection status backed by reconciled linked bank lines": 0,
+      "Read a reversed collection status and its history instruction": 0,
+      "Read a reconciled refund source using its correct reference": 0,
+      "Read an unconfirmed referral delivery before assuming a receipt": 0,
+      "Read a received referral and its verified destination reference": 0,
+      "Read recorded referral follow-up without inferring clinical outcomes": 0,
+      "Correct a refund lookup reference after local validation": 0,
+      "Retry a referral status lookup after a temporary destination failure": 0,
+      "Retry a refund status lookup after a temporary destination failure": 0
+    },
+    "guide_phases": {
+      "Read a collection source with no destination receipt": [
+        "detail"
+      ],
+      "Read a received collection source before posted evidence exists": [
+        "detail"
+      ],
+      "Read a posted collection status with bank reconciliation pending": [
+        "detail"
+      ],
+      "Read a collection status backed by reconciled linked bank lines": [
+        "detail"
+      ],
+      "Read a reversed collection status and its history instruction": [
+        "detail"
+      ],
+      "Read a reconciled refund source using its correct reference": [
+        "detail"
+      ],
+      "Read an unconfirmed referral delivery before assuming a receipt": [
+        "detail"
+      ],
+      "Read a received referral and its verified destination reference": [
+        "detail"
+      ],
+      "Read recorded referral follow-up without inferring clinical outcomes": [
+        "detail"
+      ],
+      "Correct a refund lookup reference after local validation": [
+        "detail"
+      ],
+      "Retry a referral status lookup after a temporary destination failure": [
+        "detail"
+      ],
+      "Retry a refund status lookup after a temporary destination failure": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-source-collection-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "86bbc93c8dcbeda9101f5ea487d398a8900bfc67bdd2d02f4b4aeed487ac8c06",
+    "alt": "The native collection lookup contains its source type, fictional reference and separate Check current status action.",
+    "guide_features": [
+      "Read a collection source with no destination receipt",
+      "Read a received collection source before posted evidence exists",
+      "Read a posted collection status with bank reconciliation pending",
+      "Read a collection status backed by reconciled linked bank lines",
+      "Read a reversed collection status and its history instruction"
+    ],
+    "guide_steps": {
+      "Read a collection source with no destination receipt": 1,
+      "Read a received collection source before posted evidence exists": 1,
+      "Read a posted collection status with bank reconciliation pending": 1,
+      "Read a collection status backed by reconciled linked bank lines": 1,
+      "Read a reversed collection status and its history instruction": 1
+    },
+    "guide_phases": {
+      "Read a collection source with no destination receipt": [
+        "entry",
+        "form"
+      ],
+      "Read a received collection source before posted evidence exists": [
+        "entry",
+        "form"
+      ],
+      "Read a posted collection status with bank reconciliation pending": [
+        "entry",
+        "form"
+      ],
+      "Read a collection status backed by reconciled linked bank lines": [
+        "entry",
+        "form"
+      ],
+      "Read a reversed collection status and its history instruction": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-source-referral-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8c11cef27b29ed5123b945b68200e35e8b63fa39987373e911a644a20a336ed4",
+    "alt": "The native referral lookup contains its source type, fictional reference and separate Check current status action.",
+    "guide_features": [
+      "Read an unconfirmed referral delivery before assuming a receipt",
+      "Read a received referral and its verified destination reference",
+      "Read recorded referral follow-up without inferring clinical outcomes",
+      "Retry a referral status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Read an unconfirmed referral delivery before assuming a receipt": 1,
+      "Read a received referral and its verified destination reference": 1,
+      "Read recorded referral follow-up without inferring clinical outcomes": 1,
+      "Retry a referral status lookup after a temporary destination failure": 1
+    },
+    "guide_phases": {
+      "Read an unconfirmed referral delivery before assuming a receipt": [
+        "entry",
+        "form"
+      ],
+      "Read a received referral and its verified destination reference": [
+        "entry",
+        "form"
+      ],
+      "Read recorded referral follow-up without inferring clinical outcomes": [
+        "entry",
+        "form"
+      ],
+      "Retry a referral status lookup after a temporary destination failure": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-source-refund-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9e342bba6b6750c7447c761fe17c2c7c24dfc6c4f529af4260b40b92a9527997",
+    "alt": "The native refund lookup contains its source type, fictional reference and separate Check current status action.",
+    "guide_features": [
+      "Read a reconciled refund source using its correct reference",
+      "Retry a refund status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Read a reconciled refund source using its correct reference": 1,
+      "Retry a refund status lookup after a temporary destination failure": 1
+    },
+    "guide_phases": {
+      "Read a reconciled refund source using its correct reference": [
+        "entry",
+        "form"
+      ],
+      "Retry a refund status lookup after a temporary destination failure": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-collection-not-received-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "29fb0c106f4f84cfb31e7db93cab88e990564c5177360ea55b849c32f6839656",
+    "alt": "The exact fictional Collection payment event native result reads No receipt with its explanatory text.",
+    "guide_features": [
+      "Read a collection source with no destination receipt"
+    ],
+    "guide_steps": {
+      "Read a collection source with no destination receipt": 3
+    },
+    "guide_phases": {
+      "Read a collection source with no destination receipt": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-collection-received-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1a4e77f089c890aa18be1ff83ebacbf05d34d0d4d28af2db425dbc2ee86f076d",
+    "alt": "The exact fictional Collection payment event native result reads Received with its explanatory text.",
+    "guide_features": [
+      "Read a received collection source before posted evidence exists"
+    ],
+    "guide_steps": {
+      "Read a received collection source before posted evidence exists": 3
+    },
+    "guide_phases": {
+      "Read a received collection source before posted evidence exists": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-collection-posted-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f1de5124a85c7173c37baef26c95f7464af17d6b7d05c42dbabd2bb0c8e59e61",
+    "alt": "The exact fictional Collection payment event native result reads Posted with its explanatory text.",
+    "guide_features": [
+      "Read a posted collection status with bank reconciliation pending"
+    ],
+    "guide_steps": {
+      "Read a posted collection status with bank reconciliation pending": 3
+    },
+    "guide_phases": {
+      "Read a posted collection status with bank reconciliation pending": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-collection-reconciled-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d6df0ce445e8bea93895837de6f7cdb75309a1a3adf33b3ac61e69d9b8a105e5",
+    "alt": "The exact fictional Collection payment event native result reads Reconciled with its explanatory text.",
+    "guide_features": [
+      "Read a collection status backed by reconciled linked bank lines"
+    ],
+    "guide_steps": {
+      "Read a collection status backed by reconciled linked bank lines": 3
+    },
+    "guide_phases": {
+      "Read a collection status backed by reconciled linked bank lines": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-collection-reversed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d4c154805e0d4c33a1885cba41ae3538344bbef70fc5db831f89d65719c736db",
+    "alt": "The exact fictional Collection payment event native result reads Reversed with its explanatory text.",
+    "guide_features": [
+      "Read a reversed collection status and its history instruction"
+    ],
+    "guide_steps": {
+      "Read a reversed collection status and its history instruction": 3
+    },
+    "guide_phases": {
+      "Read a reversed collection status and its history instruction": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-reconciled-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d6df0ce445e8bea93895837de6f7cdb75309a1a3adf33b3ac61e69d9b8a105e5",
+    "alt": "The exact fictional Refund reconciliation event native result reads Reconciled with its explanatory text.",
+    "guide_features": [
+      "Read a reconciled refund source using its correct reference",
+      "Correct a refund lookup reference after local validation"
+    ],
+    "guide_steps": {
+      "Read a reconciled refund source using its correct reference": 3,
+      "Correct a refund lookup reference after local validation": 0
+    },
+    "guide_phases": {
+      "Read a reconciled refund source using its correct reference": [
+        "action",
+        "result"
+      ],
+      "Correct a refund lookup reference after local validation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-referral-delivery-unconfirmed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e0e43f0feeefb15d7e0f3428a80d23b29f8199a13e8b79a95a77a158488d96c0",
+    "alt": "The exact fictional Clinic referral native result reads Delivery unconfirmed with its explanatory text.",
+    "guide_features": [
+      "Read an unconfirmed referral delivery before assuming a receipt"
+    ],
+    "guide_steps": {
+      "Read an unconfirmed referral delivery before assuming a receipt": 3
+    },
+    "guide_phases": {
+      "Read an unconfirmed referral delivery before assuming a receipt": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-referral-received-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c1863c221f4be9f5d6d413aeb111b77b0a737648d8bada6b9f8bb8d6735cbd6",
+    "alt": "The exact fictional Clinic referral native result reads Received with its explanatory text. The opaque training referral reference is minimized.",
+    "guide_features": [
+      "Read a received referral and its verified destination reference"
+    ],
+    "guide_steps": {
+      "Read a received referral and its verified destination reference": 3
+    },
+    "guide_phases": {
+      "Read a received referral and its verified destination reference": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-referral-follow-up-recorded-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65c3b456685930ce2015ff8022aff967bb994b21b997f94705b7c75f204637b2",
+    "alt": "The exact fictional Clinic referral native result reads Follow-up recorded with its explanatory text. The opaque training referral reference is minimized.",
+    "guide_features": [
+      "Read recorded referral follow-up without inferring clinical outcomes"
+    ],
+    "guide_steps": {
+      "Read recorded referral follow-up without inferring clinical outcomes": 3
+    },
+    "guide_phases": {
+      "Read recorded referral follow-up without inferring clinical outcomes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-invalid-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "903e20e5e0276cccc9e2744ff6c4f0b1044255099f000dc108c0322ec1bbeb9f",
+    "alt": "The refund lookup initially contains an incompatible fictional collection-reference prefix.",
+    "guide_features": [
+      "Correct a refund lookup reference after local validation"
+    ],
+    "guide_steps": {
+      "Correct a refund lookup reference after local validation": 1
+    },
+    "guide_phases": {
+      "Correct a refund lookup reference after local validation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-invalid-error-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6655e7477f0740abeeab921ef0c7e19e7976eea52df1d1bdbad1ce6df718a93b",
+    "alt": "The native refund validation requests a numeric ID or manual-refund: reference.",
+    "guide_features": [
+      "Correct a refund lookup reference after local validation"
+    ],
+    "guide_steps": {
+      "Correct a refund lookup reference after local validation": 2
+    },
+    "guide_phases": {
+      "Correct a refund lookup reference after local validation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-corrected-input-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9e342bba6b6750c7447c761fe17c2c7c24dfc6c4f529af4260b40b92a9527997",
+    "alt": "The corrected native refund input uses the intended fictional manual-refund: reference.",
+    "guide_features": [
+      "Correct a refund lookup reference after local validation"
+    ],
+    "guide_steps": {
+      "Correct a refund lookup reference after local validation": 3
+    },
+    "guide_phases": {
+      "Correct a refund lookup reference after local validation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-referral-retry-error-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "505a77b55915ec997822bbacaa0969bb7467e83205d285df962940f284a424cc",
+    "alt": "A simulated temporary destination failure clears the previous referral result and asks the user to try again.",
+    "guide_features": [
+      "Retry a referral status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Retry a referral status lookup after a temporary destination failure": 2
+    },
+    "guide_phases": {
+      "Retry a referral status lookup after a temporary destination failure": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-referral-retry-result-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c1863c221f4be9f5d6d413aeb111b77b0a737648d8bada6b9f8bb8d6735cbd6",
+    "alt": "Retrying the same fictional referral source recovers its current native result. Its opaque training reference is minimized.",
+    "guide_features": [
+      "Retry a referral status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Retry a referral status lookup after a temporary destination failure": 3
+    },
+    "guide_phases": {
+      "Retry a referral status lookup after a temporary destination failure": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-retry-error-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "505a77b55915ec997822bbacaa0969bb7467e83205d285df962940f284a424cc",
+    "alt": "A simulated temporary destination failure clears the previous refund result and asks the user to try again.",
+    "guide_features": [
+      "Retry a refund status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Retry a refund status lookup after a temporary destination failure": 2
+    },
+    "guide_phases": {
+      "Retry a refund status lookup after a temporary destination failure": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-integration-status-refund-retry-result-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "company administrator with coordinator and professional staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d6df0ce445e8bea93895837de6f7cdb75309a1a3adf33b3ac61e69d9b8a105e5",
+    "alt": "Retrying the same fictional refund source recovers its current native result.",
+    "guide_features": [
+      "Retry a refund status lookup after a temporary destination failure"
+    ],
+    "guide_steps": {
+      "Retry a refund status lookup after a temporary destination failure": 3
+    },
+    "guide_phases": {
+      "Retry a refund status lookup after a temporary destination failure": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

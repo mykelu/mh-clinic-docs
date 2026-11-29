@@ -86,6 +86,8 @@ Six case-coordination guides distinguish coordinator readiness review from expli
 
 Nine shared-plan and milestone guides distinguish unsaved preparation, persistent saved readback, a psychologist’s read-only recipient view, dated Completed/Voided history, dependent task unassignment and saved membership withdrawal. Plan membership, task assignment, milestone evidence and clinical-history access remain separate; all coordination examples and qualification records are fictional.
 
+Twelve current integration-status guides distinguish collection, refund and referral outcomes from performing financial or referral actions. Separate examples show an invalid refund reference and recovery after a simulated destination read failure, with the same source retained.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

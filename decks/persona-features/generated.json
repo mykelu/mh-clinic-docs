@@ -3198,5 +3198,125 @@
     "area": "Shared care plans and hardship milestones",
     "photo_count": 2,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-324",
+    "name": "0324-company-administrator-read-a-collection-source-with-no-destination-receipt",
+    "persona": "company-administrator",
+    "feature": "Read a collection source with no destination receipt",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-325",
+    "name": "0325-company-administrator-read-a-received-collection-source-before-posted-evidence-exists",
+    "persona": "company-administrator",
+    "feature": "Read a received collection source before posted evidence exists",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-326",
+    "name": "0326-company-administrator-read-a-posted-collection-status-with-bank-reconciliation-pending",
+    "persona": "company-administrator",
+    "feature": "Read a posted collection status with bank reconciliation pending",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-327",
+    "name": "0327-company-administrator-read-a-collection-status-backed-by-reconciled-linked-bank-lines",
+    "persona": "company-administrator",
+    "feature": "Read a collection status backed by reconciled linked bank lines",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-328",
+    "name": "0328-company-administrator-read-a-reversed-collection-status-and-its-history-instruction",
+    "persona": "company-administrator",
+    "feature": "Read a reversed collection status and its history instruction",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-329",
+    "name": "0329-company-administrator-read-a-reconciled-refund-source-using-its-correct-reference",
+    "persona": "company-administrator",
+    "feature": "Read a reconciled refund source using its correct reference",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-330",
+    "name": "0330-company-administrator-read-an-unconfirmed-referral-delivery-before-assuming-a-receipt",
+    "persona": "company-administrator",
+    "feature": "Read an unconfirmed referral delivery before assuming a receipt",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-331",
+    "name": "0331-company-administrator-read-a-received-referral-and-its-verified-destination-reference",
+    "persona": "company-administrator",
+    "feature": "Read a received referral and its verified destination reference",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-332",
+    "name": "0332-company-administrator-read-recorded-referral-follow-up-without-inferring-clinical-outcomes",
+    "persona": "company-administrator",
+    "feature": "Read recorded referral follow-up without inferring clinical outcomes",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-333",
+    "name": "0333-company-administrator-correct-a-refund-lookup-reference-after-local-validation",
+    "persona": "company-administrator",
+    "feature": "Correct a refund lookup reference after local validation",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-334",
+    "name": "0334-company-administrator-retry-a-referral-status-lookup-after-a-temporary-destination-failure",
+    "persona": "company-administrator",
+    "feature": "Retry a referral status lookup after a temporary destination failure",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-335",
+    "name": "0335-company-administrator-retry-a-refund-status-lookup-after-a-temporary-destination-failure",
+    "persona": "company-administrator",
+    "feature": "Retry a refund status lookup after a temporary destination failure",
+    "application": "Clinic",
+    "area": "Current integration status lookup",
+    "photo_count": 4,
+    "slide_count": 6
   }
 ]

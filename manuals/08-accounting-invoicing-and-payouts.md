@@ -146,6 +146,12 @@ The [settlement guides](../decks/04-persona-feature-library.md) distinguish a mi
 
 Three [no-withholding guides](../decks/04-persona-feature-library.md) follow a separate fictional receivable with a 1,000-minor-unit PHP deposit and zero withholding. Preparation leaves **Withholding receivable account** unselected; independent review requests a **Review reason** without certificate fields. Posting retains cash debit and receivable credit of PHP 10.00, with one payment allocation and zero open balance. The earlier withholding example remains separate. These conditional controls do not determine legal withholding treatment or authenticate a real deposit; the matching file is a synthetic fixture rather than a demonstrated Clinic export.
 
+## Current collection and refund status lookup
+
+The [integration-status guides](../decks/04-persona-feature-library.md) read exact fictional collection and refund sources on `/admin/integration-status`. **No receipt**, **Received**, **Posted**, **Reconciled** and **Reversed** are separate current observations. **Posted** describes a linked posted journal with bank reconciliation pending; **Reconciled** describes bank lines of that linked journal matched to a reconciled statement. **Reversed** directs the reader to Accounting journal history after a separate fictional correction.
+
+A refund uses its numeric source ID or `manual-refund:` reference; a collection uses its numeric ID or `manual-payment:` reference. Local prefix validation and recovery after a simulated temporary destination failure have separate guides. Lookup does not execute a refund, record payment, post or replace a journal, perform bank reconciliation or independently authenticate a real bank transfer. The captured account’s administrator, coordinator and professional grants are explicit.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

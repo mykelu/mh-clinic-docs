@@ -305,6 +305,22 @@ No. The [milestone guides](decks/04-persona-feature-library.md) retain the origi
 
 In the [withdrawal example](decks/04-persona-feature-library.md), the recipient’s refreshed page shows no shared plan for that client. The manager retains the changed plan and an unassigned task; this does not demonstrate revoked clinical-history access, deleted tasks or restored sharing.
 
+## Company administrators: does checking integration status deliver or post a source?
+
+No. The [current-status guides](decks/04-persona-feature-library.md) read separately configured fictional evidence for the selected brand and exact collection, refund or referral source. They do not deliver the source, post a journal, reconcile a bank statement or record customer relationship management (CRM) follow-up.
+
+## Company administrators: are No receipt, Posted and Reconciled equivalent?
+
+No. **No receipt** means the destination has no receipt for this source, while **Posted** means a current posted journal is linked and bank reconciliation is pending. **Reconciled** concerns the linked journal’s bank lines, as explained in the [separate outcome guides](decks/04-persona-feature-library.md); none independently authenticates a real bank transfer.
+
+## Company administrators: should I change the source after a temporary lookup failure?
+
+The [retry guides](decks/04-persona-feature-library.md) retain the same fictional source while the earlier result clears, then recover its current result after a simulated temporary fault. Read the message and check the intended scope before retrying; a failed lookup does not establish a changed financial record or an unreceived referral.
+
+## Company administrators: can I use a collection reference for a refund lookup?
+
+The [refund validation guide](decks/04-persona-feature-library.md) shows the instruction to enter a numeric ID or a **manual-refund:** reference. Correcting the input does not execute a refund or guarantee any particular current status.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

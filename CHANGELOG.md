@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Current integration-status guides
+
+- Updated the wiki integration-status front door, FAQ, sidebar and changelog in wiki commit `b406fd993bcb6c261e621963a472e20a89cd38d2`.
+- Added twelve collection, refund and referral lookup guides with 20 reviewed synthetic captures. Current outcome meanings, local refund-reference validation and simulated destination-read recovery remain separate from performing delivery, financial posting, bank reconciliation or CRM follow-up. The captured account’s combined staff grants remain explicit.
+- Consolidated one source page into one checked task, bringing reviewed totals to 117 source entries and 90 checked tasks. The library now contains 332 checked decks and 870 reviewed captures; the 1,414-path plan retains 1,082 pending candidates. The separate mapping candidate is not treated as a lookup control.
+
 ## 30 November 2026: Shared-plan and milestone guides
 
 - Updated the wiki shared-plan front door, FAQ, sidebar and changelog in wiki commit `3beca5ca8793c12f7b1fe4dd0b5ef14261b76058`.

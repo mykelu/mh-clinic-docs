@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](02-scheduling-and-hmo-operations.md) · [Front-Desk Guide](../personas/02-front-desk-coordinator.md) · [Case Manager Guide](../personas/07-case-manager-and-safety-responder.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-09` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-09` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -78,6 +78,10 @@ Used for wellness talks, screening drives, and sponsored organizational events:
 ## 5. Privacy & Compliance Guardrails (`RA 10173`)
 - **Minimal Intake Data:** Inquiry records store contact and scheduling preferences only — **never** full clinical histories before informed consent is signed.
 - **Zero-PII Helpline Separation:** Anonymous `/helpline` callers (`ANON-xxxx`) are **never** pushed into `/staff/inquiries` unless the caller explicitly opts in to a warm clinic referral.
+
+## Reading a referral’s current connected status
+
+The [current referral-status guides](../decks/04-persona-feature-library.md) distinguish **Delivery unconfirmed**, **Received** and **Follow-up recorded** for the selected brand and exact fictional Clinic inquiry ID. A returned customer relationship management (CRM) reference belongs to that source; receiving it does not establish client contact, treatment or consultation completion. The lookup reads separately configured evidence and does not send the referral or record CRM follow-up. A separate retry guide retains the same source during a simulated temporary destination read failure.
 
 ---
 

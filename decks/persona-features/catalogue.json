@@ -17698,6 +17698,582 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-collection-not_received",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a collection source with no destination receipt",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Collection payment event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-payment: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read No receipt and its explanatory text. The destination has no receipt for this source. This does not establish that no real payment occurred or that retrying delivery is appropriate."
+      ],
+      "result": "The native current lookup shows No receipt for this exact fictional source. The destination has no receipt for this source. This does not establish that no real payment occurred or that retrying delivery is appropriate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-collection-received",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a received collection source before posted evidence exists",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Collection payment event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-payment: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Received and its explanatory text. The destination received this item. Receipt alone does not establish an accepted source, a linked posted journal or bank reconciliation."
+      ],
+      "result": "The native current lookup shows Received for this exact fictional source. The destination received this item. Receipt alone does not establish an accepted source, a linked posted journal or bank reconciliation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-collection-posted",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a posted collection status with bank reconciliation pending",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Collection payment event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-payment: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Posted and its explanatory text. Accounting linked a current posted journal and bank reconciliation is pending. This lookup does not post the journal or perform reconciliation."
+      ],
+      "result": "The native current lookup shows Posted for this exact fictional source. Accounting linked a current posted journal and bank reconciliation is pending. This lookup does not post the journal or perform reconciliation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-collection-reconciled",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a collection status backed by reconciled linked bank lines",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Collection payment event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-payment: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Reconciled and its explanatory text. The displayed definition says every bank line of the linked Accounting journal is matched to a reconciled statement. It concerns that current linked journal, not independent verification of a real bank transfer."
+      ],
+      "result": "The native current lookup shows Reconciled for this exact fictional source. The displayed definition says every bank line of the linked Accounting journal is matched to a reconciled statement. It concerns that current linked journal, not independent verification of a real bank transfer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-collection-reversed",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a reversed collection status and its history instruction",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Collection payment event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-payment: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Reversed and its explanatory text. Accounting reversed the linked journal. Review the journal history in Accounting. This guide illustrates the status after a separate fictional correction; it does not perform that correction or teach replacement posting."
+      ],
+      "result": "The native current lookup shows Reversed for this exact fictional source. Accounting reversed the linked journal. Review the journal history in Accounting. This guide illustrates the status after a separate fictional correction; it does not perform that correction or teach replacement posting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-refund-reconciled",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a reconciled refund source using its correct reference",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Refund reconciliation event in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric source ID or its full manual-refund: export reference. Keep collection and refund references distinct. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Reconciled and its explanatory text. The displayed definition concerns matched bank lines of the current linked Accounting journal. The underlying refund reconciliation event is a prerequisite; checking status neither executes a refund nor authenticates a real bank transfer."
+      ],
+      "result": "The native current lookup shows Reconciled for this exact fictional source. The displayed definition concerns matched bank lines of the current linked Accounting journal. The underlying refund reconciliation event is a prerequisite; checking status neither executes a refund nor authenticates a real bank transfer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-referral-delivery_unconfirmed",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read an unconfirmed referral delivery before assuming a receipt",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Clinic referral in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric Clinic inquiry ID from the fictional source. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Delivery unconfirmed and its explanatory text. Clinic has no confirmed referral delivery for this connection. This does not prove that a person was contacted or that re-submitting a referral is appropriate."
+      ],
+      "result": "The native current lookup shows Delivery unconfirmed for this exact fictional source. Clinic has no confirmed referral delivery for this connection. This does not prove that a person was contacted or that re-submitting a referral is appropriate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer. Exported images minimize the opaque referral reference; do not copy the placeholder.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-referral-received",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read a received referral and its verified destination reference",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Clinic referral in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric Clinic inquiry ID from the fictional source. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Received and its explanatory text. The destination received the fictional referral and the native result includes its CRM referral reference. Receipt and the reference do not establish completed follow-up or a clinical referral outcome."
+      ],
+      "result": "The native current lookup shows Received for this exact fictional source. The destination received the fictional referral and the native result includes its CRM referral reference. Receipt and the reference do not establish completed follow-up or a clinical referral outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer. Exported images minimize the opaque referral reference; do not copy the placeholder.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-referral-follow_up_recorded",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Read recorded referral follow-up without inferring clinical outcomes",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the intended brand and source type",
+        "Check the exact fictional source reference",
+        "Read the current result and its specific meaning"
+      ],
+      "steps": [
+        "Open Integration status with the current authorized account. Confirm Brand and choose Clinic referral in Source type. The fictional source and its connected evidence already exist; these steps do not create them.",
+        "Use the numeric Clinic inquiry ID from the fictional source. Select Check current status. The native lookup uses the selected brand and exact source, then repeats the same read to check the current result.",
+        "Read Follow-up recorded and its explanatory text. CRM recorded follow-up on this referral. Keep the returned referral reference with the intended source. This status does not say that treatment occurred, that the client was reached or that a consultation was completed."
+      ],
+      "result": "The native current lookup shows Follow-up recorded for this exact fictional source. CRM recorded follow-up on this referral. Keep the returned referral reference with the intended source. This status does not say that treatment occurred, that the client was reached or that a consultation was completed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer. Exported images minimize the opaque referral reference; do not copy the placeholder.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-refund-validation",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Correct a refund lookup reference after local validation",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the refund source type and inspect the entered prefix",
+        "Read the validation message before changing the source",
+        "Enter the correct refund reference and check again"
+      ],
+      "steps": [
+        "Select Refund reconciliation event for the intended brand. The example first contains a collection reference beginning with manual-payment:, which does not identify this refund source.",
+        "Select Check current status and read the instruction to enter a numeric ID or a reference beginning with manual-refund:. This local input check does not submit a status request or change financial evidence.",
+        "Replace the value with the intended fictional manual-refund: reference and select Check current status. This sequence reads Reconciled for its separately configured evidence; correcting a prefix alone does not guarantee that status."
+      ],
+      "result": "The corrected fictional refund reference returns its current Reconciled result. Validation and correction do not execute a refund, configure a mapping or reconcile a bank statement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-referral-retry",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Retry a referral status lookup after a temporary destination failure",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start with the intended source already entered",
+        "Read the temporary verification failure",
+        "Retry the same source and inspect the recovered result"
+      ],
+      "steps": [
+        "Use the intended brand and referral source reference. The example already has readable fictional connected evidence; the native scenario then simulates a temporary destination failure.",
+        "Select Check current status. Read The destination could not verify the current status. Try again. The earlier result is cleared while the entered source remains available; this is a failed read, not a changed financial or referral record.",
+        "Keep the same source and select Check current status again after the simulated fault clears. The native check recovers Received with its verified CRM referral reference. Do not interpret that outcome as automatic repair of every unavailable connection."
+      ],
+      "result": "The same fictional source is retained and its current result is readable after retry: Received with its verified CRM referral reference. No source delivery, financial correction or CRM outcome is performed by this lookup.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer. Exported images minimize the opaque referral reference; do not copy the placeholder.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "integration-status-task-refund-retry",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "the selected training company, brand, source type and exact fictional source reference",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Retry a refund status lookup after a temporary destination failure",
+      "area": "Current integration status lookup",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start with the intended source already entered",
+        "Read the temporary verification failure",
+        "Retry the same source and inspect the recovered result"
+      ],
+      "steps": [
+        "Use the intended brand and refund source reference. The example already has readable fictional connected evidence; the native scenario then simulates a temporary destination failure.",
+        "Select Check current status. Read The destination could not verify the current status. Try again. The earlier result is cleared while the entered source remains available; this is a failed read, not a changed financial or referral record.",
+        "Keep the same source and select Check current status again after the simulated fault clears. The native check recovers Reconciled with its linked-bank-line explanation. Do not interpret that outcome as automatic repair of every unavailable connection."
+      ],
+      "result": "The same fictional source is retained and its current result is readable after retry: Reconciled with its linked-bank-line explanation. No source delivery, financial correction or CRM outcome is performed by this lookup.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic lookup account has administrator, coordinator and professional staff grants. It is not an isolated-role example. Fictional Clinic records and connected Accounting and customer relationship management (CRM) evidence are already configured in a disposable training scenario. Checking status reads current evidence; it does not deliver a source, create or post a journal, reconcile a bank statement, record a CRM follow-up or perform a real transfer.",
+      "ui_labels": [
+        "Integration status",
+        "Brand",
+        "Source type",
+        "Collection payment event ID",
+        "Refund reconciliation event ID",
+        "Clinic referral ID",
+        "Check current status",
+        "No receipt",
+        "Received",
+        "Posted",
+        "Reconciled",
+        "Reversed",
+        "Delivery unconfirmed",
+        "Follow-up recorded"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

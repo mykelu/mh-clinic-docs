@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Getting Started & MFA](../manuals/01-getting-started-and-mfa.md) · [Reporting & Analytics](../manuals/06-reporting-and-analytics-guide.md) · [Onboarding Checklist](../training/02-content-and-data-onboarding-checklist.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -111,6 +111,10 @@ Use the [short deck library](../decks/04-persona-feature-library.md) to distingu
 ## Protocol draft preparation
 
 Use the [protocol-reference decks](../decks/04-persona-feature-library.md) to prepare a fictional source-backed draft for separate clinical review. The administrator preparation view has a draft-save control; publication and retirement use the separate authorized clinical review workflow. These workspace examples do not infer every permission a dual-role account may have.
+
+## Reading current connected-source status
+
+Twelve [integration-status guides](../decks/04-persona-feature-library.md) distinguish exact collection, refund and referral outcomes on `/admin/integration-status`. Confirm the brand, source type and intended fictional reference before **Check current status**. The illustrated account has administrator, coordinator and professional staff grants; it is not an isolated-role example. Separate refund-reference validation and simulated destination-failure recovery preserve the distinction between reading evidence and performing delivery, posting, bank reconciliation or referral follow-up.
 
 ---
 
