@@ -19737,5 +19737,465 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The native access card identifies the exact grant combination used for this separate no-withholding example.",
+    "guide_features": [
+      "Prepare a separate HMO settlement with zero withholding",
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Prepare a separate HMO settlement with zero withholding": 1,
+      "Post a reviewed no-withholding settlement and read its single allocation": 1
+    },
+    "guide_phases": {
+      "Prepare a separate HMO settlement with zero withholding": [
+        "entry"
+      ],
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The native context identifies the fictional selected book.",
+    "guide_features": [
+      "Prepare a separate HMO settlement with zero withholding",
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Prepare a separate HMO settlement with zero withholding": 0,
+      "Post a reviewed no-withholding settlement and read its single allocation": 0
+    },
+    "guide_phases": {
+      "Prepare a separate HMO settlement with zero withholding": [
+        "detail"
+      ],
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The native access card identifies the exact grant combination used for this separate no-withholding example.",
+    "guide_features": [
+      "Review an HMO settlement whose details record no withholding"
+    ],
+    "guide_steps": {
+      "Review an HMO settlement whose details record no withholding": 1
+    },
+    "guide_phases": {
+      "Review an HMO settlement whose details record no withholding": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The native context identifies the fictional selected book.",
+    "guide_features": [
+      "Review an HMO settlement whose details record no withholding"
+    ],
+    "guide_steps": {
+      "Review an HMO settlement whose details record no withholding": 0
+    },
+    "guide_phases": {
+      "Review an HMO settlement whose details record no withholding": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-prepare-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "73e19a8aad58d35917600624e173e37542c3a00e579b67b9daf9d8bec2155d17",
+    "alt": "The matching separate file and posted receivable are selected while the withholding account remains unselected.",
+    "guide_features": [
+      "Prepare a separate HMO settlement with zero withholding"
+    ],
+    "guide_steps": {
+      "Prepare a separate HMO settlement with zero withholding": 2
+    },
+    "guide_phases": {
+      "Prepare a separate HMO settlement with zero withholding": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-prepare-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native zero-withholding draft save confirms Record saved.",
+    "guide_features": [
+      "Prepare a separate HMO settlement with zero withholding"
+    ],
+    "guide_steps": {
+      "Prepare a separate HMO settlement with zero withholding": 3
+    },
+    "guide_phases": {
+      "Prepare a separate HMO settlement with zero withholding": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-draft-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "85506339f75878908a9e87096e743b632fd231be3653aa378cf917aeac072240",
+    "alt": "After reload, the separate settlement remains Draft with deposit 1000 and withholding 0 minor units.",
+    "guide_features": [
+      "Prepare a separate HMO settlement with zero withholding"
+    ],
+    "guide_steps": {
+      "Prepare a separate HMO settlement with zero withholding": 0
+    },
+    "guide_phases": {
+      "Prepare a separate HMO settlement with zero withholding": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-review-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1e8d850f90d5240b22255e50e22df65c0ea145099c53459ad3f60d021d303e45",
+    "alt": "The zero-withholding independent-review form contains a reason without payer, certificate-reference or certificate-period fields.",
+    "guide_features": [
+      "Review an HMO settlement whose details record no withholding"
+    ],
+    "guide_steps": {
+      "Review an HMO settlement whose details record no withholding": 2
+    },
+    "guide_phases": {
+      "Review an HMO settlement whose details record no withholding": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-review-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native independent reason-only review confirms Record saved.",
+    "guide_features": [
+      "Review an HMO settlement whose details record no withholding"
+    ],
+    "guide_steps": {
+      "Review an HMO settlement whose details record no withholding": 3
+    },
+    "guide_phases": {
+      "Review an HMO settlement whose details record no withholding": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-review-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "56934c44f78636564141d92aa7ac8953c469e5a4941249d0468ad14ec627cd30",
+    "alt": "After reload, the separate zero-withholding settlement retains Review recorded.",
+    "guide_features": [
+      "Review an HMO settlement whose details record no withholding"
+    ],
+    "guide_steps": {
+      "Review an HMO settlement whose details record no withholding": 0
+    },
+    "guide_phases": {
+      "Review an HMO settlement whose details record no withholding": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-post-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a76d9eaaf9626c12fcaaf528d353c6220a8e1f200612e1cec5174b379001808f",
+    "alt": "The posting confirmation names the intended separate no-withholding receivable and exact amount.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 1
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "split",
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-post-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The native zero-withholding journal posting confirms Journal posted.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 0
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-posted-journal-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f7d5e82bf54c5a028103ce2a4a0cec27319f7464d50bf0e679e024440f693e96",
+    "alt": "The posted journal has exactly cash debit and receivable credit lines, with no withholding line.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 0
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-posted-settlement-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "42e5ede1f59de7e81d0f0cec90258a4d53018e2c08bbba5efa93061cc7a83f1f",
+    "alt": "The reloaded separate settlement is Posted with deposit 1000 and withholding 0.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 0
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-settled-document-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "16c6bc35ebda80d0adf55301ee55ad9a5637f24e7ba11105274741c01ef26829",
+    "alt": "The separate original receivable has zero open balance after its single payment allocation.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 0
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-zero-allocation-history-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "553c8384ba74c85cd989a12fc78a97765f518ab700dd4e2772ffa7188f4f0a3c",
+    "alt": "The retained settlement history contains one PHP 10.00 payment and no credit allocation.",
+    "guide_features": [
+      "Post a reviewed no-withholding settlement and read its single allocation"
+    ],
+    "guide_steps": {
+      "Post a reviewed no-withholding settlement and read its single allocation": 3
+    },
+    "guide_phases": {
+      "Post a reviewed no-withholding settlement and read its single allocation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

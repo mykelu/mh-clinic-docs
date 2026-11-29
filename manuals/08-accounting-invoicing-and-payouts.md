@@ -142,6 +142,10 @@ The [access guides](../decks/04-persona-feature-library.md) separately verify ow
 
 The [settlement guides](../decks/04-persona-feature-library.md) distinguish a missing posted receivable and a mismatched-file stop from saving a matching settlement draft. The preparer’s unavailable review control has its own guide; another authorized account records independent evidence review, leaving the journal **Review recorded** until a separate posting action. In the fictional example, posting retains payment 980 and credit 20 minor units against the 1,000-minor-unit receivable, leaving zero open. The matching file is a synthetic fixture, not a demonstrated Clinic export, real deposit confirmation or verified tax certificate.
 
+## Separate HMO settlement with no withholding
+
+Three [no-withholding guides](../decks/04-persona-feature-library.md) follow a separate fictional receivable with a 1,000-minor-unit PHP deposit and zero withholding. Preparation leaves **Withholding receivable account** unselected; independent review requests a **Review reason** without certificate fields. Posting retains cash debit and receivable credit of PHP 10.00, with one payment allocation and zero open balance. The earlier withholding example remains separate. These conditional controls do not determine legal withholding treatment or authenticate a real deposit; the matching file is a synthetic fixture rather than a demonstrated Clinic export.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

@@ -233,6 +233,10 @@ The [isolated-access guides](decks/04-persona-feature-library.md) show owner-onl
 
 No. The [HMO settlement guides](decks/04-persona-feature-library.md) separate draft preparation, independent evidence review and posting with retained document allocations. Their settlement file and references are fictional; the example does not demonstrate a Clinic export, authenticate a real deposit or establish tax-credit eligibility.
 
+## Accounting users: what changes when the reviewed settlement records zero withholding?
+
+The [separate no-withholding guides](decks/04-persona-feature-library.md) show preparation without a selected withholding account, independent review without certificate fields and posting with one payment allocation. Their matching file is synthetic; the example does not decide legal withholding treatment or authenticate real deposit evidence.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

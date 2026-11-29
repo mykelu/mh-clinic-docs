@@ -6164,6 +6164,75 @@
     "exported": true
   },
   {
+    "plan_key": "5e843c9c300eb8df0ccd",
+    "id": "MHD-DCK-272",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "HMO settlement without withholding",
+    "feature": "Prepare a separate HMO settlement with zero withholding",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0272-bookkeeper-prepare-a-separate-hmo-settlement-with-zero-withholding.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "21a25f97c18dd50a1b42",
+    "id": "MHD-DCK-273",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "HMO settlement without withholding",
+    "feature": "Review an HMO settlement whose details record no withholding",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0273-finance-approver-review-an-hmo-settlement-whose-details-record-no-withholding.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "09bbeadf05d9b361eb0a",
+    "id": "MHD-DCK-274",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "HMO settlement without withholding",
+    "feature": "Post a reviewed no-withholding settlement and read its single allocation",
+    "route": "/finance-intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0274-bookkeeper-post-a-reviewed-no-withholding-settlement-and-read-its-single-allocation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",

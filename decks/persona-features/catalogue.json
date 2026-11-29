@@ -14826,6 +14826,171 @@
         "UTC"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-zero-task-prepare",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "a separate fictional invoice whose reviewed details record zero withholding",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Prepare a separate HMO settlement with zero withholding",
+      "area": "HMO settlement without withholding",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the separate posted receivable and reviewed file",
+        "Choose the accounting date and cash destination",
+        "Save and reload the zero-withholding draft"
+      ],
+      "steps": [
+        "Open the settlement workspace for the separate fictional SYNTHETIC-HMO-NO-WITHHOLDING receivable after its sale is accepted, posted and linked. These are prerequisites; this example is not an edit of the earlier withholding settlement. The preparer has ownership plus Bookkeeper and Payroll operator grants.",
+        "Expand Prepare HMO settlement draft. Choose synthetic-hmo-no-withholding.json, the intended Posted receivable, Accounting date and 1000 · Cash for Bank account. Leave Withholding receivable account unselected in this matching zero-withholding case. The file’s deposit is 1,000 and withholding is 0 minor units.",
+        "Select Prepare HMO settlement draft and read Record saved. Reload and inspect Settlement journals: the separate row remains Draft with deposit 1,000 and withholding 0. Independent review and posting remain separate steps."
+      ],
+      "result": "The retained draft records zero withholding without selecting a withholding account. It does not establish a legal withholding exemption, confirm real deposit evidence or post the journal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This separate health maintenance organization (HMO) example uses a matching synthetic JavaScript Object Notation (JSON) fixture, not a demonstrated Clinic export. Its reviewed details record a 1,000-minor-unit PHP deposit and zero withholding. A real workflow uses the reviewed file downloaded from the intended issued Clinic invoice. This guide does not decide whether withholding is legally required or authenticate a real deposit. Native record dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "HMO settlement",
+        "Prepare HMO settlement draft",
+        "Clinic settlement details (JSON)",
+        "Posted receivable",
+        "Accounting date",
+        "Bank account",
+        "Withholding receivable account",
+        "Record saved.",
+        "Settlement journals",
+        "Draft",
+        "Approve HMO settlement",
+        "Review reason",
+        "Review recorded",
+        "Open journal",
+        "Post journal",
+        "Confirm posting",
+        "Journal posted.",
+        "Posted",
+        "View settlements"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "JSON",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-zero-task-review",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "a separate fictional invoice whose reviewed details record zero withholding",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Review an HMO settlement whose details record no withholding",
+      "area": "HMO settlement without withholding",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the other preparer’s zero-withholding draft",
+        "Review the amount and enter the independent reason",
+        "Save and reload the distinct review-recorded state"
+      ],
+      "steps": [
+        "Open the separate intended HMO settlement as the independent reviewer. This account has Finance approver and Payroll operator grants without ownership. Confirm deposit 1,000 and withholding 0 minor units against the reviewed details; the reviewer did not prepare this draft.",
+        "Expand Approve HMO settlement. This zero-withholding form offers Review reason without Payer reference, Withholding certificate reference or Certificate period end fields. Enter Synthetic full-deposit evidence reviewed without withholding. The form’s shape does not determine whether zero withholding is correct for a real invoice.",
+        "Select Approve HMO settlement and read Record saved. Reload and verify Review recorded with deposit 1,000 and withholding 0 in Settlement journals. The subsequent posting is a separate action."
+      ],
+      "result": "The independent review is retained without certificate fields in this recorded zero-withholding case. It does not post the journal or establish a real tax or evidence determination.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This separate health maintenance organization (HMO) example uses a matching synthetic JavaScript Object Notation (JSON) fixture, not a demonstrated Clinic export. Its reviewed details record a 1,000-minor-unit PHP deposit and zero withholding. A real workflow uses the reviewed file downloaded from the intended issued Clinic invoice. This guide does not decide whether withholding is legally required or authenticate a real deposit. Native record dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "HMO settlement",
+        "Prepare HMO settlement draft",
+        "Clinic settlement details (JSON)",
+        "Posted receivable",
+        "Accounting date",
+        "Bank account",
+        "Withholding receivable account",
+        "Record saved.",
+        "Settlement journals",
+        "Draft",
+        "Approve HMO settlement",
+        "Review reason",
+        "Review recorded",
+        "Open journal",
+        "Post journal",
+        "Confirm posting",
+        "Journal posted.",
+        "Posted",
+        "View settlements"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "JSON",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "hmo-zero-task-post",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "a separate fictional invoice whose reviewed details record zero withholding",
+      "application": "Accounting",
+      "route": "/finance-intake",
+      "feature": "Post a reviewed no-withholding settlement and read its single allocation",
+      "area": "HMO settlement without withholding",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the separately reviewed journal and its confirmation",
+        "Confirm posting for the intended zero-withholding settlement",
+        "Inspect the two journal lines and single retained payment"
+      ],
+      "steps": [
+        "After independent review, open this separate settlement’s Open journal link. Select Post journal and inspect the confirmation for SYNTHETIC-HMO-NO-WITHHOLDING before confirming. This example does not post an unreviewed draft.",
+        "Choose Confirm posting for the exact intended journal and read Journal posted. Reload the HMO settlement workspace and confirm Posted with deposit 1,000 and withholding 0 minor units.",
+        "Inspect the posted journal: cash debit PHP 10.00 and receivable credit PHP 10.00 are its two lines. The receivable’s View settlements history retains one payment of 1,000 minor units and no withholding-credit allocation, leaving zero open. This separate example does not modify the earlier withholding case."
+      ],
+      "result": "The posted settlement retains one payment allocation and no withholding-credit line or allocation. These internal accounting records do not prove an external bank movement or legal withholding treatment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This separate health maintenance organization (HMO) example uses a matching synthetic JavaScript Object Notation (JSON) fixture, not a demonstrated Clinic export. Its reviewed details record a 1,000-minor-unit PHP deposit and zero withholding. A real workflow uses the reviewed file downloaded from the intended issued Clinic invoice. This guide does not decide whether withholding is legally required or authenticate a real deposit. Native record dates use Coordinated Universal Time (UTC); revision and capture dates use Philippine Time.",
+      "ui_labels": [
+        "HMO settlement",
+        "Prepare HMO settlement draft",
+        "Clinic settlement details (JSON)",
+        "Posted receivable",
+        "Accounting date",
+        "Bank account",
+        "Withholding receivable account",
+        "Record saved.",
+        "Settlement journals",
+        "Draft",
+        "Approve HMO settlement",
+        "Review reason",
+        "Review recorded",
+        "Open journal",
+        "Post journal",
+        "Confirm posting",
+        "Journal posted.",
+        "Posted",
+        "View settlements"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "JSON",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

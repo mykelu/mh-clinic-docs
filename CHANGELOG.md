@@ -8,6 +8,9 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added three separate no-withholding HMO settlement guides with 16 reviewed synthetic captures. Preparation, independent reason-only review and posting with two journal lines and one payment allocation remain distinct steps. The matching file is fictional and does not establish real deposit evidence or legal withholding treatment.
+- Updated the wiki no-withholding front door, FAQ, sidebar and changelog in wiki commit `537c466246c0`.
+
 - Added six HMO settlement guides with 21 reviewed synthetic captures. Missing receivables, mismatched files, retained drafts, independent evidence review and posting with exact allocations remain separate outcomes. The matching file and evidence references are fictional.
 - Updated the wiki settlement-stage front door, FAQ, sidebar and changelog in wiki commit `6e507481a3c8`.
 - Consolidated two additional source controls into checked tasks, bringing the reviewed totals to 99 source entries and 73 checked tasks.
