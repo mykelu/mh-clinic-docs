@@ -1506,6 +1506,44 @@
         "variant": "review"
       },
       "reason": "Native access cards and selected-book API capabilities verify this isolated ownership or book-role case, including the retained fictional source/receipt and actual controls. Combined owner-plus-Bookkeeper and Finance-approver-plus-Auditor cases are not used to infer isolated access. Fixture source creation/staging predates the current access walkthrough."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "af622934d904293e4857",
+          "route": "/finance-intake",
+          "feature": "Prepare HMO settlement draft",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Prepare an HMO settlement draft from matching reviewed details",
+        "variant": "action"
+      },
+      "reason": "Native HMO preparation and the preparer’s absent independent-review control establish separate tasks. The source-scanned Bookkeeper approval control is unavailable under the captured preparer grants; independent evidence review is demonstrated with another Finance approver account. Missing receivables, mismatched files and posting/retained allocations are distinct outcomes. Synthetic fixture files are not represented as Clinic exports or genuine financial evidence."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1e5d97103703bc407256",
+          "route": "/finance-intake",
+          "feature": "Approve HMO settlement",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Keep HMO draft preparation separate from independent evidence review",
+        "variant": "review"
+      },
+      "reason": "Native HMO preparation and the preparer’s absent independent-review control establish separate tasks. The source-scanned Bookkeeper approval control is unavailable under the captured preparer grants; independent evidence review is demonstrated with another Finance approver account. Missing receivables, mismatched files and posting/retained allocations are distinct outcomes. Synthetic fixture files are not represented as Clinic exports or genuine financial evidence."
     }
   ]
 }

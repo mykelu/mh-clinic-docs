@@ -19095,5 +19095,647 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26dd9065a73a168f9552cd2e1aab21a660e893f19c392f5344247e1fc70b0e90",
+    "alt": "The native access card identifies the actual preparer or independent-review grant combination.",
+    "guide_features": [
+      "Recognize a missing posted receivable before HMO preparation",
+      "Replace a mismatched HMO settlement file before preparation",
+      "Prepare an HMO settlement draft from matching reviewed details",
+      "Keep HMO draft preparation separate from independent evidence review",
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Recognize a missing posted receivable before HMO preparation": 0,
+      "Replace a mismatched HMO settlement file before preparation": 0,
+      "Prepare an HMO settlement draft from matching reviewed details": 0,
+      "Keep HMO draft preparation separate from independent evidence review": 1,
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Recognize a missing posted receivable before HMO preparation": [
+        "entry"
+      ],
+      "Replace a mismatched HMO settlement file before preparation": [
+        "entry"
+      ],
+      "Prepare an HMO settlement draft from matching reviewed details": [
+        "entry"
+      ],
+      "Keep HMO draft preparation separate from independent evidence review": [
+        "entry"
+      ],
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea70fc9ddd80dd9fa5db38313d0bb7ae72b22bbafd49113ba4baebcc08b3d284",
+    "alt": "The workspace context identifies the fictional selected book.",
+    "guide_features": [
+      "Recognize a missing posted receivable before HMO preparation",
+      "Replace a mismatched HMO settlement file before preparation",
+      "Prepare an HMO settlement draft from matching reviewed details",
+      "Keep HMO draft preparation separate from independent evidence review",
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Recognize a missing posted receivable before HMO preparation": 0,
+      "Replace a mismatched HMO settlement file before preparation": 0,
+      "Prepare an HMO settlement draft from matching reviewed details": 0,
+      "Keep HMO draft preparation separate from independent evidence review": 0,
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Recognize a missing posted receivable before HMO preparation": [
+        "detail"
+      ],
+      "Replace a mismatched HMO settlement file before preparation": [
+        "detail"
+      ],
+      "Prepare an HMO settlement draft from matching reviewed details": [
+        "detail"
+      ],
+      "Keep HMO draft preparation separate from independent evidence review": [
+        "detail"
+      ],
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0bb498ffb6affbd91675102fd7cfaee433fee655ff1fa76a0e2780c3091be74",
+    "alt": "The native access card identifies the actual preparer or independent-review grant combination.",
+    "guide_features": [
+      "Record independent HMO deposit and withholding evidence review"
+    ],
+    "guide_steps": {
+      "Record independent HMO deposit and withholding evidence review": 1
+    },
+    "guide_phases": {
+      "Record independent HMO deposit and withholding evidence review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b52314870f0fbe5d099affa3f33c72b61b39b6ea37e3706c9ba8a02763a802a2",
+    "alt": "The workspace context identifies the fictional selected book.",
+    "guide_features": [
+      "Record independent HMO deposit and withholding evidence review"
+    ],
+    "guide_steps": {
+      "Record independent HMO deposit and withholding evidence review": 0
+    },
+    "guide_phases": {
+      "Record independent HMO deposit and withholding evidence review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-accepted-source-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "37fe6315944db37cffb1f666317d1c9744d0bb6fd937c3b4adb757467ba7ea77",
+    "alt": "The fictional accepted source offers its invoice-scoped Open HMO settlement link.",
+    "guide_features": [
+      "Recognize a missing posted receivable before HMO preparation"
+    ],
+    "guide_steps": {
+      "Recognize a missing posted receivable before HMO preparation": 1
+    },
+    "guide_phases": {
+      "Recognize a missing posted receivable before HMO preparation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-missing-receivable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4cb85298bedefd65ea5ec6d71e172ea9c957289693056100a3288aec6f936215",
+    "alt": "The settlement workspace requests linking the accepted sale to its posted receivable before preparation.",
+    "guide_features": [
+      "Recognize a missing posted receivable before HMO preparation"
+    ],
+    "guide_steps": {
+      "Recognize a missing posted receivable before HMO preparation": 2
+    },
+    "guide_phases": {
+      "Recognize a missing posted receivable before HMO preparation": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "slide_step": 3
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-wrong-file-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2992bf2d2a053a4aba09e3f4dca65d31810181283d62891d2e419852cc40bc85",
+    "alt": "The intended receivable, dates and accounts are selected with a deliberately mismatched fictional file.",
+    "guide_features": [
+      "Replace a mismatched HMO settlement file before preparation"
+    ],
+    "guide_steps": {
+      "Replace a mismatched HMO settlement file before preparation": 1
+    },
+    "guide_phases": {
+      "Replace a mismatched HMO settlement file before preparation": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-wrong-file-message-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dab235a0eacf1654310edc2a71327e417cfd3e9095dd5ce95cd10a7728369c23",
+    "alt": "The native file check reports that the file belongs to another invoice or Accounting mapping.",
+    "guide_features": [
+      "Replace a mismatched HMO settlement file before preparation"
+    ],
+    "guide_steps": {
+      "Replace a mismatched HMO settlement file before preparation": 2
+    },
+    "guide_phases": {
+      "Replace a mismatched HMO settlement file before preparation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-prepare-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94786f5075f9c09e6e8a9232582e91c69c4be93242f79d05368088409eb86e35",
+    "alt": "The matching synthetic file, exact posted receivable, accounting date, cash account and withholding account are selected.",
+    "guide_features": [
+      "Replace a mismatched HMO settlement file before preparation",
+      "Prepare an HMO settlement draft from matching reviewed details"
+    ],
+    "guide_steps": {
+      "Replace a mismatched HMO settlement file before preparation": 3,
+      "Prepare an HMO settlement draft from matching reviewed details": 2
+    },
+    "guide_phases": {
+      "Replace a mismatched HMO settlement file before preparation": [
+        "result"
+      ],
+      "Prepare an HMO settlement draft from matching reviewed details": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-prepare-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f905fea3b0593e5a5694bbd174f96b4392c10ba07347766774e53de04e490f22",
+    "alt": "The native settlement-draft save confirms Record saved.",
+    "guide_features": [
+      "Prepare an HMO settlement draft from matching reviewed details"
+    ],
+    "guide_steps": {
+      "Prepare an HMO settlement draft from matching reviewed details": 3
+    },
+    "guide_phases": {
+      "Prepare an HMO settlement draft from matching reviewed details": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-draft-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ae01122ee89347245d55cef024faf10784de5dc6c47d7f4c1e21f89c4fdce7bb",
+    "alt": "After reload, Settlement journals retains Draft with deposit 980 and withholding 20 minor units.",
+    "guide_features": [
+      "Prepare an HMO settlement draft from matching reviewed details",
+      "Keep HMO draft preparation separate from independent evidence review"
+    ],
+    "guide_steps": {
+      "Prepare an HMO settlement draft from matching reviewed details": 0,
+      "Keep HMO draft preparation separate from independent evidence review": 2
+    },
+    "guide_phases": {
+      "Prepare an HMO settlement draft from matching reviewed details": [
+        "result"
+      ],
+      "Keep HMO draft preparation separate from independent evidence review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-preparer-actions-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "417d6bb55d062bd0b5189acde65a5909dc20dd5839afc414db65e581cda0ba7b",
+    "alt": "The preparer’s actions omit Approve HMO settlement while retaining the separate preparation form.",
+    "guide_features": [
+      "Keep HMO draft preparation separate from independent evidence review"
+    ],
+    "guide_steps": {
+      "Keep HMO draft preparation separate from independent evidence review": 3
+    },
+    "guide_phases": {
+      "Keep HMO draft preparation separate from independent evidence review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-review-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a673846ef28cf005b098a0ffb93644f24d40d4de5fd56d069264506b5ffd6f7",
+    "alt": "The independent reviewer enters fictional payer/certificate references, period end and a review reason.",
+    "guide_features": [
+      "Record independent HMO deposit and withholding evidence review"
+    ],
+    "guide_steps": {
+      "Record independent HMO deposit and withholding evidence review": 2
+    },
+    "guide_phases": {
+      "Record independent HMO deposit and withholding evidence review": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-review-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "68a60e308960253cf3b2f06086260d1b4fa58155594039b5339e5ddb2f8185f1",
+    "alt": "The native independent evidence-review save confirms Record saved.",
+    "guide_features": [
+      "Record independent HMO deposit and withholding evidence review"
+    ],
+    "guide_steps": {
+      "Record independent HMO deposit and withholding evidence review": 3
+    },
+    "guide_phases": {
+      "Record independent HMO deposit and withholding evidence review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-review-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver and Payroll operator grants without ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "76df22012c529930725d2c0b1af3bc377f83af75ebd33e990ca496548ad7ebf9",
+    "alt": "After reload, the settlement journal retains Review recorded rather than Posted.",
+    "guide_features": [
+      "Record independent HMO deposit and withholding evidence review"
+    ],
+    "guide_steps": {
+      "Record independent HMO deposit and withholding evidence review": 0
+    },
+    "guide_phases": {
+      "Record independent HMO deposit and withholding evidence review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-post-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "80850ea10989f89e9d84e38aa142d79c6627a81c37bcc9692d6c5f8d9bd83591",
+    "alt": "The posting confirmation identifies the intended independently reviewed settlement journal.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 1
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "split",
+    "slide_step": 2
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-post-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c4da8f4f459471964f4bca0559ebc2accb70e4b6d05d4347be91f69c03103a4",
+    "alt": "The native accounting posting confirms Journal posted.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-posted-journal-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6436ab40710d739e744c5de82b16debb0e145d255e7ad950386e4f00a4e9d018",
+    "alt": "The reloaded posted journal retains its cash, withholding and original receivable accounting lines.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-posted-settlement-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7058768a9e37835145a047a05f5a3f0e5541723bdf678d6a5826bb9d658aa0bb",
+    "alt": "After reload, Settlement journals shows the same settlement as Posted.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-settled-document-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fd418afd62f623dab433abc1843cabd3ffaf83ada8d43647f38a0e833b8795ec",
+    "alt": "The fictional original receivable has zero open balance after the two accounting allocations.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 0
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-hmo-allocation-history-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "73f6b7e45d76e9db1c25d9a451f4815a595291faf37774f4eb452254bdd515f1",
+    "alt": "View settlements retains the exact payment 980 and credit 20 minor-unit allocations for the original receivable.",
+    "guide_features": [
+      "Post a reviewed HMO settlement and inspect its allocations"
+    ],
+    "guide_steps": {
+      "Post a reviewed HMO settlement and inspect its allocations": 3
+    },
+    "guide_phases": {
+      "Post a reviewed HMO settlement and inspect its allocations": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

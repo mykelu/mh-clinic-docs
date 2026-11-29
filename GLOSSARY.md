@@ -38,6 +38,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 
 | Term | Meaning |
 | :--- | :--- |
+| **HMO** | Health maintenance organization. The synthetic settlement example separates a posted receivable, draft preparation, independent evidence review and posting; fictional references do not establish real deposit or tax-credit evidence. |
 | **JSON** | JavaScript Object Notation, a structured text format. The statutory schedule input accepts a reviewed JSON object; amounts labeled minor units must use the selected currency’s minor units. |
 | **k-anonymity** | Disclosure floor for sponsor and institutional reports (`k ≥ 5` unless a higher clinic floor applies). Small cells are suppressed. |
 | **L1–L4** | Helpline acuity bands. `L1` is imminent life safety; `L4` is informational or self-guided. After an `L1` session the responder desk enforces a 15-minute cooldown. |

@@ -138,6 +138,10 @@ The [receipt-period guides](../decks/04-persona-feature-library.md) compare the 
 
 The [access guides](../decks/04-persona-feature-library.md) separately verify owner-only, Finance administrator-only and Auditor-only access in the selected book. Owner and Finance administrator cases offer source-configuration controls without staging or independent receipt review; the Auditor case reads the existing mapping and Pending receipt without those controls. An offered opening-balance comparison is separate from source-review authority. Mapping creation and staging occur before these access examples and do not establish the current role’s authority to perform them.
 
+## HMO settlement preparation, review and posting
+
+The [settlement guides](../decks/04-persona-feature-library.md) distinguish a missing posted receivable and a mismatched-file stop from saving a matching settlement draft. The preparer’s unavailable review control has its own guide; another authorized account records independent evidence review, leaving the journal **Review recorded** until a separate posting action. In the fictional example, posting retains payment 980 and credit 20 minor units against the 1,000-minor-unit receivable, leaving zero open. The matching file is a synthetic fixture, not a demonstrated Clinic export, real deposit confirmation or verified tax certificate.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

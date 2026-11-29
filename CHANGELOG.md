@@ -8,6 +8,9 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added six HMO settlement guides with 21 reviewed synthetic captures. Missing receivables, mismatched files, retained drafts, independent evidence review and posting with exact allocations remain separate outcomes. The matching file and evidence references are fictional.
+- Updated the wiki settlement-stage front door, FAQ, sidebar and changelog in wiki commit `6e507481a3c8`.
+- Consolidated two additional source controls into checked tasks, bringing the reviewed totals to 99 source entries and 73 checked tasks.
 - Added three isolated Finance Intake access guides with 15 reviewed synthetic captures. Owner-only, Finance administrator-only and Auditor-only grants are checked independently; existing mapping and receipt records do not establish preparation or review authority.
 - Updated the wiki isolated-access front door, FAQ, sidebar and changelog in wiki commit `88b19fa722ea`.
 - Consolidated three source workspace entries into checked access tasks, bringing the reviewed totals to 97 source entries and 71 checked tasks.

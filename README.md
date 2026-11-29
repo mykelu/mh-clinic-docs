@@ -68,6 +68,8 @@ Receipt-period guides distinguish current review-state groups, separate collecti
 
 Separate Finance Intake access guides verify owner-only, Finance administrator-only and Auditor-only cases. Existing source records remain readable, while source configuration, journal preparation and independent receipt review have distinct controls.
 
+HMO settlement guides separate missing receivables, mismatched files, saved drafts, independent evidence review and posting with retained allocations. The example uses a matching synthetic fixture; it does not demonstrate a Clinic export or authenticate real deposit or certificate evidence.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
