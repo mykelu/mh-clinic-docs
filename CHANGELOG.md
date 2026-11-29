@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Appointment-outreach request guides
+
+- Updated the wiki appointment-outreach front door, FAQ, sidebar and changelog in wiki commit `d24527f092a47d2e8e945a540cbfcba46735e751`.
+- Added seven missing-context, empty-history, unsaved-preparation, retained-record, same-request-recovery and unavailable-scope guides with 23 reviewed synthetic captures. Coordinator and professional grants remain explicit; recording in Clinic is distinct from downstream delivery and contact outcomes.
+- Consolidated two source entries into two checked tasks, bringing reviewed totals to 119 source entries and 92 checked tasks. The library now contains 339 checked decks and 893 reviewed captures; the 1,419-path plan retains 1,080 pending candidates. The simulated lost-response retry retains one request, and these sequences leave appointment fields unchanged.
+
 ## 30 November 2026: Current integration-status guides
 
 - Updated the wiki integration-status front door, FAQ, sidebar and changelog in wiki commit `b406fd993bcb6c261e621963a472e20a89cd38d2`.

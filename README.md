@@ -88,6 +88,8 @@ Nine shared-plan and milestone guides distinguish unsaved preparation, persisten
 
 Twelve current integration-status guides distinguish collection, refund and referral outcomes from performing financial or referral actions. Separate examples show an invalid refund reference and recovery after a simulated destination read failure, with the same source retained.
 
+Seven appointment-outreach guides distinguish missing appointment context, empty history, unsaved preparation, retained follow-up and other-contact requests, same-request recovery after a simulated lost response and unavailable scope rechecking. Recording a request in Clinic remains distinct from downstream delivery, attempted contact and client contact.
+
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.

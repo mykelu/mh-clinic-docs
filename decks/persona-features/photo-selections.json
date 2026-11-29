@@ -24919,5 +24919,674 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-select-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba226ab3dcf2d0453f174227bb69c65096d3d5774d3588e54ed378fbf36c1077",
+    "alt": "Without an appointment, the native outreach page instructs the reader to select one in Clinic operations.",
+    "guide_features": [
+      "Return to an intended appointment from an unscoped outreach page"
+    ],
+    "guide_steps": {
+      "Return to an intended appointment from an unscoped outreach page": 1
+    },
+    "guide_phases": {
+      "Return to an intended appointment from an unscoped outreach page": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-appointments-return-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8597e2a9bde04f9e12dc94caab6dbf40c9302d1c714042ffe4c76d637e369f13",
+    "alt": "The native unscoped outreach page provides its Appointments return link.",
+    "guide_features": [
+      "Return to an intended appointment from an unscoped outreach page"
+    ],
+    "guide_steps": {
+      "Return to an intended appointment from an unscoped outreach page": 2
+    },
+    "guide_phases": {
+      "Return to an intended appointment from an unscoped outreach page": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-appointment-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b450252ed2b43ebcc4ea4f4c1714d9442212e736b9aa8d28faa078aaacbe71eb",
+    "alt": "The intended existing appointment has a native View outreach requests for this appointment link.",
+    "guide_features": [
+      "Return to an intended appointment from an unscoped outreach page",
+      "Read an intended appointment’s empty outreach history"
+    ],
+    "guide_steps": {
+      "Return to an intended appointment from an unscoped outreach page": 3,
+      "Read an intended appointment’s empty outreach history": 1
+    },
+    "guide_phases": {
+      "Return to an intended appointment from an unscoped outreach page": [
+        "action"
+      ],
+      "Read an intended appointment’s empty outreach history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-appointment-brand-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "981541363b19b083f020738715f8514d697df62ee836468f7936019603c3f5e0",
+    "alt": "The native outreach workspace displays its intended appointment’s brand.",
+    "guide_features": [
+      "Return to an intended appointment from an unscoped outreach page",
+      "Read an intended appointment’s empty outreach history",
+      "Prepare a fictional follow-up outreach request without recording it"
+    ],
+    "guide_steps": {
+      "Return to an intended appointment from an unscoped outreach page": 0,
+      "Read an intended appointment’s empty outreach history": 2,
+      "Prepare a fictional follow-up outreach request without recording it": 1
+    },
+    "guide_phases": {
+      "Return to an intended appointment from an unscoped outreach page": [
+        "result"
+      ],
+      "Read an intended appointment’s empty outreach history": [
+        "form"
+      ],
+      "Prepare a fictional follow-up outreach request without recording it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-empty-history-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "13e28a3bb30f20b9dc297ed28a875aa2792ad2a26a373f831c891a6465fe8278",
+    "alt": "The initial Recent requests state has no recorded outreach request for this appointment.",
+    "guide_features": [
+      "Read an intended appointment’s empty outreach history"
+    ],
+    "guide_steps": {
+      "Read an intended appointment’s empty outreach history": 3
+    },
+    "guide_phases": {
+      "Read an intended appointment’s empty outreach history": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-follow-up-prepared-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f4e84630b44a89670fb990135464d16be8a81395c9d8335ccca71162439edca5",
+    "alt": "The native Follow-up session draft contains a fictional operational reason and a separate record action.",
+    "guide_features": [
+      "Prepare a fictional follow-up outreach request without recording it",
+      "Record a fictional follow-up request and verify retained history"
+    ],
+    "guide_steps": {
+      "Prepare a fictional follow-up outreach request without recording it": 3,
+      "Record a fictional follow-up request and verify retained history": 1
+    },
+    "guide_phases": {
+      "Prepare a fictional follow-up outreach request without recording it": [
+        "form",
+        "action",
+        "result"
+      ],
+      "Record a fictional follow-up request and verify retained history": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-follow-up-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d80c11fa6f271f1c4dfdcac5ba811ee4622a79c5d4de5ce398d643cc27cdc238",
+    "alt": "The native explicit record action returns Outreach request recorded in Clinic.",
+    "guide_features": [
+      "Record a fictional follow-up request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional follow-up request and verify retained history": 2
+    },
+    "guide_phases": {
+      "Record a fictional follow-up request and verify retained history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-follow-up-recorded-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "564a605876dc5b37555fe52954956355db079b9e73fd45918f7f9c6f555a024f",
+    "alt": "The native follow-up history entry is Recorded in Clinic; its opaque training reference is minimized.",
+    "guide_features": [
+      "Record a fictional follow-up request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional follow-up request and verify retained history": 0
+    },
+    "guide_phases": {
+      "Record a fictional follow-up request and verify retained history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-follow-up-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "564a605876dc5b37555fe52954956355db079b9e73fd45918f7f9c6f555a024f",
+    "alt": "After reload, the same fictional follow-up entry remains; its separate CRM-status control does not prove delivery.",
+    "guide_features": [
+      "Record a fictional follow-up request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional follow-up request and verify retained history": 3
+    },
+    "guide_phases": {
+      "Record a fictional follow-up request and verify retained history": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-reschedule-prepared-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b533ecfafb028d6090d4f43df7ff05d985ea86ac3169cf144b801be217346ff2",
+    "alt": "The native Rescheduling draft contains the fictional operational reason before recording.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 1
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-uncertain-save-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dbb0e322dc6a3fc294b890c90b5f1fb3f77f84864a30fef33f99374a04fb3740",
+    "alt": "A simulated lost response leaves the native Clinic could not confirm the save message.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 2
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-pending-same-request-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d0ea52d50fc939bf90e3c8ae34b78f3892d9d0a26500326dcb3a036b2c5a21dc",
+    "alt": "The native uncertain-save form keeps disabled pending fields with Retry same request.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 0
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-retry-same-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f709271c2542a35b721d1d9037a22df5954cd11973726401e5d0bd7366431000",
+    "alt": "The native recovery action explicitly says Retry same request.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 3
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-reschedule-recorded-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff65c9e5a0e874264e38ee6ddd0932cbe1e9ba88bd437d6acad7ff8ee34de957",
+    "alt": "The native retry returns a Rescheduling entry recorded in Clinic with a minimized opaque training reference.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 0
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-reschedule-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff65c9e5a0e874264e38ee6ddd0932cbe1e9ba88bd437d6acad7ff8ee34de957",
+    "alt": "After reload, the single fictional Rescheduling request remains in Clinic history.",
+    "guide_features": [
+      "Recover an uncertain rescheduling-request save using the same request"
+    ],
+    "guide_steps": {
+      "Recover an uncertain rescheduling-request save using the same request": 0
+    },
+    "guide_phases": {
+      "Recover an uncertain rescheduling-request save using the same request": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-other-contact-prepared-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "42f7fed07b2d0cbbb311c364cee9d4f09c046b0a8549ebcc31f077e574f086b2",
+    "alt": "The native Other client contact draft uses a fictional operational coordination reason.",
+    "guide_features": [
+      "Record a fictional other-contact request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional other-contact request and verify retained history": 1
+    },
+    "guide_phases": {
+      "Record a fictional other-contact request and verify retained history": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-other-contact-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d1cbb0108502ab8411be303107a85096920e60309e93e862c3c87defe4aee787",
+    "alt": "The native other-contact record action returns Outreach request recorded in Clinic.",
+    "guide_features": [
+      "Record a fictional other-contact request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional other-contact request and verify retained history": 2
+    },
+    "guide_phases": {
+      "Record a fictional other-contact request and verify retained history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-other-contact-recorded-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1de3e62919ccecfaa47c5a08829558b5afa336f297dc731909986c76826a5abb",
+    "alt": "The native Other client contact request is recorded in Clinic with a minimized opaque training reference.",
+    "guide_features": [
+      "Record a fictional other-contact request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional other-contact request and verify retained history": 0
+    },
+    "guide_phases": {
+      "Record a fictional other-contact request and verify retained history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-other-contact-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1de3e62919ccecfaa47c5a08829558b5afa336f297dc731909986c76826a5abb",
+    "alt": "After reload, the fictional Other client contact request remains in Clinic history.",
+    "guide_features": [
+      "Record a fictional other-contact request and verify retained history"
+    ],
+    "guide_steps": {
+      "Record a fictional other-contact request and verify retained history": 3
+    },
+    "guide_phases": {
+      "Record a fictional other-contact request and verify retained history": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-sibling-brand-before-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cbbda8af9a4a33c891cfe8525968b591fa27c2221c387caaff806778d0ba4ce1",
+    "alt": "Before the separate scope access change, the native workspace displays that appointment’s brand.",
+    "guide_features": [
+      "Handle an unavailable appointment scope and recheck current access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable appointment scope and recheck current access": 1
+    },
+    "guide_phases": {
+      "Handle an unavailable appointment scope and recheck current access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5dc9f842418f83ca569a7c5c56e604bd857ed1f359f9b9d10cc4589a29c2dc4",
+    "alt": "After the scope access change and reload, the native workspace reports outreach is unavailable.",
+    "guide_features": [
+      "Handle an unavailable appointment scope and recheck current access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable appointment scope and recheck current access": 2
+    },
+    "guide_phases": {
+      "Handle an unavailable appointment scope and recheck current access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-check-access-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65e435d30dff171ae542522a7c212f768cba1d0b90304cc93766787f557ca0a9",
+    "alt": "The unavailable native view provides a separate Check current access action.",
+    "guide_features": [
+      "Handle an unavailable appointment scope and recheck current access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable appointment scope and recheck current access": 3
+    },
+    "guide_phases": {
+      "Handle an unavailable appointment scope and recheck current access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-outreach-request-unavailable-after-check-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff/outreach",
+    "guide_routes": [
+      "/staff/outreach"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "front desk coordinator with a professional staff grant",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5dc9f842418f83ca569a7c5c56e604bd857ed1f359f9b9d10cc4589a29c2dc4",
+    "alt": "After the native recheck remains denied, the general unavailable-access message returns.",
+    "guide_features": [
+      "Handle an unavailable appointment scope and recheck current access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable appointment scope and recheck current access": 0
+    },
+    "guide_phases": {
+      "Handle an unavailable appointment scope and recheck current access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

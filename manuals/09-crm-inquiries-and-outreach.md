@@ -83,6 +83,14 @@ Used for wellness talks, screening drives, and sponsored organizational events:
 
 The [current referral-status guides](../decks/04-persona-feature-library.md) distinguish **Delivery unconfirmed**, **Received** and **Follow-up recorded** for the selected brand and exact fictional Clinic inquiry ID. A returned customer relationship management (CRM) reference belongs to that source; receiving it does not establish client contact, treatment or consultation completion. The lookup reads separately configured evidence and does not send the referral or record CRM follow-up. A separate retry guide retains the same source during a simulated temporary destination read failure.
 
+## Native appointment-outreach request records
+
+The seven [appointment-outreach guides](../decks/04-persona-feature-library.md) use `/staff/outreach` for an intended existing appointment. A page without appointment context has an **Appointments** return link; the selected appointment’s workspace displays **Appointment brand** and **Recent requests**. Empty history and preparing a fictional **Follow-up session** request have separate guides. Preparing fields sends no record request; **Record outreach request** is a later explicit action.
+
+Follow-up and other-contact examples retain their **Recorded in Clinic** entries after reload without returning the operational reason in history. The separate rescheduling example simulates losing the response after its save succeeds: **Retry same request** reuses the same command and leaves one entry. No appointment status, time, client or professional changes in these training sequences. Recording in Clinic is distinct from CRM delivery and contact outcomes, and opaque training references in exported images are minimized. These seven examples do not illustrate CRM-status lookup or closed-appointment recording boundaries.
+
+A separately scoped appointment becomes unavailable after a background access change. Reload hides its brand and opening link; **Check current access** remains denied in this example. The general wording can have other causes, and the guide does not illustrate grant administration, restored access or deletion of the appointment or requests.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

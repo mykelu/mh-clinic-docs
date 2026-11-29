@@ -321,6 +321,22 @@ The [retry guides](decks/04-persona-feature-library.md) retain the same fictiona
 
 The [refund validation guide](decks/04-persona-feature-library.md) shows the instruction to enter a numeric ID or a **manual-refund:** reference. Correcting the input does not execute a refund or guarantee any particular current status.
 
+## Front desk coordinators: does recording an outreach request contact the client?
+
+No. The [appointment-outreach guides](decks/04-persona-feature-library.md) distinguish **Recorded in Clinic** from delivery to customer relationship management (CRM), attempted contact and client contact. The illustrated request records leave the appointment’s status, time, client and professional unchanged.
+
+## Front desk coordinators: what if Clinic cannot confirm an outreach save?
+
+The [same-request recovery guide](decks/04-persona-feature-library.md) simulates losing the response after a request was recorded. **Retry same request** reuses that command and leaves one **Rescheduling** entry after reload; an uncertain response is not proof that nothing was saved.
+
+## Front desk coordinators: should I put contact details or clinical notes in Operational reason?
+
+The native form asks for a short operational reason and keeps contact details and clinical notes in their own records. The [preparation and record guides](decks/04-persona-feature-library.md) use fictional coordination text and do not return that reason in the Recent requests history.
+
+## Front desk coordinators: does Check current access restore unavailable outreach?
+
+The [unavailable-scope guide](decks/04-persona-feature-library.md) shows the same general unavailable message after the native recheck remains denied. Review the intended appointment and current assignment with the responsible administrator; the example does not demonstrate restored access or deleted requests.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -18274,6 +18274,349 @@
         "CRM"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-missing-appointment",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Return to an intended appointment from an unscoped outreach page",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Recognize that an appointment has not been selected",
+        "Use the Appointments return link",
+        "Open outreach for the intended existing appointment"
+      ],
+      "steps": [
+        "If Outreach requests opens without an appointment, read Select an appointment in Clinic operations to view or record an outreach request. This page does not yet show an appointment’s history.",
+        "Select the Appointments return link. The native sequence returns to Clinic operations; the example’s intended appointment already exists and is identified separately. This guide does not teach creating or searching for a new client.",
+        "From the intended existing appointment, select View outreach requests for this appointment. Confirm the displayed Appointment brand before reading or preparing a request. The next guide checks the empty history."
+      ],
+      "result": "The page now has an intended appointment and its displayed appointment brand. Returning to the workspace does not record a request, contact a client or change the appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-empty-history",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Read an intended appointment’s empty outreach history",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended appointment’s outreach link",
+        "Check the appointment brand",
+        "Read the empty Recent requests message"
+      ],
+      "steps": [
+        "Select View outreach requests for this appointment from the intended existing Clinic appointment. The native sequence enters the exact fictional appointment’s outreach workspace.",
+        "Read Appointment brand and confirm it matches the intended appointment. This context belongs to the appointment; it does not select or grant access to a different brand.",
+        "Under Recent requests, read No outreach requests recorded for this appointment. The message describes this Clinic request history; it does not prove that no real-world contact has ever occurred."
+      ],
+      "result": "The intended fictional appointment has no recorded outreach requests in this initial example. Opening or reading the history does not record a new request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-prepare",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Prepare a fictional follow-up outreach request without recording it",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start from the intended appointment’s outreach workspace",
+        "Choose the follow-up type and an operational reason",
+        "Review the draft before the separate record action"
+      ],
+      "steps": [
+        "Confirm the intended appointment and its Appointment brand. The example starts in its existing outreach workspace, with no recorded requests yet.",
+        "Choose Follow-up session in Request type and enter the short fictional Operational reason. Keep contact details and clinical notes in their own records, as the form instructs.",
+        "Review the selected type, reason and separate Record outreach request action. The native preparation sends no record request. This guide stops before selecting that action."
+      ],
+      "result": "The follow-up request is prepared as an unsaved form. No request is recorded or delivered, and the appointment remains unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-record-follow-up",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Record a fictional follow-up request and verify retained history",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the prepared follow-up request",
+        "Select the explicit record action and read the receipt",
+        "Reload and compare the retained request entry"
+      ],
+      "steps": [
+        "Confirm the intended appointment and prepared Follow-up session type and fictional operational reason. This guide starts after the separate preparation step.",
+        "Select Record outreach request and read Outreach request recorded in Clinic. The native example adds a Follow-up session entry marked Recorded in Clinic; the operational reason is not returned in that history.",
+        "Reload and inspect the same follow-up entry in Recent requests. The request’s opaque training reference is minimized in the image. Check CRM status is a separate control, not a receipt that delivery or contact has occurred."
+      ],
+      "result": "The fictional follow-up request is recorded once and remains in history after reload. This does not demonstrate CRM delivery, client contact, rescheduling or a change to the appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-same-save-recovery",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Recover an uncertain rescheduling-request save using the same request",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Prepare the fictional rescheduling request",
+        "Read the uncertain-save message before creating anything else",
+        "Retry the same request and inspect retained history"
+      ],
+      "steps": [
+        "Choose Rescheduling and enter the fictional operational reason for the intended appointment. In this training sequence the first record succeeds, then loss of its response is simulated.",
+        "Read Clinic could not confirm the save. Retry the same request. The form keeps the pending request and offers Retry same request. Do not treat the uncertain response as proof that nothing was recorded.",
+        "Select Retry same request. The native retry uses the same command and retains one Rescheduling entry marked Recorded in Clinic after reload. It does not create a second request in this sequence."
+      ],
+      "result": "One fictional rescheduling outreach request remains after the same-request retry. The example simulates a lost response; it does not demonstrate changing appointment time, actual CRM delivery or a universal recovery for every failure.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-record-other-contact",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Record a fictional other-contact request and verify retained history",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Prepare the intended other-contact request",
+        "Record the request explicitly",
+        "Reload and inspect the retained other-contact entry"
+      ],
+      "steps": [
+        "For the intended appointment, choose Other client contact and enter the fictional operational coordination reason. Do not put contact details or clinical notes in this field.",
+        "Select Record outreach request and read Outreach request recorded in Clinic. The native example adds Other client contact marked Recorded in Clinic.",
+        "Reload and inspect that retained entry and its separate Check CRM status control. The training reference is minimized in the exported image and is not a value to copy."
+      ],
+      "result": "The fictional other-contact request remains in Clinic history after reload. Recording it does not prove delivery, attempted contact, client contact or a changed appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "outreach-request-task-unavailable",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "the intended fictional appointment and its appointment brand",
+      "application": "Clinic",
+      "route": "/staff/outreach",
+      "feature": "Handle an unavailable appointment scope and recheck current access",
+      "area": "Appointment outreach requests",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the appointment scope before access changes",
+        "Read the unavailable-access message",
+        "Use Check current access without assuming access is restored"
+      ],
+      "steps": [
+        "This fictional sequence first displays a separately scoped appointment’s Appointment brand. A background access change then removes the account’s coordinator access to that brand; this guide does not teach grant administration.",
+        "Reload and read Outreach is unavailable for this appointment or your current access. The native example no longer displays that appointment’s brand or appointment-opening link. The general message can have other causes.",
+        "Select Check current access. The native read remains denied and the unavailable message returns in this example. Review the intended appointment and current assignment with the responsible administrator if access needs correction."
+      ],
+      "result": "The unavailable appointment context stays hidden after the illustrated recheck. This does not restore access, delete requests or establish that the appointment itself was removed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic account has coordinator and professional staff grants; it is not an isolated-role example. The appointment and its operational context already exist. Recording a request in Clinic is distinct from delivery to customer relationship management (CRM), attempted contact and completed client contact. The examples leave the appointment status, time, client and professional unchanged. CRM-status lookup and closed-appointment recording boundaries are separate workflows. Exported images minimize opaque request references; do not copy a displayed placeholder.",
+      "ui_labels": [
+        "Outreach requests",
+        "Appointments",
+        "View outreach requests for this appointment",
+        "Appointment brand",
+        "Recent requests",
+        "Request type",
+        "Operational reason",
+        "Record outreach request",
+        "Follow-up session",
+        "Rescheduling",
+        "Other client contact",
+        "Recorded in Clinic",
+        "Retry same request",
+        "Check current access",
+        "Check CRM status"
+      ],
+      "glossary_terms": [
+        "CRM"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

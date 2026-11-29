@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](../manuals/02-scheduling-and-hmo-operations.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-02` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-02` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -90,6 +90,12 @@ The **Front Desk Coordinator** (`FRONT_DESK`) is the operational hub for patient
 ## 5. Practice & Verification
 - Complete **Lab 02** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full scheduling rules in [Manual 02: Scheduling & HMO Operations](../manuals/02-scheduling-and-hmo-operations.md).
+
+## Appointment-scoped outreach requests
+
+Seven [outreach-request guides](../decks/04-persona-feature-library.md) separate returning from a page with no selected appointment, reading an empty history, preparing without recording, and retaining fictional **Follow-up session** and **Other client contact** entries. A distinct **Rescheduling** example loses the response after a real training save, then uses **Retry same request** to retain one entry after reload. The captured account has coordinator and professional staff grants; these are not isolated-role examples.
+
+Confirm **Appointment brand** and the intended appointment before recording. Keep contact details and clinical notes in their own records. **Recorded in Clinic** does not establish downstream delivery, attempted contact or client contact, and these examples leave appointment fields unchanged. A separate unavailable-scope recheck preserves the denied state rather than demonstrating restored access; exported training references are minimized and are not values to copy.
 
 ---
 

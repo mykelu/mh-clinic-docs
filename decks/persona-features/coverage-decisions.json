@@ -1873,6 +1873,44 @@
         "variant": "review"
       },
       "reason": "The source page is decomposed into exact current lookup outcomes for collection, refund and referral sources, with separate local-reference validation and simulated destination retry paths. Combined staff grants are explicit. The Review mapping candidate remains pending; no mapping control is inferred from this lookup."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7b1105f8b9e57e2875fd",
+          "route": "/staff/outreach",
+          "feature": "Outreach requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/outreach",
+        "feature": "Read an intended appointment’s empty outreach history",
+        "variant": "review"
+      },
+      "reason": "The source workspace and record control are decomposed into appointment-scoped history, unsaved preparation, exact request-kind records, same-command response-loss recovery and unavailable scope recheck. The captured account has coordinator and professional grants; Clinic recording is distinct from CRM delivery, contact outcomes and appointment changes."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "50ded374ac66b6ea6631",
+          "route": "/staff/outreach",
+          "feature": "Record outreach request — Outreach requests",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/outreach",
+        "feature": "Record a fictional follow-up request and verify retained history",
+        "variant": "action"
+      },
+      "reason": "The source workspace and record control are decomposed into appointment-scoped history, unsaved preparation, exact request-kind records, same-command response-loss recovery and unavailable scope recheck. The captured account has coordinator and professional grants; Clinic recording is distinct from CRM delivery, contact outcomes and appointment changes."
     }
   ]
 }
