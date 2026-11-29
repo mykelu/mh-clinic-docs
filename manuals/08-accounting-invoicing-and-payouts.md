@@ -126,6 +126,10 @@ The [Finance Intake decks](../decks/04-persona-feature-library.md) distinguish m
 
 The [source-control decks](../decks/04-persona-feature-library.md) separate a reasoned pause, source-specific staging choices, a reasoned resumption and read-only inspection of retained status history. Existing staged receipts remain available while the source is paused. The paused source is excluded from manual-staging choices until resumption; another open mapping remains available in this fictional example. Resume only after the responsible owner clears the source issue. The examples do not demonstrate external delivery, receiver status lookup or automatic retry.
 
+## Opening import checks and independent reconciliation
+
+The [opening-import guides](../decks/04-persona-feature-library.md) distinguish pasted-row checks, file-header recovery, formula replacement and changed-input invalidation from saving a checked opening draft. A successful check explicitly saves no journal. Reconciliation requires the original batch reference and verified source rows against a posted opening journal; a draft alone is not enough. Equal totals with changed source rows have their own warning and no independent-signoff control. Separate guides check the downloaded reconciliation’s scope and record independent evidence that remains visible after a fresh comparison and in the posted journal. The examples do not demonstrate external filing or audit certification.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Visual Guide](VISUAL_GUIDE.md)
 >
-> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Audience:** All platform personas · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Audience:** All platform personas · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 Terms used across the manuals, persona guides, training labs, and decks. Route paths match the application on `mh-clinic` `main` (`cf52f970`).
 
@@ -77,6 +77,8 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Staff SOP** | Day-to-day staff procedures live in the internal operator documentation. This public knowledge base is the showcase manual set. |
 | **Synthetic data** | Invented training records such as `patient.demo@example.test` or `ANON-9042`. Never use real patient or live credential data here. |
 | **Telehealth room** | Appointment-scoped session at `/telehealth/[appointmentId]`. Clients also prepare from `/client/[brand]/appointments/[appointmentId]/prepare`. |
+| **CSV** | Comma-separated values: a text-table file format. Opening imports use the named template headers; a successful row check does not save a journal. |
+| **XLSX** | Excel workbook file format (`.xlsx`). The opening-import example uses an `Opening balances` worksheet and reviewed cell values instead of formulas. |
 | **UTC** | Coordinated Universal Time. The specialty credential review labels its valid-through date in UTC. |
 | **WP-01–WP-32** | Work packages delivered across six waves. See the [Master Index](INDEX.md). |
 

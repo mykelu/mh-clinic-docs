@@ -8,6 +8,9 @@ Dates are in Philippine Time (PHT).
 
 ## 30 November 2026: Finance Intake evidence guides
 
+- Added ten opening-import and independent reconciliation guides with 32 reviewed synthetic captures. Unsaved checks, file errors, input changes, saved drafts, missing posted batches, equal-total source mismatches, checked downloads and retained signoff remain distinct outcomes. Added file-format glossary terms.
+- Updated the wiki opening-import front door, FAQ, sidebar and changelog in wiki commit `99756a258ea1`.
+- Consolidated two additional source controls into checked tasks, bringing the reviewed totals to 93 source entries and 67 checked tasks.
 - Added four source-control guides with 19 reviewed synthetic captures: reasoned pause, source-specific staging availability, reasoned resumption and reviewer history. Existing receipts remain available; no external delivery or automatic retry is inferred.
 - Updated the wiki source-control front door, FAQ, sidebar and changelog in wiki commit `67b992269ebd`.
 - Added 14 Finance Intake and journal-reversal guides with 44 individually reviewed synthetic captures. Native mapping, staging, independent acceptance/rejection, exact-source scope, disabled empty matches and saved links remain separate from journal reversal preparation/posting and reasoned evidence replacement. Two retained history entries preserve Current/Superseded context; the rejected source is a separate fictional record.

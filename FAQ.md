@@ -217,6 +217,10 @@ No. The [Finance Intake decks](decks/04-persona-feature-library.md) separate man
 
 No. The [source-control decks](decks/04-persona-feature-library.md) show a paused source with its earlier receipt retained, and a separate resume action with an audit reason. Resuming reopens the source; it does not establish that an event was retried, delivered or accepted.
 
+## Accounting users: does a successful opening import check save or post a journal?
+
+No. The [opening-import guides](decks/04-persona-feature-library.md) separate checking rows, saving a draft, independent approval, posting and reconciliation evidence. Even zero account differences do not establish that changed source rows match the original batch.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

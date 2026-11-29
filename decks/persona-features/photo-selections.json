@@ -16957,5 +16957,1020 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-operator-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ccb6c556dfbb2a772796c751089e84af69313b301bf138a566cf7ec9432aa72b",
+    "alt": "The native access card identifies the actual grants used for the opening-import or independent-review example.",
+    "guide_features": [
+      "Check pasted opening rows without saving a journal",
+      "Correct an opening-file header error and check again",
+      "Replace a formula before checking an opening workbook",
+      "Recheck changed opening inputs before saving a draft",
+      "Save checked workbook rows as an opening draft",
+      "Recognize an opening batch that has no posted journal yet"
+    ],
+    "guide_steps": {
+      "Check pasted opening rows without saving a journal": 0,
+      "Correct an opening-file header error and check again": 0,
+      "Replace a formula before checking an opening workbook": 0,
+      "Recheck changed opening inputs before saving a draft": 0,
+      "Save checked workbook rows as an opening draft": 0,
+      "Recognize an opening batch that has no posted journal yet": 0
+    },
+    "guide_phases": {
+      "Check pasted opening rows without saving a journal": [
+        "entry"
+      ],
+      "Correct an opening-file header error and check again": [
+        "entry"
+      ],
+      "Replace a formula before checking an opening workbook": [
+        "entry"
+      ],
+      "Recheck changed opening inputs before saving a draft": [
+        "entry"
+      ],
+      "Save checked workbook rows as an opening draft": [
+        "entry"
+      ],
+      "Recognize an opening batch that has no posted journal yet": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-operator-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7b26c37a9bd20204a2bf1880d25d7fe256ae28e84b771e9808c82c895b6de52",
+    "alt": "The book context identifies the fictional import book used for the batch.",
+    "guide_features": [
+      "Check pasted opening rows without saving a journal",
+      "Correct an opening-file header error and check again",
+      "Replace a formula before checking an opening workbook",
+      "Recheck changed opening inputs before saving a draft",
+      "Save checked workbook rows as an opening draft",
+      "Recognize an opening batch that has no posted journal yet"
+    ],
+    "guide_steps": {
+      "Check pasted opening rows without saving a journal": 0,
+      "Correct an opening-file header error and check again": 0,
+      "Replace a formula before checking an opening workbook": 0,
+      "Recheck changed opening inputs before saving a draft": 0,
+      "Save checked workbook rows as an opening draft": 0,
+      "Recognize an opening batch that has no posted journal yet": 0
+    },
+    "guide_phases": {
+      "Check pasted opening rows without saving a journal": [
+        "detail"
+      ],
+      "Correct an opening-file header error and check again": [
+        "detail"
+      ],
+      "Replace a formula before checking an opening workbook": [
+        "detail"
+      ],
+      "Recheck changed opening inputs before saving a draft": [
+        "detail"
+      ],
+      "Save checked workbook rows as an opening draft": [
+        "detail"
+      ],
+      "Recognize an opening batch that has no posted journal yet": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-reviewer-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "74ea76d81b908c700e0e78558c3735d3d22025975893851b4fa2de3f3d17f330",
+    "alt": "The native access card identifies the actual grants used for the opening-import or independent-review example.",
+    "guide_features": [
+      "Reconcile the exact posted opening batch and original rows",
+      "Stop when opening totals agree but source rows differ",
+      "Download the checked opening reconciliation for its exact scope",
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Reconcile the exact posted opening batch and original rows": 0,
+      "Stop when opening totals agree but source rows differ": 0,
+      "Download the checked opening reconciliation for its exact scope": 0,
+      "Record independent opening reconciliation evidence and verify it": 0
+    },
+    "guide_phases": {
+      "Reconcile the exact posted opening batch and original rows": [
+        "entry"
+      ],
+      "Stop when opening totals agree but source rows differ": [
+        "entry"
+      ],
+      "Download the checked opening reconciliation for its exact scope": [
+        "entry"
+      ],
+      "Record independent opening reconciliation evidence and verify it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-reviewer-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "381e627a90555ff3b1eab64b0c8ef367272e37a1dcbb68c2b0764de60e7cda56",
+    "alt": "The book context identifies the fictional import book used for the batch.",
+    "guide_features": [
+      "Reconcile the exact posted opening batch and original rows",
+      "Stop when opening totals agree but source rows differ",
+      "Download the checked opening reconciliation for its exact scope",
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Reconcile the exact posted opening batch and original rows": 0,
+      "Stop when opening totals agree but source rows differ": 0,
+      "Download the checked opening reconciliation for its exact scope": 0,
+      "Record independent opening reconciliation evidence and verify it": 0
+    },
+    "guide_phases": {
+      "Reconcile the exact posted opening batch and original rows": [
+        "detail"
+      ],
+      "Stop when opening totals agree but source rows differ": [
+        "detail"
+      ],
+      "Download the checked opening reconciliation for its exact scope": [
+        "detail"
+      ],
+      "Record independent opening reconciliation evidence and verify it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-import-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6468299eb180816c2677f1b6ac405adbb8c65ee0cc26cc38836460225ab7010a",
+    "alt": "Check opening import offers a batch reference, file input, pasted rows and the template download.",
+    "guide_features": [
+      "Check pasted opening rows without saving a journal"
+    ],
+    "guide_steps": {
+      "Check pasted opening rows without saving a journal": 1
+    },
+    "guide_phases": {
+      "Check pasted opening rows without saving a journal": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-paste-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c34b6c216793a7d9d81897339ee91fb8a4d3e84ae82cd80125e2974d99d3c283",
+    "alt": "The original batch and two fictional tab-separated source rows are entered before checking.",
+    "guide_features": [
+      "Check pasted opening rows without saving a journal"
+    ],
+    "guide_steps": {
+      "Check pasted opening rows without saving a journal": 2
+    },
+    "guide_phases": {
+      "Check pasted opening rows without saving a journal": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-paste-checked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ad73b52cb6dac9530e433108e9ffdf6d448a529d65be1e7ceb1499ef5e34cd0d",
+    "alt": "The two pasted rows pass with balanced totals and No journal was saved; draft saving remains separate.",
+    "guide_features": [
+      "Check pasted opening rows without saving a journal",
+      "Recheck changed opening inputs before saving a draft"
+    ],
+    "guide_steps": {
+      "Check pasted opening rows without saving a journal": 3,
+      "Recheck changed opening inputs before saving a draft": 1
+    },
+    "guide_phases": {
+      "Check pasted opening rows without saving a journal": [
+        "result"
+      ],
+      "Recheck changed opening inputs before saving a draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-changed-source-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "267031180e6f24231c9cf9a5d95648fbc7531d95fcb0a2646b1386dbbdbebcfa",
+    "alt": "The batch reference is changed after the earlier successful check.",
+    "guide_features": [
+      "Recheck changed opening inputs before saving a draft"
+    ],
+    "guide_steps": {
+      "Recheck changed opening inputs before saving a draft": 2
+    },
+    "guide_phases": {
+      "Recheck changed opening inputs before saving a draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-save-disabled-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "56f9beb6255eec1bee70d1a6e6a9fba4fd911b9051bdda539d05be20ee326f9f",
+    "alt": "Save checked rows as opening draft is disabled after changing the checked input.",
+    "guide_features": [
+      "Recheck changed opening inputs before saving a draft"
+    ],
+    "guide_steps": {
+      "Recheck changed opening inputs before saving a draft": 0
+    },
+    "guide_phases": {
+      "Recheck changed opening inputs before saving a draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-save-enabled-after-check-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7a47a68b865d011ff1a7fb4d6f2f5c59d5ca82189b4efebfd7623a305372614",
+    "alt": "After restoring the intended batch and running a fresh check, the save control is enabled again.",
+    "guide_features": [
+      "Recheck changed opening inputs before saving a draft"
+    ],
+    "guide_steps": {
+      "Recheck changed opening inputs before saving a draft": 3
+    },
+    "guide_phases": {
+      "Recheck changed opening inputs before saving a draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-bad-csv-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "565005dc32df9a8dd9015409a0f6b5a1b004217642cbfaa552f433e48de53231",
+    "alt": "The fictional malformed file is selected with pasted rows cleared.",
+    "guide_features": [
+      "Correct an opening-file header error and check again"
+    ],
+    "guide_steps": {
+      "Correct an opening-file header error and check again": 1
+    },
+    "guide_phases": {
+      "Correct an opening-file header error and check again": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-bad-csv-message-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9cbc19255100633a5295c907b5d46f49a51824042a0aa7ee0c03f257dd092db8",
+    "alt": "The native check requires the seven CSV-template header names exactly once.",
+    "guide_features": [
+      "Correct an opening-file header error and check again"
+    ],
+    "guide_steps": {
+      "Correct an opening-file header error and check again": 2
+    },
+    "guide_phases": {
+      "Correct an opening-file header error and check again": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-corrected-csv-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7935259e2faa28d15ce19cefc51ccc4620b5c94ef268a9cb21749f4e6d3ad856",
+    "alt": "The corrected fictional CSV is selected for a new check.",
+    "guide_features": [
+      "Correct an opening-file header error and check again"
+    ],
+    "guide_steps": {
+      "Correct an opening-file header error and check again": 3
+    },
+    "guide_phases": {
+      "Correct an opening-file header error and check again": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-corrected-csv-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ad73b52cb6dac9530e433108e9ffdf6d448a529d65be1e7ceb1499ef5e34cd0d",
+    "alt": "The corrected file passes the two-row check without saving a journal.",
+    "guide_features": [
+      "Correct an opening-file header error and check again"
+    ],
+    "guide_steps": {
+      "Correct an opening-file header error and check again": 0
+    },
+    "guide_phases": {
+      "Correct an opening-file header error and check again": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-formula-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f18a0469eb36a4443cfc342bc34a9ba09c61dd679328e0c9d269f857a5b6085f",
+    "alt": "The fictional workbook containing the E2 formula is selected.",
+    "guide_features": [
+      "Replace a formula before checking an opening workbook"
+    ],
+    "guide_steps": {
+      "Replace a formula before checking an opening workbook": 1
+    },
+    "guide_phases": {
+      "Replace a formula before checking an opening workbook": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-formula-message-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a62499907ac6882189166df55d147a0cb227d409b4dfb4601ca7008e758a964c",
+    "alt": "The native workbook check requires replacing the E2 formula with its value.",
+    "guide_features": [
+      "Replace a formula before checking an opening workbook"
+    ],
+    "guide_steps": {
+      "Replace a formula before checking an opening workbook": 2
+    },
+    "guide_phases": {
+      "Replace a formula before checking an opening workbook": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-values-workbook-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a6f4f43c785a2d4931c3a6ff2ce34d78e2c0f048fb41ec81d0e8639045eec08",
+    "alt": "The corrected value-only workbook is selected for the intended original batch.",
+    "guide_features": [
+      "Replace a formula before checking an opening workbook",
+      "Save checked workbook rows as an opening draft"
+    ],
+    "guide_steps": {
+      "Replace a formula before checking an opening workbook": 0,
+      "Save checked workbook rows as an opening draft": 0
+    },
+    "guide_phases": {
+      "Replace a formula before checking an opening workbook": [
+        "detail"
+      ],
+      "Save checked workbook rows as an opening draft": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-values-workbook-checked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ad73b52cb6dac9530e433108e9ffdf6d448a529d65be1e7ceb1499ef5e34cd0d",
+    "alt": "The corrected workbook passes the row check and offers a separate draft-save control.",
+    "guide_features": [
+      "Replace a formula before checking an opening workbook",
+      "Save checked workbook rows as an opening draft"
+    ],
+    "guide_steps": {
+      "Replace a formula before checking an opening workbook": 3,
+      "Save checked workbook rows as an opening draft": 1
+    },
+    "guide_phases": {
+      "Replace a formula before checking an opening workbook": [
+        "result"
+      ],
+      "Save checked workbook rows as an opening draft": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-draft-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "623160d1b534d95ea01e87495b65d6f5086e3637de09506066a7db32f75ea47d",
+    "alt": "The native save action confirms Opening draft ready for review.",
+    "guide_features": [
+      "Save checked workbook rows as an opening draft"
+    ],
+    "guide_steps": {
+      "Save checked workbook rows as an opening draft": 2
+    },
+    "guide_phases": {
+      "Save checked workbook rows as an opening draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-draft-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "112d7a21b7a9261200c989c08604a4d59802151101d4e7e43ea5b3444fb8ce97",
+    "alt": "Review opening journal draft is offered for the exact saved batch.",
+    "guide_features": [
+      "Save checked workbook rows as an opening draft"
+    ],
+    "guide_steps": {
+      "Save checked workbook rows as an opening draft": 0
+    },
+    "guide_phases": {
+      "Save checked workbook rows as an opening draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-draft-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f023a317114b9e456233520714c65ee5d78b30b3e760aaddf410b00658f7e70",
+    "alt": "The saved opening draft retains the original batch and both source-line references.",
+    "guide_features": [
+      "Save checked workbook rows as an opening draft",
+      "Recognize an opening batch that has no posted journal yet"
+    ],
+    "guide_steps": {
+      "Save checked workbook rows as an opening draft": 3,
+      "Recognize an opening batch that has no posted journal yet": 1
+    },
+    "guide_phases": {
+      "Save checked workbook rows as an opening draft": [
+        "result"
+      ],
+      "Recognize an opening batch that has no posted journal yet": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-not-posted-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "03f84b91e35a6bf17db0b25ba21f3bf5267f3b354abd760429fb0bbdb3be9d69",
+    "alt": "The original source rows are compared with the exact batch before its journal is posted.",
+    "guide_features": [
+      "Recognize an opening batch that has no posted journal yet"
+    ],
+    "guide_steps": {
+      "Recognize an opening batch that has no posted journal yet": 2
+    },
+    "guide_phases": {
+      "Recognize an opening batch that has no posted journal yet": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-not-posted-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "account with Bookkeeper grant plus organization ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1055895a2e57fc8670a778c309d3cc8cfbb39d63db57221a968d95e782b063ed",
+    "alt": "The native comparison reports no posted opening journal for the batch reference.",
+    "guide_features": [
+      "Recognize an opening batch that has no posted journal yet"
+    ],
+    "guide_steps": {
+      "Recognize an opening batch that has no posted journal yet": 3
+    },
+    "guide_phases": {
+      "Recognize an opening batch that has no posted journal yet": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-matched-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4d45698afafb19dab9678d2d4a3cc326682c5d42ba72b679afd24caf8aee4384",
+    "alt": "The independent reviewer compares the original rows and exact posted-batch reference.",
+    "guide_features": [
+      "Reconcile the exact posted opening batch and original rows",
+      "Download the checked opening reconciliation for its exact scope",
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Reconcile the exact posted opening batch and original rows": 2,
+      "Download the checked opening reconciliation for its exact scope": 1,
+      "Record independent opening reconciliation evidence and verify it": 1
+    },
+    "guide_phases": {
+      "Reconcile the exact posted opening batch and original rows": [
+        "entry"
+      ],
+      "Download the checked opening reconciliation for its exact scope": [
+        "entry"
+      ],
+      "Record independent opening reconciliation evidence and verify it": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-matched-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aaedfa868ad644e40b63c5b860b96b686c227b87356264a3f902dd685d7e5a58",
+    "alt": "The comparison reports matching source rows and zero differences for both opening accounts.",
+    "guide_features": [
+      "Reconcile the exact posted opening batch and original rows",
+      "Download the checked opening reconciliation for its exact scope"
+    ],
+    "guide_steps": {
+      "Reconcile the exact posted opening batch and original rows": 3,
+      "Download the checked opening reconciliation for its exact scope": 3
+    },
+    "guide_phases": {
+      "Reconcile the exact posted opening batch and original rows": [
+        "result"
+      ],
+      "Download the checked opening reconciliation for its exact scope": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-different-rows-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a13f0cfee3e6307a72508391e37c127229d5caf0f4006763a5f238b787159fe",
+    "alt": "Only the fictional source line reference changes while account amounts remain the same.",
+    "guide_features": [
+      "Stop when opening totals agree but source rows differ"
+    ],
+    "guide_steps": {
+      "Stop when opening totals agree but source rows differ": 1
+    },
+    "guide_phases": {
+      "Stop when opening totals agree but source rows differ": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-different-rows-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1ce501fe7ea13ef7c3354ba1b696095f5b9225f348d3e5dac3a05b04002ca93",
+    "alt": "Equal account totals coexist with a changed-source-row warning and no independent signoff control.",
+    "guide_features": [
+      "Stop when opening totals agree but source rows differ"
+    ],
+    "guide_steps": {
+      "Stop when opening totals agree but source rows differ": 2
+    },
+    "guide_phases": {
+      "Stop when opening totals agree but source rows differ": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "slide_step": 3
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-export-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "66c39256db3f5d85f3fa5e7211c7f8001d45e28457bec76695a4205083d29122",
+    "alt": "Download opening reconciliation CSV exports the comparison already checked in this example.",
+    "guide_features": [
+      "Download the checked opening reconciliation for its exact scope"
+    ],
+    "guide_steps": {
+      "Download the checked opening reconciliation for its exact scope": 2
+    },
+    "guide_phases": {
+      "Download the checked opening reconciliation for its exact scope": [
+        "form",
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-signoff-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4c54695ec68062c25822534fe709f3fbb7ae4305940364b01a0b70f6017b0814",
+    "alt": "The matching original-row comparison includes a distinct fictional Signoff evidence value before saving.",
+    "guide_features": [
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Record independent opening reconciliation evidence and verify it": 2
+    },
+    "guide_phases": {
+      "Record independent opening reconciliation evidence and verify it": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-signoff-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7e2debfec33a5e22e1700ade89064ae4d7c967b1858c48d184800a014ebd761",
+    "alt": "The native independent signoff confirms Opening signoff saved.",
+    "guide_features": [
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Record independent opening reconciliation evidence and verify it": 0
+    },
+    "guide_phases": {
+      "Record independent opening reconciliation evidence and verify it": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-signed-off-report-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/finance-intake",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dda97e6173c178904e1a61070b80f5468ff1202436d42e83926d9e23b1678c38",
+    "alt": "A fresh original-row comparison retains Signed off and the saved evidence without another signoff control.",
+    "guide_features": [
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Record independent opening reconciliation evidence and verify it": 3
+    },
+    "guide_phases": {
+      "Record independent opening reconciliation evidence and verify it": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-opening-import-ledger-signoff-readback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/finance-intake"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "account with Finance approver grant without ownership for the fictional import book",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9cca38e56ae03c8f484e6e1a9e5b5bbbcaf55f2fe820460b52b16b3f0f4c65a6",
+    "alt": "The posted opening journal retains its independent reconciliation signoff evidence.",
+    "guide_features": [
+      "Record independent opening reconciliation evidence and verify it"
+    ],
+    "guide_steps": {
+      "Record independent opening reconciliation evidence and verify it": 0
+    },
+    "guide_phases": {
+      "Record independent opening reconciliation evidence and verify it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

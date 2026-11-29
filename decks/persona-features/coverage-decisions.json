@@ -1392,6 +1392,44 @@
         "variant": "review"
       },
       "reason": "Native selected-book grants and actual form outcomes establish this concrete task or preparation boundary. The source-scanned Bookkeeper review control is unavailable in the captured preparation case; independent acceptance/rejection and evidence linking use another account with Finance approver access. Source lookup, empty filters, reversals and replacements remain distinct outcomes. These captures include additional actual grants and are not isolated-role tests."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "87c8d93932132ce40f1c",
+          "route": "/finance-intake",
+          "feature": "Check opening import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Check pasted opening rows without saving a journal",
+        "variant": "review"
+      },
+      "reason": "Native row checks and exact posted-batch reconciliation establish the concrete source-control task. Header/formula errors, changed-input invalidation, draft saving, not-posted and different-source outcomes, export and independent signoff have separate guides and evidence. Preview does not save a journal; equal totals do not prove original-source identity."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "696ca2e2a010090aa515",
+          "route": "/finance-intake",
+          "feature": "Reconcile posted opening balances",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/finance-intake",
+        "feature": "Reconcile the exact posted opening batch and original rows",
+        "variant": "review"
+      },
+      "reason": "Native row checks and exact posted-batch reconciliation establish the concrete source-control task. Header/formula errors, changed-input invalidation, draft saving, not-posted and different-source outcomes, export and independent signoff have separate guides and evidence. Preview does not save a journal; equal totals do not prove original-source identity."
     }
   ]
 }
