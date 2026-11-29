@@ -3933,5 +3933,433 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-import-period-balances-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2bad106f716e98a480e9c2c1490caf0b381b4ca152307cd688908d6ba70a765b",
+    "alt": "Selected Bank account 1010, fictional statement dates and minor-unit opening 0 and closing 2500 with PHP 25.00 conversion.",
+    "guide_features": [
+      "Import a bank statement from CSV"
+    ],
+    "guide_steps": {
+      "Import a bank statement from CSV": 1
+    },
+    "guide_phases": {
+      "Import a bank statement from CSV": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-import-file-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "817a830c3893f93058914a6c9fda8ff0446b8cd116c57d49f34279ee7d400d93",
+    "alt": "Bank statement CSV file input shows statement.csv; this filename example does not reveal whether its contents are valid.",
+    "guide_features": [
+      "Import a bank statement from CSV",
+      "Correct rejected bank CSV headers"
+    ],
+    "guide_steps": {
+      "Import a bank statement from CSV": 2,
+      "Correct rejected bank CSV headers": 2
+    },
+    "guide_phases": {
+      "Import a bank statement from CSV": [
+        "form"
+      ],
+      "Correct rejected bank CSV headers": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-import-header-feedback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9aa8204ba1f7b6e2b755160534cef01cd6301362ad302df81c448005a52cdd5a",
+    "alt": "Rejected import reports required sourceRef, valueOn, amountMinor bank CSV headers in template order.",
+    "guide_features": [
+      "Correct rejected bank CSV headers"
+    ],
+    "guide_steps": {
+      "Correct rejected bank CSV headers": 1
+    },
+    "guide_phases": {
+      "Correct rejected bank CSV headers": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-imported-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6e7bc2f01e234819f98701a608270352f43c0d50112a90c8881593e0aa3a9c05",
+    "alt": "Actual successful import receipt says Statement imported.",
+    "guide_features": [
+      "Import a bank statement from CSV",
+      "Correct rejected bank CSV headers"
+    ],
+    "guide_steps": {
+      "Import a bank statement from CSV": 0,
+      "Correct rejected bank CSV headers": 0
+    },
+    "guide_phases": {
+      "Import a bank statement from CSV": [
+        "detail"
+      ],
+      "Correct rejected bank CSV headers": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-imported-statement-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2c01d526c497eab01292142faf97cd2f6d7a4049b48783e919d13e28419b44fe",
+    "alt": "Saved fictional statement has PHP 0.00 opening, PHP 25.00 closing and one QA,BANK-1 deposit marked Unmatched.",
+    "guide_features": [
+      "Import a bank statement from CSV",
+      "Correct rejected bank CSV headers",
+      "Match a bank movement to an offered posted line"
+    ],
+    "guide_steps": {
+      "Import a bank statement from CSV": 3,
+      "Correct rejected bank CSV headers": 3,
+      "Match a bank movement to an offered posted line": 1
+    },
+    "guide_phases": {
+      "Import a bank statement from CSV": [
+        "result"
+      ],
+      "Correct rejected bank CSV headers": [
+        "result"
+      ],
+      "Match a bank movement to an offered posted line": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-match-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f79771260d94f509b9a02b5ed30ea81b8b74fecd9c3c74aa76bf7f7dc6017e25",
+    "alt": "Match a statement line pairs the PHP 25.00 fictional deposit with the offered Synthetic bank transfer posted journal line 1.",
+    "guide_features": [
+      "Match a bank movement to an offered posted line"
+    ],
+    "guide_steps": {
+      "Match a bank movement to an offered posted line": 2
+    },
+    "guide_phases": {
+      "Match a bank movement to an offered posted line": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-matched-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2cfcb1505481ef66a5fa525e64f4db0ba0e99349953d55c8dd7d4db2ed277454",
+    "alt": "Actual match receipt says Posted line matched.",
+    "guide_features": [
+      "Match a bank movement to an offered posted line"
+    ],
+    "guide_steps": {
+      "Match a bank movement to an offered posted line": 0
+    },
+    "guide_phases": {
+      "Match a bank movement to an offered posted line": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-matched-statement-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ec0eed4d15542a388b94bba757f4ba9823aba6a621a6f4b41ea79808bf88303b",
+    "alt": "Saved statement has zero unmatched movements and Journal line 1 posted evidence for the PHP 25.00 deposit.",
+    "guide_features": [
+      "Match a bank movement to an offered posted line"
+    ],
+    "guide_steps": {
+      "Match a bank movement to an offered posted line": 3
+    },
+    "guide_phases": {
+      "Match a bank movement to an offered posted line": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-independent-review-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "feeaaf38bd774e371dcd398af715248d2546fa4ff9050017be2b8f8f00679096",
+    "alt": "Independent reviewer sees the same fictional statement with zero unmatched movements, balances and posted journal evidence.",
+    "guide_features": [
+      "Independently reconcile a matched bank statement"
+    ],
+    "guide_steps": {
+      "Independently reconcile a matched bank statement": 1
+    },
+    "guide_phases": {
+      "Independently reconcile a matched bank statement": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-approval-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "11d9dcaaa4029c72358125c6e4296fb63826d99406447231e9ab973e6552fbd9",
+    "alt": "Approve reconciliation explains reviewer independence and balance agreement, with the fictional independent review reason entered.",
+    "guide_features": [
+      "Independently reconcile a matched bank statement"
+    ],
+    "guide_steps": {
+      "Independently reconcile a matched bank statement": 2
+    },
+    "guide_phases": {
+      "Independently reconcile a matched bank statement": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-approved-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c89f67278b26d3af9cc63837e2c3a194b60aa1e45b66f69fc86186a2ada7ac09",
+    "alt": "Actual independent reconciliation receipt says Reconciliation approved.",
+    "guide_features": [
+      "Independently reconcile a matched bank statement"
+    ],
+    "guide_steps": {
+      "Independently reconcile a matched bank statement": 0
+    },
+    "guide_phases": {
+      "Independently reconcile a matched bank statement": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-reconciled-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f18d2c8038a48665dc893bf2d93cc9bf2118d7c0ae958523fbf328b708486725",
+    "alt": "Saved statement reads Reconciled with the independent review reason, PHP 25.00 closing and journal line evidence.",
+    "guide_features": [
+      "Independently reconcile a matched bank statement",
+      "Reopen a reconciled bank statement for correction"
+    ],
+    "guide_steps": {
+      "Independently reconcile a matched bank statement": 3,
+      "Reopen a reconciled bank statement for correction": 1
+    },
+    "guide_phases": {
+      "Independently reconcile a matched bank statement": [
+        "result"
+      ],
+      "Reopen a reconciled bank statement for correction": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-reopen-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "65be613bad3ebd165d1fbdf8ad816b8f7a9a2123967eb6dbe16d21b7e30a244a",
+    "alt": "Correct statement evidence selects Reopen reconciliation with Synthetic reconciliation correction entered before recording.",
+    "guide_features": [
+      "Reopen a reconciled bank statement for correction"
+    ],
+    "guide_steps": {
+      "Reopen a reconciled bank statement for correction": 2
+    },
+    "guide_phases": {
+      "Reopen a reconciled bank statement for correction": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-reopened-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "96d944d829ba16f91841a5e534253d0fbb2c8d086827a55b14251e7c6649a2cc",
+    "alt": "Reopened statement retains its correction reason and posted evidence, with zero unmatched movements and no Reconciled label.",
+    "guide_features": [
+      "Reopen a reconciled bank statement for correction"
+    ],
+    "guide_steps": {
+      "Reopen a reconciled bank statement for correction": 3
+    },
+    "guide_phases": {
+      "Reopen a reconciled bank statement for correction": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-unmatch-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "91f7a732dbca8daf4944f60a4040bc23615e19c2ad3a36e8d5506c568224acb6",
+    "alt": "Correct statement evidence selects Remove a match for QA,BANK-1 with Synthetic wrong match as the correction reason.",
+    "guide_features": [
+      "Remove an incorrect bank-statement match"
+    ],
+    "guide_steps": {
+      "Remove an incorrect bank-statement match": 2
+    },
+    "guide_phases": {
+      "Remove an incorrect bank-statement match": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bank-unmatched-readback-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper training example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "18f64d8c1c826a69c6bfe2eeb9c7f55e23fa61fc1568606dbf809934575b6859",
+    "alt": "After removal, the statement shows one unmatched movement, Match removed and Reopened reasons, and Unmatched posted evidence.",
+    "guide_features": [
+      "Remove an incorrect bank-statement match"
+    ],
+    "guide_steps": {
+      "Remove an incorrect bank-statement match": 3
+    },
+    "guide_phases": {
+      "Remove an incorrect bank-statement match": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

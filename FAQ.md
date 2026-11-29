@@ -133,6 +133,14 @@ The illustrated reviewer holds both **Finance approver** and **Payroll operator*
 The payroll preparation rows use **minor units**: in the PHP example, salary `1000` plus allowance `250`, less deduction `100`, produces net `1150`—PHP 11.50. Review the employee and journal details before independent approval; linking requires a matching journal that has already been posted. Use your team’s reviewed figures for the selected period.
 
 
+## Bookkeepers: does importing a statement reconcile it?
+
+No. Import, matching an existing posted line and independent reconciliation are separate actions; the [short deck library](decks/04-persona-feature-library.md) shows the receipt and saved state for each. The bank CSV uses `sourceRef,valueOn,amountMinor` in that order, and `2500` in minor units means PHP 25.00 for a PHP book.
+
+## Finance reviewers: does reopening remove a bank match?
+
+Reopening records a correction reason and reopens reconciliation; the existing match can remain. A bookkeeper removes an incorrect match through its separate correction action, which does not reverse the posted journal. Review the [separate bank correction decks](decks/04-persona-feature-library.md) and check the saved statement after each action.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
