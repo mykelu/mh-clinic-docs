@@ -9177,6 +9177,75 @@
     "exported": true
   },
   {
+    "plan_key": "3b04aa5fe8470a6178f7",
+    "id": "MHD-DCK-403",
+    "persona": "crm-administrator",
+    "persona_name": "CRM administrator",
+    "application": "CRM",
+    "area": "CRM standalone workspace creation",
+    "feature": "Create a separate standalone CRM workspace",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0403-crm-administrator-create-a-separate-standalone-crm-workspace.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e9113c3193d9c04cc5d6",
+    "id": "MHD-DCK-404",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM standalone workspace creation",
+    "feature": "Create a separate standalone CRM workspace",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0404-crm-manager-create-a-separate-standalone-crm-workspace.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dfaf79daa555d17e5a39",
+    "id": "MHD-DCK-405",
+    "persona": "crm-member",
+    "persona_name": "CRM member",
+    "application": "CRM",
+    "area": "CRM standalone workspace creation",
+    "feature": "Create a separate standalone CRM workspace",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0405-crm-member-create-a-separate-standalone-crm-workspace.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -35589,87 +35658,6 @@
     "area": "Accounting and finance",
     "feature": "Link posted payroll journal",
     "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a185806174974a4085f7",
-    "id": null,
-    "persona": "crm-administrator",
-    "persona_name": "CRM administrator",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Create workspace",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d020394462e91a1beaa0",
-    "id": null,
-    "persona": "crm-manager",
-    "persona_name": "CRM manager",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Create workspace",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "28830b01a8b7828fe146",
-    "id": null,
-    "persona": "crm-member",
-    "persona_name": "CRM member",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Create workspace",
-    "route": "/",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

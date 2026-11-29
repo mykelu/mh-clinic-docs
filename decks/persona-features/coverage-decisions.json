@@ -2633,6 +2633,63 @@
         "variant": "action"
       },
       "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a185806174974a4085f7",
+          "route": "/",
+          "feature": "Create workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a separate standalone CRM workspace",
+        "variant": "action"
+      },
+      "reason": "The exact standalone starting role is checked in the original workspace, with unsaved preparation, one native creation receipt and reopened new workspace Administrator role. Original workspace membership remains unchanged. Global standalone creation does not establish Clinic-connected creation, promotion in the old workspace, member addition or directory organization creation."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d020394462e91a1beaa0",
+          "route": "/",
+          "feature": "Create workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a separate standalone CRM workspace",
+        "variant": "action"
+      },
+      "reason": "The exact standalone starting role is checked in the original workspace, with unsaved preparation, one native creation receipt and reopened new workspace Administrator role. Original workspace membership remains unchanged. Global standalone creation does not establish Clinic-connected creation, promotion in the old workspace, member addition or directory organization creation."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "28830b01a8b7828fe146",
+          "route": "/",
+          "feature": "Create workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a separate standalone CRM workspace",
+        "variant": "action"
+      },
+      "reason": "The exact standalone starting role is checked in the original workspace, with unsaved preparation, one native creation receipt and reopened new workspace Administrator role. Original workspace membership remains unchanged. Global standalone creation does not establish Clinic-connected creation, promotion in the old workspace, member addition or directory organization creation."
     }
   ]
 }

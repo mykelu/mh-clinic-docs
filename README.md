@@ -102,6 +102,8 @@ Three CRM Administrator controls reuse checked Manager-grant, reviewed-pair merg
 
 Seventeen CRM directory guides now cover fictional organization/contact creation, matching searches, empty-result recovery, directory-owner changes and Read-only boundaries. Exact standalone membership states are checked; the same peer account is used sequentially for Manager, Member and Read-only examples.
 
+Three standalone CRM workspace-creation guides distinguish Administrator, Manager and Member starting states in an existing workspace from Administrator access in a separately created workspace. Original membership remains unchanged.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Separate CRM workspace-creation guides
+
+- Updated the wiki workspace-creation front door, FAQ, sidebar and changelog in wiki commit `9496ce87e1895053a062d5ae11359a088f193a09`.
+- Added three standalone creation guides with 24 reviewed synthetic captures. Exact Administrator, Manager and Member starting roles remain separate from Administrator access in each new workspace; original membership is retained after creation and reload.
+- Mapped three source controls to three checked tasks. Reviewed consolidations cover 160 source entries and 133 tasks. The library contains 402 checked decks and 1,087 reviewed captures; the 1,441-path plan retains 1,039 pending candidates. Clinic-connected creation, adding members, stages and leads remain separate.
+
 ## 30 November 2026: CRM directory task and outcome guides
 
 - Updated the wiki directory front door, FAQ, sidebar and changelog in wiki commit `a285ab7190a4a0dc4fc246635716bd324a4e807c`.

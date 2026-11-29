@@ -21586,6 +21586,126 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "workspace-create-task-admin",
+      "persona": "crm-administrator",
+      "persona_name": "CRM administrator",
+      "manual": "manuals/09-crm-inquiries-and-outreach.md",
+      "scope": "a standalone signed-in account with the illustrated role in an existing workspace, creating a different workspace",
+      "application": "CRM",
+      "route": "/",
+      "feature": "Create a separate standalone CRM workspace",
+      "area": "CRM standalone workspace creation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the separate workspace name before creation",
+        "Create the new workspace explicitly",
+        "Reopen and distinguish the two workspace roles"
+      ],
+      "steps": [
+        "Start from Synthetic CRM Existing Workspace with Your access · Administrator. In the global Create a workspace form, enter Synthetic admin Created Workspace in Organization name. This names a new standalone workspace; preparing the field does not save it.",
+        "Select Create workspace and read Workspace created. The new workspace opens. In this example, one submission creates one new workspace and clears the name field.",
+        "Reload and choose Synthetic admin Created Workspace from Your workspaces. Check its name and Your access · Administrator. Returning separately to Synthetic CRM Existing Workspace retains Your access · Administrator there. Check the selected workspace before using its controls."
+      ],
+      "result": "The separately created workspace remains available after reopening with Administrator access for its creator. The original workspace retains its earlier Administrator membership. The empty pipeline still requires stage configuration; this guide does not add stages, leads or other members.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This standalone account starts with Administrator membership in a different existing workspace. Create a workspace is a global standalone control; the creator receives Administrator access in the NEW workspace. It does not promote the creator in the original workspace. One account supplies the Administrator starting state; a second account has successive Manager and Member memberships in the same original training workspace. Original workspace creation and those membership changes are prerequisites. Public IDs are minimized. Clinic-connected workspace creation and directory organization records are separate tasks.",
+      "ui_labels": [
+        "Create a workspace",
+        "Organization name",
+        "Create workspace",
+        "Workspace created.",
+        "Your workspaces",
+        "Your access · Administrator",
+        "Your access · Administrator",
+        "Add a stage to start tracking leads."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "workspace-create-task-manager",
+      "persona": "crm-manager",
+      "persona_name": "CRM manager",
+      "manual": "manuals/09-crm-inquiries-and-outreach.md",
+      "scope": "a standalone signed-in account with the illustrated role in an existing workspace, creating a different workspace",
+      "application": "CRM",
+      "route": "/",
+      "feature": "Create a separate standalone CRM workspace",
+      "area": "CRM standalone workspace creation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the separate workspace name before creation",
+        "Create the new workspace explicitly",
+        "Reopen and distinguish the two workspace roles"
+      ],
+      "steps": [
+        "Start from Synthetic CRM Existing Workspace with Your access · Manager. In the global Create a workspace form, enter Synthetic manager Created Workspace in Organization name. This names a new standalone workspace; preparing the field does not save it.",
+        "Select Create workspace and read Workspace created. The new workspace opens. In this example, one submission creates one new workspace and clears the name field.",
+        "Reload and choose Synthetic manager Created Workspace from Your workspaces. Check its name and Your access · Administrator. Returning separately to Synthetic CRM Existing Workspace retains Your access · Manager there. Check the selected workspace before using its controls."
+      ],
+      "result": "The separately created workspace remains available after reopening with Administrator access for its creator. The original workspace retains its earlier Manager membership. The empty pipeline still requires stage configuration; this guide does not add stages, leads or other members.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This standalone account starts with Manager membership in a different existing workspace. Create a workspace is a global standalone control; the creator receives Administrator access in the NEW workspace. It does not promote the creator in the original workspace. One account supplies the Administrator starting state; a second account has successive Manager and Member memberships in the same original training workspace. Original workspace creation and those membership changes are prerequisites. Public IDs are minimized. Clinic-connected workspace creation and directory organization records are separate tasks.",
+      "ui_labels": [
+        "Create a workspace",
+        "Organization name",
+        "Create workspace",
+        "Workspace created.",
+        "Your workspaces",
+        "Your access · Administrator",
+        "Your access · Manager",
+        "Add a stage to start tracking leads."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "workspace-create-task-member",
+      "persona": "crm-member",
+      "persona_name": "CRM member",
+      "manual": "manuals/09-crm-inquiries-and-outreach.md",
+      "scope": "a standalone signed-in account with the illustrated role in an existing workspace, creating a different workspace",
+      "application": "CRM",
+      "route": "/",
+      "feature": "Create a separate standalone CRM workspace",
+      "area": "CRM standalone workspace creation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the separate workspace name before creation",
+        "Create the new workspace explicitly",
+        "Reopen and distinguish the two workspace roles"
+      ],
+      "steps": [
+        "Start from Synthetic CRM Existing Workspace with Your access · Member. In the global Create a workspace form, enter Synthetic member Created Workspace in Organization name. This names a new standalone workspace; preparing the field does not save it.",
+        "Select Create workspace and read Workspace created. The new workspace opens. In this example, one submission creates one new workspace and clears the name field.",
+        "Reload and choose Synthetic member Created Workspace from Your workspaces. Check its name and Your access · Administrator. Returning separately to Synthetic CRM Existing Workspace retains Your access · Member there. Check the selected workspace before using its controls."
+      ],
+      "result": "The separately created workspace remains available after reopening with Administrator access for its creator. The original workspace retains its earlier Member membership. The empty pipeline still requires stage configuration; this guide does not add stages, leads or other members.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This standalone account starts with Member membership in a different existing workspace. Create a workspace is a global standalone control; the creator receives Administrator access in the NEW workspace. It does not promote the creator in the original workspace. One account supplies the Administrator starting state; a second account has successive Manager and Member memberships in the same original training workspace. Original workspace creation and those membership changes are prerequisites. Public IDs are minimized. Clinic-connected workspace creation and directory organization records are separate tasks.",
+      "ui_labels": [
+        "Create a workspace",
+        "Organization name",
+        "Create workspace",
+        "Workspace created.",
+        "Your workspaces",
+        "Your access · Administrator",
+        "Your access · Member",
+        "Add a stage to start tracking leads."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

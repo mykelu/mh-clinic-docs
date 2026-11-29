@@ -31103,5 +31103,680 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-source-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26fd4e82910ce170c43c8db47aca9e53cd769055794c9ba2e09628a4a22e846d",
+    "alt": "The native heading identifies the existing fictional workspace before the separate creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-source-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50f46d2d72ab196d7869488038d6c2caa6868766b5d7f2e7a7b3f7d7d200d2ff",
+    "alt": "The native existing-workspace heading states the exact starting membership role.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5d84054762d841d43ea6911cfb091a7e3be6f5da76f4a850de2b6ed26d0df6f0",
+    "alt": "The global native creation form contains the fictional name for a separate new workspace before submission.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 1
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bd995db010996b94e4eeffdf4a0c7601240c95233d9ac38aded28ce1b4518419",
+    "alt": "The native creation action returns Workspace created.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 2
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-retained-admin-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fe72b6c67a0b4ae56c0899064ff234c09b6c928e56575ae12857ee3368c94a7e",
+    "alt": "After reopening, the native new workspace details retain its name and Administrator role for the creator.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 3
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-retained-list-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "81c839868f59091a0291ed742765639a97738656d7b301293c3bc805bd0316d1",
+    "alt": "The native workspace list includes the separate newly created workspace after reload.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-empty-pipeline-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "af36a103c2675ad37c2e34a68980f66c1dd230aef8b09199f1233de8e5b1650a",
+    "alt": "The new native workspace has no configured pipeline stages and asks for stage setup.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-admin-source-role-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c8e8344048d9b6bacb8f8058237fda4ac8d6ff0422328d01195ad7de5cd27915",
+    "alt": "Returning to the original workspace retains the earlier membership role after separate workspace creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-source-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "26fd4e82910ce170c43c8db47aca9e53cd769055794c9ba2e09628a4a22e846d",
+    "alt": "The native heading identifies the existing fictional workspace before the separate creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-source-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7dc92022fed35331df281ab671549ea7a4d7627b9b057d584b0522c2aa7aaf21",
+    "alt": "The native existing-workspace heading states the exact starting membership role.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "818c230de4ed595e28f580a6961f800addf8a154696d64a24581e77f551d577e",
+    "alt": "The global native creation form contains the fictional name for a separate new workspace before submission.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 1
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bd995db010996b94e4eeffdf4a0c7601240c95233d9ac38aded28ce1b4518419",
+    "alt": "The native creation action returns Workspace created.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 2
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-retained-admin-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1f0075dab57a07dffd1d1fb179d3bcced233cc54bb24ccd921bd63a515127daf",
+    "alt": "After reopening, the native new workspace details retain its name and Administrator role for the creator.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 3
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-retained-list-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ce5435f7820b4b4969fdebd40b432f0fe6eb92a885b5e49f725e3733b2732748",
+    "alt": "The native workspace list includes the separate newly created workspace after reload.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-empty-pipeline-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "af36a103c2675ad37c2e34a68980f66c1dd230aef8b09199f1233de8e5b1650a",
+    "alt": "The new native workspace has no configured pipeline stages and asks for stage setup.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-manager-source-role-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94953ab83957e88f98f301d3ad2722dff8d4671014949ef013f6368121128e4e",
+    "alt": "Returning to the original workspace retains the earlier membership role after separate workspace creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-source-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "baa85d322d98593e111aa7b67d1246e668370503c5b9a30f81e5afcc0abca3b5",
+    "alt": "The native heading identifies the existing fictional workspace before the separate creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-source-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1611ddfa38546e16c6f109aa56a3cf84056b9485a226f004f05dea5dc050ea7e",
+    "alt": "The native existing-workspace heading states the exact starting membership role.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "088e7df03e7c58cef830d686510b539e6c737dff380db6b295b90dde5d63b73b",
+    "alt": "The global native creation form contains the fictional name for a separate new workspace before submission.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 1
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bd995db010996b94e4eeffdf4a0c7601240c95233d9ac38aded28ce1b4518419",
+    "alt": "The native creation action returns Workspace created.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 2
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-retained-admin-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc258338638465dd2355528e4a5cc5217175b42a269b5733a964daa4829da908",
+    "alt": "After reopening, the native new workspace details retain its name and Administrator role for the creator.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 3
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-retained-list-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f51d084bdb945f7296120b7bd3f4b011586b106bc22c903a360bdc2dc02a4b4",
+    "alt": "The native workspace list includes the separate newly created workspace after reload.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-empty-pipeline-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "301a9d0186deaf43f15c1051e48e5372b4d830278c68b1c7afd9ce4a6a8aaa68",
+    "alt": "The new native workspace has no configured pipeline stages and asks for stage setup.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-workspace-member-source-role-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member starting state; creator becomes Administrator only in the new workspace",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1611ddfa38546e16c6f109aa56a3cf84056b9485a226f004f05dea5dc050ea7e",
+    "alt": "Returning to the original workspace retains the earlier membership role after separate workspace creation.",
+    "guide_features": [
+      "Create a separate standalone CRM workspace"
+    ],
+    "guide_steps": {
+      "Create a separate standalone CRM workspace": 0
+    },
+    "guide_phases": {
+      "Create a separate standalone CRM workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -115,6 +115,12 @@ All four states have their own matching-search and empty-result recovery guides.
 
 Administrator and Manager examples separately assign a selected contact to another active member and retain the exact target after reopening. The Administrator example assigns its new contact to the separate Member; the Manager example assigns its own new contact to the Administrator. Directory ownership does not grant Team access or assign lead ownership. Public IDs are minimized, so check the actual workspace, contact and member identifiers through your organization’s private process before assigning them.
 
+## Separate standalone workspace creation
+
+Three [workspace-creation guides](../decks/04-persona-feature-library.md) begin with exact Administrator, Manager and Member roles in an existing fictional workspace. **Create a workspace** is a global standalone form: its **Organization name** field names a new workspace, distinct from adding a business organization inside the directory. These examples do not demonstrate Clinic-connected workspace creation.
+
+Each sequence separates unsaved input, one explicit **Workspace created.** receipt and the reopened new workspace. The creator has Administrator access there; returning to the original workspace retains its previous membership. The original workspace and sequential peer Manager/Member grants are prerequisites. The new pipeline is empty and still needs configuration; creation does not add other members, stages or leads.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

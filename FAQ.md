@@ -401,6 +401,10 @@ No. The [directory ownership guides](decks/04-persona-feature-library.md) change
 
 No. The [Read-only directory guide](decks/04-persona-feature-library.md) retains record reading and search without **Add organization**, **Add contact** or **Assign owner** controls. Its current membership state remains distinct from the owner identifier on a listed record.
 
+## CRM users: does creating a workspace promote me in my existing workspace?
+
+No. The [standalone creation guides](decks/04-persona-feature-library.md) start from three different existing-workspace roles. **Create workspace** gives the creator Administrator access in the separate new workspace; returning to the original workspace retains its earlier role. This does not demonstrate Clinic-connected creation or adding other members.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
