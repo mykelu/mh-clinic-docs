@@ -5,6 +5,16 @@ generated=json.loads((lib/'generated.json').read_text());photos=json.loads((lib/
 def check(value,label):
  if not value:failures.append(label)
 register=(root/'DOCUMENT_REGISTER.md').read_text()
+decisions_file=lib/'coverage-decisions.json'
+if decisions_file.is_file():
+ coverage=json.loads((lib/'coverage.json').read_text());keys={x['plan_key'] for x in coverage}
+ decisions=json.loads(decisions_file.read_text())
+ for decision in decisions['decisions']:
+  target=decision['target'];matches=[x for x in coverage if x['application']==decision['application'] and x['persona']==decision['persona'] and all(x[k]==target[k] for k in ['route','feature','variant'])]
+  label=decision['persona']+' / '+target['feature']
+  check(len(matches)==1 and matches[0]['exported'],'consolidation target exported: '+label)
+  check(bool(decision.get('reason')),'consolidation reason: '+label)
+  check(all(x['plan_key'] not in keys for x in decision['source_paths']),'consolidation duplicate retained: '+label)
 def check_document(file,base):
  text=file.read_text();lines=text.splitlines();label=str(file.relative_to(base))
  check(len(re.findall(r'^# ',text,re.M))==1,'document H1: '+label)

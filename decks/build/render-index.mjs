@@ -21,6 +21,7 @@ Choose a short guide for one persona, task and outcome. Each exported guide has 
 
 - [Search and filter the browser library](persona-features/index.html).
 - [Screenshot and export coverage (CSV)](persona-features/coverage.csv) · [JSON](persona-features/coverage.json).
+- [Reviewed source-path consolidations (JSON)](persona-features/coverage-decisions.json) explain which page/control candidates belong to the same checked user task.
 - Download the repository ZIP, extract it, and open \`decks/persona-features/index.html\` to use the browser library offline with its screenshots. GitHub displays HTML source when you open an HTML file in the repository.
 - PDFs open in a PDF reader; PowerPoint files contain editable text, shapes and embedded screenshots.
 

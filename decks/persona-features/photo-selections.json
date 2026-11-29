@@ -2433,5 +2433,719 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-native-sign-in-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "shared",
+    "shared": true,
+    "capture_persona": "standalone Accounting sign-in",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e7e31dedf24f9b662c024114a3044ec30f3c23d1f971b638519989bb06636893",
+    "alt": "Standalone Accounting asks for a verified account with Email address, hidden Password, Sign in and Forgot your password?.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "entry",
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "bd45e46a8c6e793b97d314256dcbb6d6430f7e7a1631bab7a59ceaf7a1562502",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Organization owner.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access",
+      "Create an organization and its first Accounting book",
+      "Grant Bookkeeper access to an Accounting member"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1,
+      "Create an organization and its first Accounting book": 3,
+      "Grant Bookkeeper access to an Accounting member": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ],
+      "Create an organization and its first Accounting book": [
+        "result"
+      ],
+      "Grant Bookkeeper access to an Accounting member": [
+        "entry"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/book"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "21656b0a885d646f40d60f2f9e095a4bdffed8248b63a003d500bfd22034ae0c",
+    "alt": "Your access to this book shows Organization owner and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access",
+      "Grant Bookkeeper access to an Accounting member"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2,
+      "Grant Bookkeeper access to an Accounting member": 1
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ],
+      "Grant Bookkeeper access to an Accounting member": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "691894fd0ee6a6bc55fdd0f02709497e57bd65d23cbb88e73d57321174e41a4c",
+    "alt": "Book work areas available to the captured Organization owner grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-admin-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b317741f03dca605693427521bd672d90528e8cd915ffea55ce541feafd3c7d7",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Finance administrator.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-admin-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d35b46449603ac1d4a0b1dd136a77a0d31d83a041fd74211ab848d834c655d6e",
+    "alt": "Your access to this book shows Finance administrator and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-admin-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Accounting finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "691894fd0ee6a6bc55fdd0f02709497e57bd65d23cbb88e73d57321174e41a4c",
+    "alt": "Book work areas available to the captured Finance administrator grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bookkeeper-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2d6acad6571b80d48fbf5c12161c3bebfe2017f1c60ff568109da6ea1de78a2b",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Bookkeeper.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bookkeeper-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "52738596064ccf3097c89af3a3bb9d6259283aa44d886c8dcbf245a1657b7294",
+    "alt": "Your access to this book shows Bookkeeper and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-bookkeeper-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Accounting bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "213c97026a8b727bc7f20d8240e95907ece1fe121ef413fcfdca3c6b7a1e59de",
+    "alt": "Book work areas available to the captured Bookkeeper grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-approver-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2d6acad6571b80d48fbf5c12161c3bebfe2017f1c60ff568109da6ea1de78a2b",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Finance approver.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-approver-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7ab72c2257955d0a7c9492b629a4ed701f017ab271fe0fd7bfa01363c7b07aec",
+    "alt": "Your access to this book shows Finance approver and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-finance-approver-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Accounting finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "213c97026a8b727bc7f20d8240e95907ece1fe121ef413fcfdca3c6b7a1e59de",
+    "alt": "Book work areas available to the captured Finance approver grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-auditor-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2d6acad6571b80d48fbf5c12161c3bebfe2017f1c60ff568109da6ea1de78a2b",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Auditor.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-auditor-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "89d9329ea7e1ab44a7c60481eccda43c2bbc847196714a4180e154deabc401db",
+    "alt": "Your access to this book shows Auditor and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-auditor-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Accounting auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "213c97026a8b727bc7f20d8240e95907ece1fe121ef413fcfdca3c6b7a1e59de",
+    "alt": "Book work areas available to the captured Auditor grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-operator-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7510e0fca1202355be64cd59be4ae3b6dc72e19c88ad06105279e3ce41aba7ea",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Payroll operator.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-operator-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c56b7a6727a7c28a64ac5b57175418d2d70ca499d668572e50c5bc346a25a7f4",
+    "alt": "Your access to this book shows Payroll operator and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-operator-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1e0cd7d6ecdd7c686848e47aaaf5be986a1c357ba279dc5d7a4f339f87f2c708",
+    "alt": "Book work areas available to the captured Payroll operator grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6fa93ff91771a75bb50b5123e29c0ed1144298dd547b9803bfe552bb29bcac89",
+    "alt": "The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.",
+    "guide_features": [
+      "Use standalone Accounting password sign-in",
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Use standalone Accounting password sign-in": 3,
+      "Choose an Accounting book and check access": 1
+    },
+    "guide_phases": {
+      "Use standalone Accounting password sign-in": [
+        "result"
+      ],
+      "Choose an Accounting book and check access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-reviewer-access-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "440cef247265222bc2234b254eaf2a37165b241e9085a4081b5c7dd1ed132126",
+    "alt": "Your access to this book shows Finance approver · Payroll operator and a hidden Accounting member ID.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 2
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-payroll-reviewer-navigation-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Payroll reviewer",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f0e829c60dc7a9107febe7a9125f0dfa1d406ccf16ee3fadab72e1078900fe74",
+    "alt": "Book work areas available to the captured Finance approver · Payroll operator grants in the selected fictional book.",
+    "guide_features": [
+      "Choose an Accounting book and check access"
+    ],
+    "guide_steps": {
+      "Choose an Accounting book and check access": 3
+    },
+    "guide_phases": {
+      "Choose an Accounting book and check access": [
+        "detail"
+      ]
+    },
+    "guide_routes": [
+      "/"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-create-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8ca862cf1a34839eafb0cd27cbf3561b5da3f25b3438e848d229da5bf7025319",
+    "alt": "New organization form contains the two fictional names and Create organization and book.",
+    "guide_features": [
+      "Create an organization and its first Accounting book"
+    ],
+    "guide_steps": {
+      "Create an organization and its first Accounting book": 1
+    },
+    "guide_phases": {
+      "Create an organization and its first Accounting book": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-grant-bookkeeper-bookkeeper-form-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f993cbd9d17e3053c1662de62e6d088c6a9d6c7f7c71bc92b4e02dae6c420776",
+    "alt": "Native book grant form has a hidden Accounting member ID, Bookkeeper selected and Review and grant role.",
+    "guide_features": [
+      "Grant Bookkeeper access to an Accounting member"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access to an Accounting member": 2
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access to an Accounting member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-owner-grant-bookkeeper-bookkeeper-receipt-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/book",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Accounting book owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "804a084abb0066b5552be4ddc7002d27a30c509492bea99b789a52fd6efb6cec",
+    "alt": "Saved native access receipt says Role grant recorded.",
+    "guide_features": [
+      "Grant Bookkeeper access to an Accounting member"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access to an Accounting member": 3
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access to an Accounting member": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

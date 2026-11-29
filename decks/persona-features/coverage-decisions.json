@@ -1,0 +1,213 @@
+{
+  "revised": "29 November 2026",
+  "purpose": "Trace source-derived candidate entries consolidated into checked user tasks. This is not an authorization matrix.",
+  "decisions": [
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "17a7c43ad1a5764f41ee",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "ce31841a6b8da32b23de",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "51b97b1d750886c27032",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "cb7f4d7bca9f02363133",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f7b68fadf0a148399b3f",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "d641231e6e828100a985",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1d6424ba277a7a6faebd",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "2739b2be18dc6fd5ebca",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "57ff237f95f0428069b7",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "6cfdf3e2d2725cf86e73",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bae8d2ef58ea1d414b09",
+          "route": "/",
+          "feature": "Your accounting books",
+          "variant": "review"
+        },
+        {
+          "plan_key": "84877d8810959080cc46",
+          "route": "/book",
+          "feature": "Book home",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Choose an Accounting book and check access",
+        "variant": "review"
+      },
+      "reason": "The verified user task spans the book card, Book home role label and role-specific navigation. These two source page entries are one short access walkthrough. Financial work-area actions remain separate pending paths."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "63a09dc4aaa5b3d9fb41",
+          "route": "/",
+          "feature": "Preview import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Preview a CRM contact import",
+        "variant": "action"
+      },
+      "reason": "The authored guide covers this source control with its actual entry, reviewed form and resulting preview or request receipt. Import commitment, merge commitment and retention outcomes remain separate guides."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "faee67d134eb5fa2aac0",
+          "route": "/",
+          "feature": "Preview merge",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Preview a duplicate CRM contact pair",
+        "variant": "action"
+      },
+      "reason": "The authored guide covers this source control with its actual entry, reviewed form and resulting preview or request receipt. Import commitment, merge commitment and retention outcomes remain separate guides."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a0bb60c7f5a285ecd899",
+          "route": "/",
+          "feature": "Record request",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Record a CRM retention request",
+        "variant": "action"
+      },
+      "reason": "The authored guide covers this source control with its actual entry, reviewed form and resulting preview or request receipt. Import commitment, merge commitment and retention outcomes remain separate guides."
+    }
+  ]
+}

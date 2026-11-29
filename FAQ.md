@@ -116,6 +116,14 @@ No. An import preview reviews ready and skipped rows; **Import ready rows** save
 
 No. A request and its reviewed outcome are separate records. The illustrated **Declined** outcome keeps the contact active; confirm retention and legal decisions with a lawyer or the Data Protection Officer. See the [CRM manual](manuals/09-crm-inquiries-and-outreach.md) and the short deck library.
 
+## Accounting owners: does creating a book grant every finance permission?
+
+No. Check **Your access to this book** and the available work areas. Ownership and Finance administrator access cover configuration and role management; ledger and payroll work need their separate grants. See the [Accounting manual](manuals/08-accounting-invoicing-and-payouts.md) and [short deck library](decks/04-persona-feature-library.md).
+
+## Payroll reviewers: which grants does the example use?
+
+The illustrated reviewer holds both **Finance approver** and **Payroll operator** in the selected book. Payroll reading and journal approval are both required for the review workflow, and a preparer cannot approve their own pay run. A role label or an empty queue does not prove that a review has been completed.
+
 
 ---
 
