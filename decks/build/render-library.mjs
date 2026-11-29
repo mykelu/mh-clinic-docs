@@ -16,7 +16,9 @@ let next=Math.max(3,...Object.values(registry))+1;
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=v=>v.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,92);
 const date='29 November 2026';
-const coverage=[],generated=[];
+const coverage=[],generated=[],changed=[];
+const rendererHash=crypto.createHash('sha256').update(await fs.readFile(new URL(import.meta.url))).update(await fs.readFile(new URL('./render-pdf.cjs',import.meta.url))).digest('hex');
+const verified=await fs.readFile(path.join(root,'decks/build/.pdf-state.json'),'utf8').then(JSON.parse).catch(()=>({}));
 const previousPlan=await fs.readFile(args.plan||path.join(library,'coverage.json'),'utf8').then(JSON.parse).catch(()=>[]);
 const pptxModule=args.pptx||'pptxgenjs';
 const pptxCtor=require(pptxModule);
@@ -31,7 +33,7 @@ function uiText(d,value,html=false){
 function hasPhase(p,name,d){const phases=d&&p.guide_phases?.[d.feature];return phases?phases.includes(name):p.phase===name||(Array.isArray(p.phases)&&p.phases.includes(name));}
 function caption(p){return `Synthetic ${p.capture_persona||'training workspace'} capture, ${p.captured||date}. Contact details anonymized; setup values hidden. ${p.shared?'Shared interface example; role-specific access still applies.':''}`;}
 function figure(p){if(!p)return '<div class="pending"><strong>Screenshot capture pending</strong><span>This view is not yet illustrated with a checked capture.</span></div>';const href=path.posix.relative('decks/persona-features/formats',p.file);return `<figure class="capture"><img src="${esc(href)}" alt="${esc(p.alt||'Synthetic workspace showing the selected task and available controls')}" data-zoom role="button" tabindex="0" aria-label="Open full-size screenshot"><figcaption>${esc(caption(p))}</figcaption></figure>`;}
-function selectPhotos(d){return photos.filter(p=>p.reviewed&&p.application===d.application&&p.route===d.route&&(p.persona===d.persona||p.shared)&&(!p.guide_features||p.guide_features.includes(d.feature))).sort((a,b)=>(a.persona===d.persona?-1:1)-(b.persona===d.persona?-1:1));}
+function selectPhotos(d){return photos.filter(p=>p.reviewed&&p.application===d.application&&(p.route===d.route||p.guide_routes?.includes(d.route))&&(p.persona===d.persona||p.shared)&&(!p.guide_features||p.guide_features.includes(d.feature))).sort((a,b)=>(a.persona===d.persona?-1:1)-(b.persona===d.persona?-1:1));}
 function slides(d,ps){return [
  {title:d.feature,tag:'Your goal',body:`Use this short guide as ${d.persona_name.toLowerCase()}.`,extra:`Work within ${d.scope}. The page and action must already be available to your account.`,photo:ps[0]},
  ...d.steps.map((s,i)=>({title:(i+1)+'. '+(d.step_titles?.[i]||['Open the right workspace','Review the required details',d.variant==='action'?'Take the permitted action':'Choose the supported next step'][i]),tag:d.variant==='action'?'Action walkthrough':'Workspace walkthrough',body:s,photo:ps.find(p=>p.guide_steps?.[d.feature]===i+1)||ps.find(p=>p.slide_step===i+1)||ps.find(p=>hasPhase(p,['entry','form','action'][i],d))||ps[Math.min(i,ps.length-1)]})),
@@ -94,9 +96,16 @@ for(const d of catalog.decks){
  coverage.push({plan_key:identity,id,persona:d.persona,persona_name:d.persona_name,application:d.application,area:d.area,feature:d.feature,route:d.route,variant:d.variant,content_review:d.content_review_required?'pending':'checked',screenshot_status:status,missing_phases:missingPhases,photo_count:ps.length,file:name?'decks/persona-features/'+name+'.md':null,formats:['md','html','pdf','pptx'],exported:eligible});
  if(!eligible)continue;
  const ss=slides(d,ps);
- await fs.writeFile(path.join(library,name+'.md'),markdown(d,id,name,ss));
- await fs.writeFile(path.join(formats,name+'.html'),htmlDeck(d,id,name,ss));
- if(pptxCtor)await powerPoint(d,id,path.join(formats,name+'.pptx'),ss);
+ const mdFile=path.join(library,name+'.md'),htmlFile=path.join(formats,name+'.html');
+ const fingerprint=crypto.createHash('sha256').update(JSON.stringify({d,ps,rendererHash})).digest('hex');
+ const md=markdown(d,id,name,ss),html=htmlDeck(d,id,name,ss).replace('</head>','<meta name="mh-deck-source" content="'+fingerprint+'"></head>');
+ const old=await Promise.all([fs.readFile(mdFile,'utf8').catch(()=>null),fs.readFile(htmlFile,'utf8').catch(()=>null),fs.readFile(path.join(formats,name+'.pptx')).then(bytes=>crypto.createHash('sha256').update(bytes).digest('hex')).catch(()=>null),fs.readFile(path.join(formats,name+'.pdf')).then(bytes=>crypto.createHash('sha256').update(bytes).digest('hex')).catch(()=>null)]);
+ const unchanged=args.incremental==='true'&&old[0]===md&&old[1]===html&&verified[name]?.fingerprint===fingerprint&&old[2]===verified[name]?.pptxSha&&old[3]===verified[name]?.pdfSha;
+ if(!unchanged){
+  await fs.writeFile(mdFile,md);await fs.writeFile(htmlFile,html);
+  if(pptxCtor)await powerPoint(d,id,path.join(formats,name+'.pptx'),ss);
+  changed.push(name);
+ }
  generated.push({id,name,persona:d.persona,feature:d.feature,application:d.application,area:d.area,photo_count:ps.length,slide_count:ss.length});count++;
 }
 const currentKeys=new Set(coverage.map(r=>r.plan_key));
@@ -104,4 +113,5 @@ for(const old of previousPlan)if(!old.exported&&!currentKeys.has(old.plan_key))c
 await fs.writeFile(registryPath,JSON.stringify(registry,null,2)+'\n');
 await fs.writeFile(path.join(library,'coverage.json'),JSON.stringify(coverage,null,2)+'\n');
 await fs.writeFile(path.join(library,'generated.json'),JSON.stringify(generated,null,2)+'\n');
-console.log(JSON.stringify({planned:coverage.length,generated:count,with_screenshots:coverage.filter(x=>x.photo_count).length,missing_screenshots:coverage.filter(x=>!x.photo_count).length}));
+if(args.changed)await fs.writeFile(args.changed,JSON.stringify(changed,null,2)+'\n');
+console.log(JSON.stringify({planned:coverage.length,generated:count,changed:changed.length,with_screenshots:coverage.filter(x=>x.photo_count).length,missing_screenshots:coverage.filter(x=>!x.photo_count).length}));

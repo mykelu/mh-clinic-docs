@@ -52,6 +52,8 @@ Older images elsewhere in this repository retain their original capture dates. S
 
 The editable source is in \`decks/persona-features/catalogue.json\` and \`photo-selections.json\`. Pending paths are retained in \`coverage.json\` when rebuilding the completed catalogue. Author content and photo selections as JSON, then run the tools in \`decks/build/\` with the output repository path. \`render-library.mjs\` produces the Markdown, HTML and editable PowerPoint. \`render-pdf.cjs\` verifies browser navigation and renders PDFs. \`render-index.mjs\` refreshes this page and the offline index. The renderer accepts \`--catalog\`, \`--root\`, \`--photos\`, \`--pptx\` and \`--readyOnly true\`.
 
+For incremental builds, pass \`--incremental true --changed changed-names.json\` to the renderer, then pass that JSON file as the third argument to \`render-pdf.cjs\`. Unchanged exports are reused only when their source fingerprint and checked PDF/PowerPoint file hashes match. An interrupted PDF build remains pending and is rendered on the next run. The local verification cache is ignored by Git; a clean checkout performs a full first build.
+
 Keep screenshot captures, content review and export verification separate. Before publishing, inspect visible fields, check all links and formats, add document-register rows, and update the changelog. Only the Product Owner approves and merges documentation changes.
 
 ---

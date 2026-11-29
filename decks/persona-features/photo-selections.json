@@ -1145,5 +1145,743 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-service-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "996f79156fa5d4ba215e1c083e31e71a7b5edd5407bf461086f0e8df03e35b3f",
+    "alt": "Fictional service choice with duration and displayed price.",
+    "guide_features": [
+      "Find an offered appointment time"
+    ],
+    "guide_steps": {
+      "Find an offered appointment time": 1
+    },
+    "guide_phases": {
+      "Find an offered appointment time": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-offered-times-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6170f4be5c870d06ae2d3e8a7d702579e0a1d5c103930d04a126c23edfdb66cd",
+    "alt": "Available start times in Asia/Manila, with 9 AM GMT+8 selected.",
+    "guide_features": [
+      "Find an offered appointment time",
+      "Decline booking conditions without reserving",
+      "Accept conditions and request a reserved time"
+    ],
+    "guide_steps": {
+      "Find an offered appointment time": 2,
+      "Decline booking conditions without reserving": 1,
+      "Accept conditions and request a reserved time": 1
+    },
+    "guide_phases": {
+      "Find an offered appointment time": [
+        "form",
+        "result"
+      ],
+      "Decline booking conditions without reserving": [
+        "entry"
+      ],
+      "Accept conditions and request a reserved time": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-date-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4d51411a919f2d43180536aa92ba02d345fd24b851c4491fdd5da80bd9f892f4",
+    "alt": "Chosen example date and the currently permitted booking window in Asia/Manila.",
+    "guide_features": [
+      "Find an offered appointment time"
+    ],
+    "guide_steps": {
+      "Find an offered appointment time": 3
+    },
+    "guide_phases": {
+      "Find an offered appointment time": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-decline-choice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e85a24ffcd7879dbfb8d4b2296b5a03b58605acea48d75ed6acc08b9a98d4170",
+    "alt": "Booking condition decision options with decline selected in a fictional exercise.",
+    "guide_features": [
+      "Decline booking conditions without reserving"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving": 0
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-decline-typed-confirmation-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "add6ed308c9bf6c455cb41f50dafb17a8af0442dc792849187a49007f9186a46",
+    "alt": "Explicit booking decision confirmation field containing DECLINE.",
+    "guide_features": [
+      "Decline booking conditions without reserving"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving": 2
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-decline-submit-control-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "21f5e2986b60354d697cf15099a3d1d8d1ad83d83e6aa1713039de1393e03bab",
+    "alt": "Record decline control.",
+    "guide_features": [
+      "Decline booking conditions without reserving"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving": 3
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-accept-choice-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5f916603e4b5e1538117fce9b82c3306ddab4ca1c39ddd65ce05abdf2e9faf29",
+    "alt": "Booking condition decision options with accept selected in a fictional exercise.",
+    "guide_features": [
+      "Accept conditions and request a reserved time"
+    ],
+    "guide_steps": {
+      "Accept conditions and request a reserved time": 0
+    },
+    "guide_phases": {
+      "Accept conditions and request a reserved time": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-accept-typed-confirmation-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7dfde5a8fddc4492dbe8b85f02bda50e635a39c94b2c7f350458a34ae16ad648",
+    "alt": "Explicit booking decision confirmation field containing ACCEPT.",
+    "guide_features": [
+      "Accept conditions and request a reserved time"
+    ],
+    "guide_steps": {
+      "Accept conditions and request a reserved time": 2
+    },
+    "guide_phases": {
+      "Accept conditions and request a reserved time": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-accept-submit-control-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "41e0ee91657a837da6752cf189b4f2fa3d5ee8e67e01e8c4de3520f1fbe12e48",
+    "alt": "Accept and reserve selected time control.",
+    "guide_features": [
+      "Accept conditions and request a reserved time"
+    ],
+    "guide_steps": {
+      "Accept conditions and request a reserved time": 3
+    },
+    "guide_phases": {
+      "Accept conditions and request a reserved time": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-decline-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "135235b941ce220819249cf4862a73e0d06a56722ecb1cb3ff832c23f2154912",
+    "alt": "Recorded DECLINE receipt explicitly states no time was reserved.",
+    "guide_features": [
+      "Decline booking conditions without reserving"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving": 0
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-client-booking-pending-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a5d69eb0f43ef9aff545701068be6067cb1024827ae1817810718f496bd8077b",
+    "alt": "Fictional client request at 9 AM marked Awaiting clinic confirmation.",
+    "guide_features": [
+      "Accept conditions and request a reserved time"
+    ],
+    "guide_steps": {
+      "Accept conditions and request a reserved time": 0
+    },
+    "guide_phases": {
+      "Accept conditions and request a reserved time": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-booking-method-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "ad4381101dbef28485c876677ed1b58b81c73b563bb449e495ddacd658d52bc1",
+    "alt": "Scheduled hours booking method and reminder that successful booking reserves time pending confirmation.",
+    "guide_features": [
+      "Book a scheduled appointment pending confirmation"
+    ],
+    "guide_steps": {
+      "Book a scheduled appointment pending confirmation": 1
+    },
+    "guide_phases": {
+      "Book a scheduled appointment pending confirmation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-booking-time-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "adcecede2f77d3ce6ea20bfd745fb61ccbce63fb837f67aa4a8ad75f0366fd16",
+    "alt": "Start time control explicitly uses Asia/Manila.",
+    "guide_features": [
+      "Book a scheduled appointment pending confirmation"
+    ],
+    "guide_steps": {
+      "Book a scheduled appointment pending confirmation": 2
+    },
+    "guide_phases": {
+      "Book a scheduled appointment pending confirmation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-booking-submit-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8a8e98792769f9d7721d074e40db853e586827ff1e0b5e2acdbece158f2d9c29",
+    "alt": "Book pending confirmation control before submitting the scheduled booking.",
+    "guide_features": [
+      "Book a scheduled appointment pending confirmation"
+    ],
+    "guide_steps": {
+      "Book a scheduled appointment pending confirmation": 3
+    },
+    "guide_phases": {
+      "Book a scheduled appointment pending confirmation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-scheduled-booking-pending-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8ce6f56ea9b7013c5c30f139b1187b26302f4bb60e5a7290442e5ba893af7b0b",
+    "alt": "Fictional staff-booked appointment at 9 AM, pending confirmation with Confirm and Reschedule controls.",
+    "guide_features": [
+      "Book a scheduled appointment pending confirmation",
+      "Move an appointment back to pending confirmation",
+      "Review an appointment changed before confirmation"
+    ],
+    "guide_steps": {
+      "Book a scheduled appointment pending confirmation": 0,
+      "Move an appointment back to pending confirmation": 1,
+      "Review an appointment changed before confirmation": 1
+    },
+    "guide_phases": {
+      "Book a scheduled appointment pending confirmation": [
+        "result"
+      ],
+      "Move an appointment back to pending confirmation": [
+        "entry"
+      ],
+      "Review an appointment changed before confirmation": [
+        "entry"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-reschedule-form-1-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "dd197213b9551b6878b704894889003c53abcf124a29c850503b6719152e0e30",
+    "alt": "First move: current 9 AM appointment with proposed 10 AM replacement and Save new time.",
+    "guide_features": [
+      "Move an appointment back to pending confirmation"
+    ],
+    "guide_steps": {
+      "Move an appointment back to pending confirmation": 2
+    },
+    "guide_phases": {
+      "Move an appointment back to pending confirmation": [
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-reschedule-receipt-1-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "07605ce099cbfa310a0027b7ad6567ea72934df147ca2e57dd35022afb4ce3e0",
+    "alt": "Saved move receipt says the appointment is pending staff confirmation again and the former time is available.",
+    "guide_features": [
+      "Move an appointment back to pending confirmation"
+    ],
+    "guide_steps": {
+      "Move an appointment back to pending confirmation": 3
+    },
+    "guide_phases": {
+      "Move an appointment back to pending confirmation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-stale-confirmation-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2a1b04edaf66c2f4b512759beeaddc7ec8a238d0fd4e8817e68fe55a729b7f39",
+    "alt": "Changed-appointment notice requires review of current status and time before confirming.",
+    "guide_features": [
+      "Review an appointment changed before confirmation"
+    ],
+    "guide_steps": {
+      "Review an appointment changed before confirmation": 2
+    },
+    "guide_phases": {
+      "Review an appointment changed before confirmation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/journey-staff-reviewed-replacement-card-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b98e3598aa251b8d09d82e2d028d7df1e71f7dc57a46468b0693777bfef5d201",
+    "alt": "Refreshed replacement appointment at 10 AM remains pending confirmation with the current Confirm control.",
+    "guide_features": [
+      "Review an appointment changed before confirmation",
+      "Confirm the reviewed replacement appointment"
+    ],
+    "guide_steps": {
+      "Review an appointment changed before confirmation": 3,
+      "Confirm the reviewed replacement appointment": 1
+    },
+    "guide_phases": {
+      "Review an appointment changed before confirmation": [
+        "form"
+      ],
+      "Confirm the reviewed replacement appointment": [
+        "entry",
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-reviewed-reschedule-confirmed-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "74276c4012020bacaa7c5a30c9a7deffae6609086acdec76fc3a99f7d8b1a8b3",
+    "alt": "Confirmed replacement appointment with the saved date, 10 AM time and confirmed state.",
+    "guide_features": [
+      "Confirm the reviewed replacement appointment"
+    ],
+    "guide_steps": {
+      "Confirm the reviewed replacement appointment": 3
+    },
+    "guide_phases": {
+      "Confirm the reviewed replacement appointment": [
+        "result"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-coordinator-selected-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7d5f6d3d25d6f06aa0bb559d340aab226076b735ece4d182267d3d1b81dc9c79",
+    "alt": "Approved invented assessment selected with its synthetic language, exact form version and Assign to client control.",
+    "guide_features": [
+      "Assign an approved assessment to an appointment"
+    ],
+    "guide_steps": {
+      "Assign an approved assessment to an appointment": 1
+    },
+    "guide_phases": {
+      "Assign an approved assessment to an appointment": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-coordinator-assigned-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e5aa4e719d68e842121065bbfa32652f5464b7f20664971fdc49be9adea6c42f",
+    "alt": "Assignment receipt shows the exact training assessment as assigned; staff see assignment status only.",
+    "guide_features": [
+      "Assign an approved assessment to an appointment",
+      "Check assessment status without response content"
+    ],
+    "guide_steps": {
+      "Assign an approved assessment to an appointment": 3,
+      "Check assessment status without response content": 1
+    },
+    "guide_phases": {
+      "Assign an approved assessment to an appointment": [
+        "result"
+      ],
+      "Check assessment status without response content": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-client-task-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9260349e1556369b8658613a98c65328f3290b4f28e8cdad4fcd7931abef572f",
+    "alt": "Invented training assessment, language/form version, Sample A selection and Submit assessment control; no clinical measure.",
+    "guide_features": [
+      "Submit an assigned assessment"
+    ],
+    "guide_steps": {
+      "Submit an assigned assessment": 1
+    },
+    "guide_phases": {
+      "Submit an assigned assessment": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-client-submitted-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a0845ed0f6823409bab4da5c22836e30ac4335f908bb20ffd17ae1475ef1ae82",
+    "alt": "The exact training form is Submitted for professional review with a timestamp.",
+    "guide_features": [
+      "Submit an assigned assessment",
+      "Check a completed assessment review"
+    ],
+    "guide_steps": {
+      "Submit an assigned assessment": 3,
+      "Check a completed assessment review": 1
+    },
+    "guide_phases": {
+      "Submit an assigned assessment": [
+        "result"
+      ],
+      "Check a completed assessment review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-professional-review-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "psychotherapist workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8efa58de69b329a5262f95384eb9d20075515b56252f875b7dc79c20ace37439",
+    "alt": "Assigned invented response, descriptive training score, filled professional observations and Save observations to the client history control.",
+    "guide_features": [
+      "Save observations on an assigned assessment"
+    ],
+    "guide_steps": {
+      "Save observations on an assigned assessment": 1
+    },
+    "guide_phases": {
+      "Save observations on an assigned assessment": [
+        "entry",
+        "form"
+      ]
+    }
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-professional-reviewed-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "psychotherapist workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "45c4789b86ba7d01f4011223b38afed5cd74f8cbf23ddb4ebfd313013a94da1b",
+    "alt": "Client history readback shows the exact invented form, assigned reviewer, reviewed status and saved fictional observations.",
+    "guide_features": [
+      "Save observations on an assigned assessment"
+    ],
+    "guide_steps": {
+      "Save observations on an assigned assessment": 3
+    },
+    "guide_phases": {
+      "Save observations on an assigned assessment": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "guide_routes": [
+      "/professional/assessments"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-client-reviewed-status-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "persona": "adult-client",
+    "shared": false,
+    "capture_persona": "adult client workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "44b86338291962dc89e43162758def7cd3266a6d362da4783bddb686f1ad483d",
+    "alt": "Client task now says Reviewed by your professional for the same invented form.",
+    "guide_features": [
+      "Check a completed assessment review"
+    ],
+    "guide_steps": {
+      "Check a completed assessment review": 2
+    },
+    "guide_phases": {
+      "Check a completed assessment review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-assessment-coordinator-reviewed-status-only-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "coordinator workflow training",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a91fc46aa2fd7e2582b4e88cd99d948c8bb7ac6fab324feac65feef8783bdcfb",
+    "alt": "Coordinator panel says reviewed while omitting response content and professional observations.",
+    "guide_features": [
+      "Check assessment status without response content"
+    ],
+    "guide_steps": {
+      "Check assessment status without response content": 2
+    },
+    "guide_phases": {
+      "Check assessment status without response content": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

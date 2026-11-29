@@ -1,7 +1,11 @@
-const fs=require('node:fs/promises');const path=require('node:path');const {chromium}=require('playwright');
+const crypto=require('node:crypto');const fs=require('node:fs/promises');const path=require('node:path');const {chromium}=require('playwright');
 (async()=>{
  const root=path.resolve(process.argv[2]);
- const files=(await fs.readdir(path.join(root,'decks/persona-features/formats'))).filter(n=>n.endsWith('.html'));
+ const selected=process.argv[3]?new Set(JSON.parse(await fs.readFile(process.argv[3],'utf8')).map(name=>name+'.html')):null;
+ const files=(await fs.readdir(path.join(root,'decks/persona-features/formats'))).filter(n=>n.endsWith('.html')&&(!selected||selected.has(n)));
+ if(selected&&files.length!==selected.size)throw new Error('A selected presentation is missing');
+ const statePath=path.join(root,'decks/build/.pdf-state.json');
+ const state=await fs.readFile(statePath,'utf8').then(JSON.parse).catch(()=>({}));
  const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
  try{
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
@@ -35,6 +39,13 @@ const fs=require('node:fs/promises');const path=require('node:path');const {chro
    // PDF copies contain no local filesystem hyperlinks.
    await page.locator('a').evaluateAll(els=>els.forEach(e=>e.removeAttribute('href')));
    await page.pdf({path:full.replace(/\.html$/,'.pdf'),printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+   const fingerprint=await page.locator('meta[name="mh-deck-source"]').getAttribute('content').catch(()=>null);
+   if(fingerprint){
+    const stem=name.replace(/\.html$/,'');
+    const [pdf,pptx]=await Promise.all(['.pdf','.pptx'].map(ext=>fs.readFile(full.replace(/\.html$/,ext))));
+    state[stem]={fingerprint,pdfSha:crypto.createHash('sha256').update(pdf).digest('hex'),pptxSha:crypto.createHash('sha256').update(pptx).digest('hex')};
+    await fs.writeFile(statePath+'.tmp',JSON.stringify(state,null,2)+'\n');await fs.rename(statePath+'.tmp',statePath);
+   }
    if(process.env.GUIDE_RENDER_SAMPLE==='true')await page.screenshot({path:full.replace(/\.html$/,'.preview.png'),fullPage:false});
    console.log(JSON.stringify({file:name,slides:count,brokenScreenshots:broken,checks:report}));
   }

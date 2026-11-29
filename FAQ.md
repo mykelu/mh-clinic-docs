@@ -96,6 +96,15 @@ No. **Review service change** prepares a comparison. Saving requires **Confirm r
 No. **Continue**, **Back** and section navigation keep answers in the current tab. Review your intake, then use **Submit intake** or **Save updated intake** and wait for **Submitted for professional review.** with its timestamp. Questions are optional, and saving does not mean professional review is complete. The short deck library has separate guides for each intake section and submission outcome.
 
 
+## Does accepting booking conditions confirm my appointment?
+
+No. Check **Awaiting clinic confirmation** after accepting and reserving a selected time. A recorded decline reserves no time. Clinic confirmation is separate; if an appointment changes before confirmation, review its current date and time. The [short deck library](decks/04-persona-feature-library.md) separates these outcomes.
+
+## How do assessment assignment, submission and review differ?
+
+The coordinator assigns an approved form version, the client submits the assigned task, and the assigned professional saves review observations. **Submitted for professional review** and **Reviewed by your professional** are different states. The guides use an invented training exercise with no clinical meaning and show the coordinator’s status-only view separately from professional observations.
+
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

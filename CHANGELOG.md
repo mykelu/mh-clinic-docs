@@ -9,6 +9,8 @@ Dates are in Philippine Time (PHT).
 ## 29 November 2026: persona and feature short-deck library
 
 - Added a searchable persona/task library with Markdown, browser presentation, PDF and editable PowerPoint exports. The coverage tracker keeps pending content, screenshot gaps and exports distinct.
+- Added separate booking consent, pending reservation, rescheduling, changed-confirmation and reviewed-confirmation paths, plus assessment assignment, submission, professional observations and persona-specific status checks.
+- Added checked incremental exports that reuse unchanged files and recover an interrupted PDF build without accepting stale output.
 - Added adult-client intake guides for all five optional sections, first submission and updated submission, with close-ups distinguishing draft navigation from confirmed saving.
 - Added service catalog guides separating review from confirmation, duration validation, fresh review after an edit and retained duplicate-code conflicts.
 - Added separate L1–L4 responder closeout guides, the empty-queue check, closed-month headache-report guides with a privacy-withheld outcome, and persona-specific telehealth availability guides. All four export formats use checked fictional captures.
