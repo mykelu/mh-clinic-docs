@@ -91,6 +91,11 @@ The [short deck library](decks/04-persona-feature-library.md) includes a privacy
 No. **Review service change** prepares a comparison. Saving requires **Confirm reviewed service change** and a successful notice/catalog readback. Editing invalidates the earlier review. A duplicate brand-and-code conflict retains the draft; it does not create another service. Separate short decks illustrate each outcome.
 
 
+## Does Continue save my intake?
+
+No. **Continue**, **Back** and section navigation keep answers in the current tab. Review your intake, then use **Submit intake** or **Save updated intake** and wait for **Submitted for professional review.** with its timestamp. Questions are optional, and saving does not mean professional review is complete. The short deck library has separate guides for each intake section and submission outcome.
+
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
