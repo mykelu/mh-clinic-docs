@@ -1,0 +1,79 @@
+# Finalize and lock your session note — Counselor
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
+>
+> **Doc ID:** `MHD-DCK-139` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 29 November 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
+
+[HTML presentation](formats/0139-counselor-finalize-and-lock-your-session-note.html) · [PDF](formats/0139-counselor-finalize-and-lock-your-session-note.pdf) · [PowerPoint](formats/0139-counselor-finalize-and-lock-your-session-note.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Finalize and lock your session note
+
+Use this short guide as counselor.
+
+Work within your assigned client and permitted care pathway, your assigned appointment and your own authored note. The page and action must already be available to your account.
+
+![Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.](../../assets/screenshots/short-guides/clinical-note-counselor-revised-version-2026-11-29.png)
+
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Review the intended current draft
+
+Review your own current draft and its saved version. Confirm the client and appointment, intended wording and every review required for your actual care pathway. This example uses a basic note, not an institutional chart.
+
+![Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.](../../assets/screenshots/short-guides/clinical-note-counselor-revised-version-2026-11-29.png)
+
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Use the permitted finalization control
+
+After reviewing the draft, select **Finalize and lock**. Complete any required review shown by your pathway before proceeding; this control must be available to your account.
+
+![Complete native Finalize and lock control from a separate fictional counselor draft example. The basic note control does not replace reviews required by another care pathway.](../../assets/screenshots/short-guides/clinical-note-counselor-finalize-action-2026-11-29.png)
+
+*Synthetic Counselor author in a separate fictional draft example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Check the locked note state
+
+Reload and check your author card says **Finalized · version 3**. Ordinary draft editing controls are absent. Use a separate author correction task if a finalized note later needs a reasoned addendum.
+
+![The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.](../../assets/screenshots/short-guides/clinical-note-counselor-finalized-header-2026-11-29.png)
+
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The note is finalized and locked in this example. Finalization is separate from signing a prescription, issuing a certificate or attesting a completed consultation; those are distinct permitted tasks.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.](../../assets/screenshots/short-guides/clinical-note-counselor-finalized-header-2026-11-29.png)
+
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed finalize and lock your session note in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.](../../assets/screenshots/short-guides/clinical-note-counselor-revised-version-2026-11-29.png)
+
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../personas/05-counselor-and-ihc-specialist.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/05-counselor-and-ihc-specialist.md) →

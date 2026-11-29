@@ -2967,6 +2967,282 @@
     "exported": true
   },
   {
+    "plan_key": "e3b35a9bb105c6cf399f",
+    "id": "MHD-DCK-133",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save an assigned appointment’s session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0133-psychotherapist-save-an-assigned-appointment-s-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5edf925b9e935592a9aa",
+    "id": "MHD-DCK-134",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save changes to your session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0134-psychotherapist-save-changes-to-your-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "11b36b50021831acb78d",
+    "id": "MHD-DCK-135",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Finalize and lock your session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0135-psychotherapist-finalize-and-lock-your-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b57719cd2796fb744316",
+    "id": "MHD-DCK-136",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Append a reasoned correction to your finalized session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0136-psychotherapist-append-a-reasoned-correction-to-your-finalized-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "394d02966aa6c614929a",
+    "id": "MHD-DCK-137",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save an assigned appointment’s session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0137-counselor-save-an-assigned-appointment-s-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0efe1d1fe1db7da5d8c0",
+    "id": "MHD-DCK-138",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save changes to your session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0138-counselor-save-changes-to-your-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8cd0c777d354c3dca135",
+    "id": "MHD-DCK-139",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Finalize and lock your session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0139-counselor-finalize-and-lock-your-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "67893832307df274ee7f",
+    "id": "MHD-DCK-140",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Append a reasoned correction to your finalized session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0140-counselor-append-a-reasoned-correction-to-your-finalized-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9106cd0668bffbfbd6b7",
+    "id": "MHD-DCK-141",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save an assigned appointment’s session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0141-coach-save-an-assigned-appointment-s-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1fd503ead92b248a968d",
+    "id": "MHD-DCK-142",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Save changes to your session note draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0142-coach-save-changes-to-your-session-note-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "15755630b0f6ea3671e9",
+    "id": "MHD-DCK-143",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Finalize and lock your session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0143-coach-finalize-and-lock-your-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "df2bf56055a1d7d10a25",
+    "id": "MHD-DCK-144",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Assigned appointment note lifecycle",
+    "feature": "Append a reasoned correction to your finalized session note",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0144-coach-append-a-reasoned-correction-to-your-finalized-session-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -11640,31 +11916,6 @@
     "exported": false
   },
   {
-    "plan_key": "fb0da748cd75901a60d3",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ce7535f9e219331dd496",
     "id": null,
     "persona": "ihc-professional",
@@ -12953,33 +13204,6 @@
     "exported": false
   },
   {
-    "plan_key": "60c0aa453d3110a86aaa",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "e76d885821728ebebde2",
     "id": null,
     "persona": "ihc-professional",
@@ -13119,33 +13343,6 @@
     "id": null,
     "persona": "psychologist",
     "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "81be5186cab942cd3155",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save current changes — Session notes",
@@ -24009,31 +24206,6 @@
     "exported": false
   },
   {
-    "plan_key": "e09ea3841cddf06d75e0",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "33dfd5aa393d30508dbd",
     "id": null,
     "persona": "psychotherapist",
@@ -24176,60 +24348,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b64ecebe501586ea5888",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "894553b0d7864baf8383",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
     "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",
@@ -25369,31 +25487,6 @@
     "exported": false
   },
   {
-    "plan_key": "f45afbb1e10f46dc9307",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "d137cb3f1778c3b9797e",
     "id": null,
     "persona": "coach",
@@ -25536,60 +25629,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7d61922f7ab335c8a95e",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fb3c7b8829ec8e02ead8",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
     "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",

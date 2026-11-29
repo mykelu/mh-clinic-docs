@@ -169,6 +169,14 @@ In the illustrated payroll-only case, **Statutory preparation** has no work-area
 
 No. The [signoff-readiness example](decks/04-persona-feature-library.md) has current designation and **Finance approver** access, but still displays **Configure the book time zone** and review evidence **Pending**. Current configuration review, required book setup and separation from the author remain necessary; fictional qualification evidence does not verify a real licence.
 
+## Professionals: does saving a session note finalize it?
+
+No. **Save current draft** and **Save changes** retain draft versions; **Finalize and lock** is a separate action after the reviews required for your pathway. The [persona-specific note decks](decks/04-persona-feature-library.md) show the saved state after reload and distinguish finalization from a signed document or consultation attestation.
+
+## Professionals: how do I correct my finalized note?
+
+Use **Add correction** on your own finalized note, enter **New addendum** and a specific **Correction reason**, then select **Append addendum**. Reload and inspect the new **Amended · addendum** version; earlier versions remain in history. See the [separate correction decks](decks/04-persona-feature-library.md).
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

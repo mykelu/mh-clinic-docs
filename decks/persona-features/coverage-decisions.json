@@ -529,6 +529,138 @@
         "variant": "review"
       },
       "reason": "Isolated book-role evidence and source access checks replace heuristic page/control candidates with this persona’s real configuration-access walkthrough. An original action candidate is not evidence that this role may perform it: the guide explicitly identifies the missing authority. This mapping documents the access boundary and setup blocker, not completion of that action. Other permitted statutory and withholding tasks remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e09ea3841cddf06d75e0",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Session notes",
+          "variant": "review"
+        },
+        {
+          "plan_key": "b64ecebe501586ea5888",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save an assigned appointment’s session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "894553b0d7864baf8383",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save current changes — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save changes to your session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fb0da748cd75901a60d3",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Session notes",
+          "variant": "review"
+        },
+        {
+          "plan_key": "60c0aa453d3110a86aaa",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save an assigned appointment’s session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "81be5186cab942cd3155",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save current changes — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save changes to your session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f45afbb1e10f46dc9307",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Session notes",
+          "variant": "review"
+        },
+        {
+          "plan_key": "7d61922f7ab335c8a95e",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save an assigned appointment’s session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fb3c7b8829ec8e02ead8",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save current changes — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save changes to your session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned appointment entry and shared note-editor save control belong to this checked author task. Save draft and Save current draft are entry-control aliases; Save changes and Save current changes update the same current draft. This mapping does not complete a different document, certificate, observation, clinical-history route or specialty tool. Finalization and reasoned corrections are separate checked tasks."
     }
   ]
 }

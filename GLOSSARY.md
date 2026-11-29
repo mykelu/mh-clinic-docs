@@ -65,7 +65,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 
 | Term | Meaning |
 | :--- | :--- |
-| **SOAP** | Subjective, objective, assessment, plan. The versioned clinic note is `MHCLINIC-SOAP/3`. |
+| **SOAP** | Subjective, objective, assessment and plan: structured sections for a session note. Saving a draft, finalizing and appending a reasoned correction are distinct actions with retained versions. |
 | **SOA / SI / BIR 2307** | Statement of account, sales invoice, and withholding tax certificate in the HMO settlement path. |
 | **Sponsor portal** | Employer or HR aggregate view at `/sponsor-access/[company]/[brand]`. It does not expose individual clinical charts. |
 | **SSS** | Social Security System. The statutory-preparation examples use a fictional contribution schedule; they do not provide current official rates or demonstrate a completed filing. |

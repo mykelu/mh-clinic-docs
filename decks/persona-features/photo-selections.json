@@ -6027,5 +6027,800 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2126e73d2ac8e2a75eccd6b6b68a2e7d3e90663322d876a2387c1491b7953d2d",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9a8de23187bd4e0b30ada85267152ad589afa455d164d5e29356b8d1a192230a",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "501f9770a7188d5a03925ccaefdea6786a3a5406f2aa37be13fbee47c9de860a",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "34b5857177bef7a8851f993e1d75370c6a62659def15c9eb5ebf2f492048bdde",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3b6e131ca577e3a28fd7b639c95c02caa8dd519f350cfc4e441c4b403316a242",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5e41eb409bc506a9609c834bbd5464d886dbfaa8001ee2dc8d201bbf814eab2",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in a separate fictional draft example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from a separate fictional psychotherapist draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c40b69923461dfc031e6702ed26aef5a71c35a68dcb875525eb3e08e10c79542",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0d6d9127205a4d111a43201c5e7269badccce918d50d108fb73ed60af33531b6",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-psychotherapist-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7fbdf0b9835389f3ed55f4e3e222e6c4fd9b3cfe94a525e66ffba12e0a693bcf",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "bf4b0f48e1421594dfe03233ef44c8d261d4fd32c11fd6aaa0b4343dfb1d9963",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1c687e4c7e041a87f651df5cc5195d4fe057ce4efcde712dac130037027553d5",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2d02dd70eb9f84eb4eb52493294194196d24a35812e74e120fbd12d0f8b9193c",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f37590f5a10ad7c8267701c564a45ddf259eaad81ecbab5c10457a489367cdfe",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3b6e131ca577e3a28fd7b639c95c02caa8dd519f350cfc4e441c4b403316a242",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e7ff23b927a1998c97c6d8a28ed97350032f0466afb0200222fb00072f1b69c8",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in a separate fictional draft example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from a separate fictional counselor draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "8bbd6fa2fbc04a1741e954d53e8967f8a8a5440467299e2fb517941347bd6bf9",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0d6d9127205a4d111a43201c5e7269badccce918d50d108fb73ed60af33531b6",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-counselor-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "98e4266cf9c9b898b2fd41aaf541185eac497db2c51d7c5c66b51ec95490041d",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9efddf11694518f0a129d79cd5bc7184ce835c443057ec6429cc10bcfbcef211",
+    "alt": "Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-draft-subjective-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "efd25cf96a20be4705899d487dcc154fb195d189b778c647afdb8247406bc92d",
+    "alt": "Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 2
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-draft-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "2c7328057793dbfcc4c60af8f7698cf68b6b9f8fcc313658daeca0e769cafaab",
+    "alt": "The reloaded author card reads Draft version 1; the note is saved but not finalized.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft",
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 3,
+      "Save changes to your session note draft": 1
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "result"
+      ],
+      "Save changes to your session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-draft-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6faf48b1a2338c6a6b4fe072fe6855778d09034f7673954964be683a75560698",
+    "alt": "The reloaded Version 1 Draft retains the fictional Subjective wording and its author and timestamp.",
+    "guide_features": [
+      "Save an assigned appointment’s session note draft"
+    ],
+    "guide_steps": {
+      "Save an assigned appointment’s session note draft": 0
+    },
+    "guide_phases": {
+      "Save an assigned appointment’s session note draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-edit-plan-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "3b6e131ca577e3a28fd7b639c95c02caa8dd519f350cfc4e441c4b403316a242",
+    "alt": "The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.",
+    "guide_features": [
+      "Save changes to your session note draft"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 2
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-revised-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "1283f62360117ac0a6a20fb66d769ae5203a03694605e3d37244731c93ddb6ec",
+    "alt": "Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.",
+    "guide_features": [
+      "Save changes to your session note draft",
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Save changes to your session note draft": 3,
+      "Finalize and lock your session note": 1
+    },
+    "guide_phases": {
+      "Save changes to your session note draft": [
+        "result"
+      ],
+      "Finalize and lock your session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-finalize-action-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in a separate fictional draft example",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "b5d303552c54057dd80840a2caa807bb06b48beedeef6cd124234f7f1e7b3682",
+    "alt": "Complete native Finalize and lock control from a separate fictional coach draft example. The basic note control does not replace reviews required by another care pathway.",
+    "guide_features": [
+      "Finalize and lock your session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 2
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-finalized-header-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "4dc67659bd8230e4683ba53fa638ded7b810f14ef7c37573d14be3a3938c2aad",
+    "alt": "The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.",
+    "guide_features": [
+      "Finalize and lock your session note",
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Finalize and lock your session note": 3,
+      "Append a reasoned correction to your finalized session note": 1
+    },
+    "guide_phases": {
+      "Finalize and lock your session note": [
+        "result"
+      ],
+      "Append a reasoned correction to your finalized session note": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-addendum-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0d6d9127205a4d111a43201c5e7269badccce918d50d108fb73ed60af33531b6",
+    "alt": "Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 2
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-note-coach-amended-version-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach author in an assigned fictional appointment",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "91d9b6f9f336bc8cf68cf3ae0696d0a2ed886b0c9a4ca21583df918a582f5bac",
+    "alt": "Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.",
+    "guide_features": [
+      "Append a reasoned correction to your finalized session note"
+    ],
+    "guide_steps": {
+      "Append a reasoned correction to your finalized session note": 3
+    },
+    "guide_phases": {
+      "Append a reasoned correction to your finalized session note": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
