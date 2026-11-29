@@ -6142,6 +6142,415 @@
         "Social Security System"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-owner",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your selected organization and accounting book",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as a book owner",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Organization owner; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "Ownership permits drafting and managing another eligible reviewer’s designation. Ownership alone does not provide independent configuration review or accountant signoff. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-finance-admin",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your selected book configuration and role-management permissions",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as a finance administrator",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Finance administrator; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "Finance administrator access permits drafting. It does not provide independent configuration review or owner-only designation and revocation. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-bookkeeper",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the accounting book and permissions granted to you",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as a bookkeeper",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Bookkeeper; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "Bookkeeper access can read this configuration status, but does not provide statutory draft creation, schedule attachment, configuration approval or reviewer designation. Other withholding tasks have separate permissions. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-finance-approver",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the book and review work assigned to you; authorship and review remain separate",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as a finance approver",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Finance approver; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "Finance approver access supports independent configuration review of an eligible draft by another author. It does not provide drafting or self-designation, and this account has no current statutory designation. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-auditor",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the read/export permissions granted for your book",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as an auditor",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Auditor; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "Auditor access can read the displayed configuration status. It does not provide draft creation, configuration approval, accountant signoff or designation. Report and reconciliation tasks remain separate. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-payroll-operator",
+      "persona": "payroll-operator",
+      "persona_name": "Payroll operator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your assigned payroll book and period",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Handle an unavailable statutory workspace with payroll-only access",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Payroll operator; additional grants change the available tasks.",
+        "Confirm the selected book and organization before using a saved statutory bookmark. Payroll-only access has no Statutory preparation work-area link in this example.",
+        "An existing statutory bookmark displays Accounting record not found. Return to Book home and check the selected book and session before asking the owner or administrator about appropriate access. This message alone does not establish that the book was deleted."
+      ],
+      "result": "Payroll operator access alone does not open this statutory workspace. Confirm the selected book, session and intended responsibilities with the owner or administrator; request the appropriate access rather than treating an existing bookmark as a grant. This walkthrough does not grant access or demonstrate any statutory action. Other authorized accounts can open the same fictional book.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check payroll-only access",
+        "Confirm the intended book",
+        "Recover from the unavailable view"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md",
+      "entry_note": "Start from the book you can already open. This guide explains an unavailable statutory workspace for Payroll operator access alone; it does not require or grant statutory access."
+    },
+    {
+      "key": "accounting-statutory-access-payroll-reviewer",
+      "persona": "payroll-reviewer",
+      "persona_name": "Payroll reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your assigned book with both payroll read and journal approval permissions; review another author’s draft",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check statutory configuration access as a payroll reviewer",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Finance approver · Payroll operator; additional grants change the available tasks.",
+        "Open Statutory preparation from the book’s work areas. Read Module status: the fictional Income tax module says No active edition; the other modules still request source and edition setup.",
+        "Inspect the fictional Rule drafts row. Configure the book time zone is a setup blocker and review evidence is Pending. Stop at that blocker; access to a page or form does not make the edition ready."
+      ],
+      "result": "This combination supports independent configuration review through Finance approver access. Payroll operator access does not add drafting authority or a statutory reviewer designation. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your actual book access",
+        "Read the module’s current status",
+        "Separate readiness from permission"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "accounting-statutory-access-accountant-signatory",
+      "persona": "accountant-signatory",
+      "persona_name": "Designated accountant signatory",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your selected book, Finance approver grant and current owner-recorded statutory reviewer designation",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Check why statutory signoff is not ready after designation",
+      "area": "Statutory configuration access and readiness",
+      "availability": "illustrated",
+      "variant": "review",
+      "steps": [
+        "Open your selected Book home. Check the book and organization, then read Your access to this book. This example shows Finance approver; additional grants change the available tasks.",
+        "Confirm that the owner recorded the intended account as Designated for this book. The supporting roster image is an owner capture with account references hidden; your own Book home still displays Finance approver. A fictional qualification reference does not establish a real licence.",
+        "Open Statutory preparation and inspect Rule drafts. The example still says Configure the book time zone and review evidence Pending. Record accountant signoff is not offered yet, even with the current designation. Resolve prerequisites through their authorized tasks before attempting signoff."
+      ],
+      "result": "A current owner-recorded designation plus Finance approver access is necessary for accountant signoff, but does not replace current configuration review, book setup or separation from the draft author. This account has the designation but no eligible signoff form yet. The example edition is fictional, inactive and not ready for release. This walkthrough does not perform a configuration review, tax calculation, activation or external filing. Confirm legal requirements with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "step_titles": [
+        "Check your Finance approver grant",
+        "Confirm the separate designation",
+        "Stop while signoff prerequisites are missing"
+      ],
+      "ui_labels": [
+        "Your access to this book",
+        "Organization owner",
+        "Finance administrator",
+        "Finance approver",
+        "Bookkeeper",
+        "Auditor",
+        "Payroll operator",
+        "Statutory preparation",
+        "Module status",
+        "Income tax",
+        "No active edition",
+        "Rule drafts",
+        "Configure the book time zone",
+        "Pending",
+        "Accounting record not found.",
+        "Statutory reviewers",
+        "Designated",
+        "Eligible for designation",
+        "Record accountant signoff"
+      ],
+      "glossary_terms": [
+        "Data Protection Officer"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ]
 }

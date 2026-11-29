@@ -5367,5 +5367,665 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-owner-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "21656b0a885d646f40d60f2f9e095a4bdffed8248b63a003d500bfd22034ae0c",
+    "alt": "Your access to this book displays Organization owner; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as a book owner"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a book owner": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a book owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-owner-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Organization owner view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as a book owner"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a book owner": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a book owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-owner-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Organization owner view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as a book owner"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a book owner": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a book owner": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-admin-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d35b46449603ac1d4a0b1dd136a77a0d31d83a041fd74211ab848d834c655d6e",
+    "alt": "Your access to this book displays Finance administrator; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as a finance administrator"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance administrator": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-admin-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Finance administrator view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as a finance administrator"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance administrator": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-admin-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Finance administrator view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as a finance administrator"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance administrator": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance administrator": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-bookkeeper-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "52738596064ccf3097c89af3a3bb9d6259283aa44d886c8dcbf245a1657b7294",
+    "alt": "Your access to this book displays Bookkeeper; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as a bookkeeper"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a bookkeeper": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-bookkeeper-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Bookkeeper view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as a bookkeeper"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a bookkeeper": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-bookkeeper-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Bookkeeper view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as a bookkeeper"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a bookkeeper": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a bookkeeper": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-approver-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7ab72c2257955d0a7c9492b629a4ed701f017ab271fe0fd7bfa01363c7b07aec",
+    "alt": "Your access to this book displays Finance approver; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as a finance approver"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance approver": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-approver-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Finance approver view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as a finance approver"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance approver": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-finance-approver-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Finance approver view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as a finance approver"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a finance approver": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a finance approver": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-auditor-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "89d9329ea7e1ab44a7c60481eccda43c2bbc847196714a4180e154deabc401db",
+    "alt": "Your access to this book displays Auditor; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as an auditor"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as an auditor": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as an auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-auditor-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Auditor view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as an auditor"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as an auditor": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as an auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-auditor-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Auditor view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as an auditor"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as an auditor": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as an auditor": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-operator-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c56b7a6727a7c28a64ac5b57175418d2d70ca499d668572e50c5bc346a25a7f4",
+    "alt": "Your access to this book displays Payroll operator; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Handle an unavailable statutory workspace with payroll-only access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable statutory workspace with payroll-only access": 1
+    },
+    "guide_phases": {
+      "Handle an unavailable statutory workspace with payroll-only access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-reviewer-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver · Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "440cef247265222bc2234b254eaf2a37165b241e9085a4081b5c7dd1ed132126",
+    "alt": "Your access to this book displays Finance approver · Payroll operator; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check statutory configuration access as a payroll reviewer"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a payroll reviewer": 1
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a payroll reviewer": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-reviewer-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver · Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Finance approver · Payroll operator view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check statutory configuration access as a payroll reviewer"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a payroll reviewer": 2
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a payroll reviewer": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-reviewer-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver · Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Finance approver · Payroll operator view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check statutory configuration access as a payroll reviewer"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a payroll reviewer": 3
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a payroll reviewer": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-role-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver with current owner-recorded statutory designation",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7ab72c2257955d0a7c9492b629a4ed701f017ab271fe0fd7bfa01363c7b07aec",
+    "alt": "Your access to this book displays Finance approver; the synthetic accounting member reference is hidden.",
+    "guide_features": [
+      "Check why statutory signoff is not ready after designation"
+    ],
+    "guide_steps": {
+      "Check why statutory signoff is not ready after designation": 1
+    },
+    "guide_phases": {
+      "Check why statutory signoff is not ready after designation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-modules-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver with current owner-recorded statutory designation",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7bbd64cafb43315eb7d9023b60f78c8d5eb5bd3c92902fdcde6b1b4baba687e4",
+    "alt": "Finance approver view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.",
+    "guide_features": [
+      "Check why statutory signoff is not ready after designation"
+    ],
+    "guide_steps": {
+      "Check why statutory signoff is not ready after designation": 0
+    },
+    "guide_phases": {
+      "Check why statutory signoff is not ready after designation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-readiness-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver with current owner-recorded statutory designation",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "614edab9fb5e3eb408bfe1eb9b570a188f69f2e8c258a4bcc61a15a4d78bab9e",
+    "alt": "Finance approver view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.",
+    "guide_features": [
+      "Check why statutory signoff is not ready after designation"
+    ],
+    "guide_steps": {
+      "Check why statutory signoff is not ready after designation": 3
+    },
+    "guide_phases": {
+      "Check why statutory signoff is not ready after designation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-owner-scope-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "book-owner",
+    "shared": true,
+    "capture_persona": "Organization owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "092c1615d536916a20d36f5a7f710343142cdecd1976f88ccc16693a4b921fdb",
+    "alt": "Owner-captured book context shows Synthetic Persona Training Book and Synthetic Persona Training Organization; this shared context is not evidence of another account’s permissions.",
+    "guide_features": [
+      "Check statutory configuration access as a book owner",
+      "Check statutory configuration access as a finance administrator",
+      "Check statutory configuration access as a bookkeeper",
+      "Check statutory configuration access as a finance approver",
+      "Check statutory configuration access as an auditor",
+      "Handle an unavailable statutory workspace with payroll-only access",
+      "Check statutory configuration access as a payroll reviewer",
+      "Check why statutory signoff is not ready after designation"
+    ],
+    "guide_steps": {
+      "Check statutory configuration access as a book owner": 0,
+      "Check statutory configuration access as a finance administrator": 0,
+      "Check statutory configuration access as a bookkeeper": 0,
+      "Check statutory configuration access as a finance approver": 0,
+      "Check statutory configuration access as an auditor": 0,
+      "Handle an unavailable statutory workspace with payroll-only access": 2,
+      "Check statutory configuration access as a payroll reviewer": 0,
+      "Check why statutory signoff is not ready after designation": 0
+    },
+    "guide_phases": {
+      "Check statutory configuration access as a book owner": [
+        "detail"
+      ],
+      "Check statutory configuration access as a finance administrator": [
+        "detail"
+      ],
+      "Check statutory configuration access as a bookkeeper": [
+        "detail"
+      ],
+      "Check statutory configuration access as a finance approver": [
+        "detail"
+      ],
+      "Check statutory configuration access as an auditor": [
+        "detail"
+      ],
+      "Handle an unavailable statutory workspace with payroll-only access": [
+        "detail"
+      ],
+      "Check statutory configuration access as a payroll reviewer": [
+        "detail"
+      ],
+      "Check why statutory signoff is not ready after designation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-owner-designated-roster-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "book-owner",
+    "shared": true,
+    "capture_persona": "Organization owner",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "5b5c8077fa393181f0f766015b8f92bcd7670d7de014e1fec812fd1406544ec5",
+    "alt": "Owner-captured statutory reviewer roster shows one Designated account and another Eligible for designation; both training account references are hidden. This supporting owner view does not identify an account by its masked reference.",
+    "guide_features": [
+      "Check why statutory signoff is not ready after designation"
+    ],
+    "guide_steps": {
+      "Check why statutory signoff is not ready after designation": 2
+    },
+    "guide_phases": {
+      "Check why statutory signoff is not ready after designation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-operator-unavailable-2026-11-29.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "aee13aa6fe3cf210adab01db08e16409e46470ac696a56ae03ce549522003bc3",
+    "alt": "Payroll-only attempt to open the statutory bookmark displays Accounting record not found; other authorized accounts can open the same fictional book.",
+    "guide_features": [
+      "Handle an unavailable statutory workspace with payroll-only access"
+    ],
+    "guide_steps": {
+      "Handle an unavailable statutory workspace with payroll-only access": 3
+    },
+    "guide_phases": {
+      "Handle an unavailable statutory workspace with payroll-only access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

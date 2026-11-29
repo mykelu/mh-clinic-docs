@@ -157,6 +157,18 @@ The configuration reviewer uses **Finance approver** access in the selected book
 
 No. **Acceptance recorded · awaiting release** retains acceptance evidence while release remains pending; it does not demonstrate activation or a completed external filing. The [short decks](decks/04-persona-feature-library.md) use fictional inputs; confirm legal requirements with a lawyer or the [Data Protection Officer](GLOSSARY.md).
 
+## Accounting users: does statutory page access permit configuration changes?
+
+No. The [role-specific access decks](decks/04-persona-feature-library.md) distinguish drafting, independent review, owner-only designation and viewing current status. Other withholding tasks have separate permissions; a configuration-access example does not describe the whole workspace as read-only.
+
+## Payroll users: why does a statutory bookmark say the record was not found?
+
+In the illustrated payroll-only case, **Statutory preparation** has no work-area link and a saved bookmark returns **Accounting record not found.** Check the selected book and session, then ask the owner or administrator about the access needed for your responsibilities; the message alone does not establish that the book was deleted. See the [payroll-only access deck](decks/04-persona-feature-library.md).
+
+## Designated signatories: does designation make a draft ready for signoff?
+
+No. The [signoff-readiness example](decks/04-persona-feature-library.md) has current designation and **Finance approver** access, but still displays **Configure the book time zone** and review evidence **Pending**. Current configuration review, required book setup and separation from the author remain necessary; fictional qualification evidence does not verify a real licence.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
