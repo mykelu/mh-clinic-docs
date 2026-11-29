@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: CRM directory task and outcome guides
+
+- Updated the wiki directory front door, FAQ, sidebar and changelog in wiki commit `a285ab7190a4a0dc4fc246635716bd324a4e807c`.
+- Added seventeen directory guides with 57 reviewed synthetic captures across exact standalone membership states. Organization and linked-contact creation, matching searches, empty-result recovery, two retained owner changes and Read-only boundaries remain distinct. Sequential peer membership changes and minimized identifiers are explicit.
+- Mapped twelve source controls to twelve checked tasks. Reviewed consolidations now cover 157 source entries and 130 tasks. The library contains 399 checked decks and 1,063 reviewed captures; the 1,441-path plan retains 1,042 pending candidates. Directory records, workspace membership, lead ownership and external contact remain separate.
+
 ## 30 November 2026: CRM existing-task coverage mappings
 
 - Updated the wiki CRM coverage front door, FAQ, sidebar and changelog in wiki commit `44f61ddcb1de1dd136df664b0c233c5dd0fdbf8c`.

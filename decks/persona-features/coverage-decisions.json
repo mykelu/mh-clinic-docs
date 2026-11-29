@@ -2405,6 +2405,234 @@
         "variant": "action"
       },
       "reason": "The same Administrator source control has a checked native Declined outcome task, reason, saved receipt and retained history while the contact stays active. This mapping does not cover completed disposition, archive or deletion."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bbfd5f604659da9f238a",
+          "route": "/",
+          "feature": "Search",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Find a matching CRM directory contact",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b1509ded52bf1b4de989",
+          "route": "/",
+          "feature": "Add organization",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional CRM directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d59c830b06d80fc38c5c",
+          "route": "/",
+          "feature": "Add contact",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional contact linked to a directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1e7ae3bfca6e6002d305",
+          "route": "/",
+          "feature": "Assign owner",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Assign a directory contact to an active workspace member",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "02e93e0e595585643d47",
+          "route": "/",
+          "feature": "Search",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Find a matching CRM directory contact",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8e8e2a5eb406f6b90015",
+          "route": "/",
+          "feature": "Add organization",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional CRM directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "02435c161adf50184004",
+          "route": "/",
+          "feature": "Add contact",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional contact linked to a directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b70e948481d9fdc6d424",
+          "route": "/",
+          "feature": "Assign owner",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Assign a directory contact to an active workspace member",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "47f3c83630ac35f95805",
+          "route": "/",
+          "feature": "Search",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Find a matching CRM directory contact",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "73b163f107db237c2485",
+          "route": "/",
+          "feature": "Add organization",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional CRM directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "979c9dd4181b8bf5d976",
+          "route": "/",
+          "feature": "Add contact",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Add a fictional contact linked to a directory organization",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-read-only",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e25516053438ea442f44",
+          "route": "/",
+          "feature": "Search",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Find a matching CRM directory contact",
+        "variant": "action"
+      },
+      "reason": "The same-persona native directory task has an exact current role check and matching form, explicit add/search/assignment outcome and retained result where applicable. Empty-search recovery and Read-only control boundaries have separate guides. Sequential membership changes, directory organizations and record ownership do not establish other workspace grants or external contact."
     }
   ]
 }

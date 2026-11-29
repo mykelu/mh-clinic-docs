@@ -105,6 +105,16 @@ The source-discovered Administrator controls now point to three existing checked
 
 These mappings reuse the specific illustrated task. They do not establish other access changes, Manager-role merges, unreviewed contact matching, completed disposition or deletion. The declined retention example leaves the contact active; legal and retention decisions still require your organization’s review with a lawyer or the Data Protection Officer.
 
+## Standalone directory records, search and ownership
+
+Seventeen [directory task guides](../decks/04-persona-feature-library.md) check Administrator, Manager, Member and Read-only membership states in one fictional workspace. One account remains Administrator; a second account changes sequentially through Manager, Member and Read-only. Those membership changes and workspace creation are prerequisites, not new illustrated access-change or workspace-creation tasks.
+
+Each of the three writer states adds a fictional organization and then a contact linked to it. Separate prepared forms, explicit add receipts and reopened rows verify names, fictional emails and the organization link. Directory organizations are business records inside the workspace, separate from CRM workspaces and Clinic brands; adding contacts does not create sign-in accounts, leads, appointments or external messages.
+
+All four states have their own matching-search and empty-result recovery guides. An unmatched query yields **None yet** for the filtered Contacts view; clearing **Find records** and selecting **Search** restores existing records without changing them. The Read-only guide separately shows absent creation and ownership-assignment controls while existing records remain readable.
+
+Administrator and Manager examples separately assign a selected contact to another active member and retain the exact target after reopening. The Administrator example assigns its new contact to the separate Member; the Manager example assigns its own new contact to the Administrator. Directory ownership does not grant Team access or assign lead ownership. Public IDs are minimized, so check the actual workspace, contact and member identifiers through your organization’s private process before assigning them.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

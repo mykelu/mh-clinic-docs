@@ -385,6 +385,22 @@ No. The [queue and history guides](decks/04-persona-feature-library.md) distingu
 
 No. The coverage map links **Save access** to the checked [Manager grant](decks/persona-features/0072-crm-administrator-grant-manager-access-to-a-crm-workspace.md), **Merge contacts** to the [reviewed pair](decks/persona-features/0076-crm-administrator-merge-the-reviewed-crm-contact-pair.md), and **Record outcome** to the [declined retention outcome](decks/persona-features/0078-crm-administrator-record-a-declined-crm-retention-outcome.md). Other access changes, role combinations and disposition outcomes need separate evidence and guides.
 
+## CRM directory users: does Add organization create a workspace?
+
+No. The [directory guides](decks/04-persona-feature-library.md) add a fictional business organization record inside the selected workspace. Creating a CRM workspace, Clinic brand or member account remains a different task.
+
+## CRM directory users: does None yet mean saved contacts were deleted?
+
+The [empty-search guides](decks/04-persona-feature-library.md) show **None yet** for a fictional unmatched query. Clear **Find records** and select **Search** to restore the existing records. Search does not delete or reassign them.
+
+## CRM administrators and managers: does Assign owner grant team access?
+
+No. The [directory ownership guides](decks/04-persona-feature-library.md) change the selected contact’s recorded owner and verify the value after reopening. Team membership, lead ownership, account creation and linked-organization changes remain separate. Verify actual IDs in your workspace; the public captures hide them.
+
+## CRM Read-only users: does owning a listed record restore write controls?
+
+No. The [Read-only directory guide](decks/04-persona-feature-library.md) retains record reading and search without **Add organization**, **Add contact** or **Assign owner** controls. Its current membership state remains distinct from the owner identifier on a listed record.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -29354,5 +29354,1754 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c6a864f672870291f93a27fd4f646bbf146b7a1e8ce8c6037afa4abf23a2879",
+    "alt": "The native selected-workspace heading states this capture’s exact current CRM membership role.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Assign a directory contact to an active workspace member": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Assign a directory contact to an active workspace member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "23c0d9abb28d0836219fc9cb5c92e65209daad7295d2485bf5e3f6312fc78a49",
+    "alt": "The native heading identifies the intended fictional CRM directory workspace.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Assign a directory contact to an active workspace member": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Assign a directory contact to an active workspace member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-organization-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c4d9764391691357b7ff64f0d81b5860d792aedd1bfba0ab20d001c8c3ccd187",
+    "alt": "The native organization form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-organization-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f55c2c11ba828385c2d3656e730b259992986d30b8b10d2031cbd52bd835f2b6",
+    "alt": "The native explicit add action returns its saved organization receipt.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-organization-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e6006f156c39ba7ec5cd7f0342e872e66460505fbb906a079a666a909ceedcfc",
+    "alt": "After reopening, the native organization row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-contact-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9992e103311e93a0600724737b283369ddc08fd1fc617772a32253fcb74d43b2",
+    "alt": "The native contact form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-contact-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2fecf5fc89576edbc0023fea923c379eca51d4f7f5377bc2090288eb4d5b6dd3",
+    "alt": "The native explicit add action returns its saved contact receipt.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-contact-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f21a5202be9ad246d9200f5ae9ce185948316f2b41fd0a4a7944f167a6475534",
+    "alt": "After reopening, the native contact row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-assignment-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e8e751dae02df7d8c03907b06556e5ffd6acde6e84bb4fdd4b7a89103fc1baff",
+    "alt": "The native directory ownership form selects the fictional contact and a minimized active member identifier.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 1
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-assignment-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f82eb3b59c9a41e6ba8af32407d9144bc8e03fee09c5b84268262094d98f45c8",
+    "alt": "The native explicit directory ownership action returns Owner assigned.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 2
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-assignment-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f21a5202be9ad246d9200f5ae9ce185948316f2b41fd0a4a7944f167a6475534",
+    "alt": "After reopening, the same native contact row displays its retained minimized owner identifier.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 3
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-match-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "59c2cb6f6e15209258ddfeabb8d5ab2e1fc2ffc6e857be75bfaf23d1d40b92a7",
+    "alt": "The native Find records form contains the intended fictional contact name before Search.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 1
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-match-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e8fcf342fba45d619be7566b0cd35a4846692e5bb852d9e2d440d7d2ffb8d655",
+    "alt": "The native filtered Contacts results contain the intended fictional contact and available organization label.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 2
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-empty-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d675f99d7a3a1391b68a9131ad982f0955e8bf847f1e9f5f1ff97451f791a4c1",
+    "alt": "The native Find records form contains a fictional unmatched query before Search.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 1
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-empty-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "978e4a10df4093ac6f971462206443bb2d84374b98ab668f88b56404aed9a0a4",
+    "alt": "The native current filtered Contacts results display None yet for the unmatched query.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 2
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-reset-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d3a83180415af8b6c553d0df0db53896a932c24488478963a11aa4a17c9f339e",
+    "alt": "The native Find records field is blank before the separate search that restores current results.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-admin-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f21a5202be9ad246d9200f5ae9ce185948316f2b41fd0a4a7944f167a6475534",
+    "alt": "After clearing the unmatched query, the native Contacts list again shows retained fictional records.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 3
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "df5afaef8697134778c622b54ebb8ee8a2483fcb452c01d9ec3a4db3607b64ab",
+    "alt": "The native selected-workspace heading states this capture’s exact current CRM membership role.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Assign a directory contact to an active workspace member": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Assign a directory contact to an active workspace member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "23c0d9abb28d0836219fc9cb5c92e65209daad7295d2485bf5e3f6312fc78a49",
+    "alt": "The native heading identifies the intended fictional CRM directory workspace.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Assign a directory contact to an active workspace member": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Assign a directory contact to an active workspace member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-organization-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c181e2840a919651c3169ac4968416183925514271b98c35df7462f34200d6e",
+    "alt": "The native organization form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-organization-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f55c2c11ba828385c2d3656e730b259992986d30b8b10d2031cbd52bd835f2b6",
+    "alt": "The native explicit add action returns its saved organization receipt.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-organization-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "52824385ff77dce70d9aef22c48ec966e597bc03114f35383eade4c9b3dcc814",
+    "alt": "After reopening, the native organization row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-contact-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5459a47bb2d2914ce9f540e40f2112543fc85aaf3deb91c0d016ea91fd6c7e8c",
+    "alt": "The native contact form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-contact-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2fecf5fc89576edbc0023fea923c379eca51d4f7f5377bc2090288eb4d5b6dd3",
+    "alt": "The native explicit add action returns its saved contact receipt.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-contact-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2bbf53b75389550b67e7a9279297dc783429b87f578a1869007799462dc8d0d4",
+    "alt": "After reopening, the native contact row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-assignment-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0afcc873a903de3199b9cf4c75176e40f44ea5f9d5877f190c1098b5405c9f79",
+    "alt": "The native directory ownership form selects the fictional contact and a minimized active member identifier.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 1
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-assignment-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f82eb3b59c9a41e6ba8af32407d9144bc8e03fee09c5b84268262094d98f45c8",
+    "alt": "The native explicit directory ownership action returns Owner assigned.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 2
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-assignment-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2bbf53b75389550b67e7a9279297dc783429b87f578a1869007799462dc8d0d4",
+    "alt": "After reopening, the same native contact row displays its retained minimized owner identifier.",
+    "guide_features": [
+      "Assign a directory contact to an active workspace member"
+    ],
+    "guide_steps": {
+      "Assign a directory contact to an active workspace member": 3
+    },
+    "guide_phases": {
+      "Assign a directory contact to an active workspace member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-match-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c9dce9c9da89e2399e16c88dcf605ab758415e579b22cba63ebb76bbd12ec271",
+    "alt": "The native Find records form contains the intended fictional contact name before Search.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 1
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-match-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39f5a8315500fcf057a69dd9b469d32e601d1ff701813a952e49798527d65361",
+    "alt": "The native filtered Contacts results contain the intended fictional contact and available organization label.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 2
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-empty-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "24da93ce6508be9911449cf84206b284385a2d63d012316f96777df3c24a54ca",
+    "alt": "The native Find records form contains a fictional unmatched query before Search.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 1
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-empty-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3021a450a2e775d2705126a7a55d66fa4f84752ac15db050cc959dffb5215de4",
+    "alt": "The native current filtered Contacts results display None yet for the unmatched query.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 2
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-reset-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9ee2c25c11f5d1fe85fc037f6d7aafb47232dc4856c0e97f6cd268bfb08c42cc",
+    "alt": "The native Find records field is blank before the separate search that restores current results.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-manager-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1059f6489972b177e4b3cf12fd207f533b162c4fc9c18bae610dcbbff7fdb757",
+    "alt": "After clearing the unmatched query, the native Contacts list again shows retained fictional records.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 3
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "32905bd24ab80c12c0b7e25f269ecdb93d0a270b29b08c34eda3dc25261c7b00",
+    "alt": "The native selected-workspace heading states this capture’s exact current CRM membership role.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "23c0d9abb28d0836219fc9cb5c92e65209daad7295d2485bf5e3f6312fc78a49",
+    "alt": "The native heading identifies the intended fictional CRM directory workspace.",
+    "guide_features": [
+      "Add a fictional CRM directory organization",
+      "Add a fictional contact linked to a directory organization",
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 0,
+      "Add a fictional contact linked to a directory organization": 0,
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "detail"
+      ],
+      "Add a fictional contact linked to a directory organization": [
+        "detail"
+      ],
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-organization-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "20cb887675936b38d5d420077643bba74dfc48eb6c17d6531cb2559afbfe25ef",
+    "alt": "The native organization form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-organization-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f55c2c11ba828385c2d3656e730b259992986d30b8b10d2031cbd52bd835f2b6",
+    "alt": "The native explicit add action returns its saved organization receipt.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-organization-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d291d66985699eafa4cfd0648b5daa8df00d56bcf6d89a83e64ae2c390baa1bc",
+    "alt": "After reopening, the native organization row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional CRM directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional CRM directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional CRM directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-contact-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9170a43bf0329efbb7d27a9e7d381b711e3f77952f6c31b0687135ce33b01cc5",
+    "alt": "The native contact form contains the reviewed fictional fields before the explicit add action.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 1
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-contact-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2fecf5fc89576edbc0023fea923c379eca51d4f7f5377bc2090288eb4d5b6dd3",
+    "alt": "The native explicit add action returns its saved contact receipt.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 2
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-contact-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2ee8d911b77b5fa32b90e6b731dc577eb362f681ac99f7eb4f8dfeb0df7f4332",
+    "alt": "After reopening, the native contact row retains the fictional values and available linked context.",
+    "guide_features": [
+      "Add a fictional contact linked to a directory organization"
+    ],
+    "guide_steps": {
+      "Add a fictional contact linked to a directory organization": 3
+    },
+    "guide_phases": {
+      "Add a fictional contact linked to a directory organization": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-match-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77d918a7da2191c1383182e320113533c4b5fd2c229904904ff14bdb350c57d2",
+    "alt": "The native Find records form contains the intended fictional contact name before Search.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 1
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-match-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d9c5d6fc84115069bdb2e644fafe55074caf3ab49dd431aa20006e58c5675a8",
+    "alt": "The native filtered Contacts results contain the intended fictional contact and available organization label.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 2
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-empty-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c4ab2739ebf6be26c5038765134072ea21a3a6e0ea12b089c262feb618ae0f2e",
+    "alt": "The native Find records form contains a fictional unmatched query before Search.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 1
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-empty-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3021a450a2e775d2705126a7a55d66fa4f84752ac15db050cc959dffb5215de4",
+    "alt": "The native current filtered Contacts results display None yet for the unmatched query.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 2
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-reset-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a625452b6d29aa42616581bef752f85c5640f2b7a826ad5121307f993802c974",
+    "alt": "The native Find records field is blank before the separate search that restores current results.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-member-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5251bc8a3b957ab1d210b7e22b6598a07442d39211ed0c072aec58b48e84e6fb",
+    "alt": "After clearing the unmatched query, the native Contacts list again shows retained fictional records.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 3
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "86b446f12cfec68a77ff307cfbb067968ee778e820078aeb35defdd50f662c8a",
+    "alt": "The native selected-workspace heading states this capture’s exact current CRM membership role.",
+    "guide_features": [
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Recognize Read-only CRM directory controls"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Recognize Read-only CRM directory controls": 0
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Recognize Read-only CRM directory controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "23c0d9abb28d0836219fc9cb5c92e65209daad7295d2485bf5e3f6312fc78a49",
+    "alt": "The native heading identifies the intended fictional CRM directory workspace.",
+    "guide_features": [
+      "Find a matching CRM directory contact",
+      "Recover from a CRM directory search with no matches",
+      "Recognize Read-only CRM directory controls"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 0,
+      "Recover from a CRM directory search with no matches": 0,
+      "Recognize Read-only CRM directory controls": 0
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "detail"
+      ],
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ],
+      "Recognize Read-only CRM directory controls": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-match-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d53c519e5f78f00a8083158fb8bc40a0ef004eecc881e4bfc1f211357d66034",
+    "alt": "The native Find records form contains the intended fictional contact name before Search.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 1
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-match-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "765bc1ec7f27fc236c7a81995fc658659411c7fcfcdd893f78b3ff9dac788c4f",
+    "alt": "The native filtered Contacts results contain the intended fictional contact and available organization label.",
+    "guide_features": [
+      "Find a matching CRM directory contact"
+    ],
+    "guide_steps": {
+      "Find a matching CRM directory contact": 2
+    },
+    "guide_phases": {
+      "Find a matching CRM directory contact": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-empty-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3accc347b9d75009d40d320592d81645ca97be332cbadef25a005d93515e641",
+    "alt": "The native Find records form contains a fictional unmatched query before Search.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 1
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-empty-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b802b496128de1e1319903fab49179b5c279a82c444e61c925701ca163658cd8",
+    "alt": "The native current filtered Contacts results display None yet for the unmatched query.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 2
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-reset-form-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9b41a6caa533fafe77755bc1e7348bf2744ba01b00d30001a18e173ff8a5e4c7",
+    "alt": "The native Find records field is blank before the separate search that restores current results.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 0
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-reset-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5251bc8a3b957ab1d210b7e22b6598a07442d39211ed0c072aec58b48e84e6fb",
+    "alt": "After clearing the unmatched query, the native Contacts list again shows retained fictional records.",
+    "guide_features": [
+      "Recover from a CRM directory search with no matches"
+    ],
+    "guide_steps": {
+      "Recover from a CRM directory search with no matches": 3
+    },
+    "guide_phases": {
+      "Recover from a CRM directory search with no matches": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-directory-read-only-boundary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only member after a sequential membership change",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "67cb89e42bc058a99d6c70f590d9f641188655c37246619c2bcd68581663c1d8",
+    "alt": "The native Read-only directory provides current records and search without creation or ownership-assignment forms.",
+    "guide_features": [
+      "Recognize Read-only CRM directory controls"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM directory controls": 1
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM directory controls": [
+        "entry",
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
   }
 ]

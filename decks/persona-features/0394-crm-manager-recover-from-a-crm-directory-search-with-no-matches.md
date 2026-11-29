@@ -1,0 +1,79 @@
+# Recover from a CRM directory search with no matches — CRM manager
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
+>
+> **Doc ID:** `MHD-DCK-394` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** CRM · **Workspace:** `/` · **Path:** action
+
+[HTML presentation](formats/0394-crm-manager-recover-from-a-crm-directory-search-with-no-matches.html) · [PDF](formats/0394-crm-manager-recover-from-a-crm-directory-search-with-no-matches.pdf) · [PowerPoint](formats/0394-crm-manager-recover-from-a-crm-directory-search-with-no-matches.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Recover from a CRM directory search with no matches
+
+Use this short guide as crm manager.
+
+This synthetic standalone workspace currently shows Manager access and permits create records and assign directory ownership. The Administrator uses one account; Manager, Member and Read-only views are successive memberships of a second synthetic account in the same training workspace. Existing records and membership changes are prerequisites rather than new illustrated access changes. Public captures minimize identifiers: inspect the actual workspace and record IDs before copying or assigning them. A directory organization is a business record, separate from a CRM workspace or Clinic brand.
+
+![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-manager-access-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Review the fictional unmatched query
+
+Enter Synthetic no matching directory record in **Find records** for the selected workspace, then select **Search**.
+
+![The native Find records form contains a fictional unmatched query before Search.](../../assets/screenshots/short-guides/crm-directory-manager-empty-form-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Read None yet for the current filtered contacts
+
+Read **None yet** in the current Contacts results. Both directory result groups are empty for this query in the checked example; that does not mean the saved records were deleted.
+
+![The native current filtered Contacts results display None yet for the unmatched query.](../../assets/screenshots/short-guides/crm-directory-manager-empty-result-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Clear Find records and search again
+
+Clear **Find records** and select **Search** again. The existing fictional contacts return, including Synthetic manager directory contact. Review the restored results before choosing another task.
+
+![After clearing the unmatched query, the native Contacts list again shows retained fictional records.](../../assets/screenshots/short-guides/crm-directory-manager-reset-result-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+Clearing the unmatched query restores the workspace’s existing directory records. This search recovery does not create, delete or reassign them.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![After clearing the unmatched query, the native Contacts list again shows retained fictional records.](../../assets/screenshots/short-guides/crm-directory-manager-reset-result-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed recover from a crm directory search with no matches in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-manager-access-2026-11-30.png)
+
+*Synthetic standalone CRM Manager after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/09-crm-inquiries-and-outreach.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md) →
