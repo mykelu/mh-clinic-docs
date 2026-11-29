@@ -16,7 +16,7 @@ Dates are in Philippine Time (PHT).
 - Added separate L1–L4 responder closeout guides, the empty-queue check, closed-month headache-report guides with a privacy-withheld outcome, and persona-specific telehealth availability guides. All four export formats use checked fictional captures.
 - Added checked synthetic sign-in close-ups and current availability notices, with dated captions and image integrity records. Updated the README, index, visual guide, FAQ and document register.
 - Added offline export and validation tools, including editable PowerPoint checks and browser navigation, zoom, mobile-layout and PDF checks.
-- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, and intake paths in `3344a1d`.
+- Published the [wiki library front door](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library), Home, FAQ and sidebar updates in wiki commit `4eddd7502e98`; task/outcome examples were added in wiki commit `e810a74c6568` and service outcome guidance in `b06c51c`, intake paths in `3344a1d`, and booking/assessment journeys in `284f8e4dbfa7`.
 
 
 ## 26 November 2026: private vulnerability reporting enabled
