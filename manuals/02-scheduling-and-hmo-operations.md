@@ -82,6 +82,12 @@ The [five entrance guides](../decks/04-persona-feature-library.md) distinguish t
 
 The [request guides](../decks/04-persona-feature-library.md) separate paste preview and explicit field application from submission. The fictional date-only attempt stops at native validation; correcting the Manila date-and-time pair leaves an unsent form until **Submit consultation request** is selected. The successful example retains one **Requested** record with no attached appointment after reload. It does not send invitations, reserve a slot or establish **Confirmed** status. Clearing a nonmatching search and refreshing recovers that same record. The separate statement-page example asks for the clinic-provided statement link and does not load, download or confirm a statement.
 
+## Statement preparation and separate payer confirmation
+
+Nine [statement guides](../decks/04-persona-feature-library.md) distinguish a selected period with no completed visits from a different two-visit period, a fictional rate preview, the printable draft download, a review that performs no save, recovery of the same uncertain save and explicit submission. The clinic account has combined administrator, coordinator and professional grants. Completed visits are prerequisites prepared outside these guides; their clinical steps are not illustrated. The sample PHP 1,250.35 rate is fictional and does not establish a real commercial approval.
+
+A separate account with an assigned synthetic contract and no active staff grants opens the exact clinic-provided link. It checks the period, revision, grouped charges and PHP 2,500.70 total. The native statement download uses client initials. **Confirm statement** is separate from reading or downloading; reload retains the confirmed revision. Neither this confirmation nor the earlier preview issues an invoice, records payment or establishes an Accounting posting. The earlier missing-link guide remains a separate boundary case.
+
 ---
 
 ← Previous: [Manual 01: Getting Started, Authentication & Mandatory MFA](01-getting-started-and-mfa.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 03: Clinical Workflows, 14-Domain MSE, `eRx` & Certificates](03-clinical-workflows-and-prescribing.md) →

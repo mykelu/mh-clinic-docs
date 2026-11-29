@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: HMO statement guides
+
+- Updated the wiki statement-library front door, FAQ, sidebar and changelog in wiki commit `1f8285e81583bf496060c786f5c7d7844863d4ab`.
+
+- Added nine statement-preview, no-write review, same-save recovery, submission, payer review, native download and retained-confirmation guides with 21 reviewed synthetic captures. The clinic grants are combined; the payer is a separate contract-assigned account. Rates are fictional, and confirmation does not issue an invoice or record payment.
+- Consolidated four source entries into three checked tasks, bringing reviewed totals to 106 source entries and 79 checked tasks. The library now contains 290 checked decks and 759 reviewed captures; the 1,383-path plan retains 1,093 pending candidates.
+
 ## 30 November 2026: HMO request guides
 
 - Added five request-preparation, validation, retained-request, filter-recovery and missing-statement-link guides with 18 reviewed synthetic captures. Preview, application and validation send no request; the separate successful submission reloads as Requested without an attached appointment.

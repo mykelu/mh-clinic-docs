@@ -2808,5 +2808,95 @@
     "area": "HMO request preparation and board review",
     "photo_count": 2,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-285",
+    "name": "0285-company-administrator-check-a-payer-period-with-no-completed-visits-before-drafting",
+    "persona": "company-administrator",
+    "feature": "Check a payer period with no completed visits before drafting",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 2,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-286",
+    "name": "0286-company-administrator-prepare-a-fictional-invoice-preview-from-completed-visits",
+    "persona": "company-administrator",
+    "feature": "Prepare a fictional invoice preview from completed visits",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-287",
+    "name": "0287-company-administrator-download-the-fictional-printable-invoice-draft",
+    "persona": "company-administrator",
+    "feature": "Download the fictional printable invoice draft",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-288",
+    "name": "0288-company-administrator-review-a-statement-draft-before-saving-it",
+    "persona": "company-administrator",
+    "feature": "Review a statement draft before saving it",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 2,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-289",
+    "name": "0289-company-administrator-recover-the-same-statement-save-after-an-uncertain-response",
+    "persona": "company-administrator",
+    "feature": "Recover the same statement save after an uncertain response",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-290",
+    "name": "0290-company-administrator-submit-the-saved-statement-for-payer-confirmation",
+    "persona": "company-administrator",
+    "feature": "Submit the saved statement for payer confirmation",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 4,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-291",
+    "name": "0291-hmo-scheduler-open-the-provided-statement-and-compare-its-submitted-charges",
+    "persona": "hmo-scheduler",
+    "feature": "Open the provided statement and compare its submitted charges",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-292",
+    "name": "0292-hmo-scheduler-download-the-submitted-statement-with-client-initials",
+    "persona": "hmo-scheduler",
+    "feature": "Download the submitted statement with client initials",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 3,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-293",
+    "name": "0293-hmo-scheduler-confirm-the-reviewed-statement-and-verify-its-retained-status",
+    "persona": "hmo-scheduler",
+    "feature": "Confirm the reviewed statement and verify its retained status",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "photo_count": 4,
+    "slide_count": 6
   }
 ]

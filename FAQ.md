@@ -253,6 +253,14 @@ No. The synthetic submission reloads as **Requested** with no scheduled appointm
 
 Open the exact statement review link provided by the clinic. The [missing-link guide](decks/04-persona-feature-library.md) returns to the request board without loading or confirming a statement.
 
+## Clinic administrators: does reviewing a statement draft save it?
+
+No. The [statement guides](decks/04-persona-feature-library.md) separate the completed-visit preview, **Review statement draft**, explicit save, same-save recovery and submission. The example uses fictional rates and combined administrator, coordinator and professional grants; it does not establish isolated-role access.
+
+## HMO coordinators: how do I review and confirm a submitted statement?
+
+Open the clinic-provided statement link with the account assigned to its contract, then check the period, revision and charges. Downloading the native browser-viewable statement and selecting **Confirm statement** are separate actions; the [confirmation guide](decks/04-persona-feature-library.md) verifies the retained confirmed revision after reload, which does not issue an invoice or record payment.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

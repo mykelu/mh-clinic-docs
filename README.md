@@ -76,6 +76,8 @@ Five HMO entrance guides distinguish public information, published branch naviga
 
 Five request-preparation guides distinguish paste preview and application, incomplete-preference validation, a saved **Requested** record, empty-filter recovery and a missing statement link. A recorded request does not send invitations, reserve an appointment or establish **Confirmed** status.
 
+Nine statement guides cover an empty completed-visit period, fictional invoice previews and downloads, review before saving, recovery of the same save, submission, and a separate assigned payer’s review, download and retained confirmation. The sample rates are fictional; payer confirmation is separate from invoice issuance or payment.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

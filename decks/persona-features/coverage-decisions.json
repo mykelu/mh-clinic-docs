@@ -1601,6 +1601,69 @@
         "variant": "review"
       },
       "reason": "Native search, empty-filter feedback, clearing the search and refresh recover the exact saved fictional Requested row without another submission. Separate guides retain paste preview/application, incomplete-preference validation and saved-request readback. This board task does not demonstrate confirmation, appointment booking, all request-status combinations or successful statement review."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7c437f05a9263757303f",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Payer visit review",
+          "variant": "review"
+        },
+        {
+          "plan_key": "4ea5e8627d2f25ce4461",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Review visits — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Prepare a fictional invoice preview from completed visits",
+        "variant": "action"
+      },
+      "reason": "Native selected-period preview, explicit no-write review, and exact contract-assigned payer statement read establish these concrete tasks. Separate guides retain the empty-completed-visit result, printable draft download, exact save-retry recovery, submission, payer download and retained confirmation. Captured clinic grants are combined, not isolated. Fictional rates and payer confirmation do not establish real pricing approval, invoice issuance or payment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b65fdb4613713160b46b",
+          "route": "/admin/hmo-payer-review",
+          "feature": "Review statement draft — Payer visit review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-payer-review",
+        "feature": "Review a statement draft before saving it",
+        "variant": "review"
+      },
+      "reason": "Native selected-period preview, explicit no-write review, and exact contract-assigned payer statement read establish these concrete tasks. Separate guides retain the empty-completed-visit result, printable draft download, exact save-retry recovery, submission, payer download and retained confirmation. Captured clinic grants are combined, not isolated. Fictional rates and payer confirmation do not establish real pricing approval, invoice issuance or payment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "59b2d3de34b8a49fc3dd",
+          "route": "/hmo/statements",
+          "feature": "Statement of account",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/hmo/statements",
+        "feature": "Open the provided statement and compare its submitted charges",
+        "variant": "review"
+      },
+      "reason": "Native selected-period preview, explicit no-write review, and exact contract-assigned payer statement read establish these concrete tasks. Separate guides retain the empty-completed-visit result, printable draft download, exact save-retry recovery, submission, payer download and retained confirmation. Captured clinic grants are combined, not isolated. Fictional rates and payer confirmation do not establish real pricing approval, invoice issuance or payment."
     }
   ]
 }

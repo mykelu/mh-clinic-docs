@@ -6463,6 +6463,213 @@
     "exported": true
   },
   {
+    "plan_key": "9b8d06224911be59f786",
+    "id": "MHD-DCK-285",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Check a payer period with no completed visits before drafting",
+    "route": "/admin/hmo-payer-review",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0285-company-administrator-check-a-payer-period-with-no-completed-visits-before-drafting.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "15cb3cb5f9468eda4141",
+    "id": "MHD-DCK-286",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Prepare a fictional invoice preview from completed visits",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0286-company-administrator-prepare-a-fictional-invoice-preview-from-completed-visits.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cd54b19d0ad3631d6a2a",
+    "id": "MHD-DCK-287",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Download the fictional printable invoice draft",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0287-company-administrator-download-the-fictional-printable-invoice-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "35abc53df65253fd448e",
+    "id": "MHD-DCK-288",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Review a statement draft before saving it",
+    "route": "/admin/hmo-payer-review",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0288-company-administrator-review-a-statement-draft-before-saving-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e1c52da0b08d6ac8a671",
+    "id": "MHD-DCK-289",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Recover the same statement save after an uncertain response",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0289-company-administrator-recover-the-same-statement-save-after-an-uncertain-response.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5cd3805e2a4d696bb1a0",
+    "id": "MHD-DCK-290",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Submit the saved statement for payer confirmation",
+    "route": "/admin/hmo-payer-review",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0290-company-administrator-submit-the-saved-statement-for-payer-confirmation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "29cb3ba0d979843fcce0",
+    "id": "MHD-DCK-291",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Open the provided statement and compare its submitted charges",
+    "route": "/hmo/statements",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0291-hmo-scheduler-open-the-provided-statement-and-compare-its-submitted-charges.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "03457dea0695c803f2d5",
+    "id": "MHD-DCK-292",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Download the submitted statement with client initials",
+    "route": "/hmo/statements",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0292-hmo-scheduler-download-the-submitted-statement-with-client-initials.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ab941bc34fbd29fec780",
+    "id": "MHD-DCK-293",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO statement preparation and payer review",
+    "feature": "Confirm the reviewed statement and verify its retained status",
+    "route": "/hmo/statements",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0293-hmo-scheduler-confirm-the-reviewed-statement-and-verify-its-retained-status.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -8443,58 +8650,6 @@
     "exported": false
   },
   {
-    "plan_key": "7c437f05a9263757303f",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4ea5e8627d2f25ce4461",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review visits — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f8352cb196e3ba245638",
     "id": null,
     "persona": "company-administrator",
@@ -8583,33 +8738,6 @@
     "application": "Clinic",
     "area": "Administration and configuration",
     "feature": "Save document terms for review — Payer visit review",
-    "route": "/admin/hmo-payer-review",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b65fdb4613713160b46b",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review statement draft — Payer visit review",
     "route": "/admin/hmo-payer-review",
     "variant": "action",
     "content_review": "pending",
@@ -12526,31 +12654,6 @@
     "area": "Clinic operations",
     "feature": "Check in",
     "route": "/events/[eventSlug]/check-in",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "59b2d3de34b8a49fc3dd",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
-    "application": "Clinic",
-    "area": "HMO and corporate care",
-    "feature": "Statement of account",
-    "route": "/hmo/statements",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

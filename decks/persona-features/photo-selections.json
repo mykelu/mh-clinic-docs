@@ -21099,5 +21099,632 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-initial-filters-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0adff8e7f1271b007ed12a5bcafcdb4e4fc65b3ff3f603a39504e2a2998d470",
+    "alt": "The native payer-review filter selects the fictional contract and first service period.",
+    "guide_features": [
+      "Check a payer period with no completed visits before drafting"
+    ],
+    "guide_steps": {
+      "Check a payer period with no completed visits before drafting": 1
+    },
+    "guide_phases": {
+      "Check a payer period with no completed visits before drafting": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-no-completed-visits-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "902895ae1e510456acf0848cf5b4f443caf30642cb75e2fccbe373f899e8e470",
+    "alt": "The native draft panel reports no completed visits for the selected contract and period.",
+    "guide_features": [
+      "Check a payer period with no completed visits before drafting"
+    ],
+    "guide_steps": {
+      "Check a payer period with no completed visits before drafting": 3
+    },
+    "guide_phases": {
+      "Check a payer period with no completed visits before drafting": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-completed-filters-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6121568659726e5947e005f0ccde6ee3f806302463dc26198d22a40728da8c0c",
+    "alt": "The native filter selects the different period containing two synthetic completed visits.",
+    "guide_features": [
+      "Prepare a fictional invoice preview from completed visits"
+    ],
+    "guide_steps": {
+      "Prepare a fictional invoice preview from completed visits": 1
+    },
+    "guide_phases": {
+      "Prepare a fictional invoice preview from completed visits": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-fictional-rate-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf82be2b58607341603c5372a2b650e6fc4188ec3dce6151d5839fed4f7881e1",
+    "alt": "The native consultation-rate field contains the fictional PHP 1,250.35 input.",
+    "guide_features": [
+      "Prepare a fictional invoice preview from completed visits"
+    ],
+    "guide_steps": {
+      "Prepare a fictional invoice preview from completed visits": 2
+    },
+    "guide_phases": {
+      "Prepare a fictional invoice preview from completed visits": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-preview-total-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3a128f8407231d1af363990e8d502b88534c7d618acbfa2bb73b52c65c847eef",
+    "alt": "The grouped native preview shows two fictional visits and PHP 2,500.70, before any statement save.",
+    "guide_features": [
+      "Prepare a fictional invoice preview from completed visits",
+      "Download the fictional printable invoice draft",
+      "Review a statement draft before saving it"
+    ],
+    "guide_steps": {
+      "Prepare a fictional invoice preview from completed visits": 3,
+      "Download the fictional printable invoice draft": 1,
+      "Review a statement draft before saving it": 1
+    },
+    "guide_phases": {
+      "Prepare a fictional invoice preview from completed visits": [
+        "action",
+        "result"
+      ],
+      "Download the fictional printable invoice draft": [
+        "entry"
+      ],
+      "Review a statement draft before saving it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-preview-download-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b069ca3ea37f0df8c0a2dc8b5128facac9cd4d08611af9e15708c3cf179a4dec",
+    "alt": "The native Download printable draft control is a separate action from saving a statement.",
+    "guide_features": [
+      "Download the fictional printable invoice draft"
+    ],
+    "guide_steps": {
+      "Download the fictional printable invoice draft": 2
+    },
+    "guide_phases": {
+      "Download the fictional printable invoice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-preview-export-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants viewing the native downloaded document",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d4958fbe37a5c731d03202711029c1ba1516e0a0130e81d6fa69968e47b13d83",
+    "alt": "The actual downloaded printable draft groups the fictional charges and total without issuing an invoice.",
+    "guide_features": [
+      "Download the fictional printable invoice draft"
+    ],
+    "guide_steps": {
+      "Download the fictional printable invoice draft": 3
+    },
+    "guide_phases": {
+      "Download the fictional printable invoice draft": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split",
+    "capture_kind": "native downloaded document rendered for inspection"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-review-before-save-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "330b490c5e4684a701cc4572500fd378b08e181ddae922e2bcd36049f8e55d86",
+    "alt": "The native statement review proposes two visits and PHP 2,500.70 without writing a saved draft.",
+    "guide_features": [
+      "Review a statement draft before saving it",
+      "Recover the same statement save after an uncertain response"
+    ],
+    "guide_steps": {
+      "Review a statement draft before saving it": 2,
+      "Recover the same statement save after an uncertain response": 1
+    },
+    "guide_phases": {
+      "Review a statement draft before saving it": [
+        "form",
+        "result"
+      ],
+      "Recover the same statement save after an uncertain response": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-save-retry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0df873ca9e4670ec48dcb5bec00e00b3044f7745b790327bb91d45f39f808485",
+    "alt": "The native uncertain-response state offers Retry statement save for the same reviewed draft.",
+    "guide_features": [
+      "Recover the same statement save after an uncertain response"
+    ],
+    "guide_steps": {
+      "Recover the same statement save after an uncertain response": 2
+    },
+    "guide_phases": {
+      "Recover the same statement save after an uncertain response": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-saved-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f6b8acdbaa5564eda3d49465e8a87708f44d08d5b005129076d0069cef99c0d5",
+    "alt": "The native save replay returns the saved-draft receipt for PHP 2,500.70.",
+    "guide_features": [
+      "Recover the same statement save after an uncertain response",
+      "Submit the saved statement for payer confirmation"
+    ],
+    "guide_steps": {
+      "Recover the same statement save after an uncertain response": 3,
+      "Submit the saved statement for payer confirmation": 1
+    },
+    "guide_phases": {
+      "Recover the same statement save after an uncertain response": [
+        "result"
+      ],
+      "Submit the saved statement for payer confirmation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-submit-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c2dc593ffbaa1dff3bcc6d98befaa2e3487a3385d2b7665cd86be87b163c8f6",
+    "alt": "The saved statement offers Submit to payer for confirmation as a separate step.",
+    "guide_features": [
+      "Submit the saved statement for payer confirmation"
+    ],
+    "guide_steps": {
+      "Submit the saved statement for payer confirmation": 2
+    },
+    "guide_phases": {
+      "Submit the saved statement for payer confirmation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-submitted-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c9ec70f03417e73b47ca57989bb59186599c6c51cadbeb20f26e82a97fae35bd",
+    "alt": "The native receipt says the statement was submitted for payer confirmation.",
+    "guide_features": [
+      "Submit the saved statement for payer confirmation"
+    ],
+    "guide_steps": {
+      "Submit the saved statement for payer confirmation": 3
+    },
+    "guide_phases": {
+      "Submit the saved statement for payer confirmation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-review-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "guide_routes": [
+      "/admin/hmo-payer-review"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b18ed14d43c88a45af91b2ed68d3e25cb44e8210c8de9f97734e0709f5244807",
+    "alt": "The native submitted statement exposes its exact Payer statement review link.",
+    "guide_features": [
+      "Submit the saved statement for payer confirmation"
+    ],
+    "guide_steps": {
+      "Submit the saved statement for payer confirmation": 0
+    },
+    "guide_phases": {
+      "Submit the saved statement for payer confirmation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-program-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d4d6bc06018aaabae4d26b9c745136b3e7108daaf9fd73f1ab49185fac23c753",
+    "alt": "The separate payer account has the intended synthetic program assigned before opening the statement link.",
+    "guide_features": [
+      "Open the provided statement and compare its submitted charges"
+    ],
+    "guide_steps": {
+      "Open the provided statement and compare its submitted charges": 1
+    },
+    "guide_phases": {
+      "Open the provided statement and compare its submitted charges": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-open-statement-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "482c710c41bcbb3dabc5eb37f5aabfbf1d09ffbc74f9ddb2b8fc4445811254fc",
+    "alt": "The exact provided statement opens with its period, revision, charges and separate confirmation control.",
+    "guide_features": [
+      "Open the provided statement and compare its submitted charges",
+      "Download the submitted statement with client initials"
+    ],
+    "guide_steps": {
+      "Open the provided statement and compare its submitted charges": 2,
+      "Download the submitted statement with client initials": 1
+    },
+    "guide_phases": {
+      "Open the provided statement and compare its submitted charges": [
+        "form"
+      ],
+      "Download the submitted statement with client initials": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-charges-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5a95b682547a9c40c8a81d39a5f70bfa67c40677748b3c490c6e9b400ca1478",
+    "alt": "The submitted statement groups two fictional consultations and the PHP 2,500.70 total.",
+    "guide_features": [
+      "Open the provided statement and compare its submitted charges",
+      "Confirm the reviewed statement and verify its retained status"
+    ],
+    "guide_steps": {
+      "Open the provided statement and compare its submitted charges": 3,
+      "Confirm the reviewed statement and verify its retained status": 1
+    },
+    "guide_phases": {
+      "Open the provided statement and compare its submitted charges": [
+        "result"
+      ],
+      "Confirm the reviewed statement and verify its retained status": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-download-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "da6a45ec5b3197ece9b0f89ae91089df3c644999a5b3de3a8285c82c21cd5d4b",
+    "alt": "The native Download statement of account control produces the browser-viewable statement file.",
+    "guide_features": [
+      "Download the submitted statement with client initials"
+    ],
+    "guide_steps": {
+      "Download the submitted statement with client initials": 2
+    },
+    "guide_phases": {
+      "Download the submitted statement with client initials": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-payer-export-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants viewing the native downloaded document",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "962a6b7b6b4bdd429e92c603a4e8d33f2f767cac3eea612fea3148564dfa57b8",
+    "alt": "The actual downloaded statement uses client initials and retains the reviewed fictional charges.",
+    "guide_features": [
+      "Download the submitted statement with client initials"
+    ],
+    "guide_steps": {
+      "Download the submitted statement with client initials": 3
+    },
+    "guide_phases": {
+      "Download the submitted statement with client initials": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split",
+    "capture_kind": "native downloaded document rendered for inspection"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-confirm-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf6facce2bf508d4e674573a35cc2bd7a9a703cec19beaf869d369fb4dc01ebb",
+    "alt": "The native Confirm statement control remains separate from reading or downloading.",
+    "guide_features": [
+      "Confirm the reviewed statement and verify its retained status"
+    ],
+    "guide_steps": {
+      "Confirm the reviewed statement and verify its retained status": 2
+    },
+    "guide_phases": {
+      "Confirm the reviewed statement and verify its retained status": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-confirmation-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77cb6056c0016f8d7cc06439477ee08c2d8a960d064192c32765a5b2a4719399",
+    "alt": "The separate payer’s native confirmation returns Statement confirmed.",
+    "guide_features": [
+      "Confirm the reviewed statement and verify its retained status"
+    ],
+    "guide_steps": {
+      "Confirm the reviewed statement and verify its retained status": 3
+    },
+    "guide_phases": {
+      "Confirm the reviewed statement and verify its retained status": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-statement-confirmed-readback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/hmo/statements",
+    "guide_routes": [
+      "/hmo/statements"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "separate payer account with an assigned synthetic contract and no active staff grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff0d5e06be21db0114b266a04566fed3fb4d36b449dcd932df4c8454fe850536",
+    "alt": "After reload, the exact statement retains revision 3 and Statement confirmed without another confirmation control.",
+    "guide_features": [
+      "Confirm the reviewed statement and verify its retained status"
+    ],
+    "guide_steps": {
+      "Confirm the reviewed statement and verify its retained status": 0
+    },
+    "guide_phases": {
+      "Confirm the reviewed statement and verify its retained status": [
+        "result"
+      ]
+    },
+    "layout": "split"
   }
 ]
