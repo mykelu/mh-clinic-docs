@@ -21726,5 +21726,456 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-scope-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c4e3ad50a6ab2f6cf8d86f7d454a1c8c6f27f250b18c06b08d10c87e26e20570",
+    "alt": "The native payer filter selects the fictional contract and service period for saved-record review.",
+    "guide_features": [
+      "Check missing invoice terms after payer confirmation"
+    ],
+    "guide_steps": {
+      "Check missing invoice terms after payer confirmation": 1
+    },
+    "guide_phases": {
+      "Check missing invoice terms after payer confirmation": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-confirmed-before-issuance-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b60d6266f35f5fc0550ddcb23e55fc7778c5ff99f3871ae72bb8d4028992c052",
+    "alt": "The saved statement is Payer confirmed before invoice issuance.",
+    "guide_features": [
+      "Check missing invoice terms after payer confirmation"
+    ],
+    "guide_steps": {
+      "Check missing invoice terms after payer confirmation": 2
+    },
+    "guide_phases": {
+      "Check missing invoice terms after payer confirmation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-missing-terms-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ad64f8458786ad068fefd274894e8f55cfc32bb527985519b685121144a42dad",
+    "alt": "The native saved record requires invoice terms and offers no issuance review yet.",
+    "guide_features": [
+      "Check missing invoice terms after payer confirmation"
+    ],
+    "guide_steps": {
+      "Check missing invoice terms after payer confirmation": 3
+    },
+    "guide_phases": {
+      "Check missing invoice terms after payer confirmation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-issuance-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ed920d5046faec86e06a1b286765af5e0b2c8bb263b171f3b176f2083fb30269",
+    "alt": "After configured terms exist, the saved statement offers Review invoice issuance.",
+    "guide_features": [
+      "Review fictional invoice amounts before issuing"
+    ],
+    "guide_steps": {
+      "Review fictional invoice amounts before issuing": 1
+    },
+    "guide_phases": {
+      "Review fictional invoice amounts before issuing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-issuance-review-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "243717fa18c705bd31e3594f952aba187020fa73afff891e47fbb18ec9c6378e",
+    "alt": "The native issuance review shows the fictional issuer, terms revision, gross, withholding and net amounts before issuance.",
+    "guide_features": [
+      "Review fictional invoice amounts before issuing",
+      "Issue the reviewed fictional invoice and check its saved state"
+    ],
+    "guide_steps": {
+      "Review fictional invoice amounts before issuing": 3,
+      "Issue the reviewed fictional invoice and check its saved state": 1
+    },
+    "guide_phases": {
+      "Review fictional invoice amounts before issuing": [
+        "form",
+        "result"
+      ],
+      "Issue the reviewed fictional invoice and check its saved state": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-issued-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e7bb9b0a2939956bdfb4f8a5246cb05d768b0894a80f88bcb25ed6ffb853d228",
+    "alt": "The native receipt reports issuance of the fictional invoice.",
+    "guide_features": [
+      "Issue the reviewed fictional invoice and check its saved state"
+    ],
+    "guide_steps": {
+      "Issue the reviewed fictional invoice and check its saved state": 2
+    },
+    "guide_phases": {
+      "Issue the reviewed fictional invoice and check its saved state": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-issued-readback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc2fcd8105350f3af170ae32fee8167ab02deb9019092d187b48a0da55e374cd",
+    "alt": "After refresh, the saved row retains Invoice issued and its fictional series number.",
+    "guide_features": [
+      "Issue the reviewed fictional invoice and check its saved state",
+      "Download and compare the issued fictional invoice"
+    ],
+    "guide_steps": {
+      "Issue the reviewed fictional invoice and check its saved state": 3,
+      "Download and compare the issued fictional invoice": 1
+    },
+    "guide_phases": {
+      "Issue the reviewed fictional invoice and check its saved state": [
+        "result"
+      ],
+      "Download and compare the issued fictional invoice": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-invoice-download-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "babbeef1b62a91c6847b7a8891ab4c18699028532b2564fec9c7ba6dddacb138",
+    "alt": "The native Download issued invoice control is separate from draft and statement downloads.",
+    "guide_features": [
+      "Download and compare the issued fictional invoice"
+    ],
+    "guide_steps": {
+      "Download and compare the issued fictional invoice": 2
+    },
+    "guide_phases": {
+      "Download and compare the issued fictional invoice": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-issued-document-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants viewing the native downloaded document",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "997d304f51e5ee389be0d16a71b9facc7025f72059c9af8261fe903d1a8be1cb",
+    "alt": "The actual native downloaded issued invoice contains the fictional issuer, two visits and reviewed gross, withholding and net amounts.",
+    "guide_features": [
+      "Download and compare the issued fictional invoice"
+    ],
+    "guide_steps": {
+      "Download and compare the issued fictional invoice": 3
+    },
+    "guide_phases": {
+      "Download and compare the issued fictional invoice": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split",
+    "capture_kind": "native downloaded document rendered for inspection"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-remittance-entry-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dae7296b7ffe4b0042d421c26c0d7e4fcccaeac487f592542c232929b4d3b231",
+    "alt": "The issued invoice offers a separate Remittance evidence action.",
+    "guide_features": [
+      "Prepare fictional remittance inputs without recording them"
+    ],
+    "guide_steps": {
+      "Prepare fictional remittance inputs without recording them": 1
+    },
+    "guide_phases": {
+      "Prepare fictional remittance inputs without recording them": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-expected-amounts-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a7983ba7e14c7c161f62421af78b11c1fc27e2427ba152ad109f5500fbe20f28",
+    "alt": "The native evidence panel shows expected deposit and withholding for the issued invoice.",
+    "guide_features": [
+      "Prepare fictional remittance inputs without recording them"
+    ],
+    "guide_steps": {
+      "Prepare fictional remittance inputs without recording them": 2
+    },
+    "guide_phases": {
+      "Prepare fictional remittance inputs without recording them": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-evidence-inputs-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eaec3311eedbc2ac19a8123c6642804830248782346c81f7a9ca4e43f68a23b8",
+    "alt": "The native form contains fictional amounts and selected synthetic training files before review.",
+    "guide_features": [
+      "Prepare fictional remittance inputs without recording them"
+    ],
+    "guide_steps": {
+      "Prepare fictional remittance inputs without recording them": 3
+    },
+    "guide_phases": {
+      "Prepare fictional remittance inputs without recording them": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-evidence-review-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3b0049a83ecaf5b9d9e4151c1636db0b77c8e0e6e0357cb33197b87c87ab619c",
+    "alt": "The native remittance review separates reviewed amounts from Record remittance evidence.",
+    "guide_features": [
+      "Prepare fictional remittance inputs without recording them",
+      "Record reviewed fictional remittance evidence and reopen it"
+    ],
+    "guide_steps": {
+      "Prepare fictional remittance inputs without recording them": 0,
+      "Record reviewed fictional remittance evidence and reopen it": 1
+    },
+    "guide_phases": {
+      "Prepare fictional remittance inputs without recording them": [
+        "result"
+      ],
+      "Record reviewed fictional remittance evidence and reopen it": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-evidence-receipt-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "62caebc6ca771e6f61d6b032ba8888c410e8d7e5348fbfc391fb3ed131adff00",
+    "alt": "The native receipt reports that remittance evidence was recorded.",
+    "guide_features": [
+      "Record reviewed fictional remittance evidence and reopen it"
+    ],
+    "guide_steps": {
+      "Record reviewed fictional remittance evidence and reopen it": 2
+    },
+    "guide_phases": {
+      "Record reviewed fictional remittance evidence and reopen it": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-evidence-readback-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "60273b758e035f608b932bcd4dbf0d4fc3d398129adbb745491dbec992d85470",
+    "alt": "After reopening, the native panel retains the fictional recorded deposit and withholding amounts.",
+    "guide_features": [
+      "Record reviewed fictional remittance evidence and reopen it",
+      "Download retained fictional remittance documents"
+    ],
+    "guide_steps": {
+      "Record reviewed fictional remittance evidence and reopen it": 3,
+      "Download retained fictional remittance documents": 1
+    },
+    "guide_phases": {
+      "Record reviewed fictional remittance evidence and reopen it": [
+        "result"
+      ],
+      "Download retained fictional remittance documents": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-deposit-download-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "769b2c088111d80098ac2b3ae75a25e88b09a68edfdba7be2660e92b7af07c1e",
+    "alt": "The recorded evidence offers Download deposit slip for the retained training file.",
+    "guide_features": [
+      "Download retained fictional remittance documents"
+    ],
+    "guide_steps": {
+      "Download retained fictional remittance documents": 2
+    },
+    "guide_phases": {
+      "Download retained fictional remittance documents": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-hmo-invoice-certificate-download-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-payer-review",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "clinic administrator account with coordinator and professional grants",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "062e609fcb554154fb13fddddbea32bf6a7adba59871f90ca5cb40ba87ad8880",
+    "alt": "The recorded evidence separately offers Download withholding certificate for its retained training file.",
+    "guide_features": [
+      "Download retained fictional remittance documents"
+    ],
+    "guide_steps": {
+      "Download retained fictional remittance documents": 3
+    },
+    "guide_phases": {
+      "Download retained fictional remittance documents": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -88,6 +88,14 @@ Nine [statement guides](../decks/04-persona-feature-library.md) distinguish a se
 
 A separate account with an assigned synthetic contract and no active staff grants opens the exact clinic-provided link. It checks the period, revision, grouped charges and PHP 2,500.70 total. The native statement download uses client initials. **Confirm statement** is separate from reading or downloading; reload retains the confirmed revision. Neither this confirmation nor the earlier preview issues an invoice, records payment or establishes an Accounting posting. The earlier missing-link guide remains a separate boundary case.
 
+## Invoice issuance and remittance evidence
+
+Seven [invoice and evidence guides](../decks/04-persona-feature-library.md) distinguish **Payer confirmed** from **Invoice issued**. A missing-terms result has no issuance-review control; once fictional terms are configured as a background prerequisite, a separate review shows gross PHP 2,500.70, withholding PHP 250.07 and net payable PHP 2,250.63. Opening that review does not issue an invoice. The explicit issuance action retains one fictional invoice; its native browser-viewable download remains separate from the earlier draft and statement documents. Terms setup and independent approval are outside these guides.
+
+The evidence examples separate expected amounts, chosen synthetic training files, review without a save, explicit recording and retained readback after reopening. Native downloads match each original training upload. These illustrative files do not establish a genuine deposit or certificate, real withholding treatment, tax-credit eligibility, bank settlement or an Accounting posting. The captured clinic account has combined administrator, coordinator and professional grants.
+
+
+The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 ---
 
 ← Previous: [Manual 01: Getting Started, Authentication & Mandatory MFA](01-getting-started-and-mfa.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 03: Clinical Workflows, 14-Domain MSE, `eRx` & Certificates](03-clinical-workflows-and-prescribing.md) →

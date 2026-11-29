@@ -261,6 +261,14 @@ No. The [statement guides](decks/04-persona-feature-library.md) separate the com
 
 Open the clinic-provided statement link with the account assigned to its contract, then check the period, revision and charges. Downloading the native browser-viewable statement and selecting **Confirm statement** are separate actions; the [confirmation guide](decks/04-persona-feature-library.md) verifies the retained confirmed revision after reload, which does not issue an invoice or record payment.
 
+## Clinic administrators: does payer confirmation issue an invoice?
+
+No. The [invoice guides](decks/04-persona-feature-library.md) show the missing-terms boundary, a separate amount review, explicit **Issue invoice**, saved-state refresh and the native issued-invoice download. Fictional terms are a prerequisite in these examples; their setup and independent approval are not illustrated.
+
+## Clinic administrators: does recording remittance evidence prove payment or post to Accounting?
+
+No. The [remittance guides](decks/04-persona-feature-library.md) separate unsaved input review, explicit recording and retained document downloads. Their fictional amounts and illustrative files establish the demonstrated saved state and file retention only, not authenticity, bank settlement, tax eligibility or an Accounting posting; readable PDF contents are not illustrated by the simplified upload fixtures.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

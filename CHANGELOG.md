@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: HMO invoice and remittance guides
+
+- Updated the wiki invoice-library front door, FAQ, sidebar and changelog in wiki commit `26a1d312c373af255c6bfeea79a04035198035e0`.
+
+- Added seven invoice-prerequisite, no-issue review, explicit issuance, native document download and remittance-evidence guides with 17 reviewed synthetic captures. Recording and exact file retention remain separate from authenticity, bank settlement and Accounting posting. Fictional terms setup and independent approval are not illustrated; clinic grants are combined.
+- The library now contains 297 checked decks and 776 reviewed captures. The 1,390-path plan retains 1,093 pending source candidates; reviewed consolidation totals remain 106 source entries and 79 checked tasks. Added currency and document-format glossary terms.
+
 ## 30 November 2026: HMO statement guides
 
 - Updated the wiki statement-library front door, FAQ, sidebar and changelog in wiki commit `1f8285e81583bf496060c786f5c7d7844863d4ab`.
