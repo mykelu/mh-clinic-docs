@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Getting Started & MFA](../manuals/01-getting-started-and-mfa.md) · [Reporting & Analytics](../manuals/06-reporting-and-analytics-guide.md) · [Onboarding Checklist](../training/02-content-and-data-onboarding-checklist.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -104,6 +104,10 @@ flowchart LR
 - Complete **Lab 01** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Verify go-live readiness using the [Content & Data Onboarding Checklist](../training/02-content-and-data-onboarding-checklist.md).
 
+## 7. Specialty profile and credential examples
+
+Use the [short deck library](../decks/04-persona-feature-library.md) to distinguish pending specialty types, reviewed neurologist credential references, a recent-verification stop and a retained revocation. Planned specialties do not activate permissions, verified qualifications or bookable hours. Credential review does not itself demonstrate scheduling, access grants or clinical signing; confirm professional requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
+
 ---
 
-[Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 02: Front Desk Coordinator](02-front-desk-coordinator.md) →
+← Previous: [Getting Started](../GETTING_STARTED.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 02: Front Desk Coordinator](02-front-desk-coordinator.md) →

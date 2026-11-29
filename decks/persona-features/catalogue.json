@@ -7724,6 +7724,356 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "specialty-prerequisite-pending",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand, an authorized professional profile and a current administrator session",
+      "application": "Clinic",
+      "route": "/admin/professionals",
+      "feature": "Prepare a pending profile with planned specialty types",
+      "area": "Specialty profile and credential prerequisites",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Identify the fictional pending profile",
+        "Choose planned specialties and brand",
+        "Save and inspect the pending state"
+      ],
+      "steps": [
+        "Open Professional profiles with company administrator access. Enter a fictional Professional display name and an unused invitation email ending in @example.test. This prepares a pending profile; it does not demonstrate an invitation claim.",
+        "Under Planned professional types · not verified, select only the intended planned types. This example selects Neurologist, Registered nutritionist-dietitian, Medical acupuncturist and Lifestyle medicine physician. Choose the intended Planned brands and enter a reason for saving.",
+        "Select Save pending profile. Read the receipt, reload, and inspect the saved Planned types. The receipt states that no clinic permissions, verified qualifications or bookable hours were activated."
+      ],
+      "result": "The four planned types remain on the pending profile after reload. No account claim, qualification review, permission grant or bookable hours are demonstrated.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Planned types are preparation only; these selections do not establish professional authority. Confirm professional and legal requirements with a lawyer or the Data Protection Officer.",
+      "ui_labels": [
+        "Planned professional types · not verified",
+        "Planned brands",
+        "Save pending profile",
+        "Review specialty credentials",
+        "Specialty credential review",
+        "Physician license verification reference",
+        "Neurology qualification verification reference",
+        "Valid through (UTC)",
+        "Reason for this decision",
+        "Record verified credentials",
+        "Evidence verified",
+        "Revoke verification",
+        "Verification revoked",
+        "Verify administrator MFA",
+        "Verify your identity",
+        "Professional profiles",
+        "Professional display name",
+        "Invitation email",
+        "Neurologist",
+        "Registered nutritionist-dietitian",
+        "Medical acupuncturist",
+        "Lifestyle medicine physician",
+        "Reason for saving pending profile",
+        "Planned types"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "specialty-prerequisite-verify",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand, an authorized professional profile and a current administrator session",
+      "application": "Clinic",
+      "route": "/admin/professionals/[profileId]/specialty-credentials",
+      "feature": "Record reviewed neurologist credential evidence",
+      "area": "Specialty profile and credential prerequisites",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the existing linked profile review",
+        "Record references, expiry and reason",
+        "Save and inspect the retained evidence"
+      ],
+      "steps": [
+        "Start with an existing linked professional profile that already has Neurologist in its onboarding plan. Open Review specialty credentials and confirm the intended profile and the Neurologist section. Account linking is a prerequisite; this guide does not demonstrate account claiming.",
+        "Enter the Physician license verification reference and Neurology qualification verification reference from your authorized private review. Use Coordinated Universal Time (UTC) for the earliest Valid through (UTC) date and Reason for this decision. The shown references and expiry are fictional training values, not proof of a real licence.",
+        "Select Record verified credentials with a current administrator session. Reload and confirm Evidence verified, the retained references, the valid-through date and the last review reason. Access, scheduling and signing are configured separately."
+      ],
+      "result": "Evidence verified and the fictional reference values remain after reload. Recording this review does not demonstrate a live licence check, staff access, bookable hours, a clinical signature or every specialty type.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This example records a neurologist review on an already linked fictional profile. Keep licence numbers, scans and client information out of these fields; use private review references. Confirm professional requirements with a lawyer or the Data Protection Officer.",
+      "ui_labels": [
+        "Planned professional types · not verified",
+        "Planned brands",
+        "Save pending profile",
+        "Review specialty credentials",
+        "Specialty credential review",
+        "Physician license verification reference",
+        "Neurology qualification verification reference",
+        "Valid through (UTC)",
+        "Reason for this decision",
+        "Record verified credentials",
+        "Evidence verified",
+        "Revoke verification",
+        "Verification revoked",
+        "Verify administrator MFA",
+        "Verify your identity",
+        "Professional profiles",
+        "Professional display name",
+        "Invitation email",
+        "Neurologist",
+        "Registered nutritionist-dietitian",
+        "Medical acupuncturist",
+        "Lifestyle medicine physician",
+        "Reason for saving pending profile",
+        "Planned types"
+      ],
+      "glossary_terms": [
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "specialty-prerequisite-mfa",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand, an authorized professional profile and a current administrator session",
+      "application": "Clinic",
+      "route": "/admin/professionals/[profileId]/specialty-credentials",
+      "feature": "Handle a recent-verification stop during credential review",
+      "area": "Specialty profile and credential prerequisites",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the administrator verification stop",
+        "Use the offered verification link",
+        "Stop at the identity challenge"
+      ],
+      "steps": [
+        "If a credential decision reports A current administrator session with recent MFA is required, treat the decision as unconfirmed. MFA means multi-factor authentication. The shown attempt to revoke did not complete the revocation.",
+        "Select Verify administrator MFA on the review page. Keep the intended professional profile in mind; this verification step is separate from recording or revoking a credential decision.",
+        "Confirm Verify your identity opens. This example stops at the challenge: it does not demonstrate a successful challenge, renewed session or retried credential decision. Complete your organization’s supported verification process before returning to inspect and retry the intended decision."
+      ],
+      "result": "The offered link opens Verify your identity. No completed challenge or successful credential decision is claimed in this guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use this boundary example only when the application asks for recent multi-factor authentication (MFA). It shows the stop and the offered next step, not a completed identity challenge.",
+      "ui_labels": [
+        "Planned professional types · not verified",
+        "Planned brands",
+        "Save pending profile",
+        "Review specialty credentials",
+        "Specialty credential review",
+        "Physician license verification reference",
+        "Neurology qualification verification reference",
+        "Valid through (UTC)",
+        "Reason for this decision",
+        "Record verified credentials",
+        "Evidence verified",
+        "Revoke verification",
+        "Verification revoked",
+        "Verify administrator MFA",
+        "Verify your identity",
+        "Professional profiles",
+        "Professional display name",
+        "Invitation email",
+        "Neurologist",
+        "Registered nutritionist-dietitian",
+        "Medical acupuncturist",
+        "Lifestyle medicine physician",
+        "Reason for saving pending profile",
+        "Planned types"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "specialty-prerequisite-revoke",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand, an authorized professional profile and a current administrator session",
+      "application": "Clinic",
+      "route": "/admin/professionals/[profileId]/specialty-credentials",
+      "feature": "Revoke a specialty credential verification",
+      "area": "Specialty profile and credential prerequisites",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the selected verified specialty",
+        "Give the reason for withdrawal",
+        "Revoke and inspect the retained result"
+      ],
+      "steps": [
+        "Open the intended linked profile’s Specialty credential review with a current administrator session and recent verification. Inspect the selected Neurologist section. This example begins after the specialty has already been removed from the onboarding plan; it does not demonstrate editing that plan.",
+        "Read the displayed current state and enter a specific Reason for this decision. This fictional example uses Synthetic verification withdrawn. Keep licence scans and client information out of the reason.",
+        "Select Revoke verification. Reload and inspect Verification revoked and Last review reason: Synthetic verification withdrawn for this specialty. If recent verification is requested, use the separate verification-stop guide before retrying."
+      ],
+      "result": "The selected specialty shows Verification revoked after reload with the withdrawal reason. This does not demonstrate deleting the user, withdrawing other specialties or changing every account permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This example uses an already linked profile with Neurologist removed from its onboarding plan and a current administrator session. The removed-plan state is a prerequisite, not a demonstrated action in this guide.",
+      "ui_labels": [
+        "Planned professional types · not verified",
+        "Planned brands",
+        "Save pending profile",
+        "Review specialty credentials",
+        "Specialty credential review",
+        "Physician license verification reference",
+        "Neurology qualification verification reference",
+        "Valid through (UTC)",
+        "Reason for this decision",
+        "Record verified credentials",
+        "Evidence verified",
+        "Revoke verification",
+        "Verification revoked",
+        "Verify administrator MFA",
+        "Verify your identity",
+        "Professional profiles",
+        "Professional display name",
+        "Invitation email",
+        "Neurologist",
+        "Registered nutritionist-dietitian",
+        "Medical acupuncturist",
+        "Lifestyle medicine physician",
+        "Reason for saving pending profile",
+        "Planned types"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "nutrition-draft-entry",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your current reviewed dietitian capability and your assigned confirmed nutrition visit",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+      "feature": "Open your assigned nutrition visit’s own chart",
+      "area": "Assigned nutrition chart draft and boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the assigned nutrition visit",
+        "Check the client and service context",
+        "Use the dedicated chart workspace"
+      ],
+      "steps": [
+        "Open your Professional schedule with the current dietitian capability. Find the intended confirmed nutrition visit and select its Nutrition chart link. Another professional’s assignment is outside this example.",
+        "On Nutrition chart, confirm the intended fictional client, nutrition service, location and appointment context before entering information. The chart uses assessment, diagnosis, intervention, monitoring and evaluation (ADIME).",
+        "Use this dedicated Nutrition chart for the nutrition visit. The generic Session notes route returns an unavailable page in the shown case; return to your schedule and choose Nutrition chart rather than trying to use the generic note editor."
+      ],
+      "result": "The assigned visit’s dedicated Nutrition chart opens. The unavailable generic notes page is a boundary, not a saved chart or a permission grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your own assigned confirmed nutrition visit and current reviewed dietitian capability. All entries are fictional record examples, not clinical advice. These examples do not demonstrate signing, consultation completion or portal sharing.",
+      "ui_labels": [
+        "Nutrition chart",
+        "Dietary recall",
+        "Weight (kg)",
+        "Height (cm)",
+        "Problem",
+        "Save draft",
+        "Draft saved.",
+        "Review and sign",
+        "Save or sign the nutrition chart"
+      ],
+      "glossary_terms": [
+        "ADIME"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "nutrition-draft-save",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your current reviewed dietitian capability and your assigned confirmed nutrition visit",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+      "feature": "Save and reopen a nutrition chart draft",
+      "area": "Assigned nutrition chart draft and boundaries",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the assigned chart context",
+        "Enter fictional draft details",
+        "Save and verify after reload"
+      ],
+      "steps": [
+        "Open Nutrition chart from your assigned confirmed nutrition visit. Confirm the client and service context. This draft example uses assessment, diagnosis, intervention, monitoring and evaluation (ADIME), without interpreting the entries.",
+        "Enter fictional Dietary recall, Weight (kg), Height (cm) and Problem values. The example uses Synthetic internal clinical recall, 71.432 kg, 170 cm and Synthetic intake concern. These are demonstration data, not targets or clinical advice.",
+        "Select Save draft and read Draft saved. Reload the chart and inspect the retained Weight (kg) value 71.432 and Dietary recall. This save does not sign the chart, complete the consultation or share a portal summary."
+      ],
+      "result": "The fictional recall and weight persist after reload. The chart remains an unsigned draft and Review and sign remains disabled while required content is missing.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your own assigned confirmed nutrition visit and current reviewed dietitian capability. All entries are fictional record examples, not clinical advice. These examples do not demonstrate signing, consultation completion or portal sharing.",
+      "ui_labels": [
+        "Nutrition chart",
+        "Dietary recall",
+        "Weight (kg)",
+        "Height (cm)",
+        "Problem",
+        "Save draft",
+        "Draft saved.",
+        "Review and sign",
+        "Save or sign the nutrition chart"
+      ],
+      "glossary_terms": [
+        "ADIME"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "key": "nutrition-draft-sign-boundary",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your current reviewed dietitian capability and your assigned confirmed nutrition visit",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+      "feature": "Review an incomplete nutrition draft before signing",
+      "area": "Assigned nutrition chart draft and boundaries",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Recognize the partial draft",
+        "Read the disabled-signing guidance",
+        "Keep the unsigned draft distinct from completion"
+      ],
+      "steps": [
+        "Open your assigned nutrition chart with the fictional recall, weight, height and Problem entered. A partial entry can be saved as a draft; it is not evidence of a completed clinical note.",
+        "In Save or sign the nutrition chart, inspect the disabled Review and sign control. The page says Complete the PES statement, intervention and monitoring fields to enable signing. PES means problem, etiology, and signs and symptoms.",
+        "Use Save draft for permitted draft work and verify Draft saved. after saving. After reload, the controls still show that Review and sign is unavailable in this partial example. This guide stops before entering the missing content or signing."
+      ],
+      "result": "The partial chart is retained as an unsigned draft with signing disabled. No signature, consultation completion, clinical interpretation or portal sharing is demonstrated.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your own assigned confirmed nutrition visit and current reviewed dietitian capability. All entries are fictional record examples, not clinical advice. These examples do not demonstrate signing, consultation completion or portal sharing.",
+      "ui_labels": [
+        "Nutrition chart",
+        "Dietary recall",
+        "Weight (kg)",
+        "Height (cm)",
+        "Problem",
+        "Save draft",
+        "Draft saved.",
+        "Review and sign",
+        "Save or sign the nutrition chart"
+      ],
+      "glossary_terms": [
+        "PES"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ]
 }

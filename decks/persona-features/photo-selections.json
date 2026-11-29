@@ -7617,5 +7617,732 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-planned-types-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "f35ed5166ebeac28071f6bed6ddf2886c66dbae683b59b53797f5921d72a5733",
+    "alt": "Four planned specialties are selected under Planned professional types, explicitly marked not verified.",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "guide_features": [
+      "Prepare a pending profile with planned specialty types"
+    ],
+    "guide_steps": {
+      "Prepare a pending profile with planned specialty types": 1
+    },
+    "guide_phases": {
+      "Prepare a pending profile with planned specialty types": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-planned-brands-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "74234d3a55d2b66c1c6b62af58f9f95c421d8b0bd74a5b8c710d29599f5a01ab",
+    "alt": "Planned brands shows the fictional profile’s selected brand before the pending-profile save.",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "guide_features": [
+      "Prepare a pending profile with planned specialty types"
+    ],
+    "guide_steps": {
+      "Prepare a pending profile with planned specialty types": 2
+    },
+    "guide_phases": {
+      "Prepare a pending profile with planned specialty types": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-profile-reason-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "16d0a98bafd4258909575e3e5a12f1edfbd6af209820d525251a44209fc271ab",
+    "alt": "Reason for saving pending profile contains Synthetic specialty onboarding before saving.",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "guide_features": [
+      "Prepare a pending profile with planned specialty types"
+    ],
+    "guide_steps": {
+      "Prepare a pending profile with planned specialty types": 2
+    },
+    "guide_phases": {
+      "Prepare a pending profile with planned specialty types": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-pending-profile-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "6a26cc93783148ff2006b6ff0bed25a06537884bdf2a56c2ab92dcc8ffce7103",
+    "alt": "The save receipt explicitly states that no clinic permissions, verified qualifications or bookable hours were activated.",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "guide_features": [
+      "Prepare a pending profile with planned specialty types"
+    ],
+    "guide_steps": {
+      "Prepare a pending profile with planned specialty types": 3
+    },
+    "guide_phases": {
+      "Prepare a pending profile with planned specialty types": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-saved-planned-types-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "e521d8273a1d493f80ccf66d283925c053f2f4e7a7e84a93a4aba946371f29db",
+    "alt": "Reloaded planned types retains all four specialties and the planned time zone.",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "guide_features": [
+      "Prepare a pending profile with planned specialty types"
+    ],
+    "guide_steps": {
+      "Prepare a pending profile with planned specialty types": 3
+    },
+    "guide_phases": {
+      "Prepare a pending profile with planned specialty types": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-credential-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "527c219c843b5b740f3d5ef79e1f98335442c41af3c0057486bcc0a96e6458de",
+    "alt": "Specialty credential review names the fictional profile and explains that access, scheduling and signing are separate.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Record reviewed neurologist credential evidence"
+    ],
+    "guide_steps": {
+      "Record reviewed neurologist credential evidence": 1
+    },
+    "guide_phases": {
+      "Record reviewed neurologist credential evidence": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-neurology-credential-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9bd363b150639cd22aadcfabd5a722a8fb2e950484bce0d584ed23ad8a699ce2",
+    "alt": "Neurologist credential form contains fictional physician and specialty references, expiry, reason and Record verified credentials.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Record reviewed neurologist credential evidence"
+    ],
+    "guide_steps": {
+      "Record reviewed neurologist credential evidence": 2
+    },
+    "guide_phases": {
+      "Record reviewed neurologist credential evidence": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-neurology-credential-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "cdf998a93876e22eac2f308a2d3b2df0811e7ae14b203c973f404fd8484ab01a",
+    "alt": "Reloaded neurologist review shows Evidence verified, retained fictional references and the valid-through date.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Record reviewed neurologist credential evidence"
+    ],
+    "guide_steps": {
+      "Record reviewed neurologist credential evidence": 3
+    },
+    "guide_phases": {
+      "Record reviewed neurologist credential evidence": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-mfa-feedback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "c7ffcc7ff61ae9b1bdb3a46fd6663a1c28102383a5994840cc5f7357cef56e5c",
+    "alt": "Credential decision reports that a current administrator session with recent MFA is required.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Handle a recent-verification stop during credential review"
+    ],
+    "guide_steps": {
+      "Handle a recent-verification stop during credential review": 1
+    },
+    "guide_phases": {
+      "Handle a recent-verification stop during credential review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-mfa-link-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "7fd03adf5fe26d9b59984737495aa6888591700d24849c7e440cbe15a1649545",
+    "alt": "The stopped credential decision offers Verify administrator MFA while the existing evidence remains visible.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Handle a recent-verification stop during credential review"
+    ],
+    "guide_steps": {
+      "Handle a recent-verification stop during credential review": 2
+    },
+    "guide_phases": {
+      "Handle a recent-verification stop during credential review": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-mfa-challenge-heading-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "0d44f26b5c0976f805e69592996fe04a09ac033fc991abbbfef4c5db30f2e86d",
+    "alt": "Verify your identity is the next page; this capture does not show a completed challenge.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Handle a recent-verification stop during credential review"
+    ],
+    "guide_steps": {
+      "Handle a recent-verification stop during credential review": 3
+    },
+    "guide_phases": {
+      "Handle a recent-verification stop during credential review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "fb38c467484827ecf7f963e43d6ac05e32159b04c87c50dba92d3286f8d4a29e",
+    "alt": "Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Revoke a specialty credential verification",
+      "Revoke a specialty credential verification"
+    ],
+    "guide_steps": {
+      "Revoke a specialty credential verification": 2
+    },
+    "guide_phases": {
+      "Revoke a specialty credential verification": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-prerequisite-revoked-credential-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/admin/professionals/2/specialty-credentials",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a fictional specialty profile",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "04b8ab5c698765e3ccc703c817c889f59b641422771b68cee89a902834c84bea",
+    "alt": "Reloaded specialty shows Verification revoked, the removed-plan state and the retained withdrawal reason.",
+    "guide_routes": [
+      "/admin/professionals/[profileId]/specialty-credentials"
+    ],
+    "guide_features": [
+      "Revoke a specialty credential verification"
+    ],
+    "guide_steps": {
+      "Revoke a specialty credential verification": 3
+    },
+    "guide_phases": {
+      "Revoke a specialty credential verification": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-schedule-entry-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "55166a5d3b809d0f11fed8f55854ce9081e7006e5afcabf8c2d54725163666ab",
+    "alt": "The assigned nutrition appointment offers its dedicated Nutrition chart link.",
+    "guide_features": [
+      "Open your assigned nutrition visit’s own chart"
+    ],
+    "guide_steps": {
+      "Open your assigned nutrition visit’s own chart": 1
+    },
+    "guide_phases": {
+      "Open your assigned nutrition visit’s own chart": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-assigned-context-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d5a6be274add3774dc8bf9eb380b9b85c1a79e60e61b842c39ca7295be9934ec",
+    "alt": "Nutrition chart identifies the fictional client and nutrition service before record entry.",
+    "guide_features": [
+      "Open your assigned nutrition visit’s own chart",
+      "Save and reopen a nutrition chart draft",
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Open your assigned nutrition visit’s own chart": 2,
+      "Save and reopen a nutrition chart draft": 1,
+      "Review an incomplete nutrition draft before signing": 1
+    },
+    "guide_phases": {
+      "Open your assigned nutrition visit’s own chart": [
+        "entry"
+      ],
+      "Save and reopen a nutrition chart draft": [
+        "entry"
+      ],
+      "Review an incomplete nutrition draft before signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-generic-notes-unavailable-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "d8aed5b331df73043a833a287da8e4f0929df34b7c89e711edef739e58eb19bb",
+    "alt": "The generic notes route for this nutrition visit displays an unavailable page; no note was saved here.",
+    "guide_features": [
+      "Open your assigned nutrition visit’s own chart"
+    ],
+    "guide_steps": {
+      "Open your assigned nutrition visit’s own chart": 3
+    },
+    "guide_phases": {
+      "Open your assigned nutrition visit’s own chart": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-recall-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "874679dff90b9edaa2bc977a1ec9974686bdcfd5561ec4a5b39c70b27ae1c24c",
+    "alt": "Dietary recall contains the fictional draft wording before saving.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft",
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 2,
+      "Review an incomplete nutrition draft before signing": 1
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "form"
+      ],
+      "Review an incomplete nutrition draft before signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-weight-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "297c80da439f630b77be6d07792034210d157b55afab0929e1948b8e496ed695",
+    "alt": "Weight (kg) contains the fictional value 71.432 before saving.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-height-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "9b274bdf40dca474a5bc3c2c811b62245fcec05715a03ccfa3a8ce1c7df57bc4",
+    "alt": "Height (cm) contains the fictional value 170 before saving.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-problem-form-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "20971ea7be32664b442d7f548e8e5a923b69fabdad3ae27e9c64044ba3d64ccd",
+    "alt": "Problem contains Synthetic intake concern in the partial draft.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft",
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 2,
+      "Review an incomplete nutrition draft before signing": 1
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "form"
+      ],
+      "Review an incomplete nutrition draft before signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-incomplete-actions-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "630cf71c56a2e3d0c6d483f98f9d7c73097c34628892abbafa7b7c107f582610",
+    "alt": "Save draft is offered and Review and sign is disabled with required-field guidance.",
+    "guide_features": [
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Review an incomplete nutrition draft before signing": 2
+    },
+    "guide_phases": {
+      "Review an incomplete nutrition draft before signing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-draft-receipt-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit in a separate fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "a257b18e87c31fa955252047662986dcd5e796078eaeedbcce470cb4cadc2960",
+    "alt": "The native save confirms Draft saved. for this unsigned nutrition chart. This brief confirmation is captured in a separate fictional replay of the same draft-save task.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft",
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 3,
+      "Review an incomplete nutrition draft before signing": 3
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "result"
+      ],
+      "Review an incomplete nutrition draft before signing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-draft-weight-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "297c80da439f630b77be6d07792034210d157b55afab0929e1948b8e496ed695",
+    "alt": "Reloaded Weight (kg) retains the fictional value 71.432.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-draft-recall-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "874679dff90b9edaa2bc977a1ec9974686bdcfd5561ec4a5b39c70b27ae1c24c",
+    "alt": "Reloaded Dietary recall retains Synthetic internal clinical recall.",
+    "guide_features": [
+      "Save and reopen a nutrition chart draft"
+    ],
+    "guide_steps": {
+      "Save and reopen a nutrition chart draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen a nutrition chart draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/nutrition-draft-draft-actions-readback-2026-11-29.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an assigned fictional nutrition visit",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "29 November 2026",
+    "sha256": "08dffd85216cc7dac435480478fd6e8fb7e5bd3d290991cc8a1f078d09f005ca",
+    "alt": "After reload, the partial chart still offers Save draft while Review and sign is disabled.",
+    "guide_features": [
+      "Review an incomplete nutrition draft before signing"
+    ],
+    "guide_steps": {
+      "Review an incomplete nutrition draft before signing": 3
+    },
+    "guide_phases": {
+      "Review an incomplete nutrition draft before signing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

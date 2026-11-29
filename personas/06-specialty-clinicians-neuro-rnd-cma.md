@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -63,6 +63,10 @@ MH-Clinic supports integrated **whole-person behavioral health** through three s
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).
+
+## Dedicated nutrition chart examples
+
+The [short deck library](../decks/04-persona-feature-library.md) separates opening an assigned nutrition visit’s dedicated chart, saving an unsigned draft and inspecting the incomplete-signing boundary. These fictional record examples do not demonstrate clinical interpretation, signing, consultation completion or client summary sharing. Confirm professional requirements with a lawyer or the [Data Protection Officer](../GLOSSARY.md).
 
 ---
 

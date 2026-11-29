@@ -3519,6 +3519,167 @@
     "exported": true
   },
   {
+    "plan_key": "2c47f1989c143d788c76",
+    "id": "MHD-DCK-157",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Specialty profile and credential prerequisites",
+    "feature": "Prepare a pending profile with planned specialty types",
+    "route": "/admin/professionals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0157-company-administrator-prepare-a-pending-profile-with-planned-specialty-types.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6b330d1b9936768d1687",
+    "id": "MHD-DCK-158",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Specialty profile and credential prerequisites",
+    "feature": "Record reviewed neurologist credential evidence",
+    "route": "/admin/professionals/[profileId]/specialty-credentials",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0158-company-administrator-record-reviewed-neurologist-credential-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "593d3e891a8b04e3113a",
+    "id": "MHD-DCK-159",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Specialty profile and credential prerequisites",
+    "feature": "Handle a recent-verification stop during credential review",
+    "route": "/admin/professionals/[profileId]/specialty-credentials",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0159-company-administrator-handle-a-recent-verification-stop-during-credential-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "48670fa00959bc37c181",
+    "id": "MHD-DCK-160",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Specialty profile and credential prerequisites",
+    "feature": "Revoke a specialty credential verification",
+    "route": "/admin/professionals/[profileId]/specialty-credentials",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0160-company-administrator-revoke-a-specialty-credential-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cf33a69a749c9ef2776f",
+    "id": "MHD-DCK-161",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Assigned nutrition chart draft and boundaries",
+    "feature": "Open your assigned nutrition visit’s own chart",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0161-dietitian-open-your-assigned-nutrition-visit-s-own-chart.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1f4bd9993470d22fc710",
+    "id": "MHD-DCK-162",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Assigned nutrition chart draft and boundaries",
+    "feature": "Save and reopen a nutrition chart draft",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0162-dietitian-save-and-reopen-a-nutrition-chart-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bea7fb0f6e78931a5051",
+    "id": "MHD-DCK-163",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Assigned nutrition chart draft and boundaries",
+    "feature": "Review an incomplete nutrition draft before signing",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0163-dietitian-review-an-incomplete-nutrition-draft-before-signing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -7038,85 +7199,6 @@
     "exported": false
   },
   {
-    "plan_key": "b7a25da6b571621686e3",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Specialty credential review",
-    "route": "/admin/professionals/[profileId]/specialty-credentials",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b680107d412218b2494c",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Record verified credentials — Specialty credential review",
-    "route": "/admin/professionals/[profileId]/specialty-credentials",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "96654a217cf79da56be4",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Revoke verification — Specialty credential review",
-    "route": "/admin/professionals/[profileId]/specialty-credentials",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "12fb6ad913c982c43a6c",
     "id": null,
     "persona": "company-administrator",
@@ -7130,33 +7212,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a9615b3b204ba2ebec10",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save pending profile — Professional profiles",
-    "route": "/admin/professionals",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -13958,31 +14013,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c03c277b8173eae72627",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Nutrition chart",
-    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

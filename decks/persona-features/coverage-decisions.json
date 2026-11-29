@@ -749,6 +749,88 @@
         "variant": "action"
       },
       "reason": "Native assigned-appointment evidence groups the page entry and shared note-editor save control into this author task. Save draft/Save current draft and Save changes/Save current changes are aliases for the same draft operations. Other document, certificate, assessment, specialty-tool and client-history actions remain separate; this does not establish their authority."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a9615b3b204ba2ebec10",
+          "route": "/admin/professionals",
+          "feature": "Save pending profile — Professional profiles",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals",
+        "feature": "Prepare a pending profile with planned specialty types",
+        "variant": "action"
+      },
+      "reason": "Native fictional profile evidence groups this page/control into the demonstrated pending-profile or neurologist credential task only. Account claiming, other specialty reviews, scheduling, permission grants, identity-challenge completion and signing are not demonstrated."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b7a25da6b571621686e3",
+          "route": "/admin/professionals/[profileId]/specialty-credentials",
+          "feature": "Specialty credential review",
+          "variant": "review"
+        },
+        {
+          "plan_key": "b680107d412218b2494c",
+          "route": "/admin/professionals/[profileId]/specialty-credentials",
+          "feature": "Record verified credentials — Specialty credential review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals/[profileId]/specialty-credentials",
+        "feature": "Record reviewed neurologist credential evidence",
+        "variant": "action"
+      },
+      "reason": "Native fictional profile evidence groups this page/control into the demonstrated pending-profile or neurologist credential task only. Account claiming, other specialty reviews, scheduling, permission grants, identity-challenge completion and signing are not demonstrated."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "96654a217cf79da56be4",
+          "route": "/admin/professionals/[profileId]/specialty-credentials",
+          "feature": "Revoke verification — Specialty credential review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals/[profileId]/specialty-credentials",
+        "feature": "Revoke a specialty credential verification",
+        "variant": "action"
+      },
+      "reason": "Native fictional profile evidence groups this page/control into the demonstrated pending-profile or neurologist credential task only. Account claiming, other specialty reviews, scheduling, permission grants, identity-challenge completion and signing are not demonstrated."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c03c277b8173eae72627",
+          "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+          "feature": "Nutrition chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+        "feature": "Open your assigned nutrition visit’s own chart",
+        "variant": "review"
+      },
+      "reason": "The native assigned-visit chart entry and generic-notes boundary demonstrate this page-entry task only. Draft saving and incomplete-signing review have separate guides. Medication review-context signing, chart signing, consultation completion and sharing remain separate and unproven here."
     }
   ]
 }

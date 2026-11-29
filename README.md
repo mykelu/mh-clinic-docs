@@ -46,6 +46,10 @@ For one persona and one task, start with the [Persona and Feature Short Deck Lib
 
 Clinic note guides separate saving a draft, saving changes, finalizing and appending a reasoned correction for six professional personas with authorized assignments. Each uses its own fictional appointment and saved version history; note finalization does not attest that a consultation occurred.
 
+Specialty prerequisite guides distinguish a pending profile from reviewed credential evidence, a recent-verification stop and a retained revocation. These examples do not activate access, schedules or clinical signing.
+
+Dietitian guides show the assigned nutrition chart, a saved unsigned draft and the incomplete-signing boundary. Their fictional values are record examples, not clinical advice.
+
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
 
 | Audience | Document | What It Covers |

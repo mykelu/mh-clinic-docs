@@ -181,6 +181,14 @@ Use **Add correction** on your own finalized note, enter **New addendum** and a 
 
 No. The [basic note examples](decks/04-persona-feature-library.md) show record states for an authorized assignment; they do not demonstrate psychotherapy, diagnostic interpretation, evaluation signoff or report release. Read the [combined role guide](personas/04-psychologist-and-psychometrician.md) for the separate evaluation workflow and confirm professional scope with a lawyer or the [Data Protection Officer](GLOSSARY.md).
 
+## Administrators: does saving a specialty profile make the professional bookable?
+
+No. The [specialty prerequisite decks](decks/04-persona-feature-library.md) separate pending profile preparation, reviewed neurologist credential evidence, a recent-verification stop and revocation. Access, scheduling and signing are configured separately; the verification-stop example does not show a completed identity challenge.
+
+## Dietitians: does saving a nutrition draft sign it or share it with the client?
+
+No. The [nutrition chart examples](decks/04-persona-feature-library.md) show an unsigned saved draft with recall and weight retained after reload, while incomplete signing remains disabled. They do not demonstrate consultation completion or portal summary sharing.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
