@@ -37488,5 +37488,878 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-owner-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "standalone Accounting Organization owner only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8bd77a3c807a52c2614c40d7f93a88a7f26ac978cb6cdf1bc1e0e14e9dadbdcc",
+    "alt": "The native book-access card states the exact isolated role; its member ID is hidden.",
+    "guide_features": [
+      "Add a fictional chart account as Organization owner"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Organization owner": 0
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Organization owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-owner-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "standalone Accounting Organization owner only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened page.",
+    "guide_features": [
+      "Add a fictional chart account as Organization owner"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Organization owner": 0
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Organization owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "967bfe6e7f6c4e6c174005e01638daa5b9390d0198702fe32cc38d8dc3ea0b47",
+    "alt": "The native book-access card states the exact isolated role; its member ID is hidden.",
+    "guide_features": [
+      "Add a fictional chart account as Finance administrator",
+      "Open a fictional accounting period as Finance administrator"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Finance administrator": 0,
+      "Open a fictional accounting period as Finance administrator": 0
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Finance administrator": [
+        "detail"
+      ],
+      "Open a fictional accounting period as Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened page.",
+    "guide_features": [
+      "Add a fictional chart account as Finance administrator",
+      "Open a fictional accounting period as Finance administrator"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Finance administrator": 0,
+      "Open a fictional accounting period as Finance administrator": 0
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Finance administrator": [
+        "detail"
+      ],
+      "Open a fictional accounting period as Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d8f7e88f1a6937e4b6e4758b29e302780f142f1659a30e8755b3030888c14aff",
+    "alt": "The native book-access card states the exact isolated role; its member ID is hidden.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Bookkeeper",
+      "Recognize unavailable HMO mapping controls as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Bookkeeper": 1,
+      "Recognize unavailable HMO mapping controls as Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Bookkeeper": [
+        "entry"
+      ],
+      "Recognize unavailable HMO mapping controls as Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened page.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Bookkeeper",
+      "Recognize unavailable HMO mapping controls as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Bookkeeper": 0,
+      "Recognize unavailable HMO mapping controls as Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Bookkeeper": [
+        "detail"
+      ],
+      "Recognize unavailable HMO mapping controls as Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-approver-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab0958c52045da779909d4c41f5920541b27d015b3090d6ae7846d3cd1b46822",
+    "alt": "The native book-access card states the exact isolated role; its member ID is hidden.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Finance approver",
+      "Recognize journal-preparation boundaries as Finance approver"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Finance approver": 1,
+      "Recognize journal-preparation boundaries as Finance approver": 1
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Finance approver": [
+        "entry"
+      ],
+      "Recognize journal-preparation boundaries as Finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-approver-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened page.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Finance approver",
+      "Recognize journal-preparation boundaries as Finance approver"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Finance approver": 0,
+      "Recognize journal-preparation boundaries as Finance approver": 0
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Finance approver": [
+        "detail"
+      ],
+      "Recognize journal-preparation boundaries as Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c22ce1196c9d0efdec20b1b816488faa478e04d8f6c00be33bdbd985af61f43e",
+    "alt": "The native book-access card states the exact isolated role; its member ID is hidden.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Auditor",
+      "Recognize journal preparation and confirmation boundaries as Auditor"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Auditor": 1,
+      "Recognize journal preparation and confirmation boundaries as Auditor": 1
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Auditor": [
+        "entry"
+      ],
+      "Recognize journal preparation and confirmation boundaries as Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-auditor-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened page.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Auditor",
+      "Recognize journal preparation and confirmation boundaries as Auditor"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Auditor": 0,
+      "Recognize journal preparation and confirmation boundaries as Auditor": 0
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Auditor": [
+        "detail"
+      ],
+      "Recognize journal preparation and confirmation boundaries as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-owner-account-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "standalone Accounting Organization owner only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "214e5bc523e65c4e30a4dd836426b2acb6962957c4eb6e7a2237026624f38e54",
+    "alt": "The intended fictional account fields are prepared before Add account.",
+    "guide_features": [
+      "Add a fictional chart account as Organization owner"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Organization owner": 1
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Organization owner": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-owner-account-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "standalone Accounting Organization owner only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a49eeead724091e856afd6edc6c0a3aa3617eb93f9ae136856fade19f5f366a5",
+    "alt": "The explicit account save returns Account added.",
+    "guide_features": [
+      "Add a fictional chart account as Organization owner"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Organization owner": 2
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-owner-account-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "standalone Accounting Organization owner only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dcfe2128b41f6e7df3a0298bb0bea7d5ae9b00ab2af658cee69e6b7e6bb6dd05",
+    "alt": "The reopened exact fictional account remains Active with its category and debit normal balance.",
+    "guide_features": [
+      "Add a fictional chart account as Organization owner"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Organization owner": 3
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-account-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "88c19294123886b1f02b79c0791d24b2c3e16e8df6a41d06caa3f9ebfd091bf7",
+    "alt": "The intended fictional account fields are prepared before Add account.",
+    "guide_features": [
+      "Add a fictional chart account as Finance administrator"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Finance administrator": 1
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-account-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a49eeead724091e856afd6edc6c0a3aa3617eb93f9ae136856fade19f5f366a5",
+    "alt": "The explicit account save returns Account added.",
+    "guide_features": [
+      "Add a fictional chart account as Finance administrator"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-account-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6255bb033ec3a53e6c724ca3665db54a2b564253e45ede6ed5ff694f9000d261",
+    "alt": "The reopened exact fictional account remains Active with its category and debit normal balance.",
+    "guide_features": [
+      "Add a fictional chart account as Finance administrator"
+    ],
+    "guide_steps": {
+      "Add a fictional chart account as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Add a fictional chart account as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-period-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "af7974a3b9992105c13dd005266aa3e640dd124729705131393595788cdf8df4",
+    "alt": "The fictional 1–30 April 2027 period dates are prepared before Open period.",
+    "guide_features": [
+      "Open a fictional accounting period as Finance administrator"
+    ],
+    "guide_steps": {
+      "Open a fictional accounting period as Finance administrator": 1
+    },
+    "guide_phases": {
+      "Open a fictional accounting period as Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-period-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0789b627e840a8fa29fb33ada8e50ce5bd654be78714cd9c59ae9a3e42d29308",
+    "alt": "The explicit period save returns Accounting period opened.",
+    "guide_features": [
+      "Open a fictional accounting period as Finance administrator"
+    ],
+    "guide_steps": {
+      "Open a fictional accounting period as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Open a fictional accounting period as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-admin-period-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94d0ee71ac7add96bcfbfca8f5853bf452f9a3e551adfdb7e97f6a363f03e73c",
+    "alt": "The reopened fictional April 2027 period remains Open.",
+    "guide_features": [
+      "Open a fictional accounting period as Finance administrator"
+    ],
+    "guide_steps": {
+      "Open a fictional accounting period as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Open a fictional accounting period as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-accounts-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f964ffbd4c9ab648e750d359534068bc047a1968da3d96270e59178da98ac187",
+    "alt": "The exact reader role sees the two fictional active chart accounts and their categories.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-empty-journals-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1e0fb47d3e06a1b5d2ee3ffc2806f93e1ed237e6330ac3ed3184bb879e9e296",
+    "alt": "The selected book’s native journal list states that no journals are recorded.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-approver-accounts-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f964ffbd4c9ab648e750d359534068bc047a1968da3d96270e59178da98ac187",
+    "alt": "The exact reader role sees the two fictional active chart accounts and their categories.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Finance approver"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Finance approver": 2
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-approver-empty-journals-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1e0fb47d3e06a1b5d2ee3ffc2806f93e1ed237e6330ac3ed3184bb879e9e296",
+    "alt": "The selected book’s native journal list states that no journals are recorded.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Finance approver",
+      "Recognize journal-preparation boundaries as Finance approver"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Finance approver": 3,
+      "Recognize journal-preparation boundaries as Finance approver": 3
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Finance approver": [
+        "action",
+        "result"
+      ],
+      "Recognize journal-preparation boundaries as Finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-auditor-accounts-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f964ffbd4c9ab648e750d359534068bc047a1968da3d96270e59178da98ac187",
+    "alt": "The exact reader role sees the two fictional active chart accounts and their categories.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Auditor"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Auditor": 2
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-auditor-empty-journals-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1e0fb47d3e06a1b5d2ee3ffc2806f93e1ed237e6330ac3ed3184bb879e9e296",
+    "alt": "The selected book’s native journal list states that no journals are recorded.",
+    "guide_features": [
+      "Review the fictional chart and empty journals as Auditor",
+      "Recognize journal preparation and confirmation boundaries as Auditor"
+    ],
+    "guide_steps": {
+      "Review the fictional chart and empty journals as Auditor": 3,
+      "Recognize journal preparation and confirmation boundaries as Auditor": 3
+    },
+    "guide_phases": {
+      "Review the fictional chart and empty journals as Auditor": [
+        "action",
+        "result"
+      ],
+      "Recognize journal preparation and confirmation boundaries as Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-hmo-boundary-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff3de7bb41f7edd0d192a23ab20a4fd3c4b4dd2520c7a4fb9d5aeda93721601d",
+    "alt": "The native HMO mapping section has explanatory text without configuration inputs for Bookkeeper.",
+    "guide_features": [
+      "Recognize unavailable HMO mapping controls as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize unavailable HMO mapping controls as Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable HMO mapping controls as Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-available-prepare-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b9a6aa96c8bfa97be0662647758969189d423fdc96bcebd74708c9c294806926",
+    "alt": "Bookkeeper has a separate blank journal-preparation form whose native message requires book currency before guided amounts.",
+    "guide_features": [
+      "Recognize unavailable HMO mapping controls as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize unavailable HMO mapping controls as Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable HMO mapping controls as Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-finance-approver-journal-boundary-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "09666963d84f7bc4b9b5108c662bd12d5a13d9fe6fb19fa2959b2647ec0159cd",
+    "alt": "The exact role’s native Journals section shows its available navigation and empty list without journal-preparation controls.",
+    "guide_features": [
+      "Recognize journal-preparation boundaries as Finance approver",
+      "Recognize journal-preparation boundaries as Finance approver"
+    ],
+    "guide_steps": {
+      "Recognize journal-preparation boundaries as Finance approver": 2
+    },
+    "guide_phases": {
+      "Recognize journal-preparation boundaries as Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-ledger-access-auditor-journal-boundary-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f2d20fa6b796ce460fadc5a62d930b6c5040293f93b1623e653779fd924e5494",
+    "alt": "The exact role’s native Journals section shows its available navigation and empty list without journal-preparation controls.",
+    "guide_features": [
+      "Recognize journal preparation and confirmation boundaries as Auditor",
+      "Recognize journal preparation and confirmation boundaries as Auditor"
+    ],
+    "guide_steps": {
+      "Recognize journal preparation and confirmation boundaries as Auditor": 2
+    },
+    "guide_phases": {
+      "Recognize journal preparation and confirmation boundaries as Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
   }
 ]

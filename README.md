@@ -112,6 +112,8 @@ Eighteen CRM reporting guides distinguish four exact roles’ current totals, ea
 
 Eleven CRM connection and handoff guides now separate Active configuration, saved and removed received-status links, a retained default assignee and Disconnected history from exact-role control boundaries. Three writer roles have their own short-lived Accounting party-reference guides; reference creation remains separate from Accounting import.
 
+Nine Accounting chart and access guides now distinguish isolated owner and Finance administrator setup from Bookkeeper, Finance approver and Auditor reading and control boundaries. Fictional account and period saves retain their own receipts and reopened results; journal lifecycle tasks remain separate.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

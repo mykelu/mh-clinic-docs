@@ -10419,6 +10419,213 @@
     "exported": true
   },
   {
+    "plan_key": "61e207b8890e73ac7320",
+    "id": "MHD-DCK-457",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Add a fictional chart account as Organization owner",
+    "route": "/ledger",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0457-book-owner-add-a-fictional-chart-account-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5901a4b3cdcbce4f7ea5",
+    "id": "MHD-DCK-458",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Add a fictional chart account as Finance administrator",
+    "route": "/ledger",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0458-finance-administrator-add-a-fictional-chart-account-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "96c238eeb38839edb0ec",
+    "id": "MHD-DCK-459",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Open a fictional accounting period as Finance administrator",
+    "route": "/ledger",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0459-finance-administrator-open-a-fictional-accounting-period-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "256d938aae98920d78fe",
+    "id": "MHD-DCK-460",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Review the fictional chart and empty journals as Bookkeeper",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0460-bookkeeper-review-the-fictional-chart-and-empty-journals-as-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4336a34e9e0f8cf0caf3",
+    "id": "MHD-DCK-461",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Review the fictional chart and empty journals as Finance approver",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0461-finance-approver-review-the-fictional-chart-and-empty-journals-as-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9f8c30fbebf8a691f54d",
+    "id": "MHD-DCK-462",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Review the fictional chart and empty journals as Auditor",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0462-auditor-review-the-fictional-chart-and-empty-journals-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bd7c14f97b60f6d888d3",
+    "id": "MHD-DCK-463",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Recognize unavailable HMO mapping controls as Bookkeeper",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0463-bookkeeper-recognize-unavailable-hmo-mapping-controls-as-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2fd689bef558b6e39fcf",
+    "id": "MHD-DCK-464",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Recognize journal-preparation boundaries as Finance approver",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0464-finance-approver-recognize-journal-preparation-boundaries-as-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0f5a2fbc9b50620cbc4a",
+    "id": "MHD-DCK-465",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Accounting chart configuration and isolated ledger access",
+    "feature": "Recognize journal preparation and confirmation boundaries as Auditor",
+    "route": "/ledger",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0465-auditor-recognize-journal-preparation-and-confirmation-boundaries-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -35096,189 +35303,6 @@
     "exported": false
   },
   {
-    "plan_key": "d723804a1414af8a3780",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Chart and journals",
-    "route": "/ledger",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "40cf638ac7b7bfbc0a91",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Chart and journals",
-    "route": "/ledger",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d311ff3855200e6f0db1",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Chart and journals",
-    "route": "/ledger",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "febc493f46676df949e5",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Add account — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cb09001e8965f02c45cb",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Add account — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9702fea7d1e36a72c378",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Save HMO journal mapping — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a747a292595750c384fa",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open period — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c93a3e5bb4fc3b8369e7",
     "id": null,
     "persona": "bookkeeper",
@@ -35333,60 +35357,6 @@
     "exported": false
   },
   {
-    "plan_key": "6737f3ed67970d3cacc4",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Preview journal — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4c379617e4c7e8626e9d",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Preview journal — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "5f1df7b0a1802eaa9801",
     "id": null,
     "persona": "bookkeeper",
@@ -35418,33 +35388,6 @@
     "id": null,
     "persona": "finance-approver",
     "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Confirm — Chart and journals",
-    "route": "/ledger",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "71ed82c000827c1843ef",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Confirm — Chart and journals",

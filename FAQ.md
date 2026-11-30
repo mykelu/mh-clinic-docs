@@ -461,6 +461,18 @@ The [exact-role boundary guides](decks/04-persona-feature-library.md) show no Cl
 
 The [three writer guides](decks/04-persona-feature-library.md) issue a current reference for an existing contact without changing its directory record. Native guidance says to use the actual value in Accounting within 15 minutes, with separate book access. Public values are minimized placeholders; these guides do not demonstrate Accounting redemption, party registration or financial posting.
 
+## Accounting contributors: does access to the chart let me configure it?
+
+The [chart and access guides](decks/04-persona-feature-library.md) use five separate actors with exact access. Owner and Finance administrator examples add fictional accounts; Bookkeeper, Finance approver and Auditor examples read those existing accounts without account or HMO mapping configuration controls. Journal preparation and review have separate role boundaries.
+
+## Bookkeepers: why does the journal form ask for book currency?
+
+The [Bookkeeper boundary guide](decks/04-persona-feature-library.md) shows **Set the book currency in Book settings before entering guided amounts.** The blank preparation form is not proof that all prerequisites are complete. The guide leaves it untouched; currency configuration, journal preview, approval and posting are separate tasks.
+
+## Finance administrators: does opening a period post a journal?
+
+The [fictional period guide](decks/04-persona-feature-library.md) enters 1–30 April 2027, selects **Open period**, reads **Accounting period opened.** and verifies the retained **Open** state. Those are training dates, not current reporting deadlines. This configuration action creates no journal and does not close the period.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

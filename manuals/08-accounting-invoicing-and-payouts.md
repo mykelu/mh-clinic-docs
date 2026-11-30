@@ -172,6 +172,18 @@ The owner examples use 5,000 PHP minor units (PHP 50.00), with samples of 4,999 
 
 The reviewer’s own guides inspect withdrawn history, compare the owner-book replacement, publish it with a separate review reason, inspect retained Published evidence and distinguish the current empty review queue from All versions. Each author and the reviewer also load a dated published-rule summary. Those current reads are not immutable historical snapshots or external certification; dates, sources and reasons do not establish a real finance policy. Native version history labels recorded timestamps in [Coordinated Universal Time (UTC)](../GLOSSARY.md); guide revision and capture dates use Philippine Time.
 
+## Chart configuration and exact-role ledger access
+
+Nine [chart and access guides](../decks/04-persona-feature-library.md) use Synthetic Ledger Access Training with five separate actors. The organization owner has no additional book grants. Finance administrator, Bookkeeper, Finance approver and Auditor each have only their named book role. Book creation and grants are prerequisites; public member IDs are hidden.
+
+The owner adds **SYN100 · Synthetic training cash** with Asset category and Debit normal balance. A separate Finance administrator adds **SYN600 · Synthetic training expense** with Expense category and Debit normal balance. Both leave the optional semantic alias blank, select **Add account**, read **Account added.** and reopen to verify **Active**. These are fictional chart examples, not accounting-policy advice; neither save creates a journal.
+
+A separate Finance administrator guide opens 1–30 April 2027 and verifies **Accounting period opened.** followed by the retained **Open** period. These fictional dates are not the current period or a reporting deadline. Review close readiness and period closing remain separate tasks.
+
+Bookkeeper, Finance approver and Auditor each have a chart-reading guide: the two existing active accounts are visible, and **Journals** reports that no journals are recorded for this book. Their isolated views do not offer account, period or health maintenance organization ([HMO](../GLOSSARY.md)) mapping configuration. The Bookkeeper boundary guide shows the mapping explanation without mapping inputs and a separate blank **Prepare a journal** form. Its native currency prerequisite must be completed before guided amounts; no journal preview is performed here.
+
+The Finance approver boundary guide shows **Recent journals** and **Needs my approval** without preparation controls. It does not select an approval view or approve a journal. Auditor sees the empty recent list without preparation, approval-navigation or transaction-confirmation controls. These empty-book inspections do not establish how populated journal rows look. Journal preview, eligible review, posting and a posted register remain separate lifecycle paths.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

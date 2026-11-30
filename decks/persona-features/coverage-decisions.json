@@ -3184,6 +3184,183 @@
         "variant": "action"
       },
       "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "febc493f46676df949e5",
+          "route": "/ledger",
+          "feature": "Add account — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Add a fictional chart account as Organization owner",
+        "variant": "action"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cb09001e8965f02c45cb",
+          "route": "/ledger",
+          "feature": "Add account — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Add a fictional chart account as Finance administrator",
+        "variant": "action"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a747a292595750c384fa",
+          "route": "/ledger",
+          "feature": "Open period — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Open a fictional accounting period as Finance administrator",
+        "variant": "action"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d723804a1414af8a3780",
+          "route": "/ledger",
+          "feature": "Chart and journals",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Review the fictional chart and empty journals as Bookkeeper",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "40cf638ac7b7bfbc0a91",
+          "route": "/ledger",
+          "feature": "Chart and journals",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Review the fictional chart and empty journals as Finance approver",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d311ff3855200e6f0db1",
+          "route": "/ledger",
+          "feature": "Chart and journals",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Review the fictional chart and empty journals as Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9702fea7d1e36a72c378",
+          "route": "/ledger",
+          "feature": "Save HMO journal mapping — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Recognize unavailable HMO mapping controls as Bookkeeper",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6737f3ed67970d3cacc4",
+          "route": "/ledger",
+          "feature": "Preview journal — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Recognize journal-preparation boundaries as Finance approver",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4c379617e4c7e8626e9d",
+          "route": "/ledger",
+          "feature": "Preview journal — Chart and journals",
+          "variant": "action"
+        },
+        {
+          "plan_key": "71ed82c000827c1843ef",
+          "route": "/ledger",
+          "feature": "Confirm — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Recognize journal preparation and confirmation boundaries as Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
     }
   ]
 }

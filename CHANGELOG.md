@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Accounting chart and access guides
+
+- Added nine exact-role chart and access guides with 29 reviewed synthetic captures. Separate owner and Finance administrator account saves and a Finance administrator period save retain native receipts and reopened results. Three reader roles have individual chart inspections and accurate control-boundary guides; the visible Bookkeeper currency prerequisite is explicit.
+- Mapped ten source entries to nine checked tasks. Reviewed consolidations cover 196 source entries and 168 tasks. The library contains 462 checked decks and 1,299 reviewed captures; the 1,465-path plan retains 1,003 pending candidates. Empty-book control boundaries remain separate from journal preview, eligible approval, posting and posted-register paths.
+
+- Updated the wiki’s chart/access library, FAQ, sidebar and changelog in wiki commit `9010e6f2e53f70c352d0b6cb8c03fac126ed2217`.
+
 ## 30 November 2026: CRM connection and handoff guides
 
 - Added eleven exact-role connection and handoff guides with 41 reviewed synthetic captures: Active connection readback, saved/removed received-record links, a retained default assignee, Disconnected history, three writer handoffs and unavailable control boundaries. Credentials and generated reference values remain minimized or excluded; fictional ingress is a prerequisite.
