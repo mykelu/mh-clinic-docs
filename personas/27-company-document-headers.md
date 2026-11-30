@@ -104,6 +104,8 @@ All issuer fields and reasons are fictional training values. No optional bank ac
 
 These examples do not establish exhaustive Company administrator coverage.
 
+For a separate company configuration area, use [Company Administrator Brand Locations](28-company-locations.md). Location saves do not change private issuer defaults or approve financial documents.
+
 ## 9. Short task guides
 
 - [Read empty private billing-header defaults](../decks/persona-features/0744-company-administrator-read-empty-private-billing-header-defaults.md)
@@ -116,4 +118,4 @@ These examples do not establish exhaustive Company administrator coverage.
 
 ---
 
-← Previous: [Company and Brand Color Themes](26-company-brand-themes.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company and Brand Color Themes](26-company-brand-themes.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Brand Locations](28-company-locations.md) →

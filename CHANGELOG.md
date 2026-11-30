@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator location definitions
+
+- Added five exact-role Company administrator guides and thirty-two reviewed native captures: default Online read/reload, unsent Cancel/reopen, direct physical-location creation, name/timezone edit and deactivation retaining row/history.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. Its directory includes multiple brands; selecting one fictional brand targets a location definition without narrowing that grant.
+- One create and two updates have native receipt-matched notices, matched full stored commands/receipts, fresh directory revision matches, full reloads and retained reopened fields. The company editor saves directly with a fixed source reason; it has no separate review confirmation or editable reason field. Submission response bodies are not inspected directly by the capture.
+- Cancel before submission discards the unsent new draft. The target Online definition, other locations/history, grants, schedules, clinical snapshots and landing publications stay unchanged. Reads record access audits. Note/version/appointment tables are empty, so populated historical preservation, actual booking choices and appointment-time rendering are not exercised.
+- Mapped two source candidates and added three variants. Consolidations preserve 401 source entries across 302 checked tasks. The library has 752 checked decks and 2,804 reviewed captures; the expanded 1,552-path plan retains 800 pending Clinic candidates. Virtual-location edits, reactivation, other brands, rejected/conflicting saves and uncertain-result recovery remain separate.
+- Added Persona Guide 28 and linked private headers, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 752 deck formats pass; the previous 747 retain content. Five complete browser walkthroughs, all 30 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,804-image gallery are checked. Every distinct new original, each final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. Over-enlarged history and Cancel close-ups were reduced before publication. Some prerequisite text remains small and enlarged native controls/messages soft; full originals remain available. Shared summary wording/casing, entry-heading illustrations and broader selection context remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`3b77f40`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/3b77f40).
+
 ## 1 December 2026: Private issuer defaults and brand fallback
 
 - Added seven exact-role Company administrator guides and forty-six reviewed native captures: empty defaults, unsent discard, company save, brand inheritance read, brand override and separate brand/company clear actions.

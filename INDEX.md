@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Locations Route
+- `/admin/locations` — Company directory read, unsent Cancel/reopen, direct physical-location save/update and deactivation ([Company Administrator Brand Locations](personas/28-company-locations.md)). Brand selection targets a definition while administrator authority remains company-wide.
+
 ### Private Company and Brand Header Route
 - `/admin/brand-portals` — Private issuer defaults: read, unsent close/reopen, company save, brand inheritance/override and separate clear actions ([Private Company and Brand Document Headers](personas/27-company-document-headers.md)). Optional banking/signatory fields remain blank; payer proposals, approval and issuance are separate.
 

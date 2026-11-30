@@ -6307,6 +6307,44 @@
         "variant": "action"
       },
       "reason": "The generic Save private header candidate maps to the exact Company administrator saving minimal fictional company issuer defaults. Separate tasks cover empty read, unsent close/reopen, brand inheritance without a local save, brand override, clearing that override to use the company header and clearing company defaults while the brand has no override. One company-wide grant and native password/MFA are verified. Four new POSTs succeed with HTTP201 and native client-verified revision notices; stored header revision/profile/reason/request digests, fresh reads and reopened fields agree. Header revisions are not full command/receipt documents. Optional banking/signatory/tax/payable fields remain blank. Other header scopes, profiles/themes/grants, clinical/financial snapshots and landing publications stay unchanged. Note/version/appointment, issued-invoice, statement-reference and payer-term-event tables remain empty, so populated historical preservation is not exercised. Reads audit access. No legal identity/signature verification, payer proposal approval, invoice/payment/issuance or uncertain-result recovery is demonstrated."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0b54ef1228d85648ce47",
+          "route": "/admin/locations",
+          "feature": "Locations",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/locations",
+        "feature": "Read and reload a brand’s default Online location as Company administrator",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator has one company-wide grant and native password/MFA. This candidate maps to the native company location route, separately from Branch administrator workflows. Five tasks check default Online read/reload, unsent Cancel/reopen, direct new physical-location save, name/timezone update with unchanged code and deactivation retaining the row/history. One POST and two PUTs have native receipt-matched notices, stored full commands/receipts, fresh directory revision matches, reloads and reopened fields. The editor has no separate review confirmation or editable reason; the source supplies a fixed reason. The target brand is explicitly selected; the grant stays company-wide. Default Online, other location/history, grants, schedules, clinical snapshots and publications stay unchanged. Note/version/appointment tables remain empty, so populated-history preservation and actual booking-choice behavior are not exercised. Reads create access audits. Conflicting, rejected or uncertain-result saves and retry/recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6bae90673c1d5e6dbf60",
+          "route": "/admin/locations",
+          "feature": "Save location — Locations",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/locations",
+        "feature": "Create a physical brand location directly as Company administrator",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator has one company-wide grant and native password/MFA. This candidate maps to the native company location route, separately from Branch administrator workflows. Five tasks check default Online read/reload, unsent Cancel/reopen, direct new physical-location save, name/timezone update with unchanged code and deactivation retaining the row/history. One POST and two PUTs have native receipt-matched notices, stored full commands/receipts, fresh directory revision matches, reloads and reopened fields. The editor has no separate review confirmation or editable reason; the source supplies a fixed reason. The target brand is explicitly selected; the grant stays company-wide. Default Online, other location/history, grants, schedules, clinical snapshots and publications stay unchanged. Note/version/appointment tables remain empty, so populated-history preservation and actual booking-choice behavior are not exercised. Reads create access audits. Conflicting, rejected or uncertain-result saves and retry/recovery remain separate."
     }
   ]
 }

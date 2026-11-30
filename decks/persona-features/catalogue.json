@@ -39975,6 +39975,263 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-locations-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/28-company-locations.md",
+      "scope": "your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions",
+      "application": "Clinic",
+      "route": "/admin/locations",
+      "feature": "Read and reload a brand’s default Online location as Company administrator",
+      "area": "Company administration: brand location definitions",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the intended brand’s Online location",
+        "Read the saved location and its history",
+        "Reload and check the retained definition"
+      ],
+      "steps": [
+        "Open Locations with your existing verified Company administrator account. Find Online under the intended brand. The directory includes other company brands; the illustrated card identifies the fictional target. Your grant remains company-wide.",
+        "Check the brand, online code and Asia/Manila timezone. Open Recent history. This newly created fictional brand has an automatically supplied Online location and shows No changes recorded.",
+        "Reload the page and find the same brand’s Online location again. Its code, timezone and active state remain unchanged. Reading records scoped access-audit entries; it does not save a location."
+      ],
+      "result": "The intended brand’s default Online definition remains after reload without a location submission or configuration-history entry. This reads a teleconsult location definition; it does not create an appointment or demonstrate booking availability.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. The example starts with a new fictional brand. Its automatically supplied Online location has no staff change history. Other starting states and changing the virtual location require separate checked tasks.",
+      "ui_labels": [
+        "Locations",
+        "+ Add location",
+        "Add location",
+        "Edit location",
+        "Location name",
+        "Location code",
+        "Timezone",
+        "Active for future setup",
+        "Cancel",
+        "Save location",
+        "Location added.",
+        "Location updated.",
+        "Saved location",
+        "Recent history",
+        "No changes recorded.",
+        "Edit",
+        "Brand"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-locations-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/28-company-locations.md",
+      "scope": "your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions",
+      "application": "Clinic",
+      "route": "/admin/locations",
+      "feature": "Cancel an unsent company location draft and reopen a blank editor",
+      "area": "Company administration: brand location definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start a location draft for the intended brand",
+        "Cancel before saving the location",
+        "Reopen and inspect a fresh draft"
+      ],
+      "steps": [
+        "Select + Add location for the intended company, then explicitly select the intended Brand. Enter a fictional Location name and Location code. The editor initially chooses a company brand, so check that selection before working.",
+        "Select Cancel before Save location. The dialog closes and no location command is submitted. There is no separate review or confirmation screen in this company editor.",
+        "Select + Add location again and select the intended Brand. Location name and Location code are empty, Timezone is Asia/Manila and Active for future setup is selected. The earlier unsent values are discarded."
+      ],
+      "result": "Reopening starts a fresh draft with an empty location name and code and the default Asia/Manila timezone. The saved catalog has not changed. No location submission or command is recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. Cancel is checked before submission. Cancellation during an active save, retained uncertain outcomes, rejected drafts, revision conflicts and original-command retry are separate workflows.",
+      "ui_labels": [
+        "Locations",
+        "+ Add location",
+        "Add location",
+        "Edit location",
+        "Location name",
+        "Location code",
+        "Timezone",
+        "Active for future setup",
+        "Cancel",
+        "Save location",
+        "Location added.",
+        "Location updated.",
+        "Saved location",
+        "Recent history",
+        "No changes recorded.",
+        "Edit",
+        "Brand"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-locations-create",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/28-company-locations.md",
+      "scope": "your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions",
+      "application": "Clinic",
+      "route": "/admin/locations",
+      "feature": "Create a physical brand location directly as Company administrator",
+      "area": "Company administration: brand location definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Add location and select the intended brand",
+        "Enter the fictional physical-location definition",
+        "Save directly and check retained fields"
+      ],
+      "steps": [
+        "Select + Add location for the company and explicitly choose the intended Brand. Check that you are creating a location for that brand. Selecting a brand does not narrow your company-wide administrator authority.",
+        "Enter Demo clinic room as Location name and demo-clinic-room as Location code. Keep Timezone at Asia/Manila and Active for future setup selected. A code other than online defines an in-clinic location.",
+        "Select Save location directly and check Location added. Reload the page, find the new card and select Edit. The saved name, code, timezone and active state remain. This editor records a fixed configuration reason rather than asking you to type one."
+      ],
+      "result": "The new physical-location definition remains after reload and reopening. The brand’s separate Online location stays unchanged. Creating a location definition does not create a physical room, equipment assignment, professional availability or appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. This is one new active physical location under one selected fictional brand. No separate review/confirmation screen appears; rooms, equipment, actual bookings and invalid or uncertain saves remain separate.",
+      "ui_labels": [
+        "Locations",
+        "+ Add location",
+        "Add location",
+        "Edit location",
+        "Location name",
+        "Location code",
+        "Timezone",
+        "Active for future setup",
+        "Cancel",
+        "Save location",
+        "Location added.",
+        "Location updated.",
+        "Saved location",
+        "Recent history",
+        "No changes recorded.",
+        "Edit",
+        "Brand"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-locations-edit",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/28-company-locations.md",
+      "scope": "your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions",
+      "application": "Clinic",
+      "route": "/admin/locations",
+      "feature": "Update a company location’s name and timezone while retaining its code",
+      "area": "Company administration: brand location definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the existing physical location",
+        "Change its fictional name and timezone",
+        "Save and reopen the retained definition"
+      ],
+      "steps": [
+        "Find Demo clinic room under the intended brand and select Edit. Read the Saved location summary. Brand is disabled for an existing location in this editor.",
+        "Change Location name to Demo revised room and Timezone to Coordinated Universal Time (UTC). Leave Location code at demo-clinic-room and Active for future setup selected. The code is left unchanged in this example; this does not establish that it is immutable.",
+        "Select Save location directly and check Location updated. Reload the page and reopen Edit for the same location. Its revised name and UTC timezone remain, together with the original code and active state."
+      ],
+      "result": "The same physical location retains its revised fictional name and UTC timezone after reload and reopening. Its code remains unchanged in this workflow, and the separate Online definition remains Asia/Manila. This checks saved configuration, not how appointment times render.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. Existing note, version and appointment tables are empty in the synthetic fixture, so this does not demonstrate preservation of populated historical appointments or verify scheduling across timezones.",
+      "ui_labels": [
+        "Locations",
+        "+ Add location",
+        "Add location",
+        "Edit location",
+        "Location name",
+        "Location code",
+        "Timezone",
+        "Active for future setup",
+        "Cancel",
+        "Save location",
+        "Location added.",
+        "Location updated.",
+        "Saved location",
+        "Recent history",
+        "No changes recorded.",
+        "Edit",
+        "Brand"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-locations-deactivate",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/28-company-locations.md",
+      "scope": "your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions",
+      "application": "Clinic",
+      "route": "/admin/locations",
+      "feature": "Deactivate a physical location directly while retaining its row and history",
+      "area": "Company administration: brand location definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved active physical location",
+        "Clear Active for future setup and save",
+        "Reload and inspect inactive state and history"
+      ],
+      "steps": [
+        "Find Demo revised room under the intended brand. Select Edit and read the Saved location summary. It shows the name, code and Coordinated Universal Time (UTC) timezone. Confirm the intended location before changing its active state.",
+        "Clear Active for future setup, then select Save location directly. Check Location updated. This changes the saved active flag; it does not delete the location.",
+        "Reload the page and find Demo revised room (Inactive). Reopen Edit to check its retained definition and cleared active checkbox. Close the editor and open Recent history to read the created and updated entries."
+      ],
+      "result": "The same location remains as Inactive, with its code, name, UTC timezone and three configuration-history entries retained. The brand’s default Online location stays active and unchanged. No appointment is created or deleted.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. The native page explains that deactivation removes future booking choices and preserves existing appointments. This example verifies the saved inactive definition and retained history; the fixture has no appointments, so populated-history preservation and actual booking-choice behavior are not exercised.",
+      "ui_labels": [
+        "Locations",
+        "+ Add location",
+        "Add location",
+        "Edit location",
+        "Location name",
+        "Location code",
+        "Timezone",
+        "Active for future setup",
+        "Cancel",
+        "Save location",
+        "Location added.",
+        "Location updated.",
+        "Saved location",
+        "Recent history",
+        "No changes recorded.",
+        "Edit",
+        "Brand"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

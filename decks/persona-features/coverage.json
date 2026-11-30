@@ -17181,6 +17181,121 @@
     "exported": true
   },
   {
+    "plan_key": "68e8d4c22a56cbf29a8a",
+    "id": "MHD-DCK-751",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand location definitions",
+    "feature": "Read and reload a brand’s default Online location as Company administrator",
+    "route": "/admin/locations",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0751-company-administrator-read-and-reload-a-brand-s-default-online-location-as-company-administr.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ed2adb1b68f089c56f6f",
+    "id": "MHD-DCK-752",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand location definitions",
+    "feature": "Cancel an unsent company location draft and reopen a blank editor",
+    "route": "/admin/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0752-company-administrator-cancel-an-unsent-company-location-draft-and-reopen-a-blank-editor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "24df3c3a8b07228bf376",
+    "id": "MHD-DCK-753",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand location definitions",
+    "feature": "Create a physical brand location directly as Company administrator",
+    "route": "/admin/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0753-company-administrator-create-a-physical-brand-location-directly-as-company-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0ec89f060d9b0f621174",
+    "id": "MHD-DCK-754",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand location definitions",
+    "feature": "Update a company location’s name and timezone while retaining its code",
+    "route": "/admin/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0754-company-administrator-update-a-company-location-s-name-and-timezone-while-retaining-its-code.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6aab87f54a1dbf06f173",
+    "id": "MHD-DCK-755",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand location definitions",
+    "feature": "Deactivate a physical location directly while retaining its row and history",
+    "route": "/admin/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0755-company-administrator-deactivate-a-physical-location-directly-while-retaining-its-row-and-hi.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -19899,58 +20014,6 @@
     "area": "Administration and configuration",
     "feature": "Publish article — Psychoeducation & Self-Reading Hub Publisher",
     "route": "/admin/learning-hub",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0b54ef1228d85648ce47",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Locations",
-    "route": "/admin/locations",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6bae90673c1d5e6dbf60",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save location — Locations",
-    "route": "/admin/locations",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

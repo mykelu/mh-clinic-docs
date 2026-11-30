@@ -81748,5 +81748,921 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0473de34fc4b845a793bd92a7f6823e80f0ff89ea9a785f73a041559c28920f4",
+    "alt": "Locations is the company administrator’s location-configuration entry point.",
+    "guide_features": [
+      "Read and reload a brand’s default Online location as Company administrator",
+      "Cancel an unsent company location draft and reopen a blank editor",
+      "Create a physical brand location directly as Company administrator",
+      "Update a company location’s name and timezone while retaining its code",
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Read and reload a brand’s default Online location as Company administrator": 0,
+      "Cancel an unsent company location draft and reopen a blank editor": 0,
+      "Create a physical brand location directly as Company administrator": 0,
+      "Update a company location’s name and timezone while retaining its code": 0,
+      "Deactivate a physical location directly while retaining its row and history": 0
+    },
+    "guide_phases": {
+      "Read and reload a brand’s default Online location as Company administrator": [
+        "entry"
+      ],
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "entry"
+      ],
+      "Create a physical brand location directly as Company administrator": [
+        "entry"
+      ],
+      "Update a company location’s name and timezone while retaining its code": [
+        "entry"
+      ],
+      "Deactivate a physical location directly while retaining its row and history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-read-online-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "54250a273029933f51b0239647e427cd86e5cdd8bf4d021dbc110d432e3c01dc",
+    "alt": "The intended brand has an automatically supplied Online location.",
+    "guide_features": [
+      "Read and reload a brand’s default Online location as Company administrator"
+    ],
+    "guide_steps": {
+      "Read and reload a brand’s default Online location as Company administrator": 1
+    },
+    "guide_phases": {
+      "Read and reload a brand’s default Online location as Company administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-read-online-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d6e8cb78f30994431bbd54dc046d73195d11bb65a3184036e53f6b0235e8e52e",
+    "alt": "The fictional brand’s online code uses the Asia/Manila timezone.",
+    "guide_features": [
+      "Read and reload a brand’s default Online location as Company administrator"
+    ],
+    "guide_steps": {
+      "Read and reload a brand’s default Online location as Company administrator": 2
+    },
+    "guide_phases": {
+      "Read and reload a brand’s default Online location as Company administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-read-online-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a9e781b67e9798d72ff9cf5d82f50b175d1d9f3eae10f8bef966483cab7ab49e",
+    "alt": "The newly supplied Online definition has no recorded staff changes.",
+    "guide_features": [
+      "Read and reload a brand’s default Online location as Company administrator"
+    ],
+    "guide_steps": {
+      "Read and reload a brand’s default Online location as Company administrator": 0
+    },
+    "guide_phases": {
+      "Read and reload a brand’s default Online location as Company administrator": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-read-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d6e8cb78f30994431bbd54dc046d73195d11bb65a3184036e53f6b0235e8e52e",
+    "alt": "Reload retains the fictional brand’s Online definition without a save.",
+    "guide_features": [
+      "Read and reload a brand’s default Online location as Company administrator"
+    ],
+    "guide_steps": {
+      "Read and reload a brand’s default Online location as Company administrator": 3
+    },
+    "guide_phases": {
+      "Read and reload a brand’s default Online location as Company administrator": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "928b7c0ca23497c5427489d776f1ab10007fc85e70586b08d42b177835923e4a",
+    "alt": "Add location opens a new company-admin location draft.",
+    "guide_features": [
+      "Cancel an unsent company location draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent company location draft and reopen a blank editor": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b4d42a810bf69cde8e7285bdc32f0c6b15f12d24760366358e8af4eec448654",
+    "alt": "A fictional unsent location name has not been saved.",
+    "guide_features": [
+      "Cancel an unsent company location draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent company location draft and reopen a blank editor": 1
+    },
+    "guide_phases": {
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14e04e2e13275e8591e9e2512cf09133dc14b8bee5a8c2a4afdfe0664f344d26",
+    "alt": "Cancel closes the location editor before submission.",
+    "guide_features": [
+      "Cancel an unsent company location draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent company location draft and reopen a blank editor": 2
+    },
+    "guide_phases": {
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-draft-restored-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fffd6c4052ea95adac93db0c3cdfe96dee1de047ea71bc1a1a861ba051fda07e",
+    "alt": "A reopened new editor has an empty location-name field.",
+    "guide_features": [
+      "Cancel an unsent company location draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent company location draft and reopen a blank editor": 3
+    },
+    "guide_phases": {
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-draft-restored-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3b04ee90dce374eb3f21d148075affc17243e533a0cc62ebbf00f5774716a495",
+    "alt": "A fresh draft restores the default Asia/Manila timezone.",
+    "guide_features": [
+      "Cancel an unsent company location draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent company location draft and reopen a blank editor": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent company location draft and reopen a blank editor": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "928b7c0ca23497c5427489d776f1ab10007fc85e70586b08d42b177835923e4a",
+    "alt": "Add location opens a definition for the explicitly selected fictional brand.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 1
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "278e145fadc8bfa093117e7be430c129cdc8122d260ad07567d7e67b8932d246",
+    "alt": "Demo clinic room is the fictional physical-location name.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 0
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "baec72b1a9f572509c888ef223f6f115a4e2cd638b55d5305e0f523b5c1a1d54",
+    "alt": "The demo-clinic-room code defines a physical rather than online location.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 2
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d2cb15e8eccbffece9f3229dde9a1c8e30556227fa23c42221eb50205286c23",
+    "alt": "The new physical location uses Asia/Manila.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 0
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e718ea4763368ad93db4232f322f48fbde9f73b61c8a7be3507522fb2f28929b",
+    "alt": "Save location submits the new definition directly.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 0
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9cf6c01eb407e51580d8c8de14199a98bf4e0cb9d536c1643f7e208434916f7b",
+    "alt": "Location added follows native receipt matching for the create.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 3
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9a864481d4d410aff2dd6bf57f3ea40218321b6f5b4ad5a36137b020c960a638",
+    "alt": "The fictional physical-location name remains after reload.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 0
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-create-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a91b642d8b38e61b5ac62b7de9443ff8e529e5d2a5e1fcb4a8e70defac5f662",
+    "alt": "Reopening shows the saved physical-location definition and active state.",
+    "guide_features": [
+      "Create a physical brand location directly as Company administrator"
+    ],
+    "guide_steps": {
+      "Create a physical brand location directly as Company administrator": 0
+    },
+    "guide_phases": {
+      "Create a physical brand location directly as Company administrator": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-before-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a91b642d8b38e61b5ac62b7de9443ff8e529e5d2a5e1fcb4a8e70defac5f662",
+    "alt": "The existing saved summary identifies the intended physical location.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 1
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e1dc4c396e17c17910f74a24ea7c40fb28ea72baec0ba7eed984d73302f175c2",
+    "alt": "Demo revised room is the new fictional name in the unsent edit.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 0
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "970c7721136e95142f3906f832fd6061bf3af3fe531dafbc69471a706c2f398c",
+    "alt": "The physical-location timezone changes from Asia/Manila to UTC.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 2
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2f99f27cd2b62fdf3cbe5de974767b03832e23a4abe032e6333278a525a7a52",
+    "alt": "Save location directly submits the existing-location update.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 0
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "00e3481e1e76d6a989cc77410ac4a1630f6f1ab8102f4d289da701e5453a1fb7",
+    "alt": "Location updated follows native receipt matching for the edit.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 3
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa44f719fb226447b7b3286ae16f5db19d4f5949cd94244056792c88b7909777",
+    "alt": "Reload retains the physical code and UTC timezone under the fictional brand.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 0
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-edit-reopened-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed6139e3b190060a71cbadc48c01896c595f87fca8e0b4d9a9ac37789f430879",
+    "alt": "Reopening the edited location retains UTC.",
+    "guide_features": [
+      "Update a company location’s name and timezone while retaining its code"
+    ],
+    "guide_steps": {
+      "Update a company location’s name and timezone while retaining its code": 0
+    },
+    "guide_phases": {
+      "Update a company location’s name and timezone while retaining its code": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ebf00c6fe57f766c189fd103f606fc6b939958b6824b30b7085f9893019eb6b",
+    "alt": "The physical location starts with Active for future setup selected.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 1
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-draft-inactive-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "377b505bc0bc98ba99d4f800662f53090c3793d59f447330b124a34e140cf20a",
+    "alt": "Clearing Active for future setup is an unsent local change until saved.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 2
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0b0dd1de3c98b1b0d1744a4b50c1a7dc5d696314e6ef70abe5b4f657d0f4b423",
+    "alt": "Save location submits the inactive flag directly.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 0
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "00e3481e1e76d6a989cc77410ac4a1630f6f1ab8102f4d289da701e5453a1fb7",
+    "alt": "Location updated follows native receipt matching for the inactive state.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 3
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1509bc3b2016e773b0f2cd3e7d5bf1e75e23e26abd943b78afa83239284738f2",
+    "alt": "Reload shows the same fictional location as Inactive.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 0
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "40b82270021247f8bbba7422dfeebca11c8499cff8a7e78f7ebeb510b2881e53",
+    "alt": "Reopening retains the location code, UTC timezone and Inactive state.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 0
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-locations-deactivate-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/locations",
+    "guide_routes": [
+      "/admin/locations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator targeting one fictional brand’s location definitions, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be60e0e41546151313bf726098bc1cb1e9e582421b4ca0c9d807cae68962c162",
+    "alt": "Recent history retains the native created and two updated entries for the fictional location.",
+    "guide_features": [
+      "Deactivate a physical location directly while retaining its row and history"
+    ],
+    "guide_steps": {
+      "Deactivate a physical location directly while retaining its row and history": 0
+    },
+    "guide_phases": {
+      "Deactivate a physical location directly while retaining its row and history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

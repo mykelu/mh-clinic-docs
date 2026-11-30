@@ -913,6 +913,18 @@ The [checked sequence](personas/27-company-document-headers.md) first clears the
 
 The [checked close/reopen task](personas/27-company-document-headers.md) discards the local draft and restores saved fields. No header revision, payer proposal, approval or invoice is created by closing before submission.
 
+## Does a Company administrator review a location on a separate confirmation screen?
+
+The [checked company location editor](personas/28-company-locations.md) uses **Save location** directly and records a fixed configuration reason. It differs from the separate Branch administrator review/confirmation workflow.
+
+## Does selecting a brand limit my Company administrator grant?
+
+The [checked location tasks](personas/28-company-locations.md) explicitly select one brand for a new location definition, while the account’s administrator authority remains company-wide. Check the intended brand before saving.
+
+## Does deactivating a location delete it or prove old appointments are preserved?
+
+The [checked deactivation](personas/28-company-locations.md) retains the same inactive definition and its created/updated history. The fixture has no appointments, so actual booking-choice behavior and populated historical preservation are not exercised.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
