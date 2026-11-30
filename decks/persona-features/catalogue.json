@@ -34649,6 +34649,120 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-history-access-neurologist",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your known assigned specialty appointment with Professional access and the matching reviewed specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Neurological exam when Clinical history is unavailable",
+      "area": "Clinical history availability and specialty chart routing",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Recognize the unavailable Clinical history destination",
+        "Return to the known appointment in My schedule",
+        "Open the offered Neurological exam"
+      ],
+      "steps": [
+        "If an existing Clinical history link for the known client opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains the unavailable page in this captured configuration. None of the history page’s document, review, participation or note controls is shown. The general message does not prove the client or assigned appointment is missing.",
+        "Return to My schedule. Match the known client, service, appointment date and time in Philippine Time (Asia/Manila), and Confirmed status. The appointment remains visible and offers Neurological exam. Use the actual row for your assigned visit rather than guessing another record address.",
+        "Select Neurological exam in that appointment row. Check the Neurological exam heading, same fictional client and service, and matching appointment time. This guide ends at chart entry. It does not record, review, sign or share clinical content."
+      ],
+      "result": "The offered Neurological exam opens for the known assigned appointment while Clinical history remains unavailable in the captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Additional qualification/care grants, another author’s records, clinical-history form actions, dedicated-chart editing/signing and consultation completion remain unverified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Neurologist has Professional staff access, a current reviewed specialty, matching service and brand scope and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad client care access is present. The training setup does not establish real professional or legal eligibility. The unavailable page gives a general message rather than identifying a particular access rule.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Confirmed",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Neurological exam"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-history-access-dietitian",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your known assigned specialty appointment with Professional access and the matching reviewed specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Nutrition chart when Clinical history is unavailable",
+      "area": "Clinical history availability and specialty chart routing",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Recognize the unavailable Clinical history destination",
+        "Return to the known appointment in My schedule",
+        "Open the offered Nutrition chart"
+      ],
+      "steps": [
+        "If an existing Clinical history link for the known client opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains the unavailable page in this captured configuration. None of the history page’s document, review, participation or note controls is shown. The general message does not prove the client or assigned appointment is missing.",
+        "Return to My schedule. Match the known client, service, appointment date and time in Philippine Time (Asia/Manila), and Confirmed status. The appointment remains visible and offers Nutrition chart. Use the actual row for your assigned visit rather than guessing another record address.",
+        "Select Nutrition chart in that appointment row. Check the Nutrition chart heading, same fictional client and service, and matching appointment time. This guide ends at chart entry. It does not record, review, sign or share clinical content."
+      ],
+      "result": "The offered Nutrition chart opens for the known assigned appointment while Clinical history remains unavailable in the captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Additional qualification/care grants, another author’s records, clinical-history form actions, dedicated-chart editing/signing and consultation completion remain unverified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Registered nutritionist-dietitian has Professional staff access, a current reviewed specialty, matching service and brand scope and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad client care access is present. The training setup does not establish real professional or legal eligibility. The unavailable page gives a general message rather than identifying a particular access rule.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Confirmed",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Nutrition chart"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-history-access-acupuncturist",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your known assigned specialty appointment with Professional access and the matching reviewed specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Acupuncture chart when Clinical history is unavailable",
+      "area": "Clinical history availability and specialty chart routing",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Recognize the unavailable Clinical history destination",
+        "Return to the known appointment in My schedule",
+        "Open the offered Acupuncture chart"
+      ],
+      "steps": [
+        "If an existing Clinical history link for the known client opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains the unavailable page in this captured configuration. None of the history page’s document, review, participation or note controls is shown. The general message does not prove the client or assigned appointment is missing.",
+        "Return to My schedule. Match the known client, service, appointment date and time in Philippine Time (Asia/Manila), and Confirmed status. The appointment remains visible and offers Acupuncture chart. Use the actual row for your assigned visit rather than guessing another record address.",
+        "Select Acupuncture chart in that appointment row. Check the Acupuncture chart heading, same fictional client and service, and matching appointment time. This guide ends at chart entry. It does not record, review, sign or share clinical content."
+      ],
+      "result": "The offered Acupuncture chart opens for the known assigned appointment while Clinical history remains unavailable in the captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Additional qualification/care grants, another author’s records, clinical-history form actions, dedicated-chart editing/signing and consultation completion remain unverified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Medical acupuncturist has Professional staff access, a current reviewed specialty, matching service and brand scope and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad client care access is present. The training setup does not establish real professional or legal eligibility. The unavailable page gives a general message rather than identifying a particular access rule.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Confirmed",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Acupuncture chart"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

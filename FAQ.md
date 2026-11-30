@@ -717,6 +717,10 @@ The [specialist routing guides](decks/04-persona-feature-library.md) show one sc
 
 The [two own-note reading guides](decks/04-persona-feature-library.md) show a Counselor and a Coach selecting **Session notes** within **Client history sections**. Each reads an already saved original version and a later reasoned addendum, then reloads the unchanged record. The four prerequisite note saves are separate existing tasks. Opening this section does not save, finalize, correct or sign anything. Another professional’s record requires separate approved, time-limited access; these examples read only the captured author’s own note.
 
+## Does an unavailable specialist Clinical history page mean the client or appointment is missing?
+
+No. The [specialist history-access guides](decks/04-persona-feature-library.md) show an existing client and confirmed appointment. In the captured Professional plus reviewed-specialty booking setup, without additional general clinical qualification or broad client care access, the existing **Clinical history** link opens **PAGE NOT FOUND / This page isn’t available**, including after reload. Its document and note controls are absent. Return to **My schedule**, match the known appointment and select its actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. Other qualification/care-grant combinations and chart editing/signing remain unverified in these examples.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

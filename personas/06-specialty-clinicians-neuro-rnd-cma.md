@@ -86,6 +86,16 @@ Separate [short decks](../decks/04-persona-feature-library.md) show the assigned
 
 The [protocol-reference decks](../decks/04-persona-feature-library.md) separate exact-draft publication, retirement and current chart reference choices. They use fictional source evidence and do not establish treatment suitability, consent or a performed procedure. The retirement example checks removal from future choices; historical signed-chart behavior remains outside that example.
 
+## Clinical history availability in the captured specialist setup
+
+Three additional [short visual guides](../decks/04-persona-feature-library.md) independently capture the **Neurologist**, **Registered nutritionist-dietitian** and **Medical acupuncturist** using an existing **Clinical history** link for a known client. Each has **Professional** staff access, a current reviewed specialty, matching service and brand scope and an assigned confirmed staff booking. No additional general clinical qualification or broad client care access is present. The specialty review covers the appointment interval; fictional training prerequisites do not establish real professional or legal eligibility.
+
+1. If the existing **Clinical history** link opens **PAGE NOT FOUND / This page isn’t available**, read the general message. Reload retains the unavailable page in these captures. The history page’s document, clinical review, participation and note controls are absent; no such form action is demonstrated.
+2. Return to **My schedule**. Match the known client, service, appointment date/time in **Philippine Time (Asia/Manila)** and **Confirmed** status. The appointment remains visible.
+3. Select the actual offered **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. Check the chart heading and matching client, service and time. This ends at chart entry, before recording, reviewing, signing or sharing clinical content.
+
+The general unavailable message does not identify a specific access rule or prove that the known client/appointment is missing. No clinical submission or session-note creation occurs, and the appointment and grants remain unchanged. These Clinical history examples are distinct from the generic appointment Session notes destination. Other qualification/care-grant combinations, another author’s records, dedicated-chart actions and consultation completion remain separate and unverified here.
+
 ---
 
 ← Previous: [Persona Guide 05: Counselor & IHC Specialist](05-counselor-and-ihc-specialist.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 07: Case Manager & Safety Responder](07-case-manager-and-safety-responder.md) →

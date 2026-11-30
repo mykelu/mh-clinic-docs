@@ -5311,6 +5311,207 @@
         "variant": "review"
       },
       "reason": "The native Clinical history page entry is checked as one scoped own-note reading task: exact assigned client, actual Session notes section navigation, original and reasoned-addendum versions retained after reload, with no clinical POST during reading. Four prerequisite basic-note writes are separate existing tasks. Other document, signing, assessment, follow-up and another-author access actions are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3bc0a9d1a2bf0b9ecb8c",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        },
+        {
+          "plan_key": "dd4dca5e4941e583f91d",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "d319219f26491c64690e",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "639085eb6204d6b18036",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "55a29c5d9cf53bf9908f",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f99af5c8ccbf6ab1be8a",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "7134ad6a3a5ae2062598",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "5485effb7deb3189c0e9",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "9fceac6be0ea45de6003",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Neurological exam when Clinical history is unavailable",
+        "variant": "review"
+      },
+      "reason": "Nine source candidates on the same Clinical history page become one scoped availability and chart-routing task. In the captured Professional plus reviewed-specialty booking configuration, without additional general qualification or broad care access, the known client history URL returns the native unavailable page after reload; none of its source form actions is offered or claimed successful. The known confirmed appointment remains in My schedule and its actual offered specialty chart opens for the same client/service, without a clinical submission. All original candidate names and paths remain here. Other qualification/care-grant states and dedicated-chart actions remain separate and unverified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "38cdcbe72f5ab3946e54",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        },
+        {
+          "plan_key": "562ad422c276b391b1bf",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "960ed3d6cb98856e5a7c",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "34acc2517d3ae7e9cfef",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "98fe14c45610bb0c4b39",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "cb5735440883c5d6aa30",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "3fc2c6d8e1db50a117ff",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "dfdade2b8412d0a00e4e",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "11b970a2389f3fa1fb98",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Nutrition chart when Clinical history is unavailable",
+        "variant": "review"
+      },
+      "reason": "Nine source candidates on the same Clinical history page become one scoped availability and chart-routing task. In the captured Professional plus reviewed-specialty booking configuration, without additional general qualification or broad care access, the known client history URL returns the native unavailable page after reload; none of its source form actions is offered or claimed successful. The known confirmed appointment remains in My schedule and its actual offered specialty chart opens for the same client/service, without a clinical submission. All original candidate names and paths remain here. Other qualification/care-grant states and dedicated-chart actions remain separate and unverified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a3315d127a794c8ccb18",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        },
+        {
+          "plan_key": "40c840f3b4ca37c78010",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "e3bc893675333a752a55",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "a81f9bc5ec55867ed131",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "1c5ed76835ea26e43cf5",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f917a4cee8bb36fe0860",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "9fec4ed11ca32b51851b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "fb483e89089e9fe34ae6",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "ba39b85c74ab6b12b25d",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Acupuncture chart when Clinical history is unavailable",
+        "variant": "review"
+      },
+      "reason": "Nine source candidates on the same Clinical history page become one scoped availability and chart-routing task. In the captured Professional plus reviewed-specialty booking configuration, without additional general qualification or broad care access, the known client history URL returns the native unavailable page after reload; none of its source form actions is offered or claimed successful. The known confirmed appointment remains in My schedule and its actual offered specialty chart opens for the same client/service, without a clinical submission. All original candidate names and paths remain here. Other qualification/care-grant states and dedicated-chart actions remain separate and unverified."
     }
   ]
 }

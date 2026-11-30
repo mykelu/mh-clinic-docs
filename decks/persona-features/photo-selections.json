@@ -59728,5 +59728,728 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-history-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 1
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-history-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/1/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "989e787dd017eb798cb725a5cc160a087b39b1385ad8e562cf290dd65bf8ea84",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Neurological exam offered and no Session notes link.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 2
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "989e787dd017eb798cb725a5cc160a087b39b1385ad8e562cf290dd65bf8ea84",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Neurological exam offered and no Session notes link.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d0017a2a368458675eba3c306365020a30589bdd3a2397c2c10d56445e868b3",
+    "alt": "The actual appointment-row link is labeled Neurological exam.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cf22e7604c97dfd316e23232457d7bfa5a1d4c21c4fe3aa168d36b520f0fc4b9",
+    "alt": "Neurological exam opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 3
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-neurologist-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d595bc6aae857a0ce99a268a5674d993852ef7de0ec749e9a87c2c86d7ecfdee",
+    "alt": "The offered dedicated destination has the native heading Neurological exam.",
+    "guide_features": [
+      "Open Neurological exam when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-history-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/2/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 1
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-history-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/2/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf0c36f7bbcfe0572278ba305daf20b2923da79b84ed3da501a4482bcfb80099",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Nutrition chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 2
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf0c36f7bbcfe0572278ba305daf20b2923da79b84ed3da501a4482bcfb80099",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Nutrition chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0c2517c85284ae2dae5172d1f232c14a83fb3eb0a6cc8a9bdd852c347b2787a1",
+    "alt": "The actual appointment-row link is labeled Nutrition chart.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/nutrition-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0040600cc093eaf5d0c669f4b912275535805b3570ff95214eebeb6c63526aed",
+    "alt": "Nutrition chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 3
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-dietitian-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/nutrition-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "01d4a089e45befcf9c75530d4c5ddaac0daff546490bfcecd8bb0855e06f1a7c",
+    "alt": "The offered dedicated destination has the native heading Nutrition chart.",
+    "guide_features": [
+      "Open Nutrition chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-history-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/3/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 1
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-history-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/clients/3/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d1b56e2244e41729d4ae4e402e7ea3e8ce85e525d7b9f27660d8fc1b336dbadd",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Acupuncture chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 2
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d1b56e2244e41729d4ae4e402e7ea3e8ce85e525d7b9f27660d8fc1b336dbadd",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Acupuncture chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3ddbc9b0f72fb6069e7796d3a3d301b8b366df3f2994ee65cf16e3cf6cba4bfd",
+    "alt": "The actual appointment-row link is labeled Acupuncture chart.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/acupuncture-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "70ecbb85236da6c2cd78a30397f9ae44b6fb4a12445f5daf531a270488e78886",
+    "alt": "Acupuncture chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 3
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-history-access-acupuncturist-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/acupuncture-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/clients/[clientId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf9a2170940ca9d5cb7716b2d05aff2b1bf48afe82832936e918d455631909d5",
+    "alt": "The offered dedicated destination has the native heading Acupuncture chart.",
+    "guide_features": [
+      "Open Acupuncture chart when Clinical history is unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart when Clinical history is unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart when Clinical history is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
