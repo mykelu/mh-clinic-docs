@@ -16767,6 +16767,121 @@
     "exported": true
   },
   {
+    "plan_key": "d46c874d1d3164872125",
+    "id": "MHD-DCK-733",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand public identity and administrator preview",
+    "feature": "Read a brand public profile in the company directory",
+    "route": "/admin/brand-portals",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0733-company-administrator-read-a-brand-public-profile-in-the-company-directory.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9b5eaae5e936a0e8d065",
+    "id": "MHD-DCK-734",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand public identity and administrator preview",
+    "feature": "Close an unsent brand profile editor and restore saved values",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0734-company-administrator-close-an-unsent-brand-profile-editor-and-restore-saved-values.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "058f3938079976b9559b",
+    "id": "MHD-DCK-735",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand public identity and administrator preview",
+    "feature": "Save a brand public name and fictional contact fields",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0735-company-administrator-save-a-brand-public-name-and-fictional-contact-fields.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c357fa67d769a8f8df69",
+    "id": "MHD-DCK-736",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand public identity and administrator preview",
+    "feature": "Inspect an administrator-only brand profile preview",
+    "route": "/admin/brand-portals/preview/[companyId]/[brandId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0736-company-administrator-inspect-an-administrator-only-brand-profile-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4fc9f59b58f693a2b765",
+    "id": "MHD-DCK-737",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: brand public identity and administrator preview",
+    "feature": "Hide a brand’s optional public contact fields",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0737-company-administrator-hide-a-brand-s-optional-public-contact-fields.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -17054,58 +17169,6 @@
     "exported": false
   },
   {
-    "plan_key": "d07ac8cb1696772929fe",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Brand portal profiles",
-    "route": "/admin/brand-portals",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a82cb185487a7495775b",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save profile — Brand portal profiles",
-    "route": "/admin/brand-portals",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "8c4e53fbf77493ebc5a6",
     "id": null,
     "persona": "company-administrator",
@@ -17148,31 +17211,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bc8eb9cffa75d2b85a75",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Brandid",
-    "route": "/admin/brand-portals/preview/[companyId]/[brandId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

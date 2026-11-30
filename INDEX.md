@@ -65,6 +65,10 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Brand Profile Routes
+- `/admin/brand-portals` — Read a brand identity, close an unsent editor, directly save fictional public fields and clear optional contacts ([Company Administrator Brand Profiles](personas/25-company-brand-profiles.md)). Company profiles, themes and document headers are separate.
+- `/admin/brand-portals/preview/[companyId]/[brandId]` — Inspect the saved name, address and phone in an administrator-only preview; it omits email and does not publish a visitor page.
+
 ### Branch Coordinator Access Route
 - `/branch-administration/team-access` — Scoped existing-staff read, unsent review/discard, grant/revoke and same-assignment reactivation ([Branch Coordinator Access](personas/24-branch-coordinator-access.md)). Invitations and other roles remain separate; target MFA enrollment and actual use are not demonstrated.
 

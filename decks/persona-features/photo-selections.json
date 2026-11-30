@@ -78440,5 +78440,850 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a7a52af629ca47865b6f1e94a2a716df522c872220b072de778f9e5147245518",
+    "alt": "Brand portal profiles is the company administrator identity workspace.",
+    "guide_features": [
+      "Read a brand public profile in the company directory",
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 1,
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "entry"
+      ],
+      "Hide a brand’s optional public contact fields": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "24b3c154f163f94056b85487e0106bdf6d9722ea4e4677cdb33773c58e3b4bdf",
+    "alt": "The native note separates public identity fields from design previews and custom hostnames.",
+    "guide_features": [
+      "Read a brand public profile in the company directory"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 0
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8ec211cf77696f49bbf79b38879131ade48243d41a0162c1b414df2ac8a6d5d7",
+    "alt": "The new fictional branch initially has no logo or optional contacts.",
+    "guide_features": [
+      "Read a brand public profile in the company directory"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 0
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c2627de30c430accb92cb322217de2ef370fd3272bc4d2ee333ff7adbdb4a2e0",
+    "alt": "The editor starts with the saved fictional branch name.",
+    "guide_features": [
+      "Read a brand public profile in the company directory"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 0
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9abcf772f77a27c888ef704d6ca3c3f760695d667490bf84b6bd04d98bfaf1a3",
+    "alt": "Public identity fields and logo controls are separate from themes and document headers.",
+    "guide_features": [
+      "Read a brand public profile in the company directory"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 2
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-read-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8ec211cf77696f49bbf79b38879131ade48243d41a0162c1b414df2ac8a6d5d7",
+    "alt": "Reload retains the original fictional branch identity without a save.",
+    "guide_features": [
+      "Read a brand public profile in the company directory"
+    ],
+    "guide_steps": {
+      "Read a brand public profile in the company directory": 3
+    },
+    "guide_phases": {
+      "Read a brand public profile in the company directory": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ca2a7e01c0a8c5b261cc8e67370c8340aaf163dd4136b800c382dd1028eab8ab",
+    "alt": "The fictional draft name is an unsent local field change.",
+    "guide_features": [
+      "Close an unsent brand profile editor and restore saved values"
+    ],
+    "guide_steps": {
+      "Close an unsent brand profile editor and restore saved values": 1
+    },
+    "guide_phases": {
+      "Close an unsent brand profile editor and restore saved values": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-draft-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9e4dbe89be958119b8d87e9b32b9b77237dcca4feef8360e35570bf017b82373",
+    "alt": "The open editor contains the unsent fictional name.",
+    "guide_features": [
+      "Close an unsent brand profile editor and restore saved values"
+    ],
+    "guide_steps": {
+      "Close an unsent brand profile editor and restore saved values": 0
+    },
+    "guide_phases": {
+      "Close an unsent brand profile editor and restore saved values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-draft-close-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7bde7f6548dc6860df5d801e0130333b3f3dfb64741f4d020c9b96c0c37acf00",
+    "alt": "Close editor discards the local edit before Save profile.",
+    "guide_features": [
+      "Close an unsent brand profile editor and restore saved values"
+    ],
+    "guide_steps": {
+      "Close an unsent brand profile editor and restore saved values": 2
+    },
+    "guide_phases": {
+      "Close an unsent brand profile editor and restore saved values": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-draft-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8ec211cf77696f49bbf79b38879131ade48243d41a0162c1b414df2ac8a6d5d7",
+    "alt": "The closed card retains the original saved identity.",
+    "guide_features": [
+      "Close an unsent brand profile editor and restore saved values"
+    ],
+    "guide_steps": {
+      "Close an unsent brand profile editor and restore saved values": 3
+    },
+    "guide_phases": {
+      "Close an unsent brand profile editor and restore saved values": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-draft-reopened-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c2627de30c430accb92cb322217de2ef370fd3272bc4d2ee333ff7adbdb4a2e0",
+    "alt": "Reopening restores the original saved name rather than the discarded draft.",
+    "guide_features": [
+      "Close an unsent brand profile editor and restore saved values"
+    ],
+    "guide_steps": {
+      "Close an unsent brand profile editor and restore saved values": 0
+    },
+    "guide_phases": {
+      "Close an unsent brand profile editor and restore saved values": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c2627de30c430accb92cb322217de2ef370fd3272bc4d2ee333ff7adbdb4a2e0",
+    "alt": "Edit profile opens the intended fictional branch public identity.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 1
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b699026f2ea0427d75696631205bca22d0799b2bf82cae1a4aae66ff49440672",
+    "alt": "The public name and optional contact fields contain fictional training values.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 2
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "072001ecbcbc4a096f3d81cbfc53c94bd1acff24453c1affaab3c409cf39b06b",
+    "alt": "A required fictional change reason accompanies the direct save.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 0
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d978c8dd28b10a8c87261394a38ae425bfbde40ca9ba53160f1c889dc4b03a64",
+    "alt": "Save profile submits directly without a separate confirmation screen.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 0
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2f2b4ee9774bc7249dadb5f135a3132cb348c8fed9ca5a583ef12bd16df2a71",
+    "alt": "The native client shows Brand portal profile saved after verifying the save receipt.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 3
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d9bb627459a07dc06445fceaa7967d3ffae174105328e24673192d512329c0f",
+    "alt": "After reload the card retains the fictional name, address, training contact and example.test email.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 0
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-save-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3cff7e34c8bc5e4f565499f3f5416f2bc79923af353e1960e47ac04688a6ab38",
+    "alt": "Recent changes records the synthetic author and the public identity change reason.",
+    "guide_features": [
+      "Save a brand public name and fictional contact fields"
+    ],
+    "guide_steps": {
+      "Save a brand public name and fictional contact fields": 0
+    },
+    "guide_phases": {
+      "Save a brand public name and fictional contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-preview-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals/preview/1/5",
+    "guide_routes": [
+      "/admin/brand-portals/preview/[companyId]/[brandId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5b9bdfd7bdd4f22af6fd13926060a87191e75130eac6737b01183dc001d5b447",
+    "alt": "The administrator preview opens with the current saved public name.",
+    "guide_features": [
+      "Inspect an administrator-only brand profile preview"
+    ],
+    "guide_steps": {
+      "Inspect an administrator-only brand profile preview": 1
+    },
+    "guide_phases": {
+      "Inspect an administrator-only brand profile preview": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-preview-boundary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals/preview/1/5",
+    "guide_routes": [
+      "/admin/brand-portals/preview/[companyId]/[brandId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "97dfdee49f995b65a8051a2e3a0a52a1107d053aceffadb0580a1302994cf537",
+    "alt": "The native preview notice explicitly says it does not publish a visitor page or change access.",
+    "guide_features": [
+      "Inspect an administrator-only brand profile preview"
+    ],
+    "guide_steps": {
+      "Inspect an administrator-only brand profile preview": 2
+    },
+    "guide_phases": {
+      "Inspect an administrator-only brand profile preview": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-preview-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals/preview/1/5",
+    "guide_routes": [
+      "/admin/brand-portals/preview/[companyId]/[brandId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a4fc90fadcd96e4c6397a03b4d4c4f30af9359853912cbe91c856ada717b0388",
+    "alt": "The administrator-only preview shows the saved fictional name, address and phone, but omits email.",
+    "guide_features": [
+      "Inspect an administrator-only brand profile preview"
+    ],
+    "guide_steps": {
+      "Inspect an administrator-only brand profile preview": 0
+    },
+    "guide_phases": {
+      "Inspect an administrator-only brand profile preview": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-preview-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals/preview/1/5",
+    "guide_routes": [
+      "/admin/brand-portals/preview/[companyId]/[brandId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e78dc61b863b98f103f05d4eb8fe5e17a6549614771748f4d53398508e97d7d2",
+    "alt": "Brand portal profiles returns to the unchanged saved directory.",
+    "guide_features": [
+      "Inspect an administrator-only brand profile preview"
+    ],
+    "guide_steps": {
+      "Inspect an administrator-only brand profile preview": 3
+    },
+    "guide_phases": {
+      "Inspect an administrator-only brand profile preview": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-before-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "893ae66c3ad5c4d6bece4b69f24fb633cdc0ecf552b6644caca113a64a1f825b",
+    "alt": "The editor starts with the existing fictional public identity and contacts.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 1
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-empty-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "957c0546bac23c5dfce08e7d45233529ee7ea5ff274b174193e8f9e001ef9abd",
+    "alt": "The three optional contact fields are cleared while keeping the public name.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 2
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "762440440e53cec09aef4a208edb1999cfeb18e5c5361530d3397b9ddf0dfbee",
+    "alt": "A separate required reason records the fictional contact removal.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d978c8dd28b10a8c87261394a38ae425bfbde40ca9ba53160f1c889dc4b03a64",
+    "alt": "Save profile directly submits the blank optional contacts.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2f2b4ee9774bc7249dadb5f135a3132cb348c8fed9ca5a583ef12bd16df2a71",
+    "alt": "The native saved notice follows the second verified profile save.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 3
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8c055d9a3f8e1cce75165f3b65f5af480f708587322f07b3ba2cfd1040d9b0a4",
+    "alt": "After reload the branch card retains its name and omits the removed optional contacts.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "859ec6efdbacaae420589ebfcafb628e161f327879951e26dd9ec56436dd229b",
+    "alt": "Recent changes retains both the original fictional contact save and the later removal reason.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-profiles-clear-preview-hidden-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals/preview/1/5",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with one fictional company-wide grant, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "56c8eed1140731aa4d12cda8276deacbce83e85984d44ede882f7664c4ca7ed1",
+    "alt": "The administrator preview explains that address and contact details are hidden because they are not configured.",
+    "guide_features": [
+      "Hide a brand’s optional public contact fields"
+    ],
+    "guide_steps": {
+      "Hide a brand’s optional public contact fields": 0
+    },
+    "guide_phases": {
+      "Hide a brand’s optional public contact fields": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

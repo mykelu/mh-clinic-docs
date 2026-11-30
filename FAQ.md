@@ -873,6 +873,18 @@ The [checked eligible-existing-staff example](personas/24-branch-coordinator-acc
 
 The [checked revoke](personas/24-branch-coordinator-access.md) changes only the selected branch assignment and retains its history. The fictional target’s separate other-brand coordinator grant and existing other role stay unchanged; granting the same branch again reactivates the retained assignment.
 
+## Does Save profile require a separate confirmation screen?
+
+The [checked Company administrator brand-profile workflow](personas/25-company-brand-profiles.md) submits directly through **Save profile**. Fill the intended public fields and required reason, then check the saved notice, retained card and **Recent changes**; company identity, themes and document headers are separate.
+
+## Does Profile preview publish a visitor page or show every contact field?
+
+The [administrator-only preview](personas/25-company-brand-profiles.md) does not publish a visitor page or change access. It shows the current public name, address and phone, while omitting configured public contact email; the directory and editor show that email separately.
+
+## How do I hide optional brand contact details?
+
+[Clear the optional fields and save](personas/25-company-brand-profiles.md), then reload and check the retained card and preview explanation. Closing an unsent editor instead discards the local draft; reopening restores saved values.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

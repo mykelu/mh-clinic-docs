@@ -6212,6 +6212,63 @@
         "variant": "action"
       },
       "reason": "The generic candidates map to the actual exact-branch coordinator directory and explicitly reviewed grant to an existing eligible fictional staff account. Separate tasks distinguish unsent review cancellation with retained selection and separate reload/discard, scoped revocation, and reactivation of the same assignment. The actor has one branch grant and native verified password/MFA. Three real access commands have native client-verified notices, matching stored commands/receipts, newer revisions and retained state/history after reload. Existing target staff intent and other-brand coordinator assignment are fixture setup. The target is not MFA-enrolled; the native warning is checked but target login/use is not demonstrated. Reads create scoped access-audit entries without changing assignments. Other roles/brands and the actor grant stay unchanged; clinical tables remain empty. Invitations, clinical qualifications, multiple/archived brands, invalid/rejected/conflicting/uncertain outcomes and retry/recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d07ac8cb1696772929fe",
+          "route": "/admin/brand-portals",
+          "feature": "Brand portal profiles",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-portals",
+        "feature": "Read a brand public profile in the company directory",
+        "variant": "review"
+      },
+      "reason": "These source candidates map to an exact Company administrator reading the brand profile directory, directly saving one fictional brand public identity, and inspecting its separate administrator-only preview. The generic Brandid label is corrected to the actual authenticated preview; it does not publish a visitor page or display configured email. Separate tasks cover unsent Close editor/reopen and clearing optional contacts to null. Two native saves have client-verified notices, matched stored commands/receipts, newer revisions and retained fields/history after reload. The account has one company-wide grant and real native password/MFA, no clinical role; company authority is not reduced by inspecting one brand. Company/other-brand profiles, grants, clinical snapshots and landing publications stay unchanged; clinical tables remain empty. Reads create access audits. Company profile save, logos, themes, document headers, real visitor delivery, conflicts and uncertain-command recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a82cb185487a7495775b",
+          "route": "/admin/brand-portals",
+          "feature": "Save profile — Brand portal profiles",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-portals",
+        "feature": "Save a brand public name and fictional contact fields",
+        "variant": "action"
+      },
+      "reason": "These source candidates map to an exact Company administrator reading the brand profile directory, directly saving one fictional brand public identity, and inspecting its separate administrator-only preview. The generic Brandid label is corrected to the actual authenticated preview; it does not publish a visitor page or display configured email. Separate tasks cover unsent Close editor/reopen and clearing optional contacts to null. Two native saves have client-verified notices, matched stored commands/receipts, newer revisions and retained fields/history after reload. The account has one company-wide grant and real native password/MFA, no clinical role; company authority is not reduced by inspecting one brand. Company/other-brand profiles, grants, clinical snapshots and landing publications stay unchanged; clinical tables remain empty. Reads create access audits. Company profile save, logos, themes, document headers, real visitor delivery, conflicts and uncertain-command recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bc8eb9cffa75d2b85a75",
+          "route": "/admin/brand-portals/preview/[companyId]/[brandId]",
+          "feature": "Brandid",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-portals/preview/[companyId]/[brandId]",
+        "feature": "Inspect an administrator-only brand profile preview",
+        "variant": "review"
+      },
+      "reason": "These source candidates map to an exact Company administrator reading the brand profile directory, directly saving one fictional brand public identity, and inspecting its separate administrator-only preview. The generic Brandid label is corrected to the actual authenticated preview; it does not publish a visitor page or display configured email. Separate tasks cover unsent Close editor/reopen and clearing optional contacts to null. Two native saves have client-verified notices, matched stored commands/receipts, newer revisions and retained fields/history after reload. The account has one company-wide grant and real native password/MFA, no clinical role; company authority is not reduced by inspecting one brand. Company/other-brand profiles, grants, clinical snapshots and landing publications stay unchanged; clinical tables remain empty. Reads create access audits. Company profile save, logos, themes, document headers, real visitor delivery, conflicts and uncertain-command recovery remain separate."
     }
   ]
 }

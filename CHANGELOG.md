@@ -6,6 +6,19 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator brand public profiles
+
+- Added five exact-role Company administrator guides and thirty reviewed native captures: initial saved profile read, unsent Close editor/reopen, direct brand identity save, administrator-only preview and optional-contact removal.
+- The fictional account has one company-wide administrator grant, native password/authenticator verification and no other role or clinical qualification. Inspecting one new fictional branch does not reduce the grant’s company-wide authority.
+- Two direct saves create matched stored commands/receipts and newer revisions. The native client verifies receipts, while fresh reads, page reload and history retain the intended fields and reasons. Submission response bodies are not inspected directly by the capture. Closing an unsent editor and reopening restores the saved name without a save command.
+- The preview explicitly does not publish a visitor page or change access. It shows configured address and phone but omits public contact email even when configured. After removal, saved reads retain all three optional fields as null and the preview shows the native hidden-contact explanation.
+- Company and other-brand profiles, grants, booking policy, existing clinical snapshots and landing-page publications stay unchanged. Note/version/appointment tables remain empty, so populated historical clinical records are not exercised. All contacts are fictional; no real contact or notification is created.
+- Mapped three source candidates, correcting the generic preview label, and added two variants. Consolidations preserve 397 source entries across 298 checked tasks. The library has 734 checked decks and 2,686 reviewed captures; the expanded 1,538-path plan retains 804 pending Clinic candidates. Company-profile saves, logos, themes, document headers, design previews, visitor delivery, custom hostnames, invalid/conflicting saves and uncertain-result recovery remain separate.
+- Added Persona Guide 25 and linked the administrator persona, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 734 deck formats pass; the previous 729 retain content. Five complete browser walkthroughs, all 30 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,686-image gallery are checked. Every distinct new original capture, each final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. An undersized form overview and over-enlarged controls were adjusted before publication. Some secondary form text remains small and enlarged controls slightly soft; full originals remain available. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`25e994a`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/25e994a).
+
 ## 1 December 2026: Branch coordinator grants and retained history
 
 - Added five Branch administrator guides and thirty-two reviewed native captures: scoped read, unsent review cancellation with retained selection and separate reload/discard, confirmed coordinator grant, scoped revoke and same-assignment reactivation.
