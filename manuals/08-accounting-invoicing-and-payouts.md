@@ -324,6 +324,20 @@ Each inviter also has a separate repeated-send guide. Repeating the same already
 
 To revoke that selected pending invitation, use its **Revoke invitation** button, check **Invitation revoked.**, reload Book home and reopen the panel. The selected row remains absent and the illustrated list is empty. The old link cannot complete account setup in the checked synthetic sequence. Existing book grants and each inviter’s access stay unchanged, and neither invitation flow sends a financial command. Role revocation is a separate action. No usable invitation link, token, password or full member ID is published.
 
+## Clinic connected entry and standalone continuity
+
+Fourteen [short guides](../decks/04-persona-feature-library.md) use **Synthetic Clinic Entry Training** to separate book settings, destination handoff and standalone access. The owner enables **Allow approved Clinic mappings** and reads **This book accepts approved Clinic access mappings.** This book setting does not approve a source-side mapping or grant a role. Standalone Finance administrator setting actions remain separately listed as pending candidates; owner captures do not establish those actions for another persona.
+
+Five destination entry guides independently check Finance administrator, Bookkeeper, Finance approver, Auditor and Payroll operator mappings. The supplied synthetic link briefly shows **Checking your Clinic access…**, then opens the selected book with the matching explicit role and no ownership or role management. The pending screenshot illustrates a request before its response, not normal latency. Finance administrator book configuration remains offered; the other four checked connected roles do not have that configuration access. No settings save or financial operation is demonstrated. A used entry link cannot be replayed in the checked sequence. Each original standalone grant remains unchanged.
+
+The owner-only mismatch guide supplies a Bookkeeper mapping to an account with ownership but no explicit Bookkeeper grant. Entry fails with **Could not open the connected workspace. Return to Clinic and try again.** Ownership alone does not supply that missing role. This does not establish that owners with a matching explicit grant cannot connect. Review the intended member, role and book with the authorized administrators before starting again with a fresh authorized Clinic link.
+
+Six missing-handoff guides start with each persona’s existing standalone session. Opening the destination page without a Clinic handoff shows **Open Accounting again from your Clinic workspace.** No connected exchange request is sent. **Return to Accounting** and reopening the same book retain the original exact grant. This return does not create connected access or approve a mapping.
+
+The owner disconnect guide checks **Connected access is off. Members can sign in to Accounting directly.** Its supporting image explicitly identifies the separate connected Payroll operator viewer, which sees **Clinic access expired or was revoked.** That viewer’s connected book read is rejected while all six original standalone grants remain unchanged. Re-enabling behavior and permanent ticket deletion are not demonstrated. Opt-in and disconnect are explicit book-setting changes, with no financial transaction sent in the checked sequence.
+
+All these synthetic illustrations begin at Accounting’s destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. Similar-looking sanitized role cards do not establish identical session scope; each actor’s scope was checked independently. No usable entry link, ticket, password or full member ID is published.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

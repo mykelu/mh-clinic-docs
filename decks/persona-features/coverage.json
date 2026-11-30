@@ -13570,6 +13570,328 @@
     "exported": true
   },
   {
+    "plan_key": "f7f2ca2039b2c27dfe92",
+    "id": "MHD-DCK-594",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Allow approved Clinic mappings as Organization owner",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0594-book-owner-allow-approved-clinic-mappings-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "083bb470b65651fb5355",
+    "id": "MHD-DCK-595",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Disconnect Clinic access while retaining standalone grants",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0595-book-owner-disconnect-clinic-access-while-retaining-standalone-grants.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "02d69297d005f3716276",
+    "id": "MHD-DCK-596",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Recognize an explicit-role mismatch during Clinic entry",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0596-book-owner-recognize-an-explicit-role-mismatch-during-clinic-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "749ff7be8f8cb711375c",
+    "id": "MHD-DCK-597",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Open the mapped Clinic book as finance administrator",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0597-finance-administrator-open-the-mapped-clinic-book-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a2752ec33b6db262c7f0",
+    "id": "MHD-DCK-598",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Open the mapped Clinic book as bookkeeper",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0598-bookkeeper-open-the-mapped-clinic-book-as-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bdf478b4ef144c6b539d",
+    "id": "MHD-DCK-599",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Open the mapped Clinic book as finance approver",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0599-finance-approver-open-the-mapped-clinic-book-as-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4f3956791a2dfc9fefc8",
+    "id": "MHD-DCK-600",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Open the mapped Clinic book as auditor",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0600-auditor-open-the-mapped-clinic-book-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e3b671126123b0dc689a",
+    "id": "MHD-DCK-601",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Open the mapped Clinic book as Payroll operator",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0601-payroll-operator-open-the-mapped-clinic-book-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2f15efd7ed0e8b92a4e4",
+    "id": "MHD-DCK-602",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — book owner",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0602-book-owner-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-book-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "17e6bba1e59c59386db7",
+    "id": "MHD-DCK-603",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — finance administrator",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0603-finance-administrator-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-fin.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "abcd990e296c7f5f01dd",
+    "id": "MHD-DCK-604",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0604-bookkeeper-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b0dc7987e5665ce76d6c",
+    "id": "MHD-DCK-605",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — finance approver",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0605-finance-approver-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-finance-.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c2ba937238152bcbc1cf",
+    "id": "MHD-DCK-606",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — auditor",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0606-auditor-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "76a482b876c997d320ad",
+    "id": "MHD-DCK-607",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Clinic connected entry and standalone continuity",
+    "feature": "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator",
+    "route": "/clinic-entry",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0607-payroll-operator-return-to-standalone-accounting-when-the-clinic-handoff-is-missing-payroll-.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -37569,156 +37891,6 @@
     "exported": false
   },
   {
-    "plan_key": "aae8becbda9156ad1c0d",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "09c0de3c7e98eee16721",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6b9084d4fa4097064014",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8500ed92bde076967d29",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bffa4757767370380232",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "990e41d2f2ca859ea79c",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Open Crew Accounting",
-    "route": "/clinic-entry",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6d9f8dc23eb2bf394019",
     "id": null,
     "persona": "bookkeeper",
@@ -38072,6 +38244,60 @@
     "area": "Accounting and finance",
     "feature": "Record received withholding certificate",
     "route": "/statutory",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "24cd86b4ef4acdb0328b",
+    "id": null,
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Accounting and finance",
+    "feature": "Allow approved Clinic mappings — Book home",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "b0f4cdd06865696fd73f",
+    "id": null,
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Accounting and finance",
+    "feature": "Disconnect Clinic access — Book home",
+    "route": "/book",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

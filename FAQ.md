@@ -621,6 +621,22 @@ The [owner and Finance administrator revocation guides](decks/04-persona-feature
 
 The [isolated Finance administrator grant guide](decks/04-persona-feature-library.md) starts with no ownership and a separate existing recipient with no assigned books. After the recipient shares its **Accounting member ID**, the administrator selects **Bookkeeper**, confirms **Review and grant role**, and checks **Role grant recorded.** The recipient opens the same book with Bookkeeper only and no ownership; reading a member ID alone grants nothing.
 
+## How do I open Accounting from an approved Clinic mapping?
+
+The [Clinic connected-entry guides](decks/04-persona-feature-library.md) start at a synthetic Accounting destination link. Each of five matching explicit roles opens only its selected book without ownership or role management. Finance administrator book configuration remains offered; no configuration save is demonstrated. Clinic source launch, mapping approval and identity challenges are not pictured.
+
+## Why does an owner’s Clinic entry fail for a Bookkeeper mapping?
+
+The checked owner has ownership without an explicit Bookkeeper grant. That does not satisfy the Bookkeeper mapping. The guide shows the native failure while preserving standalone ownership; it does not rule out an owner who independently has a matching explicit grant.
+
+## What if I opened the Accounting destination page without a Clinic link?
+
+The six persona guides show **Open Accounting again from your Clinic workspace.** The page sends no connected exchange request in that case. **Return to Accounting** preserves the already signed-in standalone account and its exact book grant. It does not create connected access. For connected entry, start with a fresh authorized link from Clinic.
+
+## What does Disconnect Clinic access change?
+
+The owner guide confirms connected access is off, the checked separate Payroll operator connected session is rejected, and all six original standalone grants remain unchanged. The Payroll image is a different viewer from the owner. Re-enabling behavior and permanent ticket deletion are not established by this sequence.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

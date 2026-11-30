@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Clinic destination entry and standalone continuity
+
+- Added fourteen short guides and 41 reviewed synthetic captures for five exact-role connected entries, an owner-only Bookkeeper-mapping mismatch, six missing-handoff returns, and owner opt-in/disconnect.
+- Destination-only evidence does not show Clinic source launch, mapping approval or identity challenges. Connected Finance administrator configuration remains offered, while role management is excluded. Original standalone grants are retained; a separate revoked Payroll viewer is clearly captioned.
+- Mapped six source entries to six checked tasks and added eight distinct recovery/setting tasks. Two source-derived standalone Finance administrator book-setting actions remain pending. Consolidations cover 264 source entries and 236 tasks. The library contains 604 checked decks and 1,843 reviewed captures; the 1,541-path plan retains 937 pending candidates.
+- Wiki front doors updated in commit `5dec64264d17309904af59cb74586f306e611c19`.
+
 ## 30 November 2026: Book invitations and explicit member-role grants
 
 - Added seven short guides and 26 selected reviewed synthetic captures. An isolated Finance administrator explicitly grants Bookkeeper access to a previously unassigned existing member; invitation setup alone grants no book role.

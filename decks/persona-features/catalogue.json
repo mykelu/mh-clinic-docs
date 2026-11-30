@@ -32696,6 +32696,552 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-owner-enable",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role",
+      "application": "Accounting",
+      "route": "/book",
+      "feature": "Allow approved Clinic mappings as Organization owner",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the standalone owner and intended book",
+        "Review the disconnected Clinic access panel",
+        "Enable and read the book’s acceptance state"
+      ],
+      "steps": [
+        "Open Synthetic Clinic Entry Training directly in Accounting. Check Organization owner in Your access to this book; this example has no additional explicit book role.",
+        "Find Connected Clinic access. Read Connected access is off. Members can sign in to Accounting directly. Check that this is the book intended to accept approved mappings.",
+        "Choose Allow approved Clinic mappings. Confirm This book accepts approved Clinic access mappings. This book setting alone does not create a Clinic mapping or issue a connected entry link."
+      ],
+      "result": "The selected book accepts approved Clinic mappings. Matching explicit member-role grants are still required for destination entry. The checked owner setting change creates no financial transaction; Clinic-side mapping approval is not illustrated.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-owner-disconnect",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role",
+      "application": "Accounting",
+      "route": "/book",
+      "feature": "Disconnect Clinic access while retaining standalone grants",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Identify the connected book setting",
+        "Disconnect and confirm connected access is off",
+        "Check standalone continuity and the separate connected viewer"
+      ],
+      "steps": [
+        "In the intended fictional book, read This book accepts approved Clinic access mappings. Identify Disconnect Clinic access in that panel.",
+        "Choose Disconnect Clinic access. Confirm Connected access is off. Members can sign in to Accounting directly.",
+        "Return to Your access to this book in the original standalone owner session. The owner grant remains. The separately labeled Payroll operator viewer sees Clinic access expired or was revoked. Its connected session no longer opens the book."
+      ],
+      "result": "The checked connected Payroll operator session is rejected after disconnect. All six original standalone grants remain unchanged. The supporting Payroll operator image is a different viewer from the owner. Re-enabling behavior is not demonstrated; this guide does not establish permanent ticket deletion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-owner-mismatch",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Recognize an explicit-role mismatch during Clinic entry",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the owner’s existing standalone access",
+        "Open the synthetic Bookkeeper-mapped entry",
+        "Read the failure and return to the authorized workflow"
+      ],
+      "steps": [
+        "The original standalone account has Organization owner and no explicit Bookkeeper grant in Synthetic Clinic Entry Training. Ownership and a matching mapped book role are separate.",
+        "Open the synthetic destination link prepared for a Bookkeeper mapping. Open Crew Accounting briefly shows Checking your Clinic access…. This is a pending request illustration, not a timing measurement.",
+        "Read Could not open the connected workspace. Return to Clinic and try again. Ask the authorized book and Clinic administrators to review the intended explicit member-role match before using a fresh authorized entry link."
+      ],
+      "result": "This owner-only account does not satisfy the Bookkeeper mapping, so connected entry is rejected. Original standalone owner access remains unchanged. Owners with an independently matching explicit grant are not ruled out by this example. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-finance-admin-connected",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Finance administrator only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Open the mapped Clinic book as finance administrator",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended standalone role used for this exercise",
+        "Open the prepared destination entry link",
+        "Check the mapped book and connected role"
+      ],
+      "steps": [
+        "In the fictional training exercise, first check Finance administrator only, without ownership in the standalone account. The connected mapping must name the same member, book and explicit role.",
+        "Open the prepared synthetic Accounting destination link. Open Crew Accounting displays Checking your Clinic access… while its request is pending, then opens the mapped book. The pending image does not measure normal loading time.",
+        "In the connected book, check finance administrator in Your access to this book. Only the selected mapped book is available in this connected session, without ownership. Review the illustrated work-area navigation. Book configuration remains offered for this mapped Finance administrator; role management is excluded. No configuration save is demonstrated."
+      ],
+      "result": "The matching mapped role opens the selected fictional book through Accounting’s connected entry. Its separate original standalone grant remains unchanged. A used entry link cannot be replayed in the checked sequence. No financial action is demonstrated. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-bookkeeper-connected",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Bookkeeper only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Open the mapped Clinic book as bookkeeper",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended standalone role used for this exercise",
+        "Open the prepared destination entry link",
+        "Check the mapped book and connected role"
+      ],
+      "steps": [
+        "In the fictional training exercise, first check Bookkeeper only, without ownership in the standalone account. The connected mapping must name the same member, book and explicit role.",
+        "Open the prepared synthetic Accounting destination link. Open Crew Accounting displays Checking your Clinic access… while its request is pending, then opens the mapped book. The pending image does not measure normal loading time.",
+        "In the connected book, check bookkeeper in Your access to this book. Only the selected mapped book is available in this connected session, without ownership. Review the illustrated work-area navigation. Book configuration and role management are unavailable in this checked connected role."
+      ],
+      "result": "The matching mapped role opens the selected fictional book through Accounting’s connected entry. Its separate original standalone grant remains unchanged. A used entry link cannot be replayed in the checked sequence. No financial action is demonstrated. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-finance-approver-connected",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Finance approver only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Open the mapped Clinic book as finance approver",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended standalone role used for this exercise",
+        "Open the prepared destination entry link",
+        "Check the mapped book and connected role"
+      ],
+      "steps": [
+        "In the fictional training exercise, first check Finance approver only, without ownership in the standalone account. The connected mapping must name the same member, book and explicit role.",
+        "Open the prepared synthetic Accounting destination link. Open Crew Accounting displays Checking your Clinic access… while its request is pending, then opens the mapped book. The pending image does not measure normal loading time.",
+        "In the connected book, check finance approver in Your access to this book. Only the selected mapped book is available in this connected session, without ownership. Review the illustrated work-area navigation. Book configuration and role management are unavailable in this checked connected role."
+      ],
+      "result": "The matching mapped role opens the selected fictional book through Accounting’s connected entry. Its separate original standalone grant remains unchanged. A used entry link cannot be replayed in the checked sequence. No financial action is demonstrated. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-auditor-connected",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Auditor only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Open the mapped Clinic book as auditor",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended standalone role used for this exercise",
+        "Open the prepared destination entry link",
+        "Check the mapped book and connected role"
+      ],
+      "steps": [
+        "In the fictional training exercise, first check Auditor only, without ownership in the standalone account. The connected mapping must name the same member, book and explicit role.",
+        "Open the prepared synthetic Accounting destination link. Open Crew Accounting displays Checking your Clinic access… while its request is pending, then opens the mapped book. The pending image does not measure normal loading time.",
+        "In the connected book, check auditor in Your access to this book. Only the selected mapped book is available in this connected session, without ownership. Review the illustrated work-area navigation. Book configuration and role management are unavailable in this checked connected role."
+      ],
+      "result": "The matching mapped role opens the selected fictional book through Accounting’s connected entry. Its separate original standalone grant remains unchanged. A used entry link cannot be replayed in the checked sequence. No financial action is demonstrated. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-payroll-operator-connected",
+      "persona": "payroll-operator",
+      "persona_name": "Payroll operator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Payroll operator only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Open the mapped Clinic book as Payroll operator",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended standalone role used for this exercise",
+        "Open the prepared destination entry link",
+        "Check the mapped book and connected role"
+      ],
+      "steps": [
+        "In the fictional training exercise, first check Payroll operator only, without ownership in the standalone account. The connected mapping must name the same member, book and explicit role.",
+        "Open the prepared synthetic Accounting destination link. Open Crew Accounting displays Checking your Clinic access… while its request is pending, then opens the mapped book. The pending image does not measure normal loading time.",
+        "In the connected book, check Payroll operator in Your access to this book. Only the selected mapped book is available in this connected session, without ownership. Review the illustrated work-area navigation. Book configuration and role management are unavailable in this checked connected role."
+      ],
+      "result": "The matching mapped role opens the selected fictional book through Accounting’s connected entry. Its separate original standalone grant remains unchanged. A used entry link cannot be replayed in the checked sequence. No financial action is demonstrated. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-owner-missing",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — book owner",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Organization owner without an additional book role in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original book owner access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-finance-admin-missing",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Finance administrator only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — finance administrator",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Finance administrator only, without ownership in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original finance administrator access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-bookkeeper-missing",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Bookkeeper only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Bookkeeper only, without ownership in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original bookkeeper access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-finance-approver-missing",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Finance approver only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — finance approver",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Finance approver only, without ownership in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original finance approver access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-auditor-missing",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Auditor only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — auditor",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Auditor only, without ownership in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original auditor access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-entry-task-payroll-operator-missing",
+      "persona": "payroll-operator",
+      "persona_name": "Payroll operator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Entry Training book with Payroll operator only, without ownership",
+      "application": "Accounting",
+      "route": "/clinic-entry",
+      "feature": "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator",
+      "area": "Clinic connected entry and standalone continuity",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the existing standalone book access",
+        "Recognize that the destination page has no Clinic handoff",
+        "Return to Accounting and reopen the same standalone book"
+      ],
+      "steps": [
+        "Start with an existing standalone Accounting session in Synthetic Clinic Entry Training. Check Payroll operator only, without ownership in Your access to this book.",
+        "Open the destination entry page without a Clinic entry link. Read Open Accounting again from your Clinic workspace. The checked page sends no connected exchange request in this case.",
+        "Choose Return to Accounting, then open the same fictional book from Your accounting books. Check that the original Payroll operator access is retained. To attempt connected entry, start again with a fresh authorized link from the Clinic workspace."
+      ],
+      "result": "Returning to Accounting preserves the existing standalone session and exact original book grant. It does not create connected access or approve a Clinic mapping. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use only the intended fictional training book. These synthetic illustrations begin at the Accounting destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. No usable entry link, ticket, password or member ID is published.",
+      "ui_labels": [
+        "Open Crew Accounting",
+        "Checking your Clinic access…",
+        "Return to Accounting",
+        "Your access to this book",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

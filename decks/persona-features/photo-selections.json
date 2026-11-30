@@ -53479,5 +53479,1243 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "The original standalone account has Organization owner without an additional book role in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner",
+      "Allow approved Clinic mappings as Organization owner",
+      "Recognize an explicit-role mismatch during Clinic entry"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": 1,
+      "Allow approved Clinic mappings as Organization owner": 1,
+      "Recognize an explicit-role mismatch during Clinic entry": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": [
+        "entry"
+      ],
+      "Allow approved Clinic mappings as Organization owner": [
+        "entry"
+      ],
+      "Recognize an explicit-role mismatch during Clinic entry": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Organization owner without an additional book role remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — book owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Recognize an explicit-role mismatch during Clinic entry"
+    ],
+    "guide_steps": {
+      "Recognize an explicit-role mismatch during Clinic entry": 2
+    },
+    "guide_phases": {
+      "Recognize an explicit-role mismatch during Clinic entry": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The original standalone account has Finance administrator only, without ownership in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator",
+      "Open the mapped Clinic book as finance administrator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": 1,
+      "Open the mapped Clinic book as finance administrator": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": [
+        "entry"
+      ],
+      "Open the mapped Clinic book as finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Finance administrator only, without ownership remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance administrator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance administrator": 2
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-connected-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The connected destination account shows Finance administrator only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance administrator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance administrator": 3
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-admin-connected-work-areas-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a4aaa64c92e0a61665642e65989aca5f43a12e113f7e9a203cb87089d1adb618",
+    "alt": "Native work-area navigation in the checked connected Finance administrator only, without ownership session. Navigation alone does not demonstrate financial operations or settings saves.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance administrator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance administrator": 0
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The original standalone account has Bookkeeper only, without ownership in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper",
+      "Open the mapped Clinic book as bookkeeper"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": 1,
+      "Open the mapped Clinic book as bookkeeper": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": [
+        "entry"
+      ],
+      "Open the mapped Clinic book as bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Bookkeeper only, without ownership remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Open the mapped Clinic book as bookkeeper"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as bookkeeper": 2
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-connected-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The connected destination account shows Bookkeeper only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.",
+    "guide_features": [
+      "Open the mapped Clinic book as bookkeeper"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as bookkeeper": 3
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-bookkeeper-connected-work-areas-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea9b18455dc216853dcc3104e96317d8aad793a6128e38626b32e064e42893cb",
+    "alt": "Native work-area navigation in the checked connected Bookkeeper only, without ownership session. Navigation alone does not demonstrate financial operations or settings saves.",
+    "guide_features": [
+      "Open the mapped Clinic book as bookkeeper"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as bookkeeper": 0
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The original standalone account has Finance approver only, without ownership in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver",
+      "Open the mapped Clinic book as finance approver"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": 1,
+      "Open the mapped Clinic book as finance approver": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": [
+        "entry"
+      ],
+      "Open the mapped Clinic book as finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Finance approver only, without ownership remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance approver"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance approver": 2
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-connected-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The connected destination account shows Finance approver only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance approver"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance approver": 3
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-connected-work-areas-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea9b18455dc216853dcc3104e96317d8aad793a6128e38626b32e064e42893cb",
+    "alt": "Native work-area navigation in the checked connected Finance approver only, without ownership session. Navigation alone does not demonstrate financial operations or settings saves.",
+    "guide_features": [
+      "Open the mapped Clinic book as finance approver"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as finance approver": 0
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The original standalone account has Auditor only, without ownership in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor",
+      "Open the mapped Clinic book as auditor"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": 1,
+      "Open the mapped Clinic book as auditor": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": [
+        "entry"
+      ],
+      "Open the mapped Clinic book as auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Auditor only, without ownership remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Open the mapped Clinic book as auditor"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as auditor": 2
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-connected-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The connected destination account shows Auditor only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.",
+    "guide_features": [
+      "Open the mapped Clinic book as auditor"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as auditor": 3
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-auditor-connected-work-areas-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ea9b18455dc216853dcc3104e96317d8aad793a6128e38626b32e064e42893cb",
+    "alt": "Native work-area navigation in the checked connected Auditor only, without ownership session. Navigation alone does not demonstrate financial operations or settings saves.",
+    "guide_features": [
+      "Open the mapped Clinic book as auditor"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as auditor": 0
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-standalone-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efcb06de1387cca012c64b35d8b2c928a70093ba0bb55fc5a8efc432dab83493",
+    "alt": "The original standalone account has Payroll operator only, without ownership in the fictional book.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator",
+      "Open the mapped Clinic book as Payroll operator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": 1,
+      "Open the mapped Clinic book as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": [
+        "entry"
+      ],
+      "Open the mapped Clinic book as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-missing-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "354e96f7a0923559b81415df841bd101f95db6584e2de149f28ad6d325eafc0b",
+    "alt": "The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": 2
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-standalone-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efcb06de1387cca012c64b35d8b2c928a70093ba0bb55fc5a8efc432dab83493",
+    "alt": "After Return to Accounting and reopening the same book, the original standalone Payroll operator only, without ownership remains.",
+    "guide_features": [
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator"
+    ],
+    "guide_steps": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": 3
+    },
+    "guide_phases": {
+      "Return to standalone Accounting when the Clinic handoff is missing — Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-checking-handoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "391a3e4733cb50d93e20f6d834eed087dc697a613bdcd459359efe59b33ec051",
+    "alt": "The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.",
+    "guide_features": [
+      "Open the mapped Clinic book as Payroll operator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-connected-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efcb06de1387cca012c64b35d8b2c928a70093ba0bb55fc5a8efc432dab83493",
+    "alt": "The connected destination account shows Payroll operator only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.",
+    "guide_features": [
+      "Open the mapped Clinic book as Payroll operator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-operator-connected-work-areas-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only, without ownership; connected destination",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "63bb62471c812a3d7f8be273dbae5a63071c403bca2d8bfd70b20f60cee712cb",
+    "alt": "Native work-area navigation in the checked connected Payroll operator only, without ownership session. Navigation alone does not demonstrate financial operations or settings saves.",
+    "guide_features": [
+      "Open the mapped Clinic book as Payroll operator"
+    ],
+    "guide_steps": {
+      "Open the mapped Clinic book as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Open the mapped Clinic book as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-connection-off-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c43f3abb857438dbeb8f802a4f050a868b87ba4311297834c7b203f8a872263",
+    "alt": "Before the owner opts in, the native panel says connected access is off and offers Allow approved Clinic mappings.",
+    "guide_features": [
+      "Allow approved Clinic mappings as Organization owner"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as Organization owner": 2
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-connection-enabled-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f0f628c621bf19afb16e30040614cdc7fd6594d4b3ff122150f328bafef59a4",
+    "alt": "After the explicit owner action, the native panel confirms that this book accepts approved Clinic access mappings.",
+    "guide_features": [
+      "Allow approved Clinic mappings as Organization owner"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as Organization owner": 3
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-mapping-mismatch-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/clinic-entry",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2de58a0157f31255e9e5a54596296d26fbae2c50b5a1a5aab5e3ae5e27b679e5",
+    "alt": "The native destination rejects this owner-only account’s Bookkeeper mapping. Original standalone ownership does not supply the missing explicit Bookkeeper grant.",
+    "guide_features": [
+      "Recognize an explicit-role mismatch during Clinic entry"
+    ],
+    "guide_steps": {
+      "Recognize an explicit-role mismatch during Clinic entry": 3
+    },
+    "guide_phases": {
+      "Recognize an explicit-role mismatch during Clinic entry": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-before-disconnect-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f0f628c621bf19afb16e30040614cdc7fd6594d4b3ff122150f328bafef59a4",
+    "alt": "The owner identifies Disconnect Clinic access in the connected fictional book panel.",
+    "guide_features": [
+      "Disconnect Clinic access while retaining standalone grants"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access while retaining standalone grants": 1
+    },
+    "guide_phases": {
+      "Disconnect Clinic access while retaining standalone grants": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-disconnected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efe2118790f1b0d8ad810bfdd1d6549adcb92eb99545d9dc1f49e37c364c094b",
+    "alt": "After the native owner disconnects, the panel says connected access is off and standalone Accounting sign-in remains available.",
+    "guide_features": [
+      "Disconnect Clinic access while retaining standalone grants"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access while retaining standalone grants": 2
+    },
+    "guide_phases": {
+      "Disconnect Clinic access while retaining standalone grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-after-disconnect-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner without an additional book role; native standalone or entry page",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "The original standalone owner retains Organization owner access after Clinic access is disconnected.",
+    "guide_features": [
+      "Disconnect Clinic access while retaining standalone grants"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access while retaining standalone grants": 3
+    },
+    "guide_phases": {
+      "Disconnect Clinic access while retaining standalone grants": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-entry-payroll-connected-revoked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/clinic-entry",
+      "/book"
+    ],
+    "persona": "payroll-operator",
+    "shared": true,
+    "capture_persona": "Separate mapped Payroll operator connected viewer after owner disconnect; no ownership",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d6d04188d363216757a554e78c81aef9f580d1ebe2e32d00cefa17f7e0ed0990",
+    "alt": "Separate connected Payroll operator viewer after the owner disconnects: Clinic access expired or was revoked. This is not the owner’s standalone session.",
+    "guide_features": [
+      "Disconnect Clinic access while retaining standalone grants"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access while retaining standalone grants": 0
+    },
+    "guide_phases": {
+      "Disconnect Clinic access while retaining standalone grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -4539,6 +4539,120 @@
         "variant": "action"
       },
       "reason": "The exact native Finance administrator only; no ownership independently verifies invitation preparation, explicit synthetic-relay receipt and the pending record. Repeated-send feedback and selected-row revocation are distinct tasks; real inbox delivery is not established."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aae8becbda9156ad1c0d",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Recognize an explicit-role mismatch during Clinic entry",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Owner-only account lacks the Bookkeeper grant required by this mapping; this is a labeled denial, not a successful owner connected entry. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "09c0de3c7e98eee16721",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Open the mapped Clinic book as finance administrator",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6b9084d4fa4097064014",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Open the mapped Clinic book as bookkeeper",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8500ed92bde076967d29",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Open the mapped Clinic book as finance approver",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bffa4757767370380232",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Open the mapped Clinic book as auditor",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "990e41d2f2ca859ea79c",
+          "route": "/clinic-entry",
+          "feature": "Open Crew Accounting",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/clinic-entry",
+        "feature": "Open the mapped Clinic book as Payroll operator",
+        "variant": "review"
+      },
+      "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
     }
   ]
 }
