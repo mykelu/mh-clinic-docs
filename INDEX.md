@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Intake Route
+- `/branch-administration/client-forms` — Explicit Intake selection/read, unsent draft/discard, confirmed draft save and publication with one optional question ([Branch Intake](personas/20-branch-intake.md)). Client answers/submission, other field combinations and uncertain outcomes remain separate.
+
 ### Branch Consent Route
 - `/branch-administration/client-forms` — Consent read/reload, unsent draft/discard, confirmed draft save and explicit publication ([Branch Consent](personas/19-branch-consent.md)). Intake, client delivery/acceptance and legal/clinical review remain separate.
 

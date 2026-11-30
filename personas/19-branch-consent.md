@@ -38,6 +38,8 @@ Only two document submissions and real recorded commands occur: one confirmed dr
 
 The separate intake definition, other branches’ templates/history, existing client intake answers, consent decisions, appointments and the account grant stay unchanged. No clinical submission or pathway variant is created. Administrative publication does not demonstrate that a client received, read or accepted the document, and does not establish legal or clinical review. Superseding a published version, intake-specific workflows, invalid/rejected/conflicting publication and uncertain outcomes require separate checked tasks. The discard dialog and private authentication values are not pictured.
 
+The separate [Branch Intake guide](20-branch-intake.md) checks one optional-question definition, unsent drafts, saved drafts and explicit publication. Actual client answers and other field combinations remain separate.
+
 ## 6. Short task guides
 
 - [Read and reload an unpublished branch consent definition](../decks/persona-features/0701-branch-administrator-read-and-reload-an-unpublished-branch-consent-definition.md)
@@ -47,4 +49,4 @@ The separate intake definition, other branches’ templates/history, existing cl
 
 ---
 
-← Previous: [Branch Locations](18-branch-locations.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Locations](18-branch-locations.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Intake](20-branch-intake.md) →

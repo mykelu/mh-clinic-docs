@@ -6022,6 +6022,25 @@
         "variant": "action"
       },
       "reason": "The generic consent/intake review and Create draft candidates become checked exact-role Consent-only initial read/reload and actual confirmed unpublished draft save. Separate guides retain and discard an unsent consent review and explicitly publish the saved version. Native verified identity, one branch grant, two actual recorded commands with matched receipts/revisions/reasons and retained version/content after reload are checked. Intake definitions, other branches templates/history, existing client intake answers, consent decisions, appointments and grant stay unchanged. No client delivery/acceptance, legal or clinical approval, pathway variants, superseding, rejected/conflicting publication or unknown recovery is inferred. The separate Review draft save candidate stays pending for Intake-specific work."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "76a836f404136978803e",
+          "route": "/branch-administration/client-forms",
+          "feature": "Review draft save — Consent and intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/client-forms",
+        "feature": "Save an unpublished Intake draft with one optional question",
+        "variant": "action"
+      },
+      "reason": "The remaining generic Review draft save candidate becomes an exact-role native Intake draft save with one selected optional preferred-name question. Separate guides explicitly select/read Intake, retain and discard an unsent review, and publish the saved version. Native verified identity, one assigned branch, two actual recorded commands with matched receipts/reasons/revisions and retained content/field after reload and Intake reselection are checked. The preview answer remains empty and disabled. An operator-owned existing fictional Consent fixture stays unchanged; its setup is not native consent-publication evidence. Other branches templates/history, existing client intake answers, consent decisions, appointments and grant stay unchanged. No answer submission/client delivery/acceptance, legal approval, pathway variant, superseding or rejected/unknown publication is inferred. Other field combinations remain separate."
     }
   ]
 }

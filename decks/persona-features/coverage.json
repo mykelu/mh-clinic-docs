@@ -16123,6 +16123,98 @@
     "exported": true
   },
   {
+    "plan_key": "2fe06ebba42e7a8197e5",
+    "id": "MHD-DCK-705",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate Intake definitions and optional-question publication",
+    "feature": "Select Intake and reload its unpublished branch definition",
+    "route": "/branch-administration/client-forms",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0705-branch-administrator-select-intake-and-reload-its-unpublished-branch-definition.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c84d3fa83f275c823b15",
+    "id": "MHD-DCK-706",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate Intake definitions and optional-question publication",
+    "feature": "Return a reviewed Intake draft to the editor and discard it unsent",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0706-branch-administrator-return-a-reviewed-intake-draft-to-the-editor-and-discard-it-unsent.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "40730f72b6123ff63c0e",
+    "id": "MHD-DCK-707",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate Intake definitions and optional-question publication",
+    "feature": "Save an unpublished Intake draft with one optional question",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0707-branch-administrator-save-an-unpublished-intake-draft-with-one-optional-question.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "289db807e8086b558906",
+    "id": "MHD-DCK-708",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate Intake definitions and optional-question publication",
+    "feature": "Publish a reviewed Intake version with one optional question",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0708-branch-administrator-publish-a-reviewed-intake-version-with-one-optional-question.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20143,33 +20235,6 @@
     "area": "Administration and configuration",
     "feature": "Preview only — Preview staff workspaces",
     "route": "/admin/workspace-preview",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "76a836f404136978803e",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review draft save — Consent and intake",
-    "route": "/branch-administration/client-forms",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

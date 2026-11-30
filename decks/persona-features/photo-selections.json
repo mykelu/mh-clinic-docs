@@ -72492,5 +72492,1041 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4c5d5ee7dfd924c7bb545ca26075a91f0bb0a2e556b5848ae3a376a0b949a94d",
+    "alt": "Consent and intake identifies the separate-document administration workspace.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 0
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "41696a5fe7d2ca5c9a79e98cbf7b6f7965df5c182ac617e0d3e4e0e74f86f837",
+    "alt": "Intake is explicitly selected in the native Document control; it is separate from Consent.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 0
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "65d0a9d9563088d64cf92762b1e9c9f1aae3e3c96a13581d417ec3c7c2e4e645",
+    "alt": "The exact fictional assigned branch and Intake heading identify the selected document.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 1
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-unpublished-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab43811afc79efaaa2a384d23a64f16bafa20a7ecabc722c3b34515da54b20b",
+    "alt": "The native message says no current published version exists and clients will not receive an unpublished draft.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 2
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2718b13e864ce14e3ac3742c93f4176ed9816d7a23536866910664618f0bc18d",
+    "alt": "Reload current document is the native read action.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 3
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-view-retained-unpublished-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab43811afc79efaaa2a384d23a64f16bafa20a7ecabc722c3b34515da54b20b",
+    "alt": "The same unpublished intake state remains after native reload.",
+    "guide_features": [
+      "Select Intake and reload its unpublished branch definition"
+    ],
+    "guide_steps": {
+      "Select Intake and reload its unpublished branch definition": 0
+    },
+    "guide_phases": {
+      "Select Intake and reload its unpublished branch definition": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c0efbb703c65f5c3c0eea7a47b6c004a4f087dbee9411eded9c16eb6a5930644",
+    "alt": "The fictional title is entered as an unsent intake draft.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-selected-field-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3aad7a9f75f36f6c03d1c065ddb84e28fda78c2253cc279bfb0cd6da09b8b5b6",
+    "alt": "The checked Name you would like us to use box configures one optional Intake question; it is not a client answer.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 1
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1bbe6b58a6ef997f2edfe297b5afddbc8511df670deadeb1eb9f303d3de5fccc",
+    "alt": "Review draft save shows the intended Intake document, fictional rendered content and unsent reason.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1e824b93cb6c622dbc6934a02274b23b9cb44a1135f0796be00ddf77d5848d5",
+    "alt": "Back to draft is the actual offered control for returning without confirming the draft save.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 2
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-retained-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e37b89883797826e58b41d7ebcaa7f4f894b6c3d3096ac3345ad6f4d5467f7a6",
+    "alt": "The entered fictional intake title remains after Back to draft.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 3
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5cd996c8453ef13d8ac6a149ec2bd79543564594a725f003cdefeb3f4420cf77",
+    "alt": "The fictional reason remains in the unsent editor; no save is recorded.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-draft-discard-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab43811afc79efaaa2a384d23a64f16bafa20a7ecabc722c3b34515da54b20b",
+    "alt": "After the observed confirmed discard/reload, the original unpublished intake state remains.",
+    "guide_features": [
+      "Return a reviewed Intake draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed Intake draft to the editor and discard it unsent": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0ac20d3ecc09928a6a4156c79fbff0ac100ba08207085e16897d9203e33d87d8",
+    "alt": "The fictional intake title is entered for the intended branch.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-introduction-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "791c1558ca5608cec5a814c5872f6cadf33872dd97a06b147f6807d704f8a015",
+    "alt": "The introduction identifies this definition as synthetic training content.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e863ed40913f06b419af38b428286368d6439d87d3a56984cd2eae97f391f383",
+    "alt": "The fictional document content explicitly says it is not an intake response or clinic policy.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52fab61598753bd5d5ff384ae1e87161e72e6fc0f846ec2823b518d7b974d46d",
+    "alt": "A fictional change reason is entered for the separate confirmed draft save.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-selected-field-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3aad7a9f75f36f6c03d1c065ddb84e28fda78c2253cc279bfb0cd6da09b8b5b6",
+    "alt": "Only the Name you would like us to use optional question is selected for the saved Intake definition.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 1
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6afb27dc9e7a9baf913f32aa86ce0add11138d415f2d415c83ff5ea63b6da508",
+    "alt": "Review draft save previews the actual fictional content and states that this action saves a draft only.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aa0848bac800b521e237ff4cacfb4acfed49bd0f751f1875ae97eedec53ebc16",
+    "alt": "Confirm draft save submits the reviewed definition without publication.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 2
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ec9fa65cbb012691b7f221b6e6eda8e22eb8fda1f560440e5d688cbb6ea5066e",
+    "alt": "The native notice verifies the draft-save receipt and matching current document revision.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ecc8c88bc27ce6a0bcc9bbe9e4d9e950323793858b501887a13419770d37c010",
+    "alt": "Draft version 1 is listed after the confirmed save.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-draft-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf16f22505a3556b75d55ab5b81a4e9f07c9a59c93ed3058648cd4963f6ab60d",
+    "alt": "The saved fictional title is explicitly marked not published.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-retained-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50561885bc55af2904c1b82f7cb0247cba139c33715d24e60364688a04f1b075",
+    "alt": "After page reload and Intake reselection, Preview saved draft renders the retained fictional title, introduction and content.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 3
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-save-reopened-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "583ae1bcdd800a3b0f20fa9da693cfe1828c1cc928d637f1c388fddf3813d06a",
+    "alt": "Reopening Edit draft after reload retains the saved fictional title.",
+    "guide_features": [
+      "Save an unpublished Intake draft with one optional question"
+    ],
+    "guide_steps": {
+      "Save an unpublished Intake draft with one optional question": 0
+    },
+    "guide_phases": {
+      "Save an unpublished Intake draft with one optional question": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-start-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "583ae1bcdd800a3b0f20fa9da693cfe1828c1cc928d637f1c388fddf3813d06a",
+    "alt": "The saved fictional intake title is checked before publication.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "34c7e7ac4ad7c368d1a6ac13bf2b78f58c2ccd6c471948cc3b876ead6183eda7",
+    "alt": "PUBLISH is entered exactly in the native Publication confirmation field.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 1
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e0de821987f6bb41f23f82c20985695b2e73f9d01d5a4887c297e171598e1298",
+    "alt": "Review publication shows the exact branch, Intake document, fictional rendered content and publication reason.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "87e11d293cd7cb920796122b34ce2945731f4ae385a02b38af810c54b8f774e0",
+    "alt": "Confirm publication is the native action for publishing the reviewed fictional version.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 2
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ec9fa65cbb012691b7f221b6e6eda8e22eb8fda1f560440e5d688cbb6ea5066e",
+    "alt": "The native verified receipt notice confirms the current document revision matches the publication result.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "29bca7ab30fb0983e40fe072f102674cf98b165cc325c1377c21dc2fe1da3e72",
+    "alt": "Published version 1 is listed after explicit confirmation.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6f99329701865266cb17127943dd9fbc57a762bfd1df5b024be427161606274",
+    "alt": "The published definition displays the fictional publication reason.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50561885bc55af2904c1b82f7cb0247cba139c33715d24e60364688a04f1b075",
+    "alt": "Preview published document renders the actual fictional intake definition after publication.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "29bca7ab30fb0983e40fe072f102674cf98b165cc325c1377c21dc2fe1da3e72",
+    "alt": "Published version 1 remains after page reload.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 3
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-retained-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50561885bc55af2904c1b82f7cb0247cba139c33715d24e60364688a04f1b075",
+    "alt": "After reload, the native published preview retains the fictional title, introduction and content.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-retained-optional-field-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "045d5c27327df5ddb04f2dfa2f01a18cd4195fe19b26d4fbc3dcac45ac0c4cda",
+    "alt": "After reload and Intake reselection, the optional preferred-name answer field remains empty and disabled in the published definition preview.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-intake-core-publish-retained-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fa4e3f2cf618f6d65ef1680b060e5422986a2c98987ca7a0789ca36f104ad27",
+    "alt": "The exact fictional training content remains in the published preview after reload and Intake reselection.",
+    "guide_features": [
+      "Publish a reviewed Intake version with one optional question"
+    ],
+    "guide_steps": {
+      "Publish a reviewed Intake version with one optional question": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed Intake version with one optional question": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

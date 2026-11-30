@@ -821,6 +821,14 @@ No. The [checked draft save](personas/19-branch-consent.md#3-confirm-an-unpublis
 
 The [checked publication](personas/19-branch-consent.md#4-explicitly-publish-the-reviewed-version) retains the fictional version and content after reload, while existing client consent decisions stay unchanged. Client delivery/acceptance and legal or clinical review are separate; confirm real wording with the clinic’s responsible reviewers, a lawyer or the Data Protection Officer (DPO).
 
+## Why does a full document-page reload show Consent instead of Intake?
+
+The [checked Intake tasks](personas/20-branch-intake.md#1-select-intake-for-the-intended-branch) reselect **Intake** after a full page reload before inspecting its saved or published version. Check the branch and selected document; **Reload current document** reloads the current selection.
+
+## Does the selected optional Intake field contain a client answer?
+
+The [checked definition preview](personas/20-branch-intake.md#3-confirm-an-unpublished-intake-draft-save) shows one optional question with an empty disabled answer field. The checkbox configures that question; no client response is filled or submitted, and existing client answers stay unchanged.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

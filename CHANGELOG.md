@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Intake definitions and optional-question publication
+
+- Added four Branch administrator Intake guides and thirty-seven reviewed native captures: explicit document selection/read, unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication with one optional preferred-name question.
+- The exact account has one fictional branch grant, real native password/authenticator verification, no company-wide role and no clinical qualification. Two native submissions produce matched receipts and real recorded commands with reasons and newer revisions. The unsent draft creates no submission or recorded command.
+- Draft save retains unpublished version 1 and its single selected question. Separate PUBLISH/review/confirmation publishes the same saved version, records publication time/reason and leaves no draft. After page reload and Intake reselection, native previews retain the exact content and keep the optional answer empty and disabled. No client answer is filled or submitted.
+- A separate existing fictional Consent definition is setup data; its setup is not native consent-publication evidence. It stays unchanged, alongside other branches’ templates/history, existing client answers/decisions, appointments and grant. No clinical submission or pathway variant occurs. Client delivery/acceptance, other field combinations, superseding and invalid/rejected/conflicting/uncertain publication remain separate. The observed discard dialog is not pictured.
+- Mapped the remaining generic Review draft save candidate to the actual Intake save and added read/unsent/publication variants. Consolidations preserve 385 source entries across 286 checked tasks. The library has 705 checked decks and 2,481 reviewed captures; the expanded 1,521-path plan retains 816 pending Clinic candidates. Zero raw consent/intake, Accounting or CRM candidates does not establish exhaustive variant coverage.
+- Added Persona Guide 20 and linked Consent, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 705 deck formats pass; the previous 701 retain content. Four complete browser walkthroughs, all 24 actual PowerPoint-rendered slide previews and the 2,481-image gallery pass their checks. Every distinct new original capture and each new slide preview is manually reviewed. The saved-draft overview has small secondary text; full captures and detail views remain available. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`bbc7b9a`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/bbc7b9a).
+
 ## 1 December 2026: Separate consent drafts and explicit publication
 
 - Added four Branch administrator consent guides and thirty-three reviewed native captures: initially unpublished read/reload, unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication.

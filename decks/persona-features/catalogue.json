@@ -37561,6 +37561,222 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-intake-core-view",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/20-branch-intake.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Select Intake and reload its unpublished branch definition",
+      "area": "Separate Intake definitions and optional-question publication",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select the assigned branch’s Intake document",
+        "Read the current Intake publication state",
+        "Reload and check the same Intake state"
+      ],
+      "steps": [
+        "Open Consent and intake, check the assigned branch and select Intake in Document. This fictional account has one branch grant and no company-wide or clinical role. Intake and Consent remain separate definitions.",
+        "Read No current published version. Clients will not receive an unpublished draft. This starting Intake example has neither a saved draft nor a published version. The branch has a separate fictional existing Consent fixture; it is unchanged by these Intake tasks.",
+        "Select Reload current document and check the unchanged Intake state. After a full page reload, reselect Intake before checking it, because the page starts on Consent. This read creates no saved draft or publication."
+      ],
+      "result": "The native assigned-branch directory and initially empty Intake definition remain unchanged after reload. No document submission or recorded save occurs. The separate Consent fixture, existing client answers/decisions, other branches, appointments and grant remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This task checks one branch’s unpublished Intake definition only. It does not submit a client answer or demonstrate client delivery, acceptance or clinical review.",
+      "ui_labels": [
+        "Consent and intake",
+        "Intake",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document",
+        "Optional intake fields",
+        "Name you would like us to use"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-intake-core-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/20-branch-intake.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Return a reviewed Intake draft to the editor and discard it unsent",
+      "area": "Separate Intake definitions and optional-question publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the Intake draft and select one optional field",
+        "Review the draft save and choose Back to draft",
+        "Check retained fields and discard if intended"
+      ],
+      "steps": [
+        "With the intended branch and Intake selected, choose Create draft. Enter fictional title, introduction, content and Change reason. Select Name you would like us to use under Optional intake fields and leave Publication confirmation empty. This checkbox configures a question; it does not answer it.",
+        "Select Review draft save and check the branch, Intake label, content and selected optional question. Select Back to draft instead of Confirm draft save. No save request is sent.",
+        "Check the retained text, reason and selected optional field, with Publication confirmation still empty. To discard the unsent draft, select Reload current document and confirm its native discard prompt. The prompt is observed but not pictured. Check that Intake remains without a saved or published version."
+      ],
+      "result": "Back to draft retains the unsent Intake text and selected question without a submission. Confirmed discard/reload removes that draft and retains the original empty Intake definition. No save command is recorded; Consent, existing client answers and the grant remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Returning to and discarding a draft do not save or publish it. The native discard prompt is not pictured, and no client answer is entered.",
+      "ui_labels": [
+        "Consent and intake",
+        "Intake",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document",
+        "Optional intake fields",
+        "Name you would like us to use"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-intake-core-save",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/20-branch-intake.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Save an unpublished Intake draft with one optional question",
+      "area": "Separate Intake definitions and optional-question publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the Intake definition and choose its optional field",
+        "Review and confirm the draft save",
+        "Reselect Intake after reload and inspect the saved draft"
+      ],
+      "steps": [
+        "Check the branch and Intake selection, then select Create draft. Enter the fictional title, introduction, content and Change reason. Choose Name you would like us to use under Optional intake fields. It remains an optional question in the preview; leave Publication confirmation empty.",
+        "Select Review draft save. Check the branch, Intake label, actual preview and single selected question, then select Confirm draft save. This action saves a draft only; the editor and review alone do not save it.",
+        "Check the verified receipt notice and Draft version 1 marked not published. Reload the page, reselect Intake and open Preview saved draft. The selected question is displayed with an empty disabled answer field. Reopen Edit draft and check retained text/selection; the new-edit reason and publication confirmation are empty."
+      ],
+      "result": "A matched native receipt records unpublished Intake version 1 and a newer revision. Reload plus Intake reselection retains the exact fictional definition and the single preferred-name question. The preview answer remains empty and disabled. No published Intake version exists yet, and no client answer or consent decision changes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This is a definition save, not a client response. Other optional fields, client submission/delivery, pathway variants, invalid inputs and uncertain outcomes are separate tasks.",
+      "ui_labels": [
+        "Consent and intake",
+        "Intake",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document",
+        "Optional intake fields",
+        "Name you would like us to use"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-intake-core-publish",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/20-branch-intake.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Publish a reviewed Intake version with one optional question",
+      "area": "Separate Intake definitions and optional-question publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the saved Intake draft and type PUBLISH",
+        "Review the complete Intake publication and confirm",
+        "Reselect Intake after reload and preview its published version"
+      ],
+      "steps": [
+        "Open Edit draft for the intended Intake definition and check the retained text and selected Name you would like us to use question. Enter a new Change reason and type PUBLISH exactly in Publication confirmation. This publishes a definition, not a client response.",
+        "Select Review publication. Check the branch, Intake label, complete fictional content, selected optional question and reason. Select Confirm publication for those intended values. The question remains optional; the preview is not a client completing it.",
+        "Check the verified receipt notice, Published version 1 and Publication reason. Reload the page, reselect Intake and open Preview published document. Check the retained version/content and the single optional question, whose answer field stays empty and disabled."
+      ],
+      "result": "The native publication receipt matches the saved Intake template/version 1, records publication time and a newer revision, and leaves no draft. Reload plus Intake reselection retains the published content, reason and optional question. The separate Consent fixture, existing client intake answers/consent decisions, other branches, appointments and grant remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Publication does not demonstrate client delivery, an answer submission, acceptance or legal/clinical review. Superseding versions, other field combinations, pathway variants and rejected/conflicting/unknown publication need separate checked examples.",
+      "ui_labels": [
+        "Consent and intake",
+        "Intake",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document",
+        "Optional intake fields",
+        "Name you would like us to use"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"
