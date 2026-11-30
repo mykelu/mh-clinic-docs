@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Isolated-role journal and register guides
+
+- Added thirteen exact-role journal and posted-register guides with 49 reviewed synthetic captures. Native missing-line, unbalanced and changed-input previews remain separate from retained draft, independent approval and explicit posting states. Three reader roles have scoped register views; empty-date recovery, reversed-date feedback and account filtering have distinct guides.
+- Mapped four source controls to exact preview, posting, register and approval tasks. Reviewed consolidations cover 200 source entries and 172 tasks. The library contains 475 checked decks and 1,348 reviewed captures; the 1,474-path plan retains 999 pending candidates. Fictional settings, chart, numbering, period and published policy are prerequisites; isolated access is verified separately from earlier combined grants.
+
+- Added six native row/message close-ups from a separate exact-role fictional replay, preserving the original 43 full-context captures. Enlarged journal-field and retained-history layouts after reviewing actual PowerPoint exports.
+
+- Updated the wiki’s isolated-journal library, FAQ, sidebar and changelog in wiki commit `084f1edecb8d06f549d7d6bc2b3c1cafd20bfc10`.
+
 ## 30 November 2026: Accounting chart and access guides
 
 - Added nine exact-role chart and access guides with 29 reviewed synthetic captures. Separate owner and Finance administrator account saves and a Finance administrator period save retain native receipts and reopened results. Three reader roles have individual chart inspections and accurate control-boundary guides; the visible Bookkeeper currency prerequisite is explicit.

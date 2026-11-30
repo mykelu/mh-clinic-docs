@@ -473,6 +473,18 @@ The [Bookkeeper boundary guide](decks/04-persona-feature-library.md) shows **Set
 
 The [fictional period guide](decks/04-persona-feature-library.md) enters 1–30 April 2027, selects **Open period**, reads **Accounting period opened.** and verifies the retained **Open** state. Those are training dates, not current reporting deadlines. This configuration action creates no journal and does not close the period.
 
+## Bookkeepers: does changing a journal input keep its earlier preview valid?
+
+The [isolated-role journal guides](decks/04-persona-feature-library.md) show a memo change clearing the previous preview and **Save balanced draft** control. Select **Preview journal** again and review the current inputs before deciding to save. Validation and preview create no journal.
+
+## Finance approvers: does approving a journal post it?
+
+The [isolated Finance approver guide](decks/04-persona-feature-library.md) reviews the exact journal lines, prepares a reason and selects **Approve journal** explicitly. Reopening retains the review and reason while the journal remains draft. A separate eligible Bookkeeper posting action records the posted state.
+
+## Accounting readers: does an empty posted register mean the book has no journals?
+
+The [register guides](decks/04-persona-feature-library.md) keep explicit dates and account scope visible. An earlier range returns no matching journals, while restoring the training journal’s date returns its existing row. Account filtering returns matching journal summaries and journal totals, not an account balance.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

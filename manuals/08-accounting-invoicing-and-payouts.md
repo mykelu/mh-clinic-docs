@@ -184,6 +184,18 @@ Bookkeeper, Finance approver and Auditor each have a chart-reading guide: the tw
 
 The Finance approver boundary guide shows **Recent journals** and **Needs my approval** without preparation controls. It does not select an approval view or approve a journal. Auditor sees the empty recent list without preparation, approval-navigation or transaction-confirmation controls. These empty-book inspections do not establish how populated journal rows look. Journal preview, eligible review, posting and a posted register remain separate lifecycle paths.
 
+## Isolated-role opening journal and register paths
+
+Thirteen [journal and register guides](../decks/04-persona-feature-library.md) use separate Bookkeeper, Finance approver and Auditor actors, each with only its named book grant and no ownership. The synthetic book’s PHP currency, 30 November 2026 start date, numbering, two chart accounts, open period and independently published fictional posting rule are prerequisites. This fictional rule requires independent review for the illustrated PHP 100.00 opening journal; its threshold is not accounting-policy advice.
+
+The Bookkeeper’s native editor separates missing-line feedback, a PHP 0.01 difference and corrected balanced previews from explicit saving. Changing the memo clears the previous preview and **Save balanced draft** control. A fresh preview still creates no journal. **Save balanced draft** has its own receipt and reopened draft readback, with independent approval still required.
+
+The separate Finance approver opens **Needs my approval**, expands **View journal lines**, checks the exact fictional accounts and amounts, and prepares a reason for that journal. **Approve journal** records an explicit review. The reopened journal retains the approval and reason while remaining draft. The Bookkeeper separately opens **Ready to post**, checks **Confirm posting**, posts explicitly and reopens the same posted journal with two lines and separate author/reviewer history. Empty review and posting queues are scoped to those current views.
+
+Bookkeeper, Finance approver and Auditor each have a native **Posted journal register** guide with explicit 30 November 2026 boundaries. The current row identifies the existing posted fictional journal and its PHP 100.00 journal total. No register read changes the financial record. An earlier range is empty; restoring the date returns the same journal. Reversed dates clear the prior result and require a start on or before the end before a request is sent.
+
+Register row and empty-message close-ups use a separate exact-role fictional replay with matching dates, memo, amounts and query scope. Original full-context captures remain available. The account-filter example selects the fictional cash account and returns a journal that contains it. The displayed total belongs to the journal, not just the selected account’s lines, and is not an account balance. These paths do not demonstrate bank settlement, customer issuance or statutory filing. Earlier examples with ownership or combined grants remain distinct from these isolated-role captures.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

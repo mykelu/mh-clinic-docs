@@ -3361,6 +3361,82 @@
         "variant": "review"
       },
       "reason": "Native separate exact-role actors establish retained chart/period writes or accurate reader/control-boundary tasks. Empty-list boundaries do not establish a populated journal lifecycle. Bookkeeper preview/post/register and Finance approver approval remain separate pending paths."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0cd92adc1f6e73fc78ef",
+          "route": "/ledger",
+          "feature": "Preview journal — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Preview an opening journal with isolated Bookkeeper access",
+        "variant": "action"
+      },
+      "reason": "Native isolated Bookkeeper and independent Finance approver actors establish separate preview, draft, approval, posting and posted-register states. Generic Confirm maps to the exact role’s observed approval or posting action, not a shared cross-role action. Configuration and published policy are explicit prerequisites."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5f1df7b0a1802eaa9801",
+          "route": "/ledger",
+          "feature": "Confirm — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Post an approved opening journal with isolated Bookkeeper access",
+        "variant": "action"
+      },
+      "reason": "Native isolated Bookkeeper and independent Finance approver actors establish separate preview, draft, approval, posting and posted-register states. Generic Confirm maps to the exact role’s observed approval or posting action, not a shared cross-role action. Configuration and published policy are explicit prerequisites."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c93a3e5bb4fc3b8369e7",
+          "route": "/ledger",
+          "feature": "Run posted register — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Read the posted register with isolated Bookkeeper access",
+        "variant": "review"
+      },
+      "reason": "Native isolated Bookkeeper and independent Finance approver actors establish separate preview, draft, approval, posting and posted-register states. Generic Confirm maps to the exact role’s observed approval or posting action, not a shared cross-role action. Configuration and published policy are explicit prerequisites."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1840dfb434f3258f42ad",
+          "route": "/ledger",
+          "feature": "Confirm — Chart and journals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/ledger",
+        "feature": "Approve an opening journal with isolated Finance approver access",
+        "variant": "action"
+      },
+      "reason": "Native isolated Bookkeeper and independent Finance approver actors establish separate preview, draft, approval, posting and posted-register states. Generic Confirm maps to the exact role’s observed approval or posting action, not a shared cross-role action. Configuration and published policy are explicit prerequisites."
     }
   ]
 }

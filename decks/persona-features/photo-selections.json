@@ -38361,5 +38361,1560 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d8f7e88f1a6937e4b6e4758b29e302780f142f1659a30e8755b3030888c14aff",
+    "alt": "The native selected-book access card identifies the single named role and hidden training member ID.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access",
+      "Correct an unbalanced preview with isolated Bookkeeper access",
+      "Refresh a changed journal preview with isolated Bookkeeper access",
+      "Save an opening-journal draft with isolated Bookkeeper access",
+      "Post an approved opening journal with isolated Bookkeeper access",
+      "Read the posted register with isolated Bookkeeper access",
+      "Recover an empty posted-register date range as isolated Bookkeeper",
+      "Correct reversed posted-register dates as isolated Bookkeeper",
+      "Filter the posted register by account as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 0,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 0,
+      "Correct an unbalanced preview with isolated Bookkeeper access": 0,
+      "Refresh a changed journal preview with isolated Bookkeeper access": 0,
+      "Save an opening-journal draft with isolated Bookkeeper access": 0,
+      "Post an approved opening journal with isolated Bookkeeper access": 0,
+      "Read the posted register with isolated Bookkeeper access": 1,
+      "Recover an empty posted-register date range as isolated Bookkeeper": 0,
+      "Correct reversed posted-register dates as isolated Bookkeeper": 0,
+      "Filter the posted register by account as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Save an opening-journal draft with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Read the posted register with isolated Bookkeeper access": [
+        "entry"
+      ],
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "detail"
+      ],
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "detail"
+      ],
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened work area.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access",
+      "Correct an unbalanced preview with isolated Bookkeeper access",
+      "Refresh a changed journal preview with isolated Bookkeeper access",
+      "Save an opening-journal draft with isolated Bookkeeper access",
+      "Post an approved opening journal with isolated Bookkeeper access",
+      "Read the posted register with isolated Bookkeeper access",
+      "Recover an empty posted-register date range as isolated Bookkeeper",
+      "Correct reversed posted-register dates as isolated Bookkeeper",
+      "Filter the posted register by account as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 0,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 0,
+      "Correct an unbalanced preview with isolated Bookkeeper access": 0,
+      "Refresh a changed journal preview with isolated Bookkeeper access": 0,
+      "Save an opening-journal draft with isolated Bookkeeper access": 0,
+      "Post an approved opening journal with isolated Bookkeeper access": 0,
+      "Read the posted register with isolated Bookkeeper access": 0,
+      "Recover an empty posted-register date range as isolated Bookkeeper": 0,
+      "Correct reversed posted-register dates as isolated Bookkeeper": 0,
+      "Filter the posted register by account as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Save an opening-journal draft with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Read the posted register with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "detail"
+      ],
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "detail"
+      ],
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab0958c52045da779909d4c41f5920541b27d015b3090d6ae7846d3cd1b46822",
+    "alt": "The native selected-book access card identifies the single named role and hidden training member ID.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access",
+      "Read the posted register with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 0,
+      "Read the posted register with isolated Finance approver access": 1
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "detail"
+      ],
+      "Read the posted register with isolated Finance approver access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened work area.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access",
+      "Read the posted register with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 0,
+      "Read the posted register with isolated Finance approver access": 0
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "detail"
+      ],
+      "Read the posted register with isolated Finance approver access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c22ce1196c9d0efdec20b1b816488faa478e04d8f6c00be33bdbd985af61f43e",
+    "alt": "The native selected-book access card identifies the single named role and hidden training member ID.",
+    "guide_features": [
+      "Read the posted register with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Auditor access": 1
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Auditor access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-auditor-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the opened work area.",
+    "guide_features": [
+      "Read the posted register with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Auditor access": 0
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-type-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ec95f0512f1ed178cbeaafce7904f777b132bb3faa472286ca954e13e305efbc",
+    "alt": "The native editor selects Opening balances and the fictional book-start date.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-memo-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "551c786036b8ad14179fd8e1a01a38fa04596f88884a3a17ea3b5596ed295591",
+    "alt": "The native opening-journal memo is the intended fictional record label.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 0,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-missing-line-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f14707d6cd41cb7c7d4291559e5ecc7b8338af33be4971f1399a4072c19cc0be",
+    "alt": "The native incomplete line highlights missing eligible account and positive PHP amount.",
+    "guide_features": [
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-debit-line-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e0c1da1133f770657e076e43a07b856ad7f84566d0cfe58e8ca0eb42801691ca",
+    "alt": "The native first line selects the fictional cash account, Debit and PHP 100.00.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access",
+      "Correct an unbalanced preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 2,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 2,
+      "Correct an unbalanced preview with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "form"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "form"
+      ],
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-unbalanced-credit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a5d75428b2e9db387c090e7fecfda3c7aeefed3f023493ada93f315c07afe3ef",
+    "alt": "The native example credit is PHP 99.99 against the separate PHP 100.00 debit.",
+    "guide_features": [
+      "Correct an unbalanced preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Correct an unbalanced preview with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-unbalanced-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "73bf041d98aaa6093c1804d0436b974f194532784e49fb8b5f6921f42f1958da",
+    "alt": "The native preview reports a PHP 0.01 difference between the fictional debit and credit totals.",
+    "guide_features": [
+      "Correct an unbalanced preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Correct an unbalanced preview with isolated Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-corrected-credit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1dcc75ebb4b1ce8013ed79eca72d92dd9e14bbf993aa420bdfe614c13cf71f26",
+    "alt": "The corrected fictional opening-equity credit is PHP 100.00.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access",
+      "Correct an unbalanced preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 0,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 0,
+      "Correct an unbalanced preview with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-balanced-preview-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "87f974b3db8f7d637adabc3b4a93e864d1916fbac618ae62dd9ebeeb97cde555",
+    "alt": "The native unsaved preview lists the exact two PHP 100.00 lines and equal balanced totals.",
+    "guide_features": [
+      "Preview an opening journal with isolated Bookkeeper access",
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access",
+      "Correct an unbalanced preview with isolated Bookkeeper access",
+      "Refresh a changed journal preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Preview an opening journal with isolated Bookkeeper access": 3,
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": 3,
+      "Correct an unbalanced preview with isolated Bookkeeper access": 3,
+      "Refresh a changed journal preview with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Preview an opening journal with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ],
+      "Correct incomplete opening-journal lines with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ],
+      "Correct an unbalanced preview with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ],
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-changed-memo-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "da273e2166caa08155ccd53f79a4976c1e078e59b98b2f889b8e13b5645c0ca7",
+    "alt": "The native memo input is changed to the reviewed fictional label after the earlier preview.",
+    "guide_features": [
+      "Refresh a changed journal preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-preview-again-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e191e5ae31166ebae205933dac2ed81d002b948b4fdffc22a0175e5300846225",
+    "alt": "The native Preview journal control remains available after input changes invalidate the earlier preview.",
+    "guide_features": [
+      "Refresh a changed journal preview with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-current-preview-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "87f974b3db8f7d637adabc3b4a93e864d1916fbac618ae62dd9ebeeb97cde555",
+    "alt": "The new current unsaved preview retains the reviewed two PHP 100.00 lines.",
+    "guide_features": [
+      "Refresh a changed journal preview with isolated Bookkeeper access",
+      "Save an opening-journal draft with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": 3,
+      "Save an opening-journal draft with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Refresh a changed journal preview with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ],
+      "Save an opening-journal draft with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-draft-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "57cc340a7dd23ec36bc0b8db7ad96e674a717a350201f300a70c9e1fcfac81fd",
+    "alt": "The explicit native save returns Balanced journal draft saved.",
+    "guide_features": [
+      "Save an opening-journal draft with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Save an opening-journal draft with isolated Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Save an opening-journal draft with isolated Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-draft-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a1ec1df52d5c5bf1710015b064361d982f627f22fb9f8c067200a9180c6768a5",
+    "alt": "After reopening, the exact fictional journal remains draft with independent approval required.",
+    "guide_features": [
+      "Save an opening-journal draft with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Save an opening-journal draft with isolated Bookkeeper access": 3
+    },
+    "guide_phases": {
+      "Save an opening-journal draft with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-queue-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ff528fd18cc6877c2e0a95d92a4f086299755ca2f77b5ad88cf0475dc3643eb7",
+    "alt": "The isolated Finance approver’s current queue expands both fictional journal lines before approval.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 1
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "51911fdfc2bb46fadd1d4cce759fac9598aae09fd9d27044123d95dc4363dd6e",
+    "alt": "The native approval panel identifies the intended journal and prepared independent reason before saving.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 2
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c7a8cc47a00a7fb17c33620de9833f5b20b17d02831616d59b5e1b4055ed9f05",
+    "alt": "The explicit native review returns Journal approved.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 0
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-empty-queue-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00a6908b30f034990f3c48623fd288d72f3fa3c29790b6a25dcfc37005ccd52a",
+    "alt": "The selected current reviewer queue has no journals still requiring approval.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 0
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f8d4235f680b9d7871c35bf24ac415778491f5e8e7febebdbe71dd52409ca1f",
+    "alt": "After reopening, the expanded journal retains its separate approval history and reason while remaining draft.",
+    "guide_features": [
+      "Approve an opening journal with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Approve an opening journal with isolated Finance approver access": 3
+    },
+    "guide_phases": {
+      "Approve an opening journal with isolated Finance approver access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-ready-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3b14d80395a90707e50f4202b7a2a13dc5084ced1a657b84b20b30bbb7a2011",
+    "alt": "The current eligible journal remains draft and offers Post journal after separate independent approval.",
+    "guide_features": [
+      "Post an approved opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Post an approved opening journal with isolated Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-post-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2486ba8806e745b10f7092fabde31e19fb32b2dbc20dd19d3bd0fd51e3c5f2eb",
+    "alt": "The native Confirm posting panel identifies the exact fictional journal before the explicit posting action.",
+    "guide_features": [
+      "Post an approved opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Post an approved opening journal with isolated Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-post-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5ad4980671d09d45376ea7286dd03ae4e6ed942f7e49dc619c548f51fcbe614c",
+    "alt": "The explicit native posting returns Journal posted.",
+    "guide_features": [
+      "Post an approved opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Post an approved opening journal with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-empty-posting-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "82b2e6fb7d785ce2926ffdee2788ebe77bb3266b226f52dde841aa36ab029110",
+    "alt": "The selected current posting queue has no remaining eligible journals after the illustrated posting.",
+    "guide_features": [
+      "Post an approved opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Post an approved opening journal with isolated Bookkeeper access": 0
+    },
+    "guide_phases": {
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-posted-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "54190174937744fed459a865083a779be24369a743e46561ded142e06f73e74f",
+    "alt": "After reopening, the expanded exact fictional journal retains posted status, two balanced lines and separate review history.",
+    "guide_features": [
+      "Post an approved opening journal with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Post an approved opening journal with isolated Bookkeeper access": 3
+    },
+    "guide_phases": {
+      "Post an approved opening journal with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-register-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c5b554341058ff400015cff60a4cc455a9e0ef1092f34bb29bb06d534d21898",
+    "alt": "The native posted-register form selects the exact training date with all branches and accounts.",
+    "guide_features": [
+      "Read the posted register with isolated Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-register-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "32bc259042e9ccb2c4dbf9d1c8edfe1a08b3328c367018ef3589ac8a1121a3d4",
+    "alt": "The native exact-role register returns the one posted fictional journal in its explicit date scope.",
+    "guide_features": [
+      "Read the posted register with isolated Bookkeeper access",
+      "Filter the posted register by account as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Bookkeeper access": 0,
+      "Filter the posted register by account as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Bookkeeper access": [
+        "detail"
+      ],
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-register-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c5b554341058ff400015cff60a4cc455a9e0ef1092f34bb29bb06d534d21898",
+    "alt": "The native posted-register form selects the exact training date with all branches and accounts.",
+    "guide_features": [
+      "Read the posted register with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Finance approver access": 2
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Finance approver access": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-register-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "32bc259042e9ccb2c4dbf9d1c8edfe1a08b3328c367018ef3589ac8a1121a3d4",
+    "alt": "The native exact-role register returns the one posted fictional journal in its explicit date scope.",
+    "guide_features": [
+      "Read the posted register with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Finance approver access": 0
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Finance approver access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-auditor-register-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c5b554341058ff400015cff60a4cc455a9e0ef1092f34bb29bb06d534d21898",
+    "alt": "The native posted-register form selects the exact training date with all branches and accounts.",
+    "guide_features": [
+      "Read the posted register with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Auditor access": 2
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Auditor access": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-auditor-register-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "32bc259042e9ccb2c4dbf9d1c8edfe1a08b3328c367018ef3589ac8a1121a3d4",
+    "alt": "The native exact-role register returns the one posted fictional journal in its explicit date scope.",
+    "guide_features": [
+      "Read the posted register with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Auditor access": 0
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-empty-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4d44878d5cb1e487a225e91ec852ab226271e14b65990b492e319aea31b32332",
+    "alt": "The native posted-register form selects the deliberately earlier fictional date range.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-empty-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0a08ab9a6b76ed7521882ae2c6f8f21b5adf60945b5476575c8f032cc467cba6",
+    "alt": "The native earlier-range register states that no posted journals match its filters.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-restored-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "95da2095c709a9950917f9b41e6062db9bc3982882887b6c4db259c097d774c3",
+    "alt": "The native register form restores both date boundaries to the posted training journal’s date.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-restored-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "32bc259042e9ccb2c4dbf9d1c8edfe1a08b3328c367018ef3589ac8a1121a3d4",
+    "alt": "The restored date range returns the same existing fictional posted journal.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-reversed-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a6eb0a3415b578f30cc593185c2318b5c7122d37324609413bebd5e953429e47",
+    "alt": "The native form intentionally sets a later start than end date for date-order validation.",
+    "guide_features": [
+      "Correct reversed posted-register dates as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Correct reversed posted-register dates as isolated Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-reversed-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a901b4570567298ead0091c7a3d87c18a919107653aac571e3afde2c47df2125",
+    "alt": "The native local validation requires a start date on or before the end date.",
+    "guide_features": [
+      "Correct reversed posted-register dates as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Correct reversed posted-register dates as isolated Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-account-filter-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "64f6c1fe5d879a7e8b471eee8f33141b909216248d6d7cade16d68388d44d8af",
+    "alt": "The native register form selects the exact cash account and valid training-date boundaries.",
+    "guide_features": [
+      "Filter the posted register by account as isolated Bookkeeper",
+      "Correct reversed posted-register dates as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Filter the posted register by account as isolated Bookkeeper": 2,
+      "Correct reversed posted-register dates as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "form"
+      ],
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-account-filter-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e3773d0a0cf7427f77b3316d3973597abcfeba47559a255af56472e1629cdbff",
+    "alt": "The native account-scoped register returns the posted journal containing the selected fictional cash account.",
+    "guide_features": [
+      "Filter the posted register by account as isolated Bookkeeper",
+      "Correct reversed posted-register dates as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Filter the posted register by account as isolated Bookkeeper": 0,
+      "Correct reversed posted-register dates as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "detail"
+      ],
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-register-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e19a5232c318ed48bb7cfba6483b2c3e6962ecc3c821a8602e77f6dba70ec88f",
+    "alt": "A native result-row close-up from the separate exact-role replay shows the matching posted fictional memo, date and PHP 100.00 journal total.",
+    "guide_features": [
+      "Read the posted register with isolated Bookkeeper access",
+      "Filter the posted register by account as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Bookkeeper access": 3,
+      "Filter the posted register by account as isolated Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Bookkeeper access": [
+        "action",
+        "result"
+      ],
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-register-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e19a5232c318ed48bb7cfba6483b2c3e6962ecc3c821a8602e77f6dba70ec88f",
+    "alt": "A native result-row close-up from the separate exact-role replay shows the matching posted fictional memo, date and PHP 100.00 journal total.",
+    "guide_features": [
+      "Read the posted register with isolated Finance approver access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Finance approver access": 3
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Finance approver access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-auditor-register-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e19a5232c318ed48bb7cfba6483b2c3e6962ecc3c821a8602e77f6dba70ec88f",
+    "alt": "A native result-row close-up from the separate exact-role replay shows the matching posted fictional memo, date and PHP 100.00 journal total.",
+    "guide_features": [
+      "Read the posted register with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read the posted register with isolated Auditor access": 3
+    },
+    "guide_phases": {
+      "Read the posted register with isolated Auditor access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-empty-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "58552a0c2ce38dfa8d96e21ff677e292acc4daa49a8c77d2d37819c9b40b0454",
+    "alt": "The separate exact-role replay’s native empty-result message states that no posted journals match the selected earlier filters.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-restored-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e19a5232c318ed48bb7cfba6483b2c3e6962ecc3c821a8602e77f6dba70ec88f",
+    "alt": "The separate exact-role replay’s native result row returns the existing fictional posted journal after restoring the intended dates.",
+    "guide_features": [
+      "Recover an empty posted-register date range as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Recover an empty posted-register date range as isolated Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-account-filter-closeup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/ledger"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; separate exact-role fictional readback replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e19a5232c318ed48bb7cfba6483b2c3e6962ecc3c821a8602e77f6dba70ec88f",
+    "alt": "The separate exact-role replay’s native result row returns the existing fictional journal for the valid cash-account scope.",
+    "guide_features": [
+      "Filter the posted register by account as isolated Bookkeeper",
+      "Correct reversed posted-register dates as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "Filter the posted register by account as isolated Bookkeeper": 3,
+      "Correct reversed posted-register dates as isolated Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Filter the posted register by account as isolated Bookkeeper": [
+        "action",
+        "result"
+      ],
+      "Correct reversed posted-register dates as isolated Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
