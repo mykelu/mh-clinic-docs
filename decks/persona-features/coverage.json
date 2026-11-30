@@ -17020,6 +17020,167 @@
     "exported": true
   },
   {
+    "plan_key": "fc85094017103c4488b6",
+    "id": "MHD-DCK-744",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Read empty private billing-header defaults",
+    "route": "/admin/brand-portals",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0744-company-administrator-read-empty-private-billing-header-defaults.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "65852ff34e78cd10a8fe",
+    "id": "MHD-DCK-745",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Discard unsent company issuer fields",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0745-company-administrator-discard-unsent-company-issuer-fields.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "21749e13413056ab897c",
+    "id": "MHD-DCK-746",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Save private company issuer defaults",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0746-company-administrator-save-private-company-issuer-defaults.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ebbeaf8f31cf80b0b57b",
+    "id": "MHD-DCK-747",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Read a brand using the company header default",
+    "route": "/admin/brand-portals",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0747-company-administrator-read-a-brand-using-the-company-header-default.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8296d58a7514ab328b74",
+    "id": "MHD-DCK-748",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Save a separate private brand issuer override",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0748-company-administrator-save-a-separate-private-brand-issuer-override.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "62abcee0cb783b726a82",
+    "id": "MHD-DCK-749",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Clear a brand override and use the company header",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0749-company-administrator-clear-a-brand-override-and-use-the-company-header.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7577212be7cd3e2f2ceb",
+    "id": "MHD-DCK-750",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: private billing-header defaults and brand overrides",
+    "feature": "Clear the company header when a brand has no override",
+    "route": "/admin/brand-portals",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0750-company-administrator-clear-the-company-header-when-a-brand-has-no-override.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -17295,33 +17456,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8c4e53fbf77493ebc5a6",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save private header — Brand portal profiles",
-    "route": "/admin/brand-portals",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

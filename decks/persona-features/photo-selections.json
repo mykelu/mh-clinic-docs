@@ -80430,5 +80430,1323 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a7a52af629ca47865b6f1e94a2a716df522c872220b072de778f9e5147245518",
+    "alt": "Brand portal profiles contains separate company and brand private document-header editors.",
+    "guide_features": [
+      "Read empty private billing-header defaults",
+      "Discard unsent company issuer fields",
+      "Save private company issuer defaults",
+      "Read a brand using the company header default",
+      "Save a separate private brand issuer override",
+      "Clear a brand override and use the company header",
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 0,
+      "Discard unsent company issuer fields": 0,
+      "Save private company issuer defaults": 0,
+      "Read a brand using the company header default": 0,
+      "Save a separate private brand issuer override": 0,
+      "Clear a brand override and use the company header": 0,
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "entry"
+      ],
+      "Discard unsent company issuer fields": [
+        "entry"
+      ],
+      "Save private company issuer defaults": [
+        "entry"
+      ],
+      "Read a brand using the company header default": [
+        "entry"
+      ],
+      "Save a separate private brand issuer override": [
+        "entry"
+      ],
+      "Clear a brand override and use the company header": [
+        "entry"
+      ],
+      "Clear the company header when a brand has no override": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "265498c100dedc6d89462f19c31ad952f8e07cf412984d4e222e4d4787b50cc5",
+    "alt": "Edit company document header opens the company-level private defaults.",
+    "guide_features": [
+      "Read empty private billing-header defaults"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 1
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-boundary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3bd794135ac1f0c4367e4b8d663d7a56ad447535aebc12cde034b25cae9929ba",
+    "alt": "The native note separates private defaults and display labels from separate approval of an exact payer proposal.",
+    "guide_features": [
+      "Read empty private billing-header defaults"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 0
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-empty-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbdcf7eb1fdff28222b7131d0eb9bf4160537ee92790ba6e5933ead41e6706d8",
+    "alt": "Legal issuer name initially has no company default value.",
+    "guide_features": [
+      "Read empty private billing-header defaults"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 2
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-empty-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a88b6042ec01fa8e0800064aee3c09f11d3ef93ae4122c266547f7eb87bd6ab5",
+    "alt": "Issuer address is empty in the fictional company header example.",
+    "guide_features": [
+      "Read empty private billing-header defaults"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 3
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-read-retained-empty-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbdcf7eb1fdff28222b7131d0eb9bf4160537ee92790ba6e5933ead41e6706d8",
+    "alt": "Reload and reopening retain an empty company issuer-name field without a save.",
+    "guide_features": [
+      "Read empty private billing-header defaults"
+    ],
+    "guide_steps": {
+      "Read empty private billing-header defaults": 0
+    },
+    "guide_phases": {
+      "Read empty private billing-header defaults": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0cab328721ce8c73a0456558cc8829a7f30b32d44fceed4215e98e32879cd6a8",
+    "alt": "The fictional issuer name is an unsent local draft.",
+    "guide_features": [
+      "Discard unsent company issuer fields"
+    ],
+    "guide_steps": {
+      "Discard unsent company issuer fields": 1
+    },
+    "guide_phases": {
+      "Discard unsent company issuer fields": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-draft-close-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "62a07d68f2b4d0536ea879548bde01e7fbc696a75abeba64ea9e4442e592eedd",
+    "alt": "Close company document header discards the editor before any submission.",
+    "guide_features": [
+      "Discard unsent company issuer fields"
+    ],
+    "guide_steps": {
+      "Discard unsent company issuer fields": 2
+    },
+    "guide_phases": {
+      "Discard unsent company issuer fields": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-draft-retained-empty-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbdcf7eb1fdff28222b7131d0eb9bf4160537ee92790ba6e5933ead41e6706d8",
+    "alt": "Reopening restores the original empty issuer-name field.",
+    "guide_features": [
+      "Discard unsent company issuer fields"
+    ],
+    "guide_steps": {
+      "Discard unsent company issuer fields": 3
+    },
+    "guide_phases": {
+      "Discard unsent company issuer fields": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-draft-retained-empty-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a88b6042ec01fa8e0800064aee3c09f11d3ef93ae4122c266547f7eb87bd6ab5",
+    "alt": "The issuer address also remains empty after the unsent draft is discarded.",
+    "guide_features": [
+      "Discard unsent company issuer fields"
+    ],
+    "guide_steps": {
+      "Discard unsent company issuer fields": 0
+    },
+    "guide_phases": {
+      "Discard unsent company issuer fields": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-before-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbdcf7eb1fdff28222b7131d0eb9bf4160537ee92790ba6e5933ead41e6706d8",
+    "alt": "The intended company editor starts with an empty issuer-name field.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 1
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e31dcaaceb87fbe05ede4192cec7b54537054697090be143170501b996bade82",
+    "alt": "The company’s issuer name is an explicit fictional training label.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 0
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9153d96b96546ca2f1875d28d545882d75640264b11d628fc4fd09dc1da9c472",
+    "alt": "The company issuer address is an explicit fictional training address.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 2
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "793179714fbad9b2fa3adcce1c133ef6ff26e071936f5116bb94e48bcf6e555a",
+    "alt": "A fictional change reason accompanies the company issuer-default save.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 0
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "63b40e4342691a88c6e6363c5b3cfff78a1ba20d054f7c3367c36bcb2356d2b4",
+    "alt": "Save private header directly submits the company issuer defaults.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 0
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14bef7b66ecfe0fa6d48be50f5877723e2d2b1b08b4af4bbbb93f7c8e7e05e8d",
+    "alt": "Private header saved follows native verification of the new company revision.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 3
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e31dcaaceb87fbe05ede4192cec7b54537054697090be143170501b996bade82",
+    "alt": "Reload and reopening retain the fictional company issuer name.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 0
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-retained-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9ddd47aa2c13a542c4e60506496c7ccd2f0e193d7f93cb0b79850e9cf8419ea7",
+    "alt": "Reload and reopening retain the fictional company issuer address.",
+    "guide_features": [
+      "Save private company issuer defaults"
+    ],
+    "guide_steps": {
+      "Save private company issuer defaults": 0
+    },
+    "guide_phases": {
+      "Save private company issuer defaults": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-inherit-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3ffe19a928357fd580b2022c70a8d62fa5eddebe90a6c2e21a559a9854d19e15",
+    "alt": "Edit brand document header opens the fictional brand’s private-defaults editor.",
+    "guide_features": [
+      "Read a brand using the company header default"
+    ],
+    "guide_steps": {
+      "Read a brand using the company header default": 1
+    },
+    "guide_phases": {
+      "Read a brand using the company header default": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-inherit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66cdae8ff17c910cccdfdc38932c3bdb96f3f6395172383a025e8165c310e8d5",
+    "alt": "The native notice states that the brand is using the company header by default.",
+    "guide_features": [
+      "Read a brand using the company header default"
+    ],
+    "guide_steps": {
+      "Read a brand using the company header default": 2
+    },
+    "guide_phases": {
+      "Read a brand using the company header default": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-inherit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6f1638608bda4f03bdbf334bc576a82a7ab6346cef4a1c9e33b4a7d200ef9ff",
+    "alt": "The brand with no local override displays the company’s fictional issuer name.",
+    "guide_features": [
+      "Read a brand using the company header default"
+    ],
+    "guide_steps": {
+      "Read a brand using the company header default": 0
+    },
+    "guide_phases": {
+      "Read a brand using the company header default": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-inherit-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "42352c5c47053709ee698a0efbb4a361b68857f0ebd4f39ee4c87aa5ecd6c307",
+    "alt": "The brand with no local override displays the company’s fictional issuer address.",
+    "guide_features": [
+      "Read a brand using the company header default"
+    ],
+    "guide_steps": {
+      "Read a brand using the company header default": 3
+    },
+    "guide_phases": {
+      "Read a brand using the company header default": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-inherit-retained-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66cdae8ff17c910cccdfdc38932c3bdb96f3f6395172383a025e8165c310e8d5",
+    "alt": "Reload and reopening preserve the company-default notice without a brand save.",
+    "guide_features": [
+      "Read a brand using the company header default"
+    ],
+    "guide_steps": {
+      "Read a brand using the company header default": 0
+    },
+    "guide_phases": {
+      "Read a brand using the company header default": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-before-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6f1638608bda4f03bdbf334bc576a82a7ab6346cef4a1c9e33b4a7d200ef9ff",
+    "alt": "The brand editor begins with the inherited fictional company issuer name.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 1
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36e02ca7f9133846b8d5ad8f6c182929724d6673b24ce8df2236dea3982eb3f5",
+    "alt": "The local brand override uses a separate fictional branch issuer name.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 0
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e9120a78fbf4f5b981eb2595c5dc0f5ef1bf6dc5ac1e17c73214df8f82f5f381",
+    "alt": "The local brand override uses a separate fictional branch issuer address.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 2
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "18dad543a02eb561ae143e0c1cb6803bec5cd36a23e398e24658ed69eda3d3bb",
+    "alt": "A separate fictional reason accompanies the brand issuer override.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 0
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21f7fc9750452790861ec8cf23c8061a76ac8643a4509fbb13eec4429f34ed5f",
+    "alt": "Save private header directly submits the brand’s local override.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 0
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a576e2351e5ffc91cf39e1ac698936f7e35baf87de717c068dfa8c6dc957f4ba",
+    "alt": "The brand editor confirms that its private header was saved.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 3
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36e02ca7f9133846b8d5ad8f6c182929724d6673b24ce8df2236dea3982eb3f5",
+    "alt": "Reload and reopening retain the brand’s own fictional issuer name.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 0
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-override-retained-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c907fc4aeac0972964e07dc8df9b2fdd2b714e494a84c41d96b6942be9f93f3",
+    "alt": "Reload and reopening retain the brand’s own fictional issuer address.",
+    "guide_features": [
+      "Save a separate private brand issuer override"
+    ],
+    "guide_steps": {
+      "Save a separate private brand issuer override": 0
+    },
+    "guide_phases": {
+      "Save a separate private brand issuer override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-before-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36e02ca7f9133846b8d5ad8f6c182929724d6673b24ce8df2236dea3982eb3f5",
+    "alt": "The brand editor starts with its separately saved local issuer override.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 1
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d4d008dc290d07ec4ebddad41539bc7cc3c918232602a88d5876dda9ce9f732e",
+    "alt": "A fictional reason records the return to company defaults.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 0
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "327eca0a4acdd269ed8dbf40d148675b0679e0e301c38d5b5afde9b6239bc4c3",
+    "alt": "Use company header by default directly clears the local brand override.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 2
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "33daffbdf900b306ef8b0aef93024ffbd85df2b9a033661ad000bc0058ac42fd",
+    "alt": "The brand editor confirms that the local private header was cleared.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 3
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-retained-inherited-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66cdae8ff17c910cccdfdc38932c3bdb96f3f6395172383a025e8165c310e8d5",
+    "alt": "After reload the native company-default notice returns for the cleared brand override.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 0
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6f1638608bda4f03bdbf334bc576a82a7ab6346cef4a1c9e33b4a7d200ef9ff",
+    "alt": "The cleared brand override again displays the company’s fictional issuer name.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 0
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-brand-clear-retained-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "42352c5c47053709ee698a0efbb4a361b68857f0ebd4f39ee4c87aa5ecd6c307",
+    "alt": "The cleared brand override again displays the company’s fictional issuer address.",
+    "guide_features": [
+      "Clear a brand override and use the company header"
+    ],
+    "guide_steps": {
+      "Clear a brand override and use the company header": 0
+    },
+    "guide_phases": {
+      "Clear a brand override and use the company header": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-before-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e31dcaaceb87fbe05ede4192cec7b54537054697090be143170501b996bade82",
+    "alt": "The company editor begins with its own separately saved issuer name.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 1
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d67e90855f6eb17b7e024314d23471a5d26493bd6e864cc6ba8f946864550486",
+    "alt": "A separate fictional reason records removal of the company default.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4771c475b2b7eaba91aa08e16e5b76076d9d22895c6c1a5b4ea470f0e0265d66",
+    "alt": "Clear company header directly removes the company’s private default.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 2
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "23dbe8ee11fd0a203a828035fb8de1a856651e7ea0046e1cecb5466db1438ec7",
+    "alt": "The company editor confirms that its private header was cleared.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 3
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-retained-empty-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbdcf7eb1fdff28222b7131d0eb9bf4160537ee92790ba6e5933ead41e6706d8",
+    "alt": "Reload and reopening show an empty company issuer name after clearing.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-retained-empty-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a88b6042ec01fa8e0800064aee3c09f11d3ef93ae4122c266547f7eb87bd6ab5",
+    "alt": "Reload and reopening show an empty company issuer address after clearing.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-brand-empty-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "546b31a14d84ec7df17885a1fbcb27fb7a272707dd69e8b29ae673a8df25db6e",
+    "alt": "The already-cleared brand has an empty issuer name after the company fallback is removed.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-document-header-company-clear-brand-empty-address-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with fictional private company and brand issuer defaults, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "47545664fa976cadebd5a3a1abd4a67f6d692b669c93f059ab83374f5f83c6f4",
+    "alt": "The already-cleared brand also has an empty issuer address after the company fallback is removed.",
+    "guide_features": [
+      "Clear the company header when a brand has no override"
+    ],
+    "guide_steps": {
+      "Clear the company header when a brand has no override": 0
+    },
+    "guide_phases": {
+      "Clear the company header when a brand has no override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
   }
 ]

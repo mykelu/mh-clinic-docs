@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Private issuer defaults and brand fallback
+
+- Added seven exact-role Company administrator guides and forty-six reviewed native captures: empty defaults, unsent discard, company save, brand inheritance read, brand override and separate brand/company clear actions.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. Four direct submissions have native revision-verified notices, matched stored header profiles/reasons/request digests, fresh reads and retained reopened fields. Header revisions are not full command/receipt documents; submission response bodies are not inspected directly by the capture.
+- Reading inherited company fields creates no local brand revision. Clearing the brand override returns to the saved company default; clearing that company default then leaves this already-cleared brand without effective fields and without a new brand revision. Other starting states remain separate. Unsent close/reopen creates no header save, while reads record access audits.
+- Other header scopes, public profiles, themes, grants, clinical/financial snapshots and landing publications stay unchanged. Note/version/appointment and issued-invoice/statement-reference/payer-term-event tables remain empty, so populated historical documents are not exercised. Optional banking, tax, payable-to and signatory fields stay blank; no legal verification, payer approval, invoice issuance or payment occurs.
+- Mapped one generic Save private header candidate to the actual company save and added six variants. Consolidations preserve 399 source entries across 300 checked tasks. The library has 747 checked decks and 2,772 reviewed captures; the expanded 1,549-path plan retains 802 pending Clinic candidates. Richer headers, other override/default states, invalid/rejected/conflicting saves and uncertain-result retry/recovery remain separate.
+- Added Persona Guide 27 and linked color themes, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 747 deck formats pass; the previous 740 retain content. Seven complete browser walkthroughs, all 42 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,772-image gallery are checked. Every distinct new original capture, every final slide preview and the mobile gallery are manually reviewed. Some prerequisite text remains small; enlarged native controls can be soft and compact inline labels have little separation. Full originals remain available. Shared summary wording/casing and entry-heading illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`40a7b53`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/40a7b53).
+
 ## 1 December 2026: Separate company and brand color themes
 
 - Added six exact-role Company administrator guides and forty reviewed native captures: default brand-color read, unsent low-contrast correction/discard, brand save/reset and separate company save/reset.

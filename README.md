@@ -196,6 +196,8 @@ Five Company administrator brand-profile guides check saved identity, unsent edi
 
 Six Company administrator theme guides check defaults, unsent low-contrast correction/discard and separate brand/company palette saves and resets. Editor contrast feedback does not establish visitor-page appearance, publication, inheritance or whole-page accessibility.
 
+Seven Company administrator private-header guides check empty defaults, unsent discard, company save, brand inheritance/override and separate clear actions. Fictional issuer labels are defaults for later proposals, not legal verification, payer approval or invoice issuance.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -247,6 +249,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [24 · Branch Coordinator Access](personas/24-branch-coordinator-access.md)
 - [25 · Company Administrator Brand Profiles](personas/25-company-brand-profiles.md)
 - [26 · Company and Brand Color Themes](personas/26-company-brand-themes.md)
+- [27 · Private Company and Brand Document Headers](personas/27-company-document-headers.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

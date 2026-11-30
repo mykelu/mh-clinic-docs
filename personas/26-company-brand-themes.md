@@ -90,6 +90,8 @@ Brand saves/resets preserve company theme state, and company saves/resets preser
 
 Editor swatches do not establish anonymous visitor styles, company-to-brand inheritance, visitor publication, full accessibility compliance or actual dark-mode page behavior. Other invalid colors, server rejection, conflicting revisions, uncertain results and retained-command retry/recovery require separate checked tasks. These examples do not establish exhaustive Company administrator coverage.
 
+The separate [Private Company and Brand Document Headers guide](27-company-document-headers.md) covers fictional private issuer defaults and company/brand fallback. Header saves do not change color themes or approve and issue payer documents.
+
 ## 8. Short task guides
 
 - [Read default brand theme colors without saving](../decks/persona-features/0738-company-administrator-read-default-brand-theme-colors-without-saving.md)
@@ -101,4 +103,4 @@ Editor swatches do not establish anonymous visitor styles, company-to-brand inhe
 
 ---
 
-← Previous: [Brand Public Profiles](25-company-brand-profiles.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Brand Public Profiles](25-company-brand-profiles.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Private Company and Brand Document Headers](27-company-document-headers.md) →

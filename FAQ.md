@@ -897,6 +897,22 @@ The [checked low-contrast example](personas/26-company-brand-themes.md) uses an 
 
 The [checked company and brand workflows](personas/26-company-brand-themes.md) save and reset separate theme records; each preserves the other scope’s state. **Restore default colors** saves an empty palette configuration, and reopening shows built-in defaults; visitor appearance and inheritance are not demonstrated by these editor checks.
 
+## Does saving Legal issuer name approve a payer document?
+
+The [checked private-header workflow](personas/27-company-document-headers.md) saves defaults for later billing proposals. It does not verify a legal entity or signature, approve an exact payer proposal or issue an invoice; those remain separate workflows.
+
+## Does a brand save a new header when it uses the company default?
+
+The [checked inheritance read](personas/27-company-document-headers.md) shows **Using the company header by default** without creating a local override or brand revision. A separate **Save private header** can create the brand’s own override.
+
+## Does Clear company header clear every brand header?
+
+The [checked sequence](personas/27-company-document-headers.md) first clears the fictional brand’s own override, then clears the company default. That already-cleared brand loses its fallback without a new brand revision; this is not evidence that all brand overrides were cleared.
+
+## What happens when I close an unsent private-header editor?
+
+The [checked close/reopen task](personas/27-company-document-headers.md) discards the local draft and restores saved fields. No header revision, payer proposal, approval or invoice is created by closing before submission.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
