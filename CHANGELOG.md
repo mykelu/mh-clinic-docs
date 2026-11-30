@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Reviewed schedules and current designation
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `c0aa04315f34459e6b6595083d68f125504054b4`.
+- Added twelve short guides and 52 reviewed selected synthetic captures. Exact nonowner administrator preparation, independent configuration review, missing/current designation, accountant signoff, Payroll operator eligibility and cutoff recovery remain distinct. Module acceptance without activation, revocation, redesignation and fresh-signoff recovery have separate guides.
+- Thirteen selected wider saved-rate and readiness/evidence close-ups use a separately verified fictional replay; initial raw images remain preserved privately and original form/payroll-preview images remain unchanged.
+- Mapped one source entry to one checked preview task. Reviewed consolidations cover 233 source entries and 205 tasks. The library contains 545 checked decks and 1,631 reviewed captures; the 1,511-path plan retains 966 pending candidates. Synthetic preview eligibility does not establish module activation, real professional qualification, applicable statutory amounts or payment.
+
 ## 30 November 2026: Contribution previews and remittance evidence
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `2e1752ee117035de1af2a2cf75eb621112957b44`.

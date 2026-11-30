@@ -4045,6 +4045,25 @@
         "variant": "action"
       },
       "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dc860dba161315a9c59b",
+          "route": "/payroll",
+          "feature": "Preview reviewed contributions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Preview a currently signed contribution schedule as Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Native isolated Payroll operator preview uses the independently reviewed, currently designated accountant-signed synthetic schedule at an eligible cutoff. Exact nonowner preparation, designation boundaries, acceptance without activation, cutoff recovery, revocation and fresh-signoff renewal are separate verified tasks. Preview eligibility does not require module activation and does not determine live statutory contributions."
     }
   ]
 }

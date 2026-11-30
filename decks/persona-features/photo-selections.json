@@ -47008,5 +47008,1508 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-administrator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "967bfe6e7f6c4e6c174005e01638daa5b9390d0198702fe32cc38d8dc3ea0b47",
+    "alt": "The native book card identifies only Finance administrator with no ownership.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 1
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-administrator-no-drafts-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "038d49b96fc4a47311d4a3ac7779947c800e9ed7266b757c6adfe6a6499a8192",
+    "alt": "The native initial statutory workspace has No rule drafts recorded in this new fictional book.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab0958c52045da779909d4c41f5920541b27d015b3090d6ae7846d3cd1b46822",
+    "alt": "The native initial book card identifies only Finance approver, before owner designation and without ownership.",
+    "guide_features": [
+      "Review another actor’s contribution configuration as Finance approver",
+      "Recognize missing current designation before accountant signoff"
+    ],
+    "guide_steps": {
+      "Review another actor’s contribution configuration as Finance approver": 1,
+      "Recognize missing current designation before accountant signoff": 1
+    },
+    "guide_phases": {
+      "Review another actor’s contribution configuration as Finance approver": [
+        "entry"
+      ],
+      "Recognize missing current designation before accountant signoff": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-operator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f72d1d2bada4e67558e3ab59efba666eeec87f808d596df9c71166526fd591d2",
+    "alt": "The native book card identifies only Payroll operator with no ownership. The operator’s grant is unchanged during the separate reviewer-designation changes.",
+    "guide_features": [
+      "Recognize unavailable reviewed schedules before current signoff",
+      "Preview a currently signed contribution schedule as Payroll operator",
+      "Recover reviewed-schedule availability after an earlier cutoff",
+      "Recognize preview removal after reviewer-designation changes",
+      "Preview the same edition after fresh signoff restores eligibility"
+    ],
+    "guide_steps": {
+      "Recognize unavailable reviewed schedules before current signoff": 1,
+      "Preview a currently signed contribution schedule as Payroll operator": 0,
+      "Recover reviewed-schedule availability after an earlier cutoff": 0,
+      "Recognize preview removal after reviewer-designation changes": 1,
+      "Preview the same edition after fresh signoff restores eligibility": 1
+    },
+    "guide_phases": {
+      "Recognize unavailable reviewed schedules before current signoff": [
+        "entry"
+      ],
+      "Preview a currently signed contribution schedule as Payroll operator": [
+        "detail"
+      ],
+      "Recover reviewed-schedule availability after an earlier cutoff": [
+        "detail"
+      ],
+      "Recognize preview removal after reviewer-designation changes": [
+        "entry"
+      ],
+      "Preview the same edition after fresh signoff restores eligibility": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-initial-no-reviewed-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9596aa898bd5694d2a2a11d817509687e4e94c5c31818489fa0f3cd62c41a317",
+    "alt": "The native initial Payroll form list offers no reviewed-schedule preview; supplied-schedule preview remains a separate form.",
+    "guide_features": [
+      "Recognize unavailable reviewed schedules before current signoff"
+    ],
+    "guide_steps": {
+      "Recognize unavailable reviewed schedules before current signoff": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable reviewed schedules before current signoff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-full-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d96bce0def0926db505c689aa3da2739e8d6b82651ead7b074eb188de2d861d3",
+    "alt": "The native full draft form prepares the synthetic edition, source, dates and applicability.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-source-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fb301dc24db02755f510e734e1f86bafe7497b02beb4eee737847e92f7072d3a",
+    "alt": "The native Official source value is explicitly Synthetic training source only.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-verified-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0d467d32405fe83535d7da96d3cdd33467848b358e7eaf18358bf70c598b7fc8",
+    "alt": "The native source verification date is the fictional training date 30 November 2026.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-effective-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b98f3337e280a98a6462c9c0496f78f3a068099fd80e8c59bc14b973806a8f2",
+    "alt": "The native contribution draft’s effective-from date is 30 November 2026.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-applicability-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aa13974211cb958e022b8c4788fac01d08f269ab098a447dfe78528932d7d43d",
+    "alt": "The native applicability value is explicitly Fictional preview training only.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The native contribution-draft command returns Record saved.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-edition-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "530d76c9ac6cfeda0027f88421ba1f4d342c6662fe1fc3812b107d3cf062dffc",
+    "alt": "The native edition field contains Synthetic contribution training edition.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 2
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-draft-needs-schedule-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5b87e378f32db760a0391779db1a2cf5592748e31ac57aed187f31bd6539079d",
+    "alt": "The retained native draft still requires Attach the contribution schedule. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Create a contribution draft as isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Create a contribution draft as isolated Finance administrator": 3
+    },
+    "guide_phases": {
+      "Create a contribution draft as isolated Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-draft-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ee9a975f6ae71da329b0aca8bf33202a16552e5c65cb09a74f641e8a35bb9e73",
+    "alt": "The native attachment form selects the administrator’s own SSS training edition.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 1
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-json-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1319f3ae162902b9cffd97906ed668ca632d3a994a8fbabcef22680b71c9bf8",
+    "alt": "The native Schedule JSON contains the fictional rate schedule, floor 10000, cap 50000 and 250 basis points for each side.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 2
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native schedule-attachment command returns Record saved.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 0
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-needs-review-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bd996c54f933ef794f3965ebab9fbecbc693658e3c661d43e2152609acc1ecce",
+    "alt": "The retained native schedule now needs current configuration approval. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 0
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-floor-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "05b8a6bbc3850b1833a8c52e986d5b2df1317cac8a0a60fc8fc934ea7233c4d7",
+    "alt": "The native saved Earnings floor (minor) row retains 10000 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. The native narrow value column wraps the final zero of 10000 onto a second line; the saved integer is 10000. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 0
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-cap-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5cc8f344c9166867f8328b7f3a0350ea9bd99a65c0a25c91601e38642208610d",
+    "alt": "The native saved Earnings cap (minor) row retains 50000 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. The native narrow value column wraps the final zero of 50000 onto a second line; the saved integer is 50000. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 0
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-employee-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "333155b4e84af5b7cae51f5b5112967327ad5ce6971068cae5cbf4a66ea09c83",
+    "alt": "The native saved Employee rate (basis points) row retains 250 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 0
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-employer-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance administrator only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8dc30a7daf3eb31905cc8be2bae07c9effe227dbd982584d71c765e08bff8e54",
+    "alt": "The native saved Employer rate (basis points) row retains 250 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Attach a fictional rate schedule before independent review"
+    ],
+    "guide_steps": {
+      "Attach a fictional rate schedule before independent review": 3
+    },
+    "guide_phases": {
+      "Attach a fictional rate schedule before independent review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-selected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a56612a3eae26cd3b272a2d77f9a4c6ced51800bd80059d291d23b95d20768f7",
+    "alt": "The native Finance approver selects another actor’s contribution configuration for review.",
+    "guide_features": [
+      "Review another actor’s contribution configuration as Finance approver"
+    ],
+    "guide_steps": {
+      "Review another actor’s contribution configuration as Finance approver": 0
+    },
+    "guide_phases": {
+      "Review another actor’s contribution configuration as Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-reason-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "585f503c4991b0321fccdbde06138e3b436acb90a791bbde489a7ddf6414f4e2",
+    "alt": "The native review evidence is explicitly Synthetic independent configuration review.",
+    "guide_features": [
+      "Review another actor’s contribution configuration as Finance approver"
+    ],
+    "guide_steps": {
+      "Review another actor’s contribution configuration as Finance approver": 2
+    },
+    "guide_phases": {
+      "Review another actor’s contribution configuration as Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native configuration-review command returns Record saved.",
+    "guide_features": [
+      "Review another actor’s contribution configuration as Finance approver"
+    ],
+    "guide_steps": {
+      "Review another actor’s contribution configuration as Finance approver": 0
+    },
+    "guide_phases": {
+      "Review another actor’s contribution configuration as Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-needs-signoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a19e2b046f52d87e813961bba8732200a7acc927e5eefd359c48b250a27cbb09",
+    "alt": "The retained native configuration still needs current accountant signoff before any owner designation has been recorded. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Review another actor’s contribution configuration as Finance approver",
+      "Recognize missing current designation before accountant signoff"
+    ],
+    "guide_steps": {
+      "Review another actor’s contribution configuration as Finance approver": 3,
+      "Recognize missing current designation before accountant signoff": 2
+    },
+    "guide_phases": {
+      "Review another actor’s contribution configuration as Finance approver": [
+        "action",
+        "result"
+      ],
+      "Recognize missing current designation before accountant signoff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-retained-evidence-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1013ee4f23f7f0d6bc19d9929c4ec5274aec72193fba3d877a572eead7dd5629",
+    "alt": "The native retained Synthetic independent configuration review evidence does not itself supply a current designation or accountant signoff. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Recognize missing current designation before accountant signoff"
+    ],
+    "guide_steps": {
+      "Recognize missing current designation before accountant signoff": 3
+    },
+    "guide_phases": {
+      "Recognize missing current designation before accountant signoff": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-only-no-reviewed-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9596aa898bd5694d2a2a11d817509687e4e94c5c31818489fa0f3cd62c41a317",
+    "alt": "The native Payroll form list still omits reviewed contributions after configuration review alone and before current designated signoff.",
+    "guide_features": [
+      "Recognize unavailable reviewed schedules before current signoff"
+    ],
+    "guide_steps": {
+      "Recognize unavailable reviewed schedules before current signoff": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable reviewed schedules before current signoff": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-selected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a56612a3eae26cd3b272a2d77f9a4c6ced51800bd80059d291d23b95d20768f7",
+    "alt": "After a separate owner designation, the native Finance approver selects the other author’s edition for accountant signoff.",
+    "guide_features": [
+      "Record a synthetic accountant signoff with current designation"
+    ],
+    "guide_steps": {
+      "Record a synthetic accountant signoff with current designation": 1
+    },
+    "guide_phases": {
+      "Record a synthetic accountant signoff with current designation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-evidence-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f4257b46dbebcbe5853e7dc95e4a8a07dac85767b2278911c8bc13f7259e2d5c",
+    "alt": "The native designated signoff evidence is explicitly synthetic training evidence.",
+    "guide_features": [
+      "Record a synthetic accountant signoff with current designation"
+    ],
+    "guide_steps": {
+      "Record a synthetic accountant signoff with current designation": 2
+    },
+    "guide_phases": {
+      "Record a synthetic accountant signoff with current designation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native designated accountant-signoff command returns Record saved.",
+    "guide_features": [
+      "Record a synthetic accountant signoff with current designation"
+    ],
+    "guide_steps": {
+      "Record a synthetic accountant signoff with current designation": 0
+    },
+    "guide_phases": {
+      "Record a synthetic accountant signoff with current designation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-release-review-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb84443fda175bc62fc51ed114ca36d4a023dc9ed667b248de6e0dadcbe5b659",
+    "alt": "The retained native signoff moves readiness to Confirm module acceptance and release evidence. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Record a synthetic accountant signoff with current designation"
+    ],
+    "guide_steps": {
+      "Record a synthetic accountant signoff with current designation": 3
+    },
+    "guide_phases": {
+      "Record a synthetic accountant signoff with current designation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-no-active-edition-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "30a54cff19ae72071070a1af9fd71f167f855dfd5e20ff20936cdb9126c21c9a",
+    "alt": "The native SSS module row still states No active edition after current signoff; preview eligibility is a separate condition.",
+    "guide_features": [
+      "Record a synthetic accountant signoff with current designation",
+      "Record module acceptance while retaining an awaiting-release state"
+    ],
+    "guide_steps": {
+      "Record a synthetic accountant signoff with current designation": 0,
+      "Record module acceptance while retaining an awaiting-release state": 0
+    },
+    "guide_phases": {
+      "Record a synthetic accountant signoff with current designation": [
+        "detail"
+      ],
+      "Record module acceptance while retaining an awaiting-release state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-reviewed-current-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4cea0df39d92ae6a8fac3061dcf7efcd21547cf6cf72a78581af4a3c8d95d416",
+    "alt": "The native Payroll cutoff is explicitly 30 November 2026 for the reviewed-schedule preview.",
+    "guide_features": [
+      "Preview a currently signed contribution schedule as Payroll operator"
+    ],
+    "guide_steps": {
+      "Preview a currently signed contribution schedule as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Preview a currently signed contribution schedule as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-reviewed-selected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "10e40838e19b5b79e218c22fee88442610ee4ac30a2d7e34c8ab5f286bf19b8e",
+    "alt": "The native Reviewed schedule selector offers the SSS synthetic training edition after current signoff.",
+    "guide_features": [
+      "Preview a currently signed contribution schedule as Payroll operator"
+    ],
+    "guide_steps": {
+      "Preview a currently signed contribution schedule as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Preview a currently signed contribution schedule as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-reviewed-earnings-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9affb0176a5c1ff9f90c04014eb89555aac97d29b193f359f02bd200b9e767f5",
+    "alt": "The native reviewed-preview earnings input contains fictional 5000 minor units with PHP amount formatting.",
+    "guide_features": [
+      "Preview a currently signed contribution schedule as Payroll operator"
+    ],
+    "guide_steps": {
+      "Preview a currently signed contribution schedule as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Preview a currently signed contribution schedule as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-reviewed-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8c7033667083663bd7abe691f0b529f0a5907c7601aa682999be4c8d0c8c3e0f",
+    "alt": "The native currently signed schedule returns 250 employee, 250 employer and 500 total minor units without module activation or a saved payroll change.",
+    "guide_features": [
+      "Preview a currently signed contribution schedule as Payroll operator"
+    ],
+    "guide_steps": {
+      "Preview a currently signed contribution schedule as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Preview a currently signed contribution schedule as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-earlier-cutoff-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f4e15cff07ecbdb284c946a4b95fe6c2c9005db6d5a38391b75d1a91fa50931",
+    "alt": "The native Payroll cutoff is prepared as 1 January 2001, before the fictional edition’s start.",
+    "guide_features": [
+      "Recover reviewed-schedule availability after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover reviewed-schedule availability after an earlier cutoff": 1
+    },
+    "guide_phases": {
+      "Recover reviewed-schedule availability after an earlier cutoff": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-earlier-no-reviewed-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9596aa898bd5694d2a2a11d817509687e4e94c5c31818489fa0f3cd62c41a317",
+    "alt": "At the earlier date, the native form list has no reviewed-schedule preview; this does not delete the edition.",
+    "guide_features": [
+      "Recover reviewed-schedule availability after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover reviewed-schedule availability after an earlier cutoff": 2
+    },
+    "guide_phases": {
+      "Recover reviewed-schedule availability after an earlier cutoff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-restored-reviewed-selection-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "10e40838e19b5b79e218c22fee88442610ee4ac30a2d7e34c8ab5f286bf19b8e",
+    "alt": "The native same SSS edition returns for selection after the original cutoff is restored, without another preview calculation.",
+    "guide_features": [
+      "Recover reviewed-schedule availability after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover reviewed-schedule availability after an earlier cutoff": 3
+    },
+    "guide_phases": {
+      "Recover reviewed-schedule availability after an earlier cutoff": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-acceptance-selected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "056e6a59ccdd4a398e6387e80bd9a7e28c6cf788aef9f945dc8662a18c11aba1",
+    "alt": "The native module-acceptance form selects the independently reviewed and currently signed SSS training edition.",
+    "guide_features": [
+      "Record module acceptance while retaining an awaiting-release state"
+    ],
+    "guide_steps": {
+      "Record module acceptance while retaining an awaiting-release state": 1
+    },
+    "guide_phases": {
+      "Record module acceptance while retaining an awaiting-release state": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-acceptance-evidence-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fd5a1582ed3ad92ee9c8d70124843ee16285d18d5f4f80b0e48edcdef5689915",
+    "alt": "The native acceptance evidence explicitly references synthetic contribution-preview checks.",
+    "guide_features": [
+      "Record module acceptance while retaining an awaiting-release state"
+    ],
+    "guide_steps": {
+      "Record module acceptance while retaining an awaiting-release state": 2
+    },
+    "guide_phases": {
+      "Record module acceptance while retaining an awaiting-release state": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-acceptance-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native module-acceptance command returns Record saved.",
+    "guide_features": [
+      "Record module acceptance while retaining an awaiting-release state"
+    ],
+    "guide_steps": {
+      "Record module acceptance while retaining an awaiting-release state": 0
+    },
+    "guide_phases": {
+      "Record module acceptance while retaining an awaiting-release state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-acceptance-awaiting-release-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e34773093ad97afbac3b924c44f16fd03b2e035c17d9bae845a63a109fe493bf",
+    "alt": "The native retained readiness is Acceptance recorded · awaiting release; the module remains without an active edition. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Record module acceptance while retaining an awaiting-release state"
+    ],
+    "guide_steps": {
+      "Record module acceptance while retaining an awaiting-release state": 3
+    },
+    "guide_phases": {
+      "Record module acceptance while retaining an awaiting-release state": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-revoked-needs-current-signoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "240280aa2546e7b79f7293ac45af158f656718e32991867cf12e753cf891ea56",
+    "alt": "A separate later native Finance approver read after owner revocation still retains historical evidence while requiring current accountant signoff. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Recognize missing current designation before accountant signoff"
+    ],
+    "guide_steps": {
+      "Recognize missing current designation before accountant signoff": 0
+    },
+    "guide_phases": {
+      "Recognize missing current designation before accountant signoff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-revoked-no-reviewed-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9596aa898bd5694d2a2a11d817509687e4e94c5c31818489fa0f3cd62c41a317",
+    "alt": "After the owner revokes the separate reviewer’s designation, the native Payroll list offers no reviewed-schedule form.",
+    "guide_features": [
+      "Recognize preview removal after reviewer-designation changes"
+    ],
+    "guide_steps": {
+      "Recognize preview removal after reviewer-designation changes": 2
+    },
+    "guide_phases": {
+      "Recognize preview removal after reviewer-designation changes": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-needs-new-signoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "240280aa2546e7b79f7293ac45af158f656718e32991867cf12e753cf891ea56",
+    "alt": "After a new owner designation, the native rule draft still requires current accountant signoff; the old signoff has not renewed itself. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Renew accountant signoff after a new statutory designation"
+    ],
+    "guide_steps": {
+      "Renew accountant signoff after a new statutory designation": 1
+    },
+    "guide_phases": {
+      "Renew accountant signoff after a new statutory designation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-redesignated-no-reviewed-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9596aa898bd5694d2a2a11d817509687e4e94c5c31818489fa0f3cd62c41a317",
+    "alt": "The native reviewed-preview form remains absent after redesignation alone; a fresh signoff has not yet been recorded.",
+    "guide_features": [
+      "Recognize preview removal after reviewer-designation changes"
+    ],
+    "guide_steps": {
+      "Recognize preview removal after reviewer-designation changes": 3
+    },
+    "guide_phases": {
+      "Recognize preview removal after reviewer-designation changes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-evidence-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a839adeb1b00b61d3bf5fad5bb96777316713ec84cb2472f798db1c1e70a0494",
+    "alt": "The native fresh signoff evidence explicitly identifies the designation renewal.",
+    "guide_features": [
+      "Renew accountant signoff after a new statutory designation"
+    ],
+    "guide_steps": {
+      "Renew accountant signoff after a new statutory designation": 2
+    },
+    "guide_phases": {
+      "Renew accountant signoff after a new statutory designation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native renewed accountant-signoff command returns Record saved.",
+    "guide_features": [
+      "Renew accountant signoff after a new statutory designation"
+    ],
+    "guide_steps": {
+      "Renew accountant signoff after a new statutory designation": 0
+    },
+    "guide_phases": {
+      "Renew accountant signoff after a new statutory designation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "accountant-signatory",
+    "shared": false,
+    "capture_persona": "Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7793eff7fae0ac9784c11b3a5ebc311f2ab3fa62ee8fef50e6ce8817fdbe6602",
+    "alt": "The native retained review evidence includes Synthetic fresh signoff after designation renewal for the same edition. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.",
+    "guide_features": [
+      "Renew accountant signoff after a new statutory designation"
+    ],
+    "guide_steps": {
+      "Renew accountant signoff after a new statutory designation": 3
+    },
+    "guide_phases": {
+      "Renew accountant signoff after a new statutory designation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-reviewed-selection-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "10e40838e19b5b79e218c22fee88442610ee4ac30a2d7e34c8ab5f286bf19b8e",
+    "alt": "The native same SSS training edition returns for review after fresh signoff restores current eligibility.",
+    "guide_features": [
+      "Preview the same edition after fresh signoff restores eligibility"
+    ],
+    "guide_steps": {
+      "Preview the same edition after fresh signoff restores eligibility": 2
+    },
+    "guide_phases": {
+      "Preview the same edition after fresh signoff restores eligibility": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-reviewed-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8c7033667083663bd7abe691f0b529f0a5907c7601aa682999be4c8d0c8c3e0f",
+    "alt": "The native restored reviewed preview returns the same fictional 250, 250 and 500 minor-unit totals without creating a pay run.",
+    "guide_features": [
+      "Preview the same edition after fresh signoff restores eligibility"
+    ],
+    "guide_steps": {
+      "Preview the same edition after fresh signoff restores eligibility": 3
+    },
+    "guide_phases": {
+      "Preview the same edition after fresh signoff restores eligibility": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

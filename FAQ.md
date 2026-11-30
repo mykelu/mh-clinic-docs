@@ -545,6 +545,22 @@ The [receipt and correction guides](decks/04-persona-feature-library.md) record 
 
 The [exact-grant guides](decks/04-persona-feature-library.md) show unavailable Payroll for an isolated Finance approver and a supported ledger entrance. The separate successful receipt-reconciliation guide uses both **Finance approver** and **Payroll operator**, without ownership. It reads one exact-period synthetic SSS receipt without recording another receipt or changing payroll evidence.
 
+## Does Preview reviewed contributions require an active statutory module?
+
+The [reviewed-contribution guides](decks/04-persona-feature-library.md) show a synthetic schedule becoming eligible after independent configuration review and current designated accountant signoff for an eligible date. The Payroll operator can preview **250 employee / 250 employer / 500 total** minor units while the separately observed SSS module still says **No active edition**. Preview eligibility, module acceptance and module activation are distinct. The fictional schedule is not a determination of applicable contributions; confirm legal or regulatory requirements with a lawyer or the DPO.
+
+## Is Statutory reviewer a separate book grant in these examples?
+
+The [exact-grant guides](decks/04-persona-feature-library.md) use an isolated **Finance approver** account plus a separate owner-recorded **statutory reviewer designation**. That current designation enables the illustrated accountant signoff. The account has no ownership or additional Payroll operator grant. The designation and qualification references are synthetic training evidence, not proof of real professional qualification.
+
+## Does a new reviewer designation renew the old signoff automatically?
+
+The [revocation and renewal guides](decks/04-persona-feature-library.md) show that revocation removes the reviewed payroll preview while retaining historical evidence. A new owner designation alone leaves the preview unavailable; a **fresh accountant signoff** for the new designation restores eligibility. The Payroll operator’s book grant stays unchanged, and the restored preview creates no pay run or payment.
+
+## Does module acceptance activate the edition?
+
+The [acceptance guide](decks/04-persona-feature-library.md) records synthetic contribution-preview check evidence and retains **Acceptance recorded · awaiting release**. SSS still has **No active edition**. This state does not establish a release, filing, payment, agency acceptance or legal compliance determination.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
