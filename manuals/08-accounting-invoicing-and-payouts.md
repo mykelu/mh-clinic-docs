@@ -196,6 +196,26 @@ Bookkeeper, Finance approver and Auditor each have a native **Posted journal reg
 
 Register row and empty-message close-ups use a separate exact-role fictional replay with matching dates, memo, amounts and query scope. Original full-context captures remain available. The account-filter example selects the fictional cash account and returns a journal that contains it. The displayed total belongs to the journal, not just the selected account’s lines, and is not an account balance. These paths do not demonstrate bank settlement, customer issuance or statutory filing. Earlier examples with ownership or combined grants remain distinct from these isolated-role captures.
 
+## Five financial report types with isolated book access
+
+Twenty-two [report and preview guides](../decks/04-persona-feature-library.md) use separate Bookkeeper, Finance approver and Auditor actors, each with only its named book grant and no ownership. A PHP book, two chart accounts, an open period and an independently published fictional policy are prerequisites. One independently reviewed opening journal already records cash debit and opening-equity credit of PHP 100.00 each on 30 November 2026. No income or expense journals exist in this fixture, and the cash account already has the `CASH` semantic alias.
+
+Each role has a separate guide for each report type:
+
+| Report | Training scope | Checked fictional result |
+| :--- | :--- | :--- |
+| **General ledger** | **From** and **Through**: 30 November 2026; all branches and accounts | Two posted PHP 100.00 opening lines, with a separate account-balance table |
+| **Trial balance** | **As of** 30 November 2026; all branches | PHP 100.00 debits and PHP 100.00 credits agree |
+| **Income statement** | **From** and **Through**: 30 November 2026; all branches | Zero income and expense totals; no posted activity in the detail table |
+| **Balance sheet** | **As of** 30 November 2026; all branches | Assets PHP 100.00; liabilities PHP 0.00; total equity PHP 100.00; difference PHP 0.00 |
+| **Cash flow** | **From** and **Through**: 30 November 2026; all branches | Opening cash PHP 0.00; opening adjustments and net change PHP 100.00; ending cash PHP 100.00 |
+
+Report agreement describes the selected scope and its arithmetic. It does not certify a real valuation, establish bank settlement, close a period or submit a filing. Each reader also has an earlier-period guide: 1–2 January 2001 has no posted lines, and restoring 30 November 2026 returns the existing two lines without changing the journal.
+
+The isolated Finance approver and Auditor views offer **Financial reports** without **Guided transactions** preparation. A separate Bookkeeper example prepares **Capital contribution**, date 30 November 2026, cash debit, equity credit, and 2500 PHP minor units, or PHP 25.00. Optional supplied-tax fields stay blank in this fictional preview; this does not decide real tax treatment. **Preview transaction** returns two balanced lines without saving a draft. Changing the memo clears the prior preview and save control; the refreshed preview still creates no journal.
+
+Downloads, report comparisons, branch/account drilldowns, additional guided recipes and operational income or expense examples remain separate paths. These report guides run native reads; their offered export controls are not used to download a file.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

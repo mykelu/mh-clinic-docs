@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Financial report and preview guides
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `f300352c5de694a4680668c622a534410cd9c1ab`.
+
+- Added twenty-two exact-role report and preview guides with 82 reviewed synthetic captures. Five report types have separate Bookkeeper, Finance approver and Auditor paths, plus each role’s earlier-period recovery. Reader preparation boundaries, an unsaved capital-contribution preview and changed-memo refresh remain distinct.
+- The Bookkeeper cash-form screenshot uses a separate verified native replay; its obscured earlier frame is excluded. The original result images remain unchanged.
+- Mapped nine source entries to nine checked tasks. Reviewed consolidations cover 209 source entries and 181 tasks. The library contains 497 checked decks and 1,430 reviewed captures; the 1,487-path plan retains 990 pending candidates. The fictional opening-only fixture separates cash/equity balances from zero income/expense activity. Export downloads and additional report/transaction variants remain separate.
+
 ## 30 November 2026: Isolated-role journal and register guides
 
 - Added thirteen exact-role journal and posted-register guides with 49 reviewed synthetic captures. Native missing-line, unbalanced and changed-input previews remain separate from retained draft, independent approval and explicit posting states. Three reader roles have scoped register views; empty-date recovery, reversed-date feedback and account filtering have distinct guides.

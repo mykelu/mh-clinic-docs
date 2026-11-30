@@ -3437,6 +3437,177 @@
         "variant": "action"
       },
       "reason": "Native isolated Bookkeeper and independent Finance approver actors establish separate preview, draft, approval, posting and posted-register states. Generic Confirm maps to the exact role’s observed approval or posting action, not a shared cross-role action. Configuration and published policy are explicit prerequisites."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8a4e2ca3da0df4684c7d",
+          "route": "/reports",
+          "feature": "Transactions and reports",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read the general ledger with isolated Bookkeeper access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e2a0c6ffa67c968a7811",
+          "route": "/reports",
+          "feature": "Run report — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read a trial balance with isolated Bookkeeper access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "343041b72141d7f5a48a",
+          "route": "/reports",
+          "feature": "Preview transaction — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Preview a fictional capital contribution as isolated Bookkeeper",
+        "variant": "action"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0d5680642cd0ffe8fbb6",
+          "route": "/reports",
+          "feature": "Transactions and reports",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read the general ledger with isolated Finance approver access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d286c02b4b7b56b51ec4",
+          "route": "/reports",
+          "feature": "Run report — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read a trial balance with isolated Finance approver access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cf8700aae5b5438b2a5b",
+          "route": "/reports",
+          "feature": "Preview transaction — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Recognize guided-transaction boundaries as isolated Finance approver",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "51c493b2dcbbe66bcd96",
+          "route": "/reports",
+          "feature": "Transactions and reports",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read the general ledger with isolated Auditor access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6d9918d6f1c3cd83597b",
+          "route": "/reports",
+          "feature": "Run report — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Read a trial balance with isolated Auditor access",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f334601c223f3d393af4",
+          "route": "/reports",
+          "feature": "Preview transaction — Transactions and reports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/reports",
+        "feature": "Recognize guided-transaction boundaries as isolated Auditor",
+        "variant": "review"
+      },
+      "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
     }
   ]
 }

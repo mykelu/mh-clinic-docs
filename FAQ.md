@@ -485,6 +485,22 @@ The [isolated Finance approver guide](decks/04-persona-feature-library.md) revie
 
 The [register guides](decks/04-persona-feature-library.md) keep explicit dates and account scope visible. An earlier range returns no matching journals, while restoring the training journal’s date returns its existing row. Account filtering returns matching journal summaries and journal totals, not an account balance.
 
+## Accounting readers: can an income statement be empty while opening balances exist?
+
+The [report-type guides](decks/04-persona-feature-library.md) use one fictional opening journal with cash and equity of PHP 100.00 each. The selected income statement has zero income and expense activity, while the ledger, trial balance and balance sheet still show those opening balances. Each report retains its own date scope and purpose.
+
+## Accounting readers: is an opening cash adjustment the same as a sale or bank reconciliation?
+
+The [cash-flow guides](decks/04-persona-feature-library.md) classify the fictional PHP 100.00 opening journal as an opening adjustment against a configured cash account. Its report arithmetic reconciles opening cash and net change to ending cash. That result does not demonstrate a sale, customer payment or bank-reconciliation outcome.
+
+## Finance approvers and auditors: does report access include guided transaction preparation?
+
+The [two reader-boundary guides](decks/04-persona-feature-library.md) show **Financial reports** without **Guided transactions** or **Preview transaction** for those isolated roles. Their own trial-balance reads remain available. This inspection does not change grants or prepare a journal.
+
+## Bookkeepers: does a capital-contribution preview save a journal?
+
+The [two preview guides](decks/04-persona-feature-library.md) keep the fictional PHP 25.00 preview separate from **Save journal draft**. Changing the memo clears the earlier preview and save control, requiring a fresh **Preview transaction** check. Neither illustrated preview creates a draft or demonstrates a real capital receipt or tax decision.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
