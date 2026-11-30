@@ -745,6 +745,10 @@ No. The [six passkey guides](manuals/01-getting-started-and-mfa.md#checked-passk
 
 In the [checked removal example](manuals/01-getting-started-and-mfa.md#checked-passkey-tasks-with-a-virtual-training-device), confirming **Remove** deletes the intended credential and ends its passkey-created session. A later password and authenticator sign-in still works, and **No passkeys added yet.** remains after reload; other credentials, devices and recovery states are separate tasks.
 
+## Why does the oversight account open a different page after sign-in?
+
+The [Company oversight viewer authentication guides](manuals/01-getting-started-and-mfa.md#checked-company-oversight-viewer-authentication) return to **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY**, retaining the account’s existing company-wide oversight grant. They separately check authenticator setup, inline verification, the Staff passkeys identity recheck and virtual-device passkey tasks; signing in adds no operations or clinical permissions.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

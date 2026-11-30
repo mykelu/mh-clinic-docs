@@ -5638,6 +5638,69 @@
         "variant": "action"
       },
       "reason": "The generic Staff passkeys page and Add a passkey button candidates become one exact-role native registration task using an explicitly virtual training device, actual owned credential and retained named list. Passkey sign-in and confirmed removal are additional distinct guides. Real device/biometric/chooser/confirmation-dialog images, other account/device states and failure variants are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "oversight-viewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ddcd6504b37acae2f135",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up staff multi-factor authentication with an authenticator",
+        "variant": "action"
+      },
+      "reason": "Generic page/button candidates become this distinct exact-role native authenticator or virtual training passkey task. The account has only its existing company-wide oversight grant; actual accepted requests, real verified session receipts, retained destinations and unchanged permissions are checked. Its native signed-in destination is Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Inline password verification, passkey sign-in and removal are additional variants; the full oversight workspace/client actions, other identity purposes/methods, devices and failure states are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "oversight-viewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "727a41db208f99a3877f",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+        "variant": "action"
+      },
+      "reason": "Generic page/button candidates become this distinct exact-role native authenticator or virtual training passkey task. The account has only its existing company-wide oversight grant; actual accepted requests, real verified session receipts, retained destinations and unchanged permissions are checked. Its native signed-in destination is Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Inline password verification, passkey sign-in and removal are additional variants; the full oversight workspace/client actions, other identity purposes/methods, devices and failure states are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "oversight-viewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b2eba49ea04facf951d1",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        },
+        {
+          "plan_key": "f6099f495dc275b7f4df",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Generic page/button candidates become this distinct exact-role native authenticator or virtual training passkey task. The account has only its existing company-wide oversight grant; actual accepted requests, real verified session receipts, retained destinations and unchanged permissions are checked. Its native signed-in destination is Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Inline password verification, passkey sign-in and removal are additional variants; the full oversight workspace/client actions, other identity purposes/methods, devices and failure states are not inferred."
     }
   ]
 }

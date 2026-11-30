@@ -63,6 +63,16 @@ Six [short visual guides](../decks/04-persona-feature-library.md) independently 
 
 Registration, sign-in and removal do not add staff permissions. In these examples, removing the only training passkey ends its passkey-created session while retaining authenticator enrollment and password plus authenticator access. The native confirmation text was checked during the run; its browser dialog is not pictured. Multiple credentials, another account/device, cancellation, lost-credential recovery, synchronization and failure outcomes remain separate tasks. Never treat the virtual training-device example as a picture of a real device or biometric prompt.
 
+### Checked Company oversight viewer authentication
+
+Six additional [short visual guides](../decks/04-persona-feature-library.md) independently check a **Company oversight viewer** with only its existing company-wide oversight grant and no operations role or clinical qualification. First-time authenticator setup and the later inline password challenge are distinct tasks. Accepted native codes return to **Cross-brand oversight**, where **COMPANY OVERSIGHT / READ ONLY** remains after reload with a verified session.
+
+The separate **Verify MFA again** link on **Staff passkeys** opens **Verify your identity** for the passkeys purpose. **Authenticator code** and **Verify and continue** return to **Staff passkeys**; the empty list remains after reload. Other identity purposes and verification methods remain separate tasks.
+
+Three further guides separate virtual training passkey registration, sign-in and confirmed removal for this exact oversight account. Registration retains the owned named credential after reload. Actual passkey sign-in establishes a separately verified session and retains **Cross-brand oversight** and the read-only label after reload. Confirmed removal ends the passkey-created session and removes the training credential; a later password and authenticator sign-in still works, and **No passkeys added yet.** remains after reload.
+
+Existing company-wide scope and authenticator enrollment stay unchanged. The public images omit keys, QR codes, backup-code values, passwords and entered codes. Real device, chooser, biometric and browser confirmation-dialog screens are not pictured; passkey examples use a virtual training device. Full oversight lists, client summaries, clinical actions, other company/role combinations, expired sessions, cancellation, recovery and failure states are separate tasks. These authentication checks do not establish completion of the full oversight workspace or client-record workflows.
+
 ## 3. Session Idle Timeouts & Role Isolation
 
 ![Role-Based Access Control, MFA, and Clinical Privacy Isolation Matrix across all MH-Clinic personas](../assets/visuals/role-rbac-isolation-matrix.svg)

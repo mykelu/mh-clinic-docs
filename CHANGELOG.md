@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Company oversight viewer authentication tasks
+
+- Added six independently captured Company oversight viewer authenticator and virtual training passkey guides, with thirty-eight reviewed native screenshots. The exact account has only its existing company-wide oversight grant, without operations access or clinical qualifications.
+- Accepted authenticator enrollment, a fresh inline password challenge and native passkey sign-in retain Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY after reload, using actual verified sessions. The distinct passkeys-purpose identity recheck returns to Staff passkeys. Confirmed passkey removal revokes its credential/session while retaining native password plus authenticator access and the empty list after reload.
+- Existing scope and authenticator enrollment remain unchanged, with no clinical submission. Private authentication values are absent from public images. Real device, chooser, biometric and browser confirmation-dialog screens are not pictured; virtual training-device proof is labeled explicitly.
+- Mapped four raw setup/identity/passkey page-button candidates to three specific checked tasks. Inline password verification, passkey sign-in and removal add three distinct variants. Consolidations preserve 363 source entries across 270 checked tasks. The library has 660 checked decks and 2,148 reviewed captures; the 1,498-path plan retains 838 pending Clinic candidates.
+- Full oversight workspace/client tasks, other role/company combinations, identity purposes/methods, devices, recovery and failure states remain separate. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage. Updated Manual 01, FAQ and role-aware entry guidance.
+
+- Updated wiki front doors at commit [`0731692`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/0731692).
+
 ## 30 November 2026: Staff passkey registration, sign-in and removal
 
 - Added six separate passkey guides and thirty-four reviewed native captures for Company administrator and Coordinator. Registration saves one owned credential and retains its named list entry; native passkey sign-in establishes a separately verified session and retains the existing workspace and role after reload.

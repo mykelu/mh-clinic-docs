@@ -15042,6 +15042,144 @@
     "exported": true
   },
   {
+    "plan_key": "afc4b258cd3e8f94bdda",
+    "id": "MHD-DCK-658",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Set up staff multi-factor authentication with an authenticator",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0658-oversight-viewer-set-up-staff-multi-factor-authentication-with-an-authenticator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "014c3dd7541b13ffa68e",
+    "id": "MHD-DCK-659",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Complete an authenticator challenge during staff password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0659-oversight-viewer-complete-an-authenticator-challenge-during-staff-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "07b9d504426c4e99ed01",
+    "id": "MHD-DCK-660",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0660-oversight-viewer-recheck-your-identity-with-an-authenticator-and-return-to-staff-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3d4f348ce9451322092f",
+    "id": "MHD-DCK-661",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Add a staff passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0661-oversight-viewer-add-a-staff-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "13a6b44ccac5421d87a3",
+    "id": "MHD-DCK-662",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Sign in with a registered staff passkey on a virtual training device",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0662-oversight-viewer-sign-in-with-a-registered-staff-passkey-on-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c0a90a5cb5827a863f5f",
+    "id": "MHD-DCK-663",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Company oversight authenticator and virtual training passkey tasks",
+    "feature": "Remove a staff passkey and retain password and authenticator access",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0663-oversight-viewer-remove-a-staff-passkey-and-retain-password-and-authenticator-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -21008,31 +21146,6 @@
     "exported": false
   },
   {
-    "plan_key": "b2eba49ea04facf951d1",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "4a223e88081ff63be25f",
     "id": null,
     "persona": "hmo-scheduler",
@@ -21251,33 +21364,6 @@
     "id": null,
     "persona": "case-manager",
     "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f6099f495dc275b7f4df",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Add a passkey — Staff passkeys",
@@ -21528,31 +21614,6 @@
     "exported": false
   },
   {
-    "plan_key": "ddcd6504b37acae2f135",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6c3c9e13caea006914bc",
     "id": null,
     "persona": "hmo-scheduler",
@@ -21757,31 +21818,6 @@
     "id": null,
     "persona": "case-manager",
     "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "727a41db208f99a3877f",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Verify your identity",

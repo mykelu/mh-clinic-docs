@@ -35299,6 +35299,276 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-setup",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Set up staff multi-factor authentication with an authenticator",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start authenticator setup for the intended account",
+        "Prepare your authenticator privately",
+        "Verify and check your workspace"
+      ],
+      "steps": [
+        "On Set up staff MFA, check the intended account. Enter Current password if you use password sign-in, then select Set up authenticator. The public example leaves private inputs concealed.",
+        "Follow the private QR or Manual setup key instructions in your authenticator app. Save the One-time backup codes privately and offline as instructed. Enter the current Authenticator code. This guide shows the staff web controls; the key, QR, backup codes, entered code and external app screen are not pictured.",
+        "Select Verify and continue. Check that Cross-brand oversight opens with COMPANY OVERSIGHT / READ ONLY. Reload and check that the same destination and read-only label remain. The training account’s authenticator is enabled and its actual browser session is verified; its existing company-wide oversight grant stays unchanged."
+      ],
+      "result": "The staff web flow accepts the training authenticator code, enables the account’s authenticator and returns to Cross-brand oversight. Reload retains the verified session and existing role. Enrollment does not add workspace permissions. External authenticator-app screens, QR scanning, backup-code use, passkeys and recovery are separate tasks and are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. Authenticator setup is requested for this account. Accepted verification returns to Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Enrollment does not add permissions; private setup values are not pictured.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-verify",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Complete an authenticator challenge during staff password sign-in",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the inline sign-in challenge",
+        "Choose the authenticator method and enter your code",
+        "Verify the code and check your workspace"
+      ],
+      "steps": [
+        "Use the permitted email and password sign-in method for your already enrolled account. When Verify your sign-in appears, remain on that form. This example uses a fresh browser session for the same intended account. The password step is a prerequisite; it does not complete the second-factor challenge.",
+        "In Verification method, select Authenticator code. Enter the current code from your authenticator app. The example image shows an empty private code field; use your own current code. Backup code and Restart sign-in are separate offered paths that are not exercised here.",
+        "Select Verify code. Check that Cross-brand oversight opens with COMPANY OVERSIGHT / READ ONLY, then reload and check the same destination remains. The accepted native authenticator challenge establishes a separately verified session with the existing company-wide oversight grant unchanged."
+      ],
+      "result": "The current training authenticator code is accepted through Verify code, and a fresh verified session opens Cross-brand oversight. Reload retains access with the same role and scope. This is the inline password sign-in challenge. The separate Verify your identity page, Google sign-in, backup-code use, invalid-code outcomes, restart, passkeys and recovery are not verified by this guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. The already enrolled account receives an inline authenticator challenge during a fresh password sign-in. Accepted verification returns to Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Existing scope stays unchanged.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-identity",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the offered identity recheck",
+        "Choose the authenticator method and enter your current code",
+        "Verify and check the return to Staff passkeys"
+      ],
+      "steps": [
+        "On Staff passkeys for your already signed-in, authenticator-enrolled account, select Verify MFA again. Check that the separate Verify your identity page opens. This example has no passkeys; opening the recheck does not add one.",
+        "In Verification method, select Authenticator code. Enter the current private code from your authenticator. The example shows an empty concealed input; your own private code, setup key, QR and backup-code values are not pictured. Backup code is a separate offered method that is not exercised here.",
+        "Select Verify and continue. Check that Staff passkeys opens again with No passkeys added yet. Reload and check the same page remains available. The web flow accepts the current training authenticator code and retains a verified session; existing grants and the empty passkey list stay unchanged."
+      ],
+      "result": "The offered Verify MFA again link opens Verify your identity and an accepted authenticator code returns to Staff passkeys. Reload retains the destination and verified session with the same staff scope. No passkey is added, removed or used to sign in. Other identity-check purposes, expired-session states, backup-code use, invalid codes, recovery, external device/app screens and passkey registration remain separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. The already signed-in account follows Verify MFA again from Staff passkeys to the separate Verify your identity page and back. This passkeys-purpose recheck does not register a credential or change workspace permissions.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Verify MFA again",
+        "Verify your identity",
+        "Verification method",
+        "Authenticator code",
+        "Backup code",
+        "Verify and continue",
+        "No passkeys added yet.",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-register",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the intended staff passkey page",
+        "Name and add your training passkey",
+        "Check the saved passkey after reload"
+      ],
+      "steps": [
+        "Open Staff passkeys for your already signed-in, authenticator-enrolled staff account. This example starts with No passkeys added yet. Check the intended account before creating a credential.",
+        "Enter a recognizable name in Passkey label and select Add a passkey. Follow your own device’s verification instructions. This fictional example uses a virtual training authenticator and the label Synthetic training laptop; a real phone, password-manager chooser, security key or biometric screen is not pictured.",
+        "Check Passkey added. You can use it on the staff sign-in page. Check Synthetic training laptop in the passkey list, then reload and check the same named credential remains. Existing staff scope and authenticator enrollment remain unchanged."
+      ],
+      "result": "The native web flow saves one owned training passkey and retains its displayed name after reload. Existing staff grants and authenticator enrollment remain unchanged. This example uses a virtual training device. Real device prompts, biometric screens, synchronizing a credential, cancellation, duplicate-device outcomes and other account combinations are not verified.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. Registration uses a virtual training device and retains one owned named credential. Real device, chooser and biometric screens are not pictured. Existing company scope and authenticator enrollment remain unchanged.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Staff sign-in",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Passkey added. You can use it on the staff sign-in page.",
+        "Sign in with a passkey",
+        "Remove",
+        "Sign in with email and password",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-signin",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Sign in with a registered staff passkey on a virtual training device",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the offered staff passkey sign-in control",
+        "Select passkey sign-in for your registered training credential",
+        "Check the verified workspace after reload"
+      ],
+      "steps": [
+        "Open Staff sign-in in a fresh signed-out browser state with your own registered credential available on the training device. Find Sign in with a passkey. Registration is a prerequisite; choosing a sign-in method does not create a new credential.",
+        "Select Sign in with a passkey and complete your own device’s requested verification. The guide repeats the actual web control because a real device chooser or biometric screen is not pictured. The fictional run uses the virtual training credential registered for this same account.",
+        "Check that Cross-brand oversight opens with COMPANY OVERSIGHT / READ ONLY. Reload and check the same destination and read-only label remain. The accepted native passkey sign-in establishes a separately verified session with the existing company-wide oversight grant unchanged."
+      ],
+      "result": "The registered virtual training credential signs in its own staff account and establishes an actual verified passkey session; reload retains the workspace and existing role. No password or authenticator code is entered during this passkey sign-in. Real device/biometric prompts, another account or device, lost credentials, cancellation and failure outcomes are not verified.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. A registered virtual training credential signs in its own account and retains the read-only oversight destination. Real device, chooser and biometric screens are not pictured. Existing scope and authenticator enrollment remain unchanged.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Staff sign-in",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Passkey added. You can use it on the staff sign-in page.",
+        "Sign in with a passkey",
+        "Remove",
+        "Sign in with email and password",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "oversight-auth-task-remove",
+      "persona": "oversight-viewer",
+      "persona_name": "Company oversight viewer",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company oversight viewer grant; its native oversight destination is read-only",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Remove a staff passkey and retain password and authenticator access",
+      "area": "Company oversight authenticator and virtual training passkey tasks",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the exact training credential to remove",
+        "Remove the credential and confirm the request",
+        "Check sign-in and the empty passkey list"
+      ],
+      "steps": [
+        "On Staff passkeys, find the exact Synthetic training laptop entry you intend to remove. The example is signed in with that virtual training passkey. Removing a credential is a separate task from signing out.",
+        "Select Remove for that entry. The native confirmation asks Remove this Crew passkey and end sessions created with it? Confirm only for the intended credential. The browser confirmation dialog was checked during the training run but is not pictured; the image shows the actual Remove control.",
+        "Check the return to Staff sign-in. Use your permitted password and current authenticator code to sign in again, open Staff passkeys and check No passkeys added yet. Reload and check the empty list remains. This example removes its only passkey and ends its passkey-created session while retaining authenticator enrollment."
+      ],
+      "result": "The native confirmed removal deletes the owned training credential and ends its passkey-created session. Password plus authenticator sign-in still works; Staff passkeys retains No passkeys added yet after reload. Existing staff grants and authenticator enrollment remain unchanged. Multiple-credential removal, cancellation, recovery, other devices, real confirmation-dialog images and external device screens are separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company oversight viewer has only its existing company-wide oversight grant, without an operations role or clinical qualification. Confirmed removal ends the training passkey-created session while retaining password and authenticator access. The native confirmation text was checked; its browser dialog and real device screens are not pictured. Existing company scope stays unchanged.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Staff sign-in",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Passkey added. You can use it on the staff sign-in page.",
+        "Sign in with a passkey",
+        "Remove",
+        "Sign in with email and password",
+        "Cross-brand oversight",
+        "COMPANY OVERSIGHT / READ ONLY"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"
