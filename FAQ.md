@@ -605,6 +605,22 @@ In **Confirm new password**, re-enter the same value as **New password**, using 
 
 The [six-persona recovery guides](decks/04-persona-feature-library.md) use the separate standalone **Sign in to Accounting** flow. After the explicit reset, the earlier Accounting session ends, a new sign-in succeeds, and **Your access to this book** retains the original grant. This flow does not change a Clinic sign-in password or add Accounting roles or ownership.
 
+## Does an Accounting invitation grant access to the book?
+
+The [invitation and explicit-grant guides](decks/04-persona-feature-library.md) keep these steps separate. **Invitation accepted by the email relay.** leaves a pending invitation; account setup and a later explicit role grant are different actions. The checked examples use a synthetic email relay and do not establish real inbox delivery.
+
+## What should I do when the same Accounting invitation is already pending?
+
+The [duplicate-request guides](decks/04-persona-feature-library.md) show **An active invitation exists or this book reached its daily limit.** In the illustrated case, the original invitation remains pending and no second synthetic-relay message is sent. Review that record instead of repeating the request; this example does not demonstrate a daily-limit case.
+
+## Does revoking an invitation remove an existing Accounting role?
+
+The [owner and Finance administrator revocation guides](decks/04-persona-feature-library.md) remove the selected pending invitation and confirm its absence after reload. The old invitation cannot complete account setup in the checked synthetic sequence, while existing book grants remain unchanged. Revoking an existing role is a different task.
+
+## Can a Finance administrator explicitly grant Bookkeeper access?
+
+The [isolated Finance administrator grant guide](decks/04-persona-feature-library.md) starts with no ownership and a separate existing recipient with no assigned books. After the recipient shares its **Accounting member ID**, the administrator selects **Bookkeeper**, confirms **Review and grant role**, and checks **Role grant recorded.** The recipient opens the same book with Bookkeeper only and no ownership; reading a member ID alone grants nothing.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -52704,5 +52704,780 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The native grantor has Finance administrator only and no ownership in the fictional book.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 1
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-recipient-before-grant-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": true,
+    "capture_persona": "Separate existing standalone recipient before its Bookkeeper grant; no assigned books",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a5befaadd1f169b8e78933f26095cdafd1813fed2cee759075f73f77af243193",
+    "alt": "The separate existing standalone recipient has no assigned books before the explicit Bookkeeper grant.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-recipient-member-id-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": true,
+    "capture_persona": "Separate existing standalone recipient before its Bookkeeper grant; no assigned books",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "78b121858c86a989f2558d6b1a6451728266ab7ad7b1c2a20421373e73ef7ecf",
+    "alt": "The separate recipient uses Show my Accounting member ID. The ID is concealed; reading it alone does not grant a book.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cefcbab36f44acb712ac8745827a02533bd32f9db8ad7789fc5b52da13364d5e",
+    "alt": "The native Finance administrator prepares the intended existing Accounting member and Bookkeeper role before confirmation. The member ID is concealed.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 2
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-role-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6bc3f25f5740ac0f979b35a6cccf0dba046e699dd7d860d5d6079a7fe0db4b07",
+    "alt": "The native prepared Role selection is Bookkeeper; ownership is not being assigned.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d62af034a176a488fdd611d1bc78a3cdf4da8c914dd11181bb8ac6c50524423b",
+    "alt": "The explicit native Finance administrator grant returns Role grant recorded. after confirmation.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 3
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-roster-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9d84e1027a4bbf42d39ed9d92972615c4b183a242431bcb59217cc2d7e8ed1cf",
+    "alt": "The native updated active-grant roster includes Bookkeeper for the separate recipient; member IDs are concealed.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-recipient-after-grant-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "bookkeeper",
+    "shared": true,
+    "capture_persona": "Separate recipient after its explicit Bookkeeper grant; Bookkeeper only and no ownership",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "After the explicit grant, the separate recipient opens the same fictional book with Bookkeeper only and no ownership.",
+    "guide_features": [
+      "Grant Bookkeeper access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Grant Bookkeeper access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Grant Bookkeeper access as an isolated Finance administrator": [
+        "detail",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "The native invitation operator has Organization owner; no additional book role in the intended fictional book.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Organization owner",
+      "Resolve an already-pending invitation as Organization owner",
+      "Revoke a pending Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Organization owner": 1,
+      "Resolve an already-pending invitation as Organization owner": 0,
+      "Revoke a pending Accounting invitation as Organization owner": 0
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Organization owner": [
+        "entry"
+      ],
+      "Resolve an already-pending invitation as Organization owner": [
+        "detail"
+      ],
+      "Revoke a pending Accounting invitation as Organization owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ccef87c58b528f830651c99ec20327c6d980a5b76cefb4750596c8781507d767",
+    "alt": "The native Organization owner prepares the fictional recipient email before sending the invitation.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Organization owner": 2
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b1452bde4008e052a53879713b0bb6c547ad32d168075858189b8a09fac9d1c9",
+    "alt": "The explicit native Organization owner invitation returns Invitation accepted by the email relay. This synthetic relay receipt does not establish real inbox delivery.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Organization owner": 3
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-pending-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6f02f854e9257d613c4a705c5474e4ee7dd45d75dd48b78399648cee4ad3552d",
+    "alt": "The native Organization owner pending list retains the exact fictional address and Revoke invitation control. The illustrated expiry is 1 December 2026 at 3:11:22 PM Philippine Time.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Organization owner",
+      "Resolve an already-pending invitation as Organization owner",
+      "Revoke a pending Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Organization owner": 0,
+      "Resolve an already-pending invitation as Organization owner": 1,
+      "Revoke a pending Accounting invitation as Organization owner": 1
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Organization owner": [
+        "detail"
+      ],
+      "Resolve an already-pending invitation as Organization owner": [
+        "entry"
+      ],
+      "Revoke a pending Accounting invitation as Organization owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ccef87c58b528f830651c99ec20327c6d980a5b76cefb4750596c8781507d767",
+    "alt": "The native Organization owner deliberately repeats the same already-pending fictional recipient to illustrate the duplicate boundary.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Organization owner": 0
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Organization owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0234f391adc6d7a048e5be9d3f7ede8d7bbd94e707a8834ce3939590aa1951b1",
+    "alt": "The native Organization owner repeated send returns the active-invitation-or-daily-limit message; this known sequence has an existing active invitation.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Organization owner": 2
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-pending-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "34e57195cc7a2933dcad784a45303b64ade0de8e2aa6fa25ca6f0ffd6c6d817f",
+    "alt": "After the rejected native repeated send, the same pending invitation remains unchanged and no second synthetic-relay message is sent.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Organization owner": 3
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-revoked-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18c1e4142fea2af7c26bf3a428de653ef48650e1b87d4851c68a4b494b4660fb",
+    "alt": "The native Organization owner selected-row revocation returns Invitation revoked.",
+    "guide_features": [
+      "Revoke a pending Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Revoke a pending Accounting invitation as Organization owner": 2
+    },
+    "guide_phases": {
+      "Revoke a pending Accounting invitation as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-owner-revoked-reloaded-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cb0fcc5aa218ab3639de8ab67a9b3c841734f7909ade345abe03fc9d05461f8c",
+    "alt": "After a native reload and reopening the invitation panel, the selected invitation is no longer pending. Existing book grants remain unchanged.",
+    "guide_features": [
+      "Revoke a pending Accounting invitation as Organization owner"
+    ],
+    "guide_steps": {
+      "Revoke a pending Accounting invitation as Organization owner": 3
+    },
+    "guide_phases": {
+      "Revoke a pending Accounting invitation as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The native invitation operator has Finance administrator only; no ownership in the intended fictional book.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Finance administrator",
+      "Resolve an already-pending invitation as Finance administrator",
+      "Revoke a pending Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Finance administrator": 1,
+      "Resolve an already-pending invitation as Finance administrator": 0,
+      "Revoke a pending Accounting invitation as Finance administrator": 0
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Finance administrator": [
+        "entry"
+      ],
+      "Resolve an already-pending invitation as Finance administrator": [
+        "detail"
+      ],
+      "Revoke a pending Accounting invitation as Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-invite-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4de0a9956371396841f9dcb279922cacd9b5f108e26cbec890b50e351163589d",
+    "alt": "The native Finance administrator prepares the fictional recipient email before sending the invitation.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-invite-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b1452bde4008e052a53879713b0bb6c547ad32d168075858189b8a09fac9d1c9",
+    "alt": "The explicit native Finance administrator invitation returns Invitation accepted by the email relay. This synthetic relay receipt does not establish real inbox delivery.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-invite-pending-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cddb13850c2c66746404b75cffe8976dfb35c98b2d99ddff4bc793f60672eb8f",
+    "alt": "The native Finance administrator pending list retains the exact fictional address and Revoke invitation control. The illustrated expiry is 1 December 2026 at 3:11:25 PM Philippine Time.",
+    "guide_features": [
+      "Send a standalone Accounting invitation as Finance administrator",
+      "Resolve an already-pending invitation as Finance administrator",
+      "Revoke a pending Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Send a standalone Accounting invitation as Finance administrator": 0,
+      "Resolve an already-pending invitation as Finance administrator": 1,
+      "Revoke a pending Accounting invitation as Finance administrator": 1
+    },
+    "guide_phases": {
+      "Send a standalone Accounting invitation as Finance administrator": [
+        "detail"
+      ],
+      "Resolve an already-pending invitation as Finance administrator": [
+        "entry"
+      ],
+      "Revoke a pending Accounting invitation as Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-duplicate-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4de0a9956371396841f9dcb279922cacd9b5f108e26cbec890b50e351163589d",
+    "alt": "The native Finance administrator deliberately repeats the same already-pending fictional recipient to illustrate the duplicate boundary.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Finance administrator": 0
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-duplicate-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0234f391adc6d7a048e5be9d3f7ede8d7bbd94e707a8834ce3939590aa1951b1",
+    "alt": "The native Finance administrator repeated send returns the active-invitation-or-daily-limit message; this known sequence has an existing active invitation.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-duplicate-pending-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cddb13850c2c66746404b75cffe8976dfb35c98b2d99ddff4bc793f60672eb8f",
+    "alt": "After the rejected native repeated send, the same pending invitation remains unchanged and no second synthetic-relay message is sent.",
+    "guide_features": [
+      "Resolve an already-pending invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Resolve an already-pending invitation as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Resolve an already-pending invitation as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-revoked-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18c1e4142fea2af7c26bf3a428de653ef48650e1b87d4851c68a4b494b4660fb",
+    "alt": "The native Finance administrator selected-row revocation returns Invitation revoked.",
+    "guide_features": [
+      "Revoke a pending Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Revoke a pending Accounting invitation as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Revoke a pending Accounting invitation as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-admin-administrator-revoked-reloaded-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cb0fcc5aa218ab3639de8ab67a9b3c841734f7909ade345abe03fc9d05461f8c",
+    "alt": "After a native reload and reopening the invitation panel, the selected invitation is no longer pending. Existing book grants remain unchanged.",
+    "guide_features": [
+      "Revoke a pending Accounting invitation as Finance administrator"
+    ],
+    "guide_steps": {
+      "Revoke a pending Accounting invitation as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Revoke a pending Accounting invitation as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -13409,6 +13409,167 @@
     "exported": true
   },
   {
+    "plan_key": "9db692245b76a3cd35d5",
+    "id": "MHD-DCK-587",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Grant Bookkeeper access as an isolated Finance administrator",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0587-finance-administrator-grant-bookkeeper-access-as-an-isolated-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "92b5f0bf3670be8b162a",
+    "id": "MHD-DCK-588",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Send a standalone Accounting invitation as Organization owner",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0588-book-owner-send-a-standalone-accounting-invitation-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cd04afa45c8438fd8038",
+    "id": "MHD-DCK-589",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Resolve an already-pending invitation as Organization owner",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0589-book-owner-resolve-an-already-pending-invitation-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8927c21cfe731dc14270",
+    "id": "MHD-DCK-590",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Revoke a pending Accounting invitation as Organization owner",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0590-book-owner-revoke-a-pending-accounting-invitation-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cb1746ee6c58f36e12da",
+    "id": "MHD-DCK-591",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Send a standalone Accounting invitation as Finance administrator",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0591-finance-administrator-send-a-standalone-accounting-invitation-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4546990b2fdb13e27e66",
+    "id": "MHD-DCK-592",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Resolve an already-pending invitation as Finance administrator",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0592-finance-administrator-resolve-an-already-pending-invitation-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f40b90346dd7c2563da3",
+    "id": "MHD-DCK-593",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Book invitations and explicit member-role grants",
+    "feature": "Revoke a pending Accounting invitation as Finance administrator",
+    "route": "/book",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0593-finance-administrator-revoke-a-pending-accounting-invitation-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -37546,87 +37707,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "75ea9a0b883488f592cf",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Review and grant role — Book home",
-    "route": "/book",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5ade61309093ba684e8c",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Send invitation — Book home",
-    "route": "/book",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e7d594d9ab25b3e3067b",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Send invitation — Book home",
-    "route": "/book",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

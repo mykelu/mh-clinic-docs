@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Book invitations and explicit member-role grants
+
+- Added seven short guides and 26 selected reviewed synthetic captures. An isolated Finance administrator explicitly grants Bookkeeper access to a previously unassigned existing member; invitation setup alone grants no book role.
+- Separate Organization owner and Finance administrator sequences issue an invitation, retain the original record after a rejected repeat, and revoke the selected pending invitation with a reload check. Existing book grants stay unchanged; revoked links cannot complete account setup in the checked synthetic sequence.
+- Synthetic-relay acknowledgement does not establish real inbox delivery. Concealed member IDs and omitted usable links, tokens and passwords keep the public examples fictional. No financial command is sent by these invitation flows.
+- Mapped three source entries to three checked tasks, with four distinct duplicate/revocation tasks. Reviewed consolidations cover 258 source entries and 230 tasks. The library contains 590 checked decks and 1,802 reviewed captures; the 1,531-path plan retains 941 pending candidates.
+- Updated the wiki library, FAQ, sidebar and changelog in [wiki commit `001bdd40db0404c13db9ebf0be07e9d01373bd28`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/001bdd40db0404c13db9ebf0be07e9d01373bd28).
+
 ## 30 November 2026: Standalone Accounting password recovery
 
 - Added eighteen short recovery guides and 60 selected reviewed synthetic captures. Six independent personas request links, correct local password mismatches, and explicitly save and sign in again with their original book grants.

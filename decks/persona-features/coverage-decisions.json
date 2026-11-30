@@ -4482,6 +4482,63 @@
         "variant": "action"
       },
       "reason": "Separate native book owner account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "75ea9a0b883488f592cf",
+          "route": "/book",
+          "feature": "Review and grant role — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Grant Bookkeeper access as an isolated Finance administrator",
+        "variant": "action"
+      },
+      "reason": "The exact native Finance administrator only; no ownership independently verifies an explicit Bookkeeper grant for a previously unassigned existing member, native confirmation/receipt and separate recipient readback; invitation setup alone grants nothing."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ade61309093ba684e8c",
+          "route": "/book",
+          "feature": "Send invitation — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Send a standalone Accounting invitation as Organization owner",
+        "variant": "action"
+      },
+      "reason": "The exact native Organization owner; no additional book role independently verifies invitation preparation, explicit synthetic-relay receipt and the pending record. Repeated-send feedback and selected-row revocation are distinct tasks; real inbox delivery is not established."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e7d594d9ab25b3e3067b",
+          "route": "/book",
+          "feature": "Send invitation — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Send a standalone Accounting invitation as Finance administrator",
+        "variant": "action"
+      },
+      "reason": "The exact native Finance administrator only; no ownership independently verifies invitation preparation, explicit synthetic-relay receipt and the pending record. Repeated-send feedback and selected-row revocation are distinct tasks; real inbox delivery is not established."
     }
   ]
 }
