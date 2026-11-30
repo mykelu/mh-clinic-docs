@@ -34199,5 +34199,2065 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "19d5778e22794cbadc176441513ea6bf5452e35f42ec9f0143c58861a92a57bb",
+    "alt": "The native heading identifies the fictional reporting workspace.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator",
+      "Read an empty earlier activity period as CRM Administrator",
+      "Filter a CRM report to an empty Closed stage as Administrator",
+      "Download a scoped CRM pipeline CSV as Administrator",
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 0,
+      "Read an empty earlier activity period as CRM Administrator": 0,
+      "Filter a CRM report to an empty Closed stage as Administrator": 0,
+      "Download a scoped CRM pipeline CSV as Administrator": 0,
+      "Filter the CRM report to a selected owner as Administrator": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Administrator": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "detail"
+      ],
+      "Filter the CRM report to a selected owner as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e9254fd0ff97298375e0b9ccd19141badd3034221de46c07a00d28e5bba223c5",
+    "alt": "The native current-role label precedes each report task.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator",
+      "Read an empty earlier activity period as CRM Administrator",
+      "Filter a CRM report to an empty Closed stage as Administrator",
+      "Download a scoped CRM pipeline CSV as Administrator",
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 1,
+      "Read an empty earlier activity period as CRM Administrator": 1,
+      "Filter a CRM report to an empty Closed stage as Administrator": 1,
+      "Download a scoped CRM pipeline CSV as Administrator": 1,
+      "Filter the CRM report to a selected owner as Administrator": 1
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "entry"
+      ],
+      "Read an empty earlier activity period as CRM Administrator": [
+        "entry"
+      ],
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "entry"
+      ],
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "entry"
+      ],
+      "Filter the CRM report to a selected owner as Administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-current-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f5731634b659a42e3b574fc787aeec2469a634792ca9e4a7bef3fe95832967b0",
+    "alt": "The native report form has current UTC dates and all-stage scope before Run report.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator",
+      "Download a scoped CRM pipeline CSV as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 2,
+      "Download a scoped CRM pipeline CSV as Administrator": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "form"
+      ],
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-current-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dee1520332d292f455ac43eb5ba03db8effb8c099335f30729039d21b411d8f9",
+    "alt": "The native report summary identifies the exact workspace, current lead scope and snapshot date.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator",
+      "Read an empty earlier activity period as CRM Administrator",
+      "Filter a CRM report to an empty Closed stage as Administrator",
+      "Download a scoped CRM pipeline CSV as Administrator",
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 0,
+      "Read an empty earlier activity period as CRM Administrator": 0,
+      "Filter a CRM report to an empty Closed stage as Administrator": 0,
+      "Download a scoped CRM pipeline CSV as Administrator": 0,
+      "Filter the CRM report to a selected owner as Administrator": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Administrator": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "detail"
+      ],
+      "Filter the CRM report to a selected owner as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-current-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cc9b30bccd6d20959fa97146a05b445da07f1ae82011b3ee09837c87833af048",
+    "alt": "The native current table distinguishes present totals, overdue counts, selected-period entries and moves.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator",
+      "Download a scoped CRM pipeline CSV as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 3,
+      "Download a scoped CRM pipeline CSV as Administrator": 3
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "action",
+        "result"
+      ],
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-current-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1f7f79bbeda3fd29e89585a769cf42c0a68d5680ba5b47fdb2d2b96dd5611167",
+    "alt": "The native current activity history contains the exact scoped fictional lead-creation entries.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Administrator"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Administrator": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-past-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e828eefc7bd640a57f033d075a660e1c506626b17935858bb3afd42c3324f703",
+    "alt": "The native report form selects the preceding UTC activity day without changing lead records.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Administrator": 2
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-past-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "012ea3fa8bd0a8b6ff8740ac16519d2a8d6796c2ee460b789d77fe68c6d10806",
+    "alt": "The native earlier-period table has zero period entries while retaining present lead and overdue totals.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Administrator": 3
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-past-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "df5c19ef5a4c4bba9bf9afb327b8e32218a21f78d64292c750c4c04795fab9e7",
+    "alt": "The native history states No activity for these filters in the selected preceding day.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Administrator": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-restored-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1f7f79bbeda3fd29e89585a769cf42c0a68d5680ba5b47fdb2d2b96dd5611167",
+    "alt": "After returning to current dates, the native same scoped activity history reappears.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Administrator": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-stage-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9e6869af6aaa139491df017263d65bd993845265dcd6331c20ac3552b0bef729",
+    "alt": "The native filter selects only the preconfigured fictional empty Closed stage.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Administrator"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Administrator": 2
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-stage-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c1661549ede5f060fdbc6a368c56ec21d32a0646e86bac807ddc49aaf8cc9670",
+    "alt": "The native selected-stage report has one empty Closed-stage row and zero counts.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Administrator"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Administrator": 3
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-stage-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d9c1e6f37f42316371f0710bd1857012ba3ee87d779660143d804763748ad805",
+    "alt": "The native selected-stage history states No activity for these filters.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Administrator"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Administrator": 0
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-download-link-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7ccc8a10521e76b22a6bdb3f9667797f6d9f5f6c3e9019347d24dbe70258e8ee",
+    "alt": "The native pipeline CSV download link is used after checking the report filters.",
+    "guide_features": [
+      "Download a scoped CRM pipeline CSV as Administrator"
+    ],
+    "guide_steps": {
+      "Download a scoped CRM pipeline CSV as Administrator": 2
+    },
+    "guide_phases": {
+      "Download a scoped CRM pipeline CSV as Administrator": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-owner-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3379ded4c43c0c21617587256a904286c9df4741ecd7bafd7ff2182fe61e632b",
+    "alt": "The native owner filter selects the actual fictional peer; public identifiers are minimized.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Administrator": 2
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-owner-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a0f2400973aff4a4938387f186a732147ddd3afa2bc78b3c5b9f7c1ee36dbb04",
+    "alt": "The native selected-owner summary identifies the narrowed scope and snapshot date.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Administrator": 0
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-owner-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a3ddddeb06f21f63ec332b87f421fdf9bdb49682afcbc087d221f42e14a2469",
+    "alt": "The native selected-owner table counts only the peer’s two fictional leads.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Administrator": 3
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-admin-owner-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "76523f8b376823bf5aab877df448c7977dad4848723cfaca862a1ac9c0d14387",
+    "alt": "The native selected-owner activity contains only the peer-owned fictional lead entries.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Administrator"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Administrator": 0
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "19d5778e22794cbadc176441513ea6bf5452e35f42ec9f0143c58861a92a57bb",
+    "alt": "The native heading identifies the fictional reporting workspace.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager",
+      "Read an empty earlier activity period as CRM Manager",
+      "Filter a CRM report to an empty Closed stage as Manager",
+      "Download a scoped CRM pipeline CSV as Manager",
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 0,
+      "Read an empty earlier activity period as CRM Manager": 0,
+      "Filter a CRM report to an empty Closed stage as Manager": 0,
+      "Download a scoped CRM pipeline CSV as Manager": 0,
+      "Filter the CRM report to a selected owner as Manager": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Manager": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "detail"
+      ],
+      "Filter the CRM report to a selected owner as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c3d535192bac59174ee5966e622a00ad2c1ad6d1550282fb7632b944de9a6da9",
+    "alt": "The native current-role label precedes each report task.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager",
+      "Read an empty earlier activity period as CRM Manager",
+      "Filter a CRM report to an empty Closed stage as Manager",
+      "Download a scoped CRM pipeline CSV as Manager",
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 1,
+      "Read an empty earlier activity period as CRM Manager": 1,
+      "Filter a CRM report to an empty Closed stage as Manager": 1,
+      "Download a scoped CRM pipeline CSV as Manager": 1,
+      "Filter the CRM report to a selected owner as Manager": 1
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "entry"
+      ],
+      "Read an empty earlier activity period as CRM Manager": [
+        "entry"
+      ],
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "entry"
+      ],
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "entry"
+      ],
+      "Filter the CRM report to a selected owner as Manager": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-current-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "44b67ef44ca3bdc2c45450047dbc5c9b8d3f36b18d445558489385e16aae4279",
+    "alt": "The native report form has current UTC dates and all-stage scope before Run report.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager",
+      "Download a scoped CRM pipeline CSV as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 2,
+      "Download a scoped CRM pipeline CSV as Manager": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "form"
+      ],
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-current-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2fa38dc302ee6b5211e2c701594db710f854a601878d013604d13190290bc3e8",
+    "alt": "The native report summary identifies the exact workspace, current lead scope and snapshot date.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager",
+      "Read an empty earlier activity period as CRM Manager",
+      "Filter a CRM report to an empty Closed stage as Manager",
+      "Download a scoped CRM pipeline CSV as Manager",
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 0,
+      "Read an empty earlier activity period as CRM Manager": 0,
+      "Filter a CRM report to an empty Closed stage as Manager": 0,
+      "Download a scoped CRM pipeline CSV as Manager": 0,
+      "Filter the CRM report to a selected owner as Manager": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Manager": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "detail"
+      ],
+      "Filter the CRM report to a selected owner as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-current-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8ebec123393abbd2ea3628122f751346be34d9d047e49b23e4fe4a40cbcf2fba",
+    "alt": "The native current table distinguishes present totals, overdue counts, selected-period entries and moves.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager",
+      "Download a scoped CRM pipeline CSV as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 3,
+      "Download a scoped CRM pipeline CSV as Manager": 3
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "action",
+        "result"
+      ],
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-current-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3994962f6301cbf6100c20fc2b5aff65eeb39420da4ebcde74cf55a930ca858c",
+    "alt": "The native current activity history contains the exact scoped fictional lead-creation entries.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Manager"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Manager": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-past-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9f41a0d709d2245867328aa81902486bd3c1888c0e7553ae02783b9831401d50",
+    "alt": "The native report form selects the preceding UTC activity day without changing lead records.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Manager"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Manager": 2
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Manager": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-past-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d29942667cd707f2d0c0d0055f355dd42a79fb74d48bc41962df38506f0ea61f",
+    "alt": "The native earlier-period table has zero period entries while retaining present lead and overdue totals.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Manager"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Manager": 3
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-past-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d10bc6d19f2fdf6a5e0c87c3078beb5ed7d63b8019e21fb142ee38642386e5d",
+    "alt": "The native history states No activity for these filters in the selected preceding day.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Manager"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Manager": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-restored-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3994962f6301cbf6100c20fc2b5aff65eeb39420da4ebcde74cf55a930ca858c",
+    "alt": "After returning to current dates, the native same scoped activity history reappears.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Manager"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Manager": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-stage-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac367baa6060668feda6c48a6e80ca9ad84178967550d06ec028f5bd4626e391",
+    "alt": "The native filter selects only the preconfigured fictional empty Closed stage.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Manager"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Manager": 2
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-stage-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1ebf7e65e2f495a2380f75ec60834aefb97531ff8dc6f847358bb83097fd0db",
+    "alt": "The native selected-stage report has one empty Closed-stage row and zero counts.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Manager"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Manager": 3
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-stage-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d10bc6d19f2fdf6a5e0c87c3078beb5ed7d63b8019e21fb142ee38642386e5d",
+    "alt": "The native selected-stage history states No activity for these filters.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Manager"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Manager": 0
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-download-link-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77999f5b858760f47d02c019b0607e6576754604ed915f16a89adaedbbd0405e",
+    "alt": "The native pipeline CSV download link is used after checking the report filters.",
+    "guide_features": [
+      "Download a scoped CRM pipeline CSV as Manager"
+    ],
+    "guide_steps": {
+      "Download a scoped CRM pipeline CSV as Manager": 2
+    },
+    "guide_phases": {
+      "Download a scoped CRM pipeline CSV as Manager": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-owner-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dfb6a5941c380c79b2ecdce75a3d5498b14752ce3927c7cfc7e5815b383486be",
+    "alt": "The native owner filter selects the actual fictional peer; public identifiers are minimized.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Manager": 2
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Manager": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-owner-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4772a434ab1f15e64265debb270bfb4626fe119e1f1a34d8b922b46c3a27b662",
+    "alt": "The native selected-owner summary identifies the narrowed scope and snapshot date.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Manager": 0
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-owner-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bfdcb221d3ac0394fc3298f57fb8e414b69f92bb2b618f5fe454822953cbc7bc",
+    "alt": "The native selected-owner table counts only the peer’s two fictional leads.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Manager": 3
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-manager-owner-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "93f9e6389f509a6ca6df19d3ec1e023a15c649fb473f8d89d8bfc11ed978604c",
+    "alt": "The native selected-owner activity contains only the peer-owned fictional lead entries.",
+    "guide_features": [
+      "Filter the CRM report to a selected owner as Manager"
+    ],
+    "guide_steps": {
+      "Filter the CRM report to a selected owner as Manager": 0
+    },
+    "guide_phases": {
+      "Filter the CRM report to a selected owner as Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "19d5778e22794cbadc176441513ea6bf5452e35f42ec9f0143c58861a92a57bb",
+    "alt": "The native heading identifies the fictional reporting workspace.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member",
+      "Read an empty earlier activity period as CRM Member",
+      "Filter a CRM report to an empty Closed stage as Member",
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 0,
+      "Read an empty earlier activity period as CRM Member": 0,
+      "Filter a CRM report to an empty Closed stage as Member": 0,
+      "Download a scoped CRM pipeline CSV as Member": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Member": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cc00fa207f8cbecc665f3f5736ff3297fd6e0d55251c0638e2a6a99d8a680e7f",
+    "alt": "The native current-role label precedes each report task.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member",
+      "Read an empty earlier activity period as CRM Member",
+      "Filter a CRM report to an empty Closed stage as Member",
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 1,
+      "Read an empty earlier activity period as CRM Member": 1,
+      "Filter a CRM report to an empty Closed stage as Member": 1,
+      "Download a scoped CRM pipeline CSV as Member": 1
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "entry"
+      ],
+      "Read an empty earlier activity period as CRM Member": [
+        "entry"
+      ],
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "entry"
+      ],
+      "Download a scoped CRM pipeline CSV as Member": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-current-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "63fde94f9d98f9d77d6a85c779f4b13eed19b5fe4a706c741d0ea93de86b7a1f",
+    "alt": "The native report form has current UTC dates and all-stage scope before Run report.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member",
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 2,
+      "Download a scoped CRM pipeline CSV as Member": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "form"
+      ],
+      "Download a scoped CRM pipeline CSV as Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-current-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7325c3f3a7549f8f092ba6e5c673bb18f32f397b9ac1c44e65c4b02151805a1f",
+    "alt": "The native report summary identifies the exact workspace, current lead scope and snapshot date.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member",
+      "Read an empty earlier activity period as CRM Member",
+      "Filter a CRM report to an empty Closed stage as Member",
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 0,
+      "Read an empty earlier activity period as CRM Member": 0,
+      "Filter a CRM report to an empty Closed stage as Member": 0,
+      "Download a scoped CRM pipeline CSV as Member": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Member": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-current-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a3ddddeb06f21f63ec332b87f421fdf9bdb49682afcbc087d221f42e14a2469",
+    "alt": "The native current table distinguishes present totals, overdue counts, selected-period entries and moves.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member",
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 3,
+      "Download a scoped CRM pipeline CSV as Member": 3
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "action",
+        "result"
+      ],
+      "Download a scoped CRM pipeline CSV as Member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-current-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "76523f8b376823bf5aab877df448c7977dad4848723cfaca862a1ac9c0d14387",
+    "alt": "The native current activity history contains the exact scoped fictional lead-creation entries.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Member"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Member": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-past-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "73b170367888f2275afac6e482a9a08dce91391bba6b2472ec988be0f12282bb",
+    "alt": "The native report form selects the preceding UTC activity day without changing lead records.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Member"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Member": 2
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-past-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4e3478370cf9d9c649f3e1eeed6a2aee8234789906f836bd39a6ce92271d35b3",
+    "alt": "The native earlier-period table has zero period entries while retaining present lead and overdue totals.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Member"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Member": 3
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-past-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d9c1e6f37f42316371f0710bd1857012ba3ee87d779660143d804763748ad805",
+    "alt": "The native history states No activity for these filters in the selected preceding day.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Member"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Member": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-restored-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "76523f8b376823bf5aab877df448c7977dad4848723cfaca862a1ac9c0d14387",
+    "alt": "After returning to current dates, the native same scoped activity history reappears.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Member"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Member": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-stage-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9fbb4d038ef9b75e58eb18bb81faf5ef369eff7e7142d6e6b218feb002229954",
+    "alt": "The native filter selects only the preconfigured fictional empty Closed stage.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Member"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Member": 2
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-stage-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "79c104a9f0d3e51acf0351c4b42586e9da66455b9ecb7db5b25f1b950c3a3c7b",
+    "alt": "The native selected-stage report has one empty Closed-stage row and zero counts.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Member"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Member": 3
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-stage-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d10bc6d19f2fdf6a5e0c87c3078beb5ed7d63b8019e21fb142ee38642386e5d",
+    "alt": "The native selected-stage history states No activity for these filters.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Member"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Member": 0
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-member-download-link-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77999f5b858760f47d02c019b0607e6576754604ed915f16a89adaedbbd0405e",
+    "alt": "The native pipeline CSV download link is used after checking the report filters.",
+    "guide_features": [
+      "Download a scoped CRM pipeline CSV as Member"
+    ],
+    "guide_steps": {
+      "Download a scoped CRM pipeline CSV as Member": 2
+    },
+    "guide_phases": {
+      "Download a scoped CRM pipeline CSV as Member": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "19d5778e22794cbadc176441513ea6bf5452e35f42ec9f0143c58861a92a57bb",
+    "alt": "The native heading identifies the fictional reporting workspace.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only",
+      "Read an empty earlier activity period as CRM Read-only",
+      "Filter a CRM report to an empty Closed stage as Read-only",
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 0,
+      "Read an empty earlier activity period as CRM Read-only": 0,
+      "Filter a CRM report to an empty Closed stage as Read-only": 0,
+      "Download a scoped CRM pipeline CSV as Read-only": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Read-only": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00ec0fb32673a42cbbcc470039c3c359bdb796101247232a3925e7f886e140f5",
+    "alt": "The native current-role label precedes each report task.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only",
+      "Read an empty earlier activity period as CRM Read-only",
+      "Filter a CRM report to an empty Closed stage as Read-only",
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 1,
+      "Read an empty earlier activity period as CRM Read-only": 1,
+      "Filter a CRM report to an empty Closed stage as Read-only": 1,
+      "Download a scoped CRM pipeline CSV as Read-only": 1
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "entry"
+      ],
+      "Read an empty earlier activity period as CRM Read-only": [
+        "entry"
+      ],
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "entry"
+      ],
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-current-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "372d5784ad994f4a1df9854f0e1834b03913f334c8d3f0e2379c8853d10d72dc",
+    "alt": "The native report form has current UTC dates and all-stage scope before Run report.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only",
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 2,
+      "Download a scoped CRM pipeline CSV as Read-only": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "form"
+      ],
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-current-summary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6d1880df85f8f348cf68036e479ff09789439fbe8fa966ee83c80cc46674698f",
+    "alt": "The native report summary identifies the exact workspace, current lead scope and snapshot date.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only",
+      "Read an empty earlier activity period as CRM Read-only",
+      "Filter a CRM report to an empty Closed stage as Read-only",
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 0,
+      "Read an empty earlier activity period as CRM Read-only": 0,
+      "Filter a CRM report to an empty Closed stage as Read-only": 0,
+      "Download a scoped CRM pipeline CSV as Read-only": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "detail"
+      ],
+      "Read an empty earlier activity period as CRM Read-only": [
+        "detail"
+      ],
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "detail"
+      ],
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-current-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2e7dce13d4d0fbd12aa2f88c1eea88a3545fc9b43e25ea3832970e57c29fdbe",
+    "alt": "The native current table distinguishes present totals, overdue counts, selected-period entries and moves.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only",
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 3,
+      "Download a scoped CRM pipeline CSV as Read-only": 3
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "action",
+        "result"
+      ],
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-current-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac9f082d4851e5a9fa5ebc793f2fb3e83bb480185f544a224b11cdf269600e8c",
+    "alt": "The native current activity history contains the exact scoped fictional lead-creation entries.",
+    "guide_features": [
+      "Read the current CRM pipeline report as Read-only"
+    ],
+    "guide_steps": {
+      "Read the current CRM pipeline report as Read-only": 0
+    },
+    "guide_phases": {
+      "Read the current CRM pipeline report as Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-past-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b35b4b9b251f4902a81f86a05bea2f086cb8e0f4b430fe71d952eb740a068b26",
+    "alt": "The native report form selects the preceding UTC activity day without changing lead records.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Read-only"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Read-only": 2
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Read-only": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-past-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1a6fd6a99de40d21f3930adb3a420ead8667735954b3f8ba0b97559c9273abac",
+    "alt": "The native earlier-period table has zero period entries while retaining present lead and overdue totals.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Read-only"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Read-only": 3
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Read-only": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-past-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d10bc6d19f2fdf6a5e0c87c3078beb5ed7d63b8019e21fb142ee38642386e5d",
+    "alt": "The native history states No activity for these filters in the selected preceding day.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Read-only"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Read-only": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-restored-activity-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac9f082d4851e5a9fa5ebc793f2fb3e83bb480185f544a224b11cdf269600e8c",
+    "alt": "After returning to current dates, the native same scoped activity history reappears.",
+    "guide_features": [
+      "Read an empty earlier activity period as CRM Read-only"
+    ],
+    "guide_steps": {
+      "Read an empty earlier activity period as CRM Read-only": 0
+    },
+    "guide_phases": {
+      "Read an empty earlier activity period as CRM Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-stage-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2e55945d15a37581b3c1aba35ed92d2a1954e0180cdc788faf0cd7c5d35ba200",
+    "alt": "The native filter selects only the preconfigured fictional empty Closed stage.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Read-only"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Read-only": 2
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-stage-table-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "45462177906b23f5cfc2777ae3b80b97115b8eadba8ed4f4697bc8dc869107ac",
+    "alt": "The native selected-stage report has one empty Closed-stage row and zero counts.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Read-only"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Read-only": 3
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-stage-empty-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "df5c19ef5a4c4bba9bf9afb327b8e32218a21f78d64292c750c4c04795fab9e7",
+    "alt": "The native selected-stage history states No activity for these filters.",
+    "guide_features": [
+      "Filter a CRM report to an empty Closed stage as Read-only"
+    ],
+    "guide_steps": {
+      "Filter a CRM report to an empty Closed stage as Read-only": 0
+    },
+    "guide_phases": {
+      "Filter a CRM report to an empty Closed stage as Read-only": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-report-read-only-download-link-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7ccc8a10521e76b22a6bdb3f9667797f6d9f5f6c3e9019347d24dbe70258e8ee",
+    "alt": "The native pipeline CSV download link is used after checking the report filters.",
+    "guide_features": [
+      "Download a scoped CRM pipeline CSV as Read-only"
+    ],
+    "guide_steps": {
+      "Download a scoped CRM pipeline CSV as Read-only": 2
+    },
+    "guide_phases": {
+      "Download a scoped CRM pipeline CSV as Read-only": [
+        "form"
+      ]
+    },
+    "layout": "split"
   }
 ]

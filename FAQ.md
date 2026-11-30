@@ -433,6 +433,18 @@ The [exact-role boundary guides](decks/04-persona-feature-library.md) show no **
 
 The [Read-only contact-data guide](decks/04-persona-feature-library.md) retains the current directory record and visible CSV-download control without import or retention forms. It does not download a file or change contacts or membership. Ownership and the current role remain separate.
 
+## CRM report readers: do activity dates show historical lead totals?
+
+The [reporting guides](decks/04-persona-feature-library.md) keep current lead and overdue totals separate from the selected UTC activity period. An earlier period can show no activity while retaining today’s current totals. Return both activity dates to the displayed current UTC date and run the report to restore that period’s history.
+
+## CRM report readers: which leads are included?
+
+The [exact-role report guides](decks/04-persona-feature-library.md) show Administrator and Manager team scope, with a separate selected-owner filter. Member and Read-only views show assigned leads without the owner control. Existing lead ownership and current membership remain explicit.
+
+## CRM report readers: what does the pipeline CSV contain?
+
+The [download guides](decks/04-persona-feature-library.md) check actual downloaded stage-summary rows, dates, workspace and role scope. The file separates current totals from selected-period entries and moves. It does not export the detailed on-screen activity list or turn current totals into a historical snapshot.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

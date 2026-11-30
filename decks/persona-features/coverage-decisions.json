@@ -2956,6 +2956,82 @@
         "variant": "review"
       },
       "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fffa16a9ec0be0624e2b",
+          "route": "/",
+          "feature": "Run report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the current CRM pipeline report as Administrator",
+        "variant": "review"
+      },
+      "reason": "The exact current role has native reporting evidence and scoped current totals/activity. Historical empty activity, selected stage, actual scoped CSV and team-owner filtering have separate checked task guides. Source-discovered roles are not authorization proof."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3372d2db957d04de9628",
+          "route": "/",
+          "feature": "Run report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the current CRM pipeline report as Manager",
+        "variant": "review"
+      },
+      "reason": "The exact current role has native reporting evidence and scoped current totals/activity. Historical empty activity, selected stage, actual scoped CSV and team-owner filtering have separate checked task guides. Source-discovered roles are not authorization proof."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4dcf791a0f74a54d9af4",
+          "route": "/",
+          "feature": "Run report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the current CRM pipeline report as Member",
+        "variant": "review"
+      },
+      "reason": "The exact current role has native reporting evidence and scoped current totals/activity. Historical empty activity, selected stage, actual scoped CSV and team-owner filtering have separate checked task guides. Source-discovered roles are not authorization proof."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-read-only",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a8111f4dbbeccfb356ef",
+          "route": "/",
+          "feature": "Run report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Read the current CRM pipeline report as Read-only",
+        "variant": "review"
+      },
+      "reason": "The exact current role has native reporting evidence and scoped current totals/activity. Historical empty activity, selected stage, actual scoped CSV and team-owner filtering have separate checked task guides. Source-discovered roles are not authorization proof."
     }
   ]
 }

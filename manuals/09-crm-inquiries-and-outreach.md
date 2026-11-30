@@ -141,6 +141,16 @@ A separate duplicate contact already exists for the Manager’s pair-review guid
 
 The current Manager view has import controls without retention recording. The Member view has no CSV-import or retention-recording controls; manual directory entry remains a separate Member task. Read-only inspection retains the contact-data panel and earlier owned contact without import or retention writer forms. These boundary guides show the visible **Download contacts CSV** control without performing that download or establishing its file contents. Existing ownership does not restore absent controls, and each inspection leaves the contact and membership unchanged.
 
+## Role-scoped pipeline reports and downloads
+
+Eighteen [reporting guides](../decks/04-persona-feature-library.md) check Administrator, Manager, Member and Read-only views in a standalone fictional workspace. An Administrator sets up an open stage, an empty Closed stage and three fictional leads as prerequisites. One lead belongs to that Administrator; two belong to a peer used successively as Manager, Member and Read-only. Report walkthroughs change no lead, stage or membership.
+
+Administrator and Manager reports show **Workspace pipeline** with three current leads in the open stage; Member and Read-only reports show **Your assigned leads** with the peer’s two. Each has one currently overdue lead in this example. Team-reading roles also have separate **Report owner** guides: selecting the peer shows **Selected owner**, two current leads and only that owner’s activity. Minimized public identifiers are placeholders, not values to copy.
+
+**Activity from (UTC)** and **Activity through (UTC)** select a UTC history period. Current lead and overdue totals remain present snapshots. Running the preceding day returns no activity and zero period entries while retaining the current totals; returning to current dates restores the exact original scoped history. **Report stage** can select the existing empty Closed stage alone, producing one zero-count row and no matching activity. Filtering to a Closed stage does not close a lead or perform follow-up.
+
+Four separate **Download pipeline CSV** guides verify actual native downloads for their exact roles. The checked file has two stage-summary rows with the selected activity dates, present snapshot date, workspace and lead scope. Current counts, overdue counts, entries and moves match each scoped report. This file does not contain the detailed on-screen activity list. Initial lead creation and stage configuration are prerequisites; these examples do not illustrate stage transitions, a historical snapshot, completed contact or clinical care.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

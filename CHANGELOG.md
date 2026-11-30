@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Scoped CRM reporting guides
+
+- Added eighteen exact-role reporting guides with 64 reviewed synthetic captures: current totals, empty prior-period activity and recovery, an empty Closed-stage filter, actual native CSV downloads and Administrator/Manager selected-owner views. Current snapshots remain distinct from selected-period history.
+- Mapped four source controls to four checked reporting tasks. Reviewed consolidations cover 178 source entries and 151 tasks. The library contains 442 checked decks and 1,229 reviewed captures; the 1,463-path plan retains 1,021 pending candidates. Reports change no leads, stages or memberships and do not demonstrate external contact or historical snapshots.
+- Updated the wiki reporting front door, FAQ, sidebar and changelog in wiki commit `857ee77cffc7ca13df34cfb1af53fe96c39fe374`.
+
 ## 30 November 2026: CRM contact-data and role-boundary guides
 
 - Added eight guides with 22 reviewed synthetic captures: Manager CSV preview and explicit import, reviewed-pair preview and confirmed merge, unavailable Member import, Manager/Member retention recording and Read-only contact-data boundaries. The empty directory after preview and retained records after commits remain distinct.
