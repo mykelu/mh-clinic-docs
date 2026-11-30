@@ -6041,6 +6041,44 @@
         "variant": "action"
       },
       "reason": "The remaining generic Review draft save candidate becomes an exact-role native Intake draft save with one selected optional preferred-name question. Separate guides explicitly select/read Intake, retain and discard an unsent review, and publish the saved version. Native verified identity, one assigned branch, two actual recorded commands with matched receipts/reasons/revisions and retained content/field after reload and Intake reselection are checked. The preview answer remains empty and disabled. An operator-owned existing fictional Consent fixture stays unchanged; its setup is not native consent-publication evidence. Other branches templates/history, existing client intake answers, consent decisions, appointments and grant stay unchanged. No answer submission/client delivery/acceptance, legal approval, pathway variant, superseding or rejected/unknown publication is inferred. Other field combinations remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fcb17f8661418abcaace",
+          "route": "/branch-administration/clinical-catalog",
+          "feature": "Consult reason catalog",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/clinical-catalog",
+        "feature": "Read the assigned branch consult-reason catalog",
+        "variant": "review"
+      },
+      "reason": "Exact-role native read of twenty inherited catalog definitions and direct create/save using one assigned branch. Separate tasks cover cancelling an unsent form, editing the same reason and retiring it while retaining its listed definition. Native password/MFA and actual scoped identity, three real PUT commands/matched receipts/newer revisions and page reload/reopened values are checked. There is no separate review-confirmation screen on this catalog. Other scopes/defaults, grant stays unchanged; note/version/appointment tables stay empty. No actual clinician selection, clinical note write, reactivation, inherited override or conflicting/uncertain save is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4ea357bf18e4b2615136",
+          "route": "/branch-administration/clinical-catalog",
+          "feature": "Save reason — Consult reason catalog",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/clinical-catalog",
+        "feature": "Save a new branch consult reason directly",
+        "variant": "action"
+      },
+      "reason": "Exact-role native read of twenty inherited catalog definitions and direct create/save using one assigned branch. Separate tasks cover cancelling an unsent form, editing the same reason and retiring it while retaining its listed definition. Native password/MFA and actual scoped identity, three real PUT commands/matched receipts/newer revisions and page reload/reopened values are checked. There is no separate review-confirmation screen on this catalog. Other scopes/defaults, grant stays unchanged; note/version/appointment tables stay empty. No actual clinician selection, clinical note write, reactivation, inherited override or conflicting/uncertain save is inferred."
     }
   ]
 }

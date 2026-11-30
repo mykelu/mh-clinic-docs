@@ -37777,6 +37777,246 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consult-reasons-view",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/21-branch-consult-reasons.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/clinical-catalog",
+      "feature": "Read the assigned branch consult-reason catalog",
+      "area": "Consult-reason catalog definitions and availability",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the assigned catalog scope",
+        "Read an inherited catalog reason",
+        "Reload the page and check the same catalog"
+      ],
+      "steps": [
+        "Open Consult reason catalog and check Catalog scope. This fictional Branch administrator has one explicit assigned branch, no company-wide role and no clinical qualification. The scope contains inherited defaults; this is a catalog, not a patient record.",
+        "Read the reason label, category, display order and Availability. The illustrated inherited row is Depressive Symptoms / Low Mood, category Mood & Affect, order 10, marked Available. Reading it does not select a reason for a consultation.",
+        "Reload the page and check the same assigned scope and inherited row. The twenty default catalog entries remain unchanged. This normal catalog view has no separate reload button; no save request occurs."
+      ],
+      "result": "The assigned scope and twenty default reasons remain unchanged after reload, with no save or recorded command. Note/version/appointment tables stay empty; other scopes and grant stay unchanged. Step 3 shows the retained row; the scope is illustrated here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This task reads catalog definitions only. It does not open a patient note, record a diagnosis or demonstrate a clinician selecting a reason.",
+      "ui_labels": [
+        "Consult reason catalog",
+        "Catalog scope",
+        "Add reason",
+        "Reason label",
+        "Category",
+        "Display order",
+        "Available for new notes",
+        "Save reason",
+        "Cancel",
+        "Edit",
+        "Reason saved.",
+        "Reason retired.",
+        "Available",
+        "Retired"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consult-reasons-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/21-branch-consult-reasons.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/clinical-catalog",
+      "feature": "Cancel an unsaved consult-reason draft",
+      "area": "Consult-reason catalog definitions and availability",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional new catalog reason",
+        "Select Cancel without saving",
+        "Check the unchanged catalog after reload"
+      ],
+      "steps": [
+        "Check the assigned branch scope and select Add reason. Enter a fictional Reason label, Category and Display order. Keep Available for new notes checked. Catalog scope is disabled while editing; these local values are not saved yet.",
+        "Select Cancel. The form closes and the assigned scope becomes available again. This normal unsent draft has no separate review or discard-confirmation screen. No save request or recorded command occurs.",
+        "Check that Add reason is available and the unsent reason is absent. Reload the page and check the unchanged inherited catalog. The fictional draft has not become a catalog entry."
+      ],
+      "result": "Cancel removes the unsent local draft without saving it. The original twenty inherited reasons remain unchanged after page reload; no save command is recorded. Other scopes and grant remain unchanged; note/version/appointment tables stay empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Cancel is illustrated before any save is attempted. Retry, conflicting revisions, uncertain outcomes and their different discard controls need separate examples.",
+      "ui_labels": [
+        "Consult reason catalog",
+        "Catalog scope",
+        "Add reason",
+        "Reason label",
+        "Category",
+        "Display order",
+        "Available for new notes",
+        "Save reason",
+        "Cancel",
+        "Edit",
+        "Reason saved.",
+        "Reason retired.",
+        "Available",
+        "Retired"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consult-reasons-create",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/21-branch-consult-reasons.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/clinical-catalog",
+      "feature": "Save a new branch consult reason directly",
+      "area": "Consult-reason catalog definitions and availability",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the fictional catalog definition",
+        "Select Save reason for the intended values",
+        "Reload and check the saved Available row"
+      ],
+      "steps": [
+        "At the intended assigned branch scope, select Add reason. Enter Synthetic training reason, Category Synthetic training category and Display order 1200. Keep Available for new notes checked. This is a fictional catalog definition, not a patient entry.",
+        "Check the intended fields and select Save reason. This catalog sends the save directly; there is no separate review-and-confirm screen. Check Reason saved. after the matched native receipt.",
+        "Reload the page and check the new row: Synthetic training reason, Synthetic training category, 1200 and Available. The same assigned branch scope contains twenty unchanged inherited defaults plus this new branch reason."
+      ],
+      "result": "A native matched receipt and recorded command save one new branch reason with a newer revision. Its label, category, order 1200 and Available status remain after reload. Other scopes/defaults and the branch grant remain unchanged; note/version/appointment tables stay empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. The illustrated reason is synthetic training content. Actual clinician selection, patient-note use, inherited-default overrides, invalid input and conflicting or uncertain saves are separate tasks.",
+      "ui_labels": [
+        "Consult reason catalog",
+        "Catalog scope",
+        "Add reason",
+        "Reason label",
+        "Category",
+        "Display order",
+        "Available for new notes",
+        "Save reason",
+        "Cancel",
+        "Edit",
+        "Reason saved.",
+        "Reason retired.",
+        "Available",
+        "Retired"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consult-reasons-edit",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/21-branch-consult-reasons.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/clinical-catalog",
+      "feature": "Edit a saved branch consult reason",
+      "area": "Consult-reason catalog definitions and availability",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Edit the existing branch reason",
+        "Save the intended revised fields",
+        "Reload and reopen the same reason"
+      ],
+      "steps": [
+        "Find the saved Synthetic training reason in the intended branch catalog and select its Edit button. Change Reason label to Revised training reason, Category to Synthetic revised category and Display order to 1250. Keep Available for new notes checked.",
+        "Check the revised fields and select Save reason. The direct save uses the current revision and the same reason key. Check Reason saved. after the matched native receipt. This does not create a second reason.",
+        "Reload and check the revised row, category, order 1250 and Available status. Select Edit for that row and check the retained values and checked availability box. Select Cancel to close this inspection without another save."
+      ],
+      "result": "The same branch reason key receives a newer revision and retains its revised label/category/order after reload and reopening. The catalog has one branch reason plus twenty inherited defaults. Other scopes and grant remain unchanged; note/version/appointment tables stay empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This edits a newly created branch reason. It does not demonstrate an inherited-default override, an amended historic note, an actual clinician selection or conflicting/uncertain saves.",
+      "ui_labels": [
+        "Consult reason catalog",
+        "Catalog scope",
+        "Add reason",
+        "Reason label",
+        "Category",
+        "Display order",
+        "Available for new notes",
+        "Save reason",
+        "Cancel",
+        "Edit",
+        "Reason saved.",
+        "Reason retired.",
+        "Available",
+        "Retired"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consult-reasons-retire",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/21-branch-consult-reasons.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/clinical-catalog",
+      "feature": "Retire a branch consult reason while keeping it listed",
+      "area": "Consult-reason catalog definitions and availability",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Clear Available for new notes on the saved reason",
+        "Save the intended retired state",
+        "Reload and inspect the listed Retired reason"
+      ],
+      "steps": [
+        "Select Edit for Revised training reason in the intended assigned scope. Keep its label, category and order 1250 unchanged, then clear Available for new notes. The checkbox is an availability setting; opening or changing it alone does not save.",
+        "Select Save reason for those intended values. This directly saves the availability change using the current revision. Check Reason retired. after the matched native receipt.",
+        "Reload the page and check that the same reason remains listed with Retired in Availability. Select its Edit button and check that Available for new notes remains unchecked. Select Cancel to close the inspection without a further save."
+      ],
+      "result": "The same reason receives a newer revision and remains listed as Retired after reload. Its reopened availability box stays unchecked, with label/category/order retained. Other scopes/defaults and grant remain unchanged; note/version/appointment tables stay empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Retirement does not delete this definition or rewrite historic notes. A real clinician selecting a new-note reason, reactivation, inherited overrides and conflicting/uncertain retirement need separate checked tasks.",
+      "ui_labels": [
+        "Consult reason catalog",
+        "Catalog scope",
+        "Add reason",
+        "Reason label",
+        "Category",
+        "Display order",
+        "Available for new notes",
+        "Save reason",
+        "Cancel",
+        "Edit",
+        "Reason saved.",
+        "Reason retired.",
+        "Available",
+        "Retired"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

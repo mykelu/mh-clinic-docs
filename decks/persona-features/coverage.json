@@ -16215,6 +16215,121 @@
     "exported": true
   },
   {
+    "plan_key": "513526f27a4e1836ba9c",
+    "id": "MHD-DCK-709",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Consult-reason catalog definitions and availability",
+    "feature": "Read the assigned branch consult-reason catalog",
+    "route": "/branch-administration/clinical-catalog",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0709-branch-administrator-read-the-assigned-branch-consult-reason-catalog.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "043f762522476cda7ced",
+    "id": "MHD-DCK-710",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Consult-reason catalog definitions and availability",
+    "feature": "Cancel an unsaved consult-reason draft",
+    "route": "/branch-administration/clinical-catalog",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0710-branch-administrator-cancel-an-unsaved-consult-reason-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8b491c0abb4817ad5270",
+    "id": "MHD-DCK-711",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Consult-reason catalog definitions and availability",
+    "feature": "Save a new branch consult reason directly",
+    "route": "/branch-administration/clinical-catalog",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0711-branch-administrator-save-a-new-branch-consult-reason-directly.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2ee1546ea6261127027e",
+    "id": "MHD-DCK-712",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Consult-reason catalog definitions and availability",
+    "feature": "Edit a saved branch consult reason",
+    "route": "/branch-administration/clinical-catalog",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0712-branch-administrator-edit-a-saved-branch-consult-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f0bdb2342970ca236939",
+    "id": "MHD-DCK-713",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Consult-reason catalog definitions and availability",
+    "feature": "Retire a branch consult reason while keeping it listed",
+    "route": "/branch-administration/clinical-catalog",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0713-branch-administrator-retire-a-branch-consult-reason-while-keeping-it-listed.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20235,58 +20350,6 @@
     "area": "Administration and configuration",
     "feature": "Preview only — Preview staff workspaces",
     "route": "/admin/workspace-preview",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fcb17f8661418abcaace",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Consult reason catalog",
-    "route": "/branch-administration/clinical-catalog",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4ea357bf18e4b2615136",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save reason — Consult reason catalog",
-    "route": "/branch-administration/clinical-catalog",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

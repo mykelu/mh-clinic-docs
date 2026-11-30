@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch consult-reason catalog definitions
+
+- Added five Branch administrator consult-reason guides and thirty-two reviewed native captures: inherited read/reload, unsent Cancel, direct create/edit/retire saves and retained availability.
+- The exact account has one fictional branch grant, real native password/authenticator verification, no company-wide role and no clinical qualification. Twenty inherited default reasons remain unchanged. Three direct saves have matched native receipts, recorded commands and newer revisions; the normal unsent Cancel creates no save or recorded command.
+- Creation retains a fictional branch reason/category/order 1200 and Available state after reload. Editing the same key retains revised label/category/order 1250. Retirement keeps it listed as Retired and its reopened availability box unchecked. This catalog has no separate review-and-confirm step.
+- Other scopes/defaults and grant stay unchanged; the fixture’s note/version/appointment tables remain empty and no clinical record is written. Actual clinician selection, inherited overrides, reactivation, invalid fields, conflicting/uncertain saves and retry/recovery remain separate.
+- Mapped two generic catalog read/save candidates and added unsent/edit/retire variants. Consolidations preserve 387 source entries across 288 checked tasks. The library has 710 checked decks and 2,513 reviewed captures; the expanded 1,524-path plan retains 814 pending Clinic candidates. Zero raw consult-reason, consent/intake, Accounting or CRM candidates does not establish exhaustive variants.
+- Added Persona Guide 21 and linked Intake, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 710 deck formats pass and the previous 705 retain content. Five complete browser walkthroughs, all 30 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,513-image gallery are checked. Every distinct new original capture is visually reviewed. The read-only result uses a labeled scope illustration; its third walkthrough step shows the actual retained row. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`a098f1b`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/a098f1b).
+
 ## 1 December 2026: Intake definitions and optional-question publication
 
 - Added four Branch administrator Intake guides and thirty-seven reviewed native captures: explicit document selection/read, unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication with one optional preferred-name question.

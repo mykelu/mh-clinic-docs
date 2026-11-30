@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Consult-Reason Route
+- `/branch-administration/clinical-catalog` — Inherited read, unsent Cancel, direct create/edit/retire ([Branch Consult-Reason Catalog](personas/21-branch-consult-reasons.md)). Actual clinician selection, inherited overrides and uncertain outcomes remain separate.
+
 ### Branch Intake Route
 - `/branch-administration/client-forms` — Explicit Intake selection/read, unsent draft/discard, confirmed draft save and publication with one optional question ([Branch Intake](personas/20-branch-intake.md)). Client answers/submission, other field combinations and uncertain outcomes remain separate.
 

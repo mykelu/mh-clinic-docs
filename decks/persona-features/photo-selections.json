@@ -73528,5 +73528,902 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f49c3c2de88947d7bc3de23f4fc32de34cc2fb3eb73e2de26cbc29190a309d1c",
+    "alt": "Consult reason catalog identifies the assigned-branch administration workspace.",
+    "guide_features": [
+      "Read the assigned branch consult-reason catalog"
+    ],
+    "guide_steps": {
+      "Read the assigned branch consult-reason catalog": 0
+    },
+    "guide_phases": {
+      "Read the assigned branch consult-reason catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-view-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "79bbe376c58ff63bf6d9538f32d61cf443841a28f044ccbfc832e5ea0fa8d984",
+    "alt": "Catalog scope identifies the one assigned fictional branch; no company-wide scope is offered.",
+    "guide_features": [
+      "Read the assigned branch consult-reason catalog"
+    ],
+    "guide_steps": {
+      "Read the assigned branch consult-reason catalog": 1
+    },
+    "guide_phases": {
+      "Read the assigned branch consult-reason catalog": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-view-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c31ebb7346d208d0300e23880bca9a161ebb4adb8d789f62e06e1675d637245",
+    "alt": "The interface explains that catalog availability affects new notes while previous notes stay intact.",
+    "guide_features": [
+      "Read the assigned branch consult-reason catalog"
+    ],
+    "guide_steps": {
+      "Read the assigned branch consult-reason catalog": 0
+    },
+    "guide_phases": {
+      "Read the assigned branch consult-reason catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-view-inherited-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a557dae65ee2b7a1e57797f852a6f2f063713baaad862a934a0f5b65c5aad1b4",
+    "alt": "An inherited default catalog row shows its label, category, order and Available status; it is not a patient record.",
+    "guide_features": [
+      "Read the assigned branch consult-reason catalog"
+    ],
+    "guide_steps": {
+      "Read the assigned branch consult-reason catalog": 2
+    },
+    "guide_phases": {
+      "Read the assigned branch consult-reason catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-view-retained-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a557dae65ee2b7a1e57797f852a6f2f063713baaad862a934a0f5b65c5aad1b4",
+    "alt": "The same inherited reason remains after native page reload.",
+    "guide_features": [
+      "Read the assigned branch consult-reason catalog"
+    ],
+    "guide_steps": {
+      "Read the assigned branch consult-reason catalog": 3
+    },
+    "guide_phases": {
+      "Read the assigned branch consult-reason catalog": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-draft-label-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11bf374b4c61260bd72585a72e83cdf10cf58d41ebf4c2f2c1ce54ac36ce98ae",
+    "alt": "The unsent fictional Reason label is entered locally.",
+    "guide_features": [
+      "Cancel an unsaved consult-reason draft"
+    ],
+    "guide_steps": {
+      "Cancel an unsaved consult-reason draft": 0
+    },
+    "guide_phases": {
+      "Cancel an unsaved consult-reason draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-draft-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "915ebd330ea4f5111cb96863a988cd87168b5d45565d3cc63a656049982391bc",
+    "alt": "The unsent form contains fictional label/category/order and checked availability.",
+    "guide_features": [
+      "Cancel an unsaved consult-reason draft"
+    ],
+    "guide_steps": {
+      "Cancel an unsaved consult-reason draft": 1
+    },
+    "guide_phases": {
+      "Cancel an unsaved consult-reason draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a4cf66afed99fe53cc85b652e30e4610015b7f6350d28c48260f7c6cab6b630e",
+    "alt": "Cancel closes the unsent local form without saving.",
+    "guide_features": [
+      "Cancel an unsaved consult-reason draft"
+    ],
+    "guide_steps": {
+      "Cancel an unsaved consult-reason draft": 2
+    },
+    "guide_phases": {
+      "Cancel an unsaved consult-reason draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-draft-cancelled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "697e27a322ccc8fe4d56d0c8291289dcfb81c0990df615d3576a56ae3bc43a08",
+    "alt": "Add reason is available again after Cancel closes the unsent draft.",
+    "guide_features": [
+      "Cancel an unsaved consult-reason draft"
+    ],
+    "guide_steps": {
+      "Cancel an unsaved consult-reason draft": 3
+    },
+    "guide_phases": {
+      "Cancel an unsaved consult-reason draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-draft-retained-catalog-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a557dae65ee2b7a1e57797f852a6f2f063713baaad862a934a0f5b65c5aad1b4",
+    "alt": "After Cancel and reload, the original inherited catalog row remains unchanged.",
+    "guide_features": [
+      "Cancel an unsaved consult-reason draft"
+    ],
+    "guide_steps": {
+      "Cancel an unsaved consult-reason draft": 0
+    },
+    "guide_phases": {
+      "Cancel an unsaved consult-reason draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-label-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7612e570ee5e4658820dae1006e5b8d3eac0011317a12410e904fa18a7fed7",
+    "alt": "The fictional new Reason label identifies a catalog definition.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 0
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-category-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3ee9ad2622d9566bde7c7dfebe79b14cbb2695e97f660a32ae2e6c8d5a1907ea",
+    "alt": "The fictional Category is entered for the new branch reason.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 0
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-order-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "75912b8272ab5ce4f7b3bb8507b6f73389ad3187e2896fc4f57a600ac19386c7",
+    "alt": "Display order 1200 is entered for the new branch reason.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 0
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-available-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e585075d219e2cfb28508383bcbafa61e24801514cccf98fb6df6d4ad4f4afe8",
+    "alt": "Available for new notes is checked before the new reason is saved.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 0
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e5197ac2ba0d3fa24d9578c3eef2c3cdc88304ffc60811c7a9884982ca2b8712",
+    "alt": "The complete new reason form shows fictional label/category/order and checked availability.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 1
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "222f1f39c09372db17456da8c2b242c29aeed4aa8c60632bb14ce2be20225c09",
+    "alt": "Save reason directly submits the intended catalog fields.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 2
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "44e02361804d9f4f23b1e87814a0d6f2beb640a6c67fe66eec4709c3f09385dd",
+    "alt": "Reason saved is the native notice after a matched successful create receipt.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 0
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-create-retained-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eb13c29b2cb5f484dc1907d8f6124aba040bda7f22d5dc82192c18514435f49e",
+    "alt": "The new branch reason remains Available with the same label, category and order after reload.",
+    "guide_features": [
+      "Save a new branch consult reason directly"
+    ],
+    "guide_steps": {
+      "Save a new branch consult reason directly": 3
+    },
+    "guide_phases": {
+      "Save a new branch consult reason directly": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-label-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "658797bc533f759a5086541569aeae679f69bc85a56efaac756fac618dc7868c",
+    "alt": "The revised fictional label is entered for the same existing branch reason.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 0
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-category-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "896f3180ec826660abab9060bb659f0adb80463a3b88124cfa294e4e296e2173",
+    "alt": "The fictional revised category is entered without creating a second reason.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 0
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-order-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bc6783da7f2f8e92c9cfb2a1dc7d42142565744cd6681b2650fd71c2f910c22c",
+    "alt": "The existing reason display order changes to 1250.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 0
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e1563eda7b65ba4eb0477dd81fab429728962167448e7dda4e08a1b4fe52ad2",
+    "alt": "The complete edited form retains checked availability alongside revised label/category/order.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 1
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "222f1f39c09372db17456da8c2b242c29aeed4aa8c60632bb14ce2be20225c09",
+    "alt": "Save reason directly submits the intended current-revision edit.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 2
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "44e02361804d9f4f23b1e87814a0d6f2beb640a6c67fe66eec4709c3f09385dd",
+    "alt": "Reason saved is the native notice after the matched edit receipt.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 0
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-retained-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8079e16f23969aa12517ebcdee7ef0ac0296e9233c85a88d5033cd9be5d4076a",
+    "alt": "The revised Available row remains after page reload.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 3
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-edit-reopened-label-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "826d1efd5e55d32142034f4279d86ed5ec30b489b3e296d2f35db163b5a5d07c",
+    "alt": "Reopening Edit retains the revised fictional reason label.",
+    "guide_features": [
+      "Edit a saved branch consult reason"
+    ],
+    "guide_steps": {
+      "Edit a saved branch consult reason": 0
+    },
+    "guide_phases": {
+      "Edit a saved branch consult reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-unchecked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0e5238d234b077c32ba851e914a83a4b7b9b04f103a095af4e64711af7112511",
+    "alt": "Available for new notes is cleared on the existing reason before saving.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 1
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0161477dddbd318d0a9593370d4e42db46b2a9a10573e5589b3cc65a62996a44",
+    "alt": "The retirement form keeps the revised label/category/order and clears availability.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 0
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "40496ac4c6121614d35cbd34558d40a42b3419776b862d6b77d1f097708a7ccb",
+    "alt": "Save reason directly submits the intended retirement state.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 2
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "46eccffec513ccfab0103e368d7622354ec83c271645e8e7b0077c8bb437778a",
+    "alt": "Reason retired is the native notice after the matched availability-change receipt.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 0
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-retained-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c3fa73e32fa7bc6f72d9da50b3dfb8b6905cf47dddefea91992830fa076dd15c",
+    "alt": "After reload the same reason remains listed with Retired availability.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 3
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consult-reasons-retire-reopened-unchecked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/clinical-catalog",
+    "guide_routes": [
+      "/branch-administration/clinical-catalog"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3223f37e02e06a75315036ac9bb46d5639e67a168a99ef07eb20c0616aaf5674",
+    "alt": "Reopening the retired reason retains an unchecked Available for new notes box.",
+    "guide_features": [
+      "Retire a branch consult reason while keeping it listed"
+    ],
+    "guide_steps": {
+      "Retire a branch consult reason while keeping it listed": 0
+    },
+    "guide_phases": {
+      "Retire a branch consult reason while keeping it listed": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

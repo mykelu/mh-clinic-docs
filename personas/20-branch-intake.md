@@ -46,6 +46,8 @@ This example selects only the optional preferred-name question. Native previews 
 
 Other optional-field combinations, actual client submission/delivery, superseding published versions, pathway variants, legal/clinical review, invalid/rejected/conflicting publication and uncertain outcomes require separate checked tasks. The native discard dialog and private authentication values are not pictured. Completing the initial source-derived consent/intake candidates does not establish exhaustive variant coverage.
 
+Use the separate [Branch Consult-Reason guide](21-branch-consult-reasons.md) for inherited catalog read, unsent Cancel and direct create/edit/retire tasks. It does not submit client answers or clinical records.
+
 ## 6. Short task guides
 
 - [Select Intake and reload its unpublished branch definition](../decks/persona-features/0705-branch-administrator-select-intake-and-reload-its-unpublished-branch-definition.md)
@@ -55,4 +57,4 @@ Other optional-field combinations, actual client submission/delivery, supersedin
 
 ---
 
-← Previous: [Branch Consent](19-branch-consent.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Consent](19-branch-consent.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Consult-Reason Catalog](21-branch-consult-reasons.md) →

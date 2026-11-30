@@ -829,6 +829,14 @@ The [checked Intake tasks](personas/20-branch-intake.md#1-select-intake-for-the-
 
 The [checked definition preview](personas/20-branch-intake.md#3-confirm-an-unpublished-intake-draft-save) shows one optional question with an empty disabled answer field. The checkbox configures that question; no client response is filled or submitted, and existing client answers stay unchanged.
 
+## Does the consult-reason catalog have a separate review-and-confirm step?
+
+The [checked Branch catalog tasks](personas/21-branch-consult-reasons.md#3-save-a-new-branch-reason-directly) use **Save reason** to submit the intended fields directly. **Cancel** closes a normal unsent draft without saving it; retry, conflicting revisions and uncertain outcomes need separate checked examples.
+
+## Does retiring a consult reason delete it or rewrite existing notes?
+
+The [checked retirement](personas/21-branch-consult-reasons.md#5-retire-the-reason-and-keep-its-definition) retains the listed definition with **Retired** availability and an unchecked **Available for new notes** box after reload. The fixture’s note/version tables remain empty, so populated historical notes are not exercised; an actual clinician selecting a reason in a new note is outside this example.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
