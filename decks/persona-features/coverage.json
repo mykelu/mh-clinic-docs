@@ -15709,6 +15709,98 @@
     "exported": true
   },
   {
+    "plan_key": "a34e4206040d4e856756",
+    "id": "MHD-DCK-687",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Current branch configuration, unsaved drafts and confirmed saves",
+    "feature": "Read and reload the current configuration for your assigned branch",
+    "route": "/branch-administration",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0687-branch-administrator-read-and-reload-the-current-configuration-for-your-assigned-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5f1e587fbe02e2333809",
+    "id": "MHD-DCK-688",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Current branch configuration, unsaved drafts and confirmed saves",
+    "feature": "Return from profile review to an unsaved draft",
+    "route": "/branch-administration",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0688-branch-administrator-return-from-profile-review-to-an-unsaved-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ec282bd75d0791c3726c",
+    "id": "MHD-DCK-689",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Current branch configuration, unsaved drafts and confirmed saves",
+    "feature": "Save a reviewed branch public profile without replacing a logo",
+    "route": "/branch-administration",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0689-branch-administrator-save-a-reviewed-branch-public-profile-without-replacing-a-logo.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4e1582e64cc604b0dd40",
+    "id": "MHD-DCK-690",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Current branch configuration, unsaved drafts and confirmed saves",
+    "feature": "Save reviewed branch booking rules and check retained values",
+    "route": "/branch-administration",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0690-branch-administrator-save-reviewed-branch-booking-rules-and-check-retained-values.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -19991,58 +20083,6 @@
     "area": "Administration and configuration",
     "feature": "Review location change — Branch locations",
     "route": "/branch-administration/locations",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9d86b397ba0faaa4f2db",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Branch administration",
-    "route": "/branch-administration",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d4a59c2ea52d5a01023c",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review change — Branch administration",
-    "route": "/branch-administration",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

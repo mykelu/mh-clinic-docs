@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Current branch configuration, drafts and confirmed saves
+
+- Added four Branch administrator guides with thirty-three reviewed native captures: current configuration read/reload, Back to draft with retained unsent fields and confirmed discard, a confirmed public-profile save and an independently confirmed booking-rule save.
+- The exact account has one explicit fictional branch grant and a real verified sign-in. Reads and the unsent-draft task create no configuration submission or recorded save. Native Confirm reviewed save requests have matched receipts, newer revisions and reopened retained values after reload. The two actual commands retain their entered reasons; a new editor’s reason field is empty.
+- The public-profile example changes only fictional name/address, leaves phone empty and uses keep-logo with no existing logo. Public email, logo upload/removal, phone edits and public-portal rendering are not demonstrated. The policy example retains PHP currency and saves 1-hour lead, 14-day horizon, 2-hour online and 3-hour in-clinic cancellation notices.
+- The existing grant, other branches’ profiles/policies and existing appointments stay unchanged; no appointment or clinical submission occurs. Booking/cancellation outcomes, invalid/rejected saves, revision conflicts, account changes, uncertain outcomes and recovery remain separate tasks. The observed native discard dialog is not pictured.
+- Mapped the two generic branch-configuration candidates to the actual current-read and profile-save tasks; the unsaved-draft lifecycle and policy save add two variants. Consolidations preserve 378 source entries across 279 checked tasks. The library has 687 checked decks and 2,341 reviewed captures; the expanded 1,510-path plan retains 823 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Added Persona Guide 16 and linked the authentication guide, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`325d8ee`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/325d8ee).
+
 ## 1 December 2026: Exact Branch administrator authentication
 
 - Added six independently captured Branch administrator authentication guides and thirty-eight reviewed native captures: authenticator enrollment, inline password verification, the offered passkeys-purpose identity recheck, virtual passkey registration, native passkey sign-in and confirmed removal.

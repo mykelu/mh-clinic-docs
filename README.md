@@ -174,6 +174,8 @@ Five HMO scheduler guides check password access to one assigned program, the aut
 
 Six Branch administrator guides separate authenticator enrollment, the inline password challenge, the offered passkeys-purpose identity recheck, and virtual passkey registration, sign-in and removal. This exact account has one explicit branch grant; native verified sessions retain the same assigned branch and leave its grant and configuration unchanged.
 
+Four Branch administrator configuration guides check current read/reload, returning a review to an unsaved draft and confirmed discard, and actual separately confirmed public-profile and booking-rule saves. Matched native receipts, retained reopened values and unchanged other branches, appointments and grant are checked for one explicitly assigned fictional branch.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -214,6 +216,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [13 · Platform Administrator Clinical Review](personas/13-platform-administrator-clinical-review.md)
 - [14 · Platform Company Administrator Access](personas/14-platform-company-administrator-access.md)
 - [15 · Branch Administrator Authentication](personas/15-branch-administrator-authentication.md)
+- [16 · Branch Configuration](personas/16-branch-configuration.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

@@ -5870,6 +5870,44 @@
         "variant": "action"
       },
       "reason": "Generic authentication candidates are mapped to the actual HMO-only account flow: no required authenticator or fabricated MFA receipt, direct setup-address return to the assigned workspace, actual offered sign-out/fresh-password recheck, and native virtual-passkey registration. Separate guides check passkey sign-in and confirmed removal/session revocation. One owned contract grant remains unchanged; clinical and HMO request writes are absent. Device prompts and authenticator enrollment are not pictured."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9d86b397ba0faaa4f2db",
+          "route": "/branch-administration",
+          "feature": "Branch administration",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration",
+        "feature": "Read and reload the current configuration for your assigned branch",
+        "variant": "review"
+      },
+      "reason": "The generic branch-configuration candidate becomes a checked exact-role current read/reload or a native reviewed public-profile save. Separate guides distinguish returning to an unsaved draft and discarding it from a confirmed save, and independently confirm a booking-policy save. Only one assigned synthetic branch is returned; real MFA/session checks, matched receipts, reopened retained values, two real recorded commands and unchanged other branches/appointments/grant are checked. No logo upload/removal, public email edit, phone edit, public-portal rendering, actual booking/cancellation outcome, permission delegation, rejected save or unknown-outcome recovery is inferred. Other branch-configuration pages remain pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d4a59c2ea52d5a01023c",
+          "route": "/branch-administration",
+          "feature": "Review change — Branch administration",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration",
+        "feature": "Save a reviewed branch public profile without replacing a logo",
+        "variant": "action"
+      },
+      "reason": "The generic branch-configuration candidate becomes a checked exact-role current read/reload or a native reviewed public-profile save. Separate guides distinguish returning to an unsaved draft and discarding it from a confirmed save, and independently confirm a booking-policy save. Only one assigned synthetic branch is returned; real MFA/session checks, matched receipts, reopened retained values, two real recorded commands and unchanged other branches/appointments/grant are checked. No logo upload/removal, public email edit, phone edit, public-portal rendering, actual booking/cancellation outcome, permission delegation, rejected save or unknown-outcome recovery is inferred. Other branch-configuration pages remain pending."
     }
   ]
 }

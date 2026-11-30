@@ -68684,5 +68684,929 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e237da5d4cc214b8b42cf33f5bec277873759037b318bd5bbcc0c47656569550",
+    "alt": "Branch administration identifies the current configuration workspace.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6647a2aafccdea018c07bedf5f8e79549685c406022054b0037350ce99372bf5",
+    "alt": "The exact Training branch heading identifies this account’s one explicit assignment.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 1
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-profile-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "312b76f710c41f4ca15f84d31f5f93ec41cb132f937fcf0284c81b67f81145ab",
+    "alt": "The starting public profile name matches the internal training branch name.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-policy-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad18b06bfa12346b6352eed746bc54fdf5b6a544f8cc1f1c50ab6275063d6b97",
+    "alt": "The starting booking summary shows 24h minimum notice, 30 days ahead and Philippine peso (PHP) currency.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 2
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5cc55dd41f22550e125d5b8bd2497025f5fb110f9e73b684b17bc8a6e86d8a9",
+    "alt": "Reload current configuration is the native read action; it does not confirm a save.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 3
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-view-retained-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6647a2aafccdea018c07bedf5f8e79549685c406022054b0037350ce99372bf5",
+    "alt": "The same assigned branch remains after the native reload and unchanged-value check.",
+    "guide_features": [
+      "Read and reload the current configuration for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the current configuration for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the current configuration for your assigned branch": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "776ef29000a9ea3a90f81a9c6021f675248de55723d2e454d9ea314ecfd2638e",
+    "alt": "The profile editor identifies the intended training branch.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 0
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-filled-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6676c70dd01c2eff1bcbb14b2db3b71a800596e1abd5d103493d2fae1e3e7c82",
+    "alt": "The fictional public name, address and reason are entered as an unsent draft; contact phone remains empty and no logo is uploaded.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 1
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "85179cec5ee61ecac1dc2beee6c1429aa44ba33b554eb4ef814ac12019afa1a9",
+    "alt": "Review profile change shows the branch and reviewed revision with Confirm reviewed save and Back to draft; no save is submitted by this task.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 2
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-back-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "30f361d9399d27c1e1f7263ea62a60e607512d4c2fb02bbd458fb39cd5e5979a",
+    "alt": "Back to draft is the actual offered control for returning to the editor without saving.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 0
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-returned-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "207bdbd3c39f87a399fd0eda73ae3971cbcc3a6f5b1e588d9285b22740513216",
+    "alt": "The same fictional public name, address and reason remain after Back to draft.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 3
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f70a0c7c0d5e1dcd0213514dc546af04c8e828aca4bb99d7d96f96948a8c2c02",
+    "alt": "The fictional Change reason remains in the unsaved draft; it is not a recorded save reason.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 0
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-reloaded-profile-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "312b76f710c41f4ca15f84d31f5f93ec41cb132f937fcf0284c81b67f81145ab",
+    "alt": "After the observed confirmed discard/reload, the original stored public profile name remains.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 0
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-draft-retained-branch-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6647a2aafccdea018c07bedf5f8e79549685c406022054b0037350ce99372bf5",
+    "alt": "The assigned branch stays the same after discarding the unsent draft.",
+    "guide_features": [
+      "Return from profile review to an unsaved draft"
+    ],
+    "guide_steps": {
+      "Return from profile review to an unsaved draft": 0
+    },
+    "guide_phases": {
+      "Return from profile review to an unsaved draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "312b76f710c41f4ca15f84d31f5f93ec41cb132f937fcf0284c81b67f81145ab",
+    "alt": "The original training public name is checked before the distinct confirmed-save task.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0861d1e98d94c649b9dc848c519824d5b78536d13fa570ac25b8ab53f1a2400e",
+    "alt": "Edit profile opens the native public profile editor before the fictional change.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-fields-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0205f58a259eae104727567209be4dc79064c1976995200f36d435dc5ac74691",
+    "alt": "The fictional public name, address and change reason are entered; phone is empty and the absent logo is not replaced.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 1
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "85179cec5ee61ecac1dc2beee6c1429aa44ba33b554eb4ef814ac12019afa1a9",
+    "alt": "Review profile change identifies the intended branch and reviewed revision before confirmation.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 2
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "75ef3fdb021fd2ef7346a1bb870fc59d91bef50bdee14eee0633e49bd4219c2c",
+    "alt": "Confirm reviewed save is the native action that submits the reviewed public profile change.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "55123f8cd1e25b1fb2a162f0d70e5bc97037c6e7b2e29ab434692f6db2edbeb4",
+    "alt": "The exact native notice states that the save receipt is verified and current branch revision matches.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-current-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5461e10bc9435cddd011d51aa165ed455719df71026904ea376d528d2c3156a7",
+    "alt": "The current branch card displays the saved fictional public name.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "671737612f25988b6a58588bac93ebf2d73099257cd862b43347e90d32cf0fcd",
+    "alt": "After page reload, the branch card retains the new public name and fictional address, with its existing booking summary unchanged.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 3
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-reopened-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3a3f9be21c49e624433c11175ba2180c01f5f1965472b86eaa2c7d4fdd9b38d0",
+    "alt": "Reopening Edit profile after reload retains the saved name and address; Change reason is empty for a new edit.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-profile-reopened-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e51c94e9fb486618669bc18e2c0d827c5dcb2be9debb9b3b4dcd2b8b4719aef",
+    "alt": "The saved fictional Public name remains in the reopened editor.",
+    "guide_features": [
+      "Save a reviewed branch public profile without replacing a logo"
+    ],
+    "guide_steps": {
+      "Save a reviewed branch public profile without replacing a logo": 0
+    },
+    "guide_phases": {
+      "Save a reviewed branch public profile without replacing a logo": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-before-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad18b06bfa12346b6352eed746bc54fdf5b6a544f8cc1f1c50ab6275063d6b97",
+    "alt": "The starting booking summary is checked before the booking-rule save.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "292fe055f15cefa8dafad15100c165e110f6dfb0be76a0741d2db5ec1b55eabc",
+    "alt": "Edit booking rules opens the native notice, horizon, currency and reason controls.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-fields-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "587424a26a8b169e928ca333e9f04f84b490e8cb327d78baa9a990a1efa44580",
+    "alt": "The fictional booking-rule draft contains 1-hour minimum notice, 14-day horizon, 2-hour online and 3-hour in-clinic cancellation notices, PHP currency and an entered reason.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 1
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1883dcc65da8cb65a1223aded87750ed0918d414db6f701a22f64606c3bc3a13",
+    "alt": "Review booking rules change identifies the intended branch and reviewed revision before confirmation.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 2
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "75ef3fdb021fd2ef7346a1bb870fc59d91bef50bdee14eee0633e49bd4219c2c",
+    "alt": "Confirm reviewed save submits the reviewed booking-rule change.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "55123f8cd1e25b1fb2a162f0d70e5bc97037c6e7b2e29ab434692f6db2edbeb4",
+    "alt": "The exact native notice confirms a verified receipt and matching current branch revision.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-current-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3610948cbc8f712628478d14e7c8c91986a24fb871fe95c29758b36833766057",
+    "alt": "The current card shows the saved 1h minimum notice, 14 days ahead and PHP currency.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3610948cbc8f712628478d14e7c8c91986a24fb871fe95c29758b36833766057",
+    "alt": "The same booking summary remains after page reload.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 0
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-configuration-core-policy-reopened-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fb6f5a4fbe91f8224d402b2e659b64da00aa4f1fa777e44f4fff7b6055e5c875",
+    "alt": "Reopening the booking editor retains all four saved values and PHP currency; Change reason is empty for a new edit.",
+    "guide_features": [
+      "Save reviewed branch booking rules and check retained values"
+    ],
+    "guide_steps": {
+      "Save reviewed branch booking rules and check retained values": 3
+    },
+    "guide_phases": {
+      "Save reviewed branch booking rules and check retained values": [
+        "action"
+      ]
+    },
+    "layout": "split"
   }
 ]

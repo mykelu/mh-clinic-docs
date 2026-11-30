@@ -789,6 +789,14 @@ The [checked HMO-only account](manuals/01-getting-started-and-mfa.md#checked-hmo
 
 No. The [checked Branch administrator account](personas/15-branch-administrator-authentication.md) has one existing explicit branch grant, and the native authentication tasks preserve that grant and branch configuration. The six guides distinguish authenticator setup, inline password verification, the passkeys-purpose identity recheck and virtual passkey registration/sign-in/removal; configuration edits, delegation and clinical work are separate tasks.
 
+## Is Review change or Back to draft a saved branch configuration?
+
+No. In the [checked branch configuration tasks](personas/16-branch-configuration.md), **Back to draft** retains entered fields without a save request, and a confirmed discard/reload leaves the original profile. The separate confirmed-save tasks use **Confirm reviewed save**, check the native verified receipt notice and reopen retained values after reload.
+
+## Do the booking-rule examples demonstrate a new booking or cancellation?
+
+The [booking-rule task](personas/16-branch-configuration.md#4-confirm-a-booking-rule-save) checks saved configuration and unchanged existing appointments in the synthetic example. No appointment is created, confirmed or cancelled; booking eligibility, cancellation outcomes and uncertain-save recovery need separate checks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

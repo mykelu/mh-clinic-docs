@@ -8,7 +8,7 @@
 
 These examples use a distinct **Branch administrator** account with one existing `branch_administrator` grant for an explicit branch. They add no company-wide administrator role or clinical qualification. The signed-in destination is **Branch administration** at `/branch-administration`, where the heading for the assigned branch is checked after sign-in and reload.
 
-The web flow requires [multi-factor authentication (MFA)](../GLOSSARY.md) for this account. Authentication does not create its branch grant, edit configuration, delegate access or establish clinical authority. The configuration, services, locations, intake, formulary and team-access workflows need their own checked task guides.
+The web flow requires [multi-factor authentication (MFA)](../GLOSSARY.md) for this account. Authentication does not create its branch grant, edit configuration, delegate access or establish clinical authority. The separate [Branch Configuration guide](16-branch-configuration.md) checks current reads, unsaved profile drafts and confirmed profile/booking-rule saves. Services, locations, intake, formulary and team-access workflows remain separate.
 
 ## 2. Enroll an authenticator when setup is requested
 
@@ -47,4 +47,4 @@ Real device/chooser/biometric screens and the observed removal confirmation dial
 
 ---
 
-← Previous: [Platform Company Administrator Access](14-platform-company-administrator-access.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Platform Company Administrator Access](14-platform-company-administrator-access.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Configuration](16-branch-configuration.md) →

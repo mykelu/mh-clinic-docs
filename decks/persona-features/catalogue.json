@@ -173,7 +173,7 @@
     ],
     "branch-administrator": [
       "Branch administrator",
-      "personas/15-branch-administrator-authentication.md",
+      "personas/16-branch-configuration.md",
       "your existing explicitly granted branch"
     ]
   },
@@ -36620,6 +36620,218 @@
         "Branch administration"
       ],
       "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-configuration-core-view",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/16-branch-configuration.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration",
+      "feature": "Read and reload the current configuration for your assigned branch",
+      "area": "Current branch configuration, unsaved drafts and confirmed saves",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the assigned branch heading",
+        "Read the current profile and booking summary",
+        "Reload and check the same branch values"
+      ],
+      "steps": [
+        "Open Branch administration and check the heading for the branch you intend to inspect. This synthetic example has exactly one explicit branch assignment. Reading this page does not grant a different branch or clinical access.",
+        "Read the public profile name and booking summary on that branch’s card. In this starting example, the public name matches the training branch name and the summary shows 24h minimum notice, 30 days ahead and Philippine peso (PHP) currency. Those are this example’s current values, not instructions to change your own branch.",
+        "Select Reload current configuration. Check the same assigned branch and unchanged current values. No editor, review or confirmed save is used by this read task. Editing profile or booking rules has its own short guide."
+      ],
+      "result": "The native current-configuration read and Reload current configuration retain this account’s one assigned branch and original profile/booking values. No configuration submission or recorded save command is created by these reads. The existing grant stays unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch and no clinical role. This task reads current values; it does not demonstrate editing, permission changes or booking an appointment.",
+      "ui_labels": [
+        "Branch administration",
+        "Reload current configuration",
+        "Edit profile",
+        "Edit booking rules",
+        "Public name",
+        "Public address (optional)",
+        "Contact phone (optional)",
+        "Change reason",
+        "Review change",
+        "Review profile change",
+        "Review booking rules change",
+        "Back to draft",
+        "Confirm reviewed save",
+        "Minimum notice (hours)",
+        "Booking horizon (days)",
+        "Online cancellation notice (hours)",
+        "In-clinic cancellation notice (hours)",
+        "Currency"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-configuration-core-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/16-branch-configuration.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration",
+      "feature": "Return from profile review to an unsaved draft",
+      "area": "Current branch configuration, unsaved drafts and confirmed saves",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional profile draft and review it",
+        "Choose Back to draft on the review",
+        "Check retained draft fields, then discard if intended"
+      ],
+      "steps": [
+        "On the intended branch card, select Edit profile. Enter a fictional Public name, Public address and Change reason, leaving contact phone empty and the logo unchanged in this example. Select Review change. These entered values are still an unsaved draft.",
+        "On Review profile change, check the branch and reviewed revision. Select Back to draft. The Confirm reviewed save control is not used in this task, and no save request or recorded command is created.",
+        "Check that the entered public name, address and reason remain in the editor. To discard this unsent draft, select Reload current configuration and confirm the native discard prompt. The prompt is observed but not pictured. Check the original branch profile remains; this discard does not save the draft."
+      ],
+      "result": "Back to draft returns the exact entered fields to the editor without submitting them. A later confirmed discard/reload removes that unsent draft and retains the original stored profile and booking values. No save command is recorded; the branch grant remains unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch and no clinical role. The native discard dialog is observed but not pictured. Returning to a draft and discarding it are not a confirmed save.",
+      "ui_labels": [
+        "Branch administration",
+        "Reload current configuration",
+        "Edit profile",
+        "Edit booking rules",
+        "Public name",
+        "Public address (optional)",
+        "Contact phone (optional)",
+        "Change reason",
+        "Review change",
+        "Review profile change",
+        "Review booking rules change",
+        "Back to draft",
+        "Confirm reviewed save",
+        "Minimum notice (hours)",
+        "Booking horizon (days)",
+        "Online cancellation notice (hours)",
+        "In-clinic cancellation notice (hours)",
+        "Currency"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-configuration-core-profile",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/16-branch-configuration.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration",
+      "feature": "Save a reviewed branch public profile without replacing a logo",
+      "area": "Current branch configuration, unsaved drafts and confirmed saves",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Edit the intended branch public profile",
+        "Review the branch change and confirm the save",
+        "Check the verified notice and retained profile values"
+      ],
+      "steps": [
+        "On the intended branch card, select Edit profile. Enter the fictional Public name, Public address and Change reason. This example leaves Contact phone empty and uses the keep-logo action with no existing logo; it does not upload or remove a logo.",
+        "Select Review change. Check Review profile change, the intended branch and reviewed revision. Select Confirm reviewed save only for those intended values. Entering fields or reaching review alone does not save them.",
+        "Check the native Save receipt verified; current branch revision matches notice and current public name. Reload the page, reopen Edit profile and check the retained public name and address. Change reason is empty for a new edit. The internal branch heading stays the same."
+      ],
+      "result": "The native confirmed save has a matching receipt and a newer profile revision. The changed public name and address remain after reload and reopening. The reason is retained in the recorded command; the new-edit reason field is empty. Phone remains empty, no logo is present, booking rules and other branches stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch and no clinical role. Only the public name/address change with an entered reason is demonstrated. Phone editing, logo upload/removal, public email, public-portal rendering and rejected/unknown saves are separate tasks.",
+      "ui_labels": [
+        "Branch administration",
+        "Reload current configuration",
+        "Edit profile",
+        "Edit booking rules",
+        "Public name",
+        "Public address (optional)",
+        "Contact phone (optional)",
+        "Change reason",
+        "Review change",
+        "Review profile change",
+        "Review booking rules change",
+        "Back to draft",
+        "Confirm reviewed save",
+        "Minimum notice (hours)",
+        "Booking horizon (days)",
+        "Online cancellation notice (hours)",
+        "In-clinic cancellation notice (hours)",
+        "Currency"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-configuration-core-policy",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/16-branch-configuration.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration",
+      "feature": "Save reviewed branch booking rules and check retained values",
+      "area": "Current branch configuration, unsaved drafts and confirmed saves",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Edit the intended branch booking rules",
+        "Review the exact branch change and confirm",
+        "Reload and reopen to check the saved values"
+      ],
+      "steps": [
+        "On the intended branch card, select Edit booking rules. This fictional example enters Minimum notice 1 hour, Booking horizon 14 days, Online cancellation notice 2 hours and In-clinic cancellation notice 3 hours, keeps Philippine peso (PHP) currency and enters Change reason. Use your own intended values.",
+        "Select Review change. Check Review booking rules change, the intended branch and reviewed revision, then select Confirm reviewed save. The form and review are not themselves a saved policy.",
+        "Check the native verified-save notice and current booking summary. Reload and reopen Edit booking rules to check all four saved notice/horizon values and PHP currency. The new-edit Change reason is empty. The profile and existing branch grant stay unchanged."
+      ],
+      "result": "A matched native receipt records a newer booking-policy revision. Reload and reopening retain the four entered values and PHP currency; the reason remains in the recorded command. The profile, other branches and existing appointments remain unchanged in this synthetic check. No appointment is created, confirmed or cancelled by this task.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch and no clinical role. This example saves configuration only. It does not demonstrate new booking eligibility, cancellation outcomes, currency conversion, rejected saves or unknown-outcome recovery.",
+      "ui_labels": [
+        "Branch administration",
+        "Reload current configuration",
+        "Edit profile",
+        "Edit booking rules",
+        "Public name",
+        "Public address (optional)",
+        "Contact phone (optional)",
+        "Change reason",
+        "Review change",
+        "Review profile change",
+        "Review booking rules change",
+        "Back to draft",
+        "Confirm reviewed save",
+        "Minimum notice (hours)",
+        "Booking horizon (days)",
+        "Online cancellation notice (hours)",
+        "In-clinic cancellation notice (hours)",
+        "Currency"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP"
+      ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
