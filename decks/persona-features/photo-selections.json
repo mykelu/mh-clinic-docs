@@ -71568,5 +71568,929 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4c5d5ee7dfd924c7bb545ca26075a91f0bb0a2e556b5848ae3a376a0b949a94d",
+    "alt": "Consent and intake identifies the separate-document administration workspace.",
+    "guide_features": [
+      "Read and reload an unpublished branch consent definition"
+    ],
+    "guide_steps": {
+      "Read and reload an unpublished branch consent definition": 0
+    },
+    "guide_phases": {
+      "Read and reload an unpublished branch consent definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-view-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "68ba90ca1eb99efa885411e19e5b7188e131420b8d438f26091b8dc4f6ef5db4",
+    "alt": "The exact fictional assigned branch and Consent heading identify the selected document.",
+    "guide_features": [
+      "Read and reload an unpublished branch consent definition"
+    ],
+    "guide_steps": {
+      "Read and reload an unpublished branch consent definition": 1
+    },
+    "guide_phases": {
+      "Read and reload an unpublished branch consent definition": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-view-unpublished-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ff64c66a277461af8061e4130a15e3e1a118dc8723300af22afe002e7982f6c",
+    "alt": "The native message says no current published version exists and clients will not receive an unpublished draft.",
+    "guide_features": [
+      "Read and reload an unpublished branch consent definition"
+    ],
+    "guide_steps": {
+      "Read and reload an unpublished branch consent definition": 2
+    },
+    "guide_phases": {
+      "Read and reload an unpublished branch consent definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-view-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0eae51ba1d038b5bba0a277b8049450693cdd1db30185f0f89a9f9b6c6682acc",
+    "alt": "Reload current document is the native read action.",
+    "guide_features": [
+      "Read and reload an unpublished branch consent definition"
+    ],
+    "guide_steps": {
+      "Read and reload an unpublished branch consent definition": 3
+    },
+    "guide_phases": {
+      "Read and reload an unpublished branch consent definition": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-view-retained-unpublished-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab43811afc79efaaa2a384d23a64f16bafa20a7ecabc722c3b34515da54b20b",
+    "alt": "The same unpublished consent state remains after native reload.",
+    "guide_features": [
+      "Read and reload an unpublished branch consent definition"
+    ],
+    "guide_steps": {
+      "Read and reload an unpublished branch consent definition": 0
+    },
+    "guide_phases": {
+      "Read and reload an unpublished branch consent definition": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "34b82014ea2dd9de3ab80c71877eb70de52df4f3e8c9350bd02c659f894f9367",
+    "alt": "The fictional title is entered as an unsent consent draft.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 1
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5f55d155f6e970da0f91606b4215d37926b9be21840e97d81cc97d5e5e93d94",
+    "alt": "Review draft save shows the intended Consent document, fictional rendered content and unsent reason.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1e824b93cb6c622dbc6934a02274b23b9cb44a1135f0796be00ddf77d5848d5",
+    "alt": "Back to draft is the actual offered control for returning without confirming the draft save.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 2
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-retained-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a97ec63243b495ef9bb5ad613224cabc7c252ac9e93b03b1e876029867a9df0",
+    "alt": "The entered fictional consent title remains after Back to draft.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 3
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f304806d17e28d83f1fdea49667ddf176d75e3f3565aa74d1e5b7ba5f7948310",
+    "alt": "The fictional reason remains in the unsent editor; no save is recorded.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-draft-discard-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab43811afc79efaaa2a384d23a64f16bafa20a7ecabc722c3b34515da54b20b",
+    "alt": "After the observed confirmed discard/reload, the original unpublished consent state remains.",
+    "guide_features": [
+      "Return a reviewed consent draft to the editor and discard it unsent"
+    ],
+    "guide_steps": {
+      "Return a reviewed consent draft to the editor and discard it unsent": 0
+    },
+    "guide_phases": {
+      "Return a reviewed consent draft to the editor and discard it unsent": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac38e1eb4686f7a460f4f230ae71de1f5ee5cde610a9a5791a82b4975f4671ea",
+    "alt": "The fictional consent title is entered for the intended branch.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 1
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-introduction-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "791c1558ca5608cec5a814c5872f6cadf33872dd97a06b147f6807d704f8a015",
+    "alt": "The introduction identifies this definition as synthetic training content.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22e20abffec5664054d7752292f40fdebf8175e1a225731671a6fa3b8ee4b04d",
+    "alt": "The fictional document content explicitly says it is not a consent agreement or clinic policy.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b68a6e272bf9c78c849dee4fb4ccdb9aa942020581143f3a00ce7ba57afa445",
+    "alt": "A fictional change reason is entered for the separate confirmed draft save.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3a9e226e3d66fb31ff7bc5129f04edf7571100c2da47ea882cb8d6766d154526",
+    "alt": "Review draft save previews the actual fictional content and states that this action saves a draft only.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aa0848bac800b521e237ff4cacfb4acfed49bd0f751f1875ae97eedec53ebc16",
+    "alt": "Confirm draft save submits the reviewed definition without publication.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 2
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ec9fa65cbb012691b7f221b6e6eda8e22eb8fda1f560440e5d688cbb6ea5066e",
+    "alt": "The native notice verifies the draft-save receipt and matching current document revision.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ecc8c88bc27ce6a0bcc9bbe9e4d9e950323793858b501887a13419770d37c010",
+    "alt": "Draft version 1 is listed after the confirmed save.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-draft-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8dfd00d359ec3e8f2cf40c124e9da222260ad65058df0ae8439c564e4c8a39f1",
+    "alt": "The saved fictional title is explicitly marked not published.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-retained-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "068c80545ead004b2522060ccb4e9fd6665233c14659364831bfe160ca0f2f53",
+    "alt": "After page reload, Preview saved draft renders the retained fictional title, introduction and content.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 3
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-save-reopened-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dde7aec6898f8916cb240705a74570237158dc7e2a6baf268028b73690f76814",
+    "alt": "Reopening Edit draft after reload retains the saved fictional title.",
+    "guide_features": [
+      "Save a reviewed consent draft without publishing it"
+    ],
+    "guide_steps": {
+      "Save a reviewed consent draft without publishing it": 0
+    },
+    "guide_phases": {
+      "Save a reviewed consent draft without publishing it": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-start-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dde7aec6898f8916cb240705a74570237158dc7e2a6baf268028b73690f76814",
+    "alt": "The saved fictional consent title is checked before publication.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 1
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c9283d99fc77af4b999681b7d3f4c35b6b86e852eea72f704420f960c475f859",
+    "alt": "PUBLISH is entered exactly in the native Publication confirmation field.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f36c9185a808340eb9dcaa6290dadf9377d8040499d351816adcc498c92af97",
+    "alt": "Review publication shows the exact branch, Consent document, fictional rendered content and publication reason.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba16512d2c675d8ab69f81b0d04e874d8612bc0025129f2388a3d03224efa727",
+    "alt": "Confirm publication is the native action for publishing the reviewed fictional version.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 2
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ec9fa65cbb012691b7f221b6e6eda8e22eb8fda1f560440e5d688cbb6ea5066e",
+    "alt": "The native verified receipt notice confirms the current document revision matches the publication result.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "29bca7ab30fb0983e40fe072f102674cf98b165cc325c1377c21dc2fe1da3e72",
+    "alt": "Published version 1 is listed after explicit confirmation.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "68d330c59d738e1d2adc4747bc4b761942c498a1bc186bc17dba8facc7290b05",
+    "alt": "The published definition displays the fictional publication reason.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "beacbb14418b0a702f7077c14edd676a23dcdfcfd3b5b70de53da3987db6926b",
+    "alt": "Preview published document renders the actual fictional consent definition after publication.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "03b509a465539619e18b78c232e045da40093339e3f4591da3bc05698bb5cec9",
+    "alt": "Published version 1 remains after page reload.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 3
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-retained-preview-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "068c80545ead004b2522060ccb4e9fd6665233c14659364831bfe160ca0f2f53",
+    "alt": "After reload, the native published preview retains the fictional title, introduction and content.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-consent-core-publish-retained-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/client-forms",
+    "guide_routes": [
+      "/branch-administration/client-forms"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6358c97003e201788a653ba2298c59672269fdfa4f10db50ed08d9d4e374cf34",
+    "alt": "The exact fictional training content remains in the published preview after reload.",
+    "guide_features": [
+      "Publish a reviewed consent version and check retained content"
+    ],
+    "guide_steps": {
+      "Publish a reviewed consent version and check retained content": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed consent version and check retained content": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

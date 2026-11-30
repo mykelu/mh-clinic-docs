@@ -44,6 +44,8 @@ The five tasks use one actual assigned-branch identity with native password/auth
 
 The default Online definition, other branches’ locations, existing appointment rows, availability rules, calendar blocks and grant remain unchanged. The owned branch has no linked appointments; no appointment is created or rescheduled. Rooms, equipment, professional assignments, resource-booking effects, actual booking/future-selection exclusion, reactivation, incompatible code changes, invalid/rejected/conflicting saves and uncertain-save recovery require separate checked tasks. The observed discard prompt and private authentication values are not pictured.
 
+The separate [Branch Consent guide](19-branch-consent.md) checks consent drafts and explicit publication; it does not change location definitions or grant clinical access.
+
 ## 7. Short task guides
 
 - [Read and reload the default Online location for your assigned branch](../decks/persona-features/0696-branch-administrator-read-and-reload-the-default-online-location-for-your-assigned-branch.md)
@@ -54,4 +56,4 @@ The default Online definition, other branches’ locations, existing appointment
 
 ---
 
-← Previous: [Branch Services](17-branch-services.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Services](17-branch-services.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Consent](19-branch-consent.md) →

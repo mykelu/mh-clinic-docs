@@ -180,6 +180,8 @@ Five Branch administrator service guides check an empty catalog read/reload, an 
 
 Five Branch administrator location guides check the default Online read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed physical-location create, name/time-zone edit and archive. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; its default Online definition, other branches, existing appointments, availability rules, calendar blocks and grant stay unchanged.
 
+Four Branch administrator consent guides distinguish initially unpublished read/reload, an unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication of the same version. Native previews, matched receipts and retained content/reasons are checked for one assigned fictional branch; intake, existing client answers/decisions, appointments and grant remain unchanged.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -223,6 +225,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [16 · Branch Configuration](personas/16-branch-configuration.md)
 - [17 · Branch Services](personas/17-branch-services.md)
 - [18 · Branch Locations](personas/18-branch-locations.md)
+- [19 · Branch Consent Drafts and Publication](personas/19-branch-consent.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

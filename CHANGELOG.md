@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Separate consent drafts and explicit publication
+
+- Added four Branch administrator consent guides and thirty-three reviewed native captures: initially unpublished read/reload, unsent review/back-to-draft/discard, confirmed unpublished draft save and explicit publication.
+- The exact account has one fictional branch grant, real native password/authenticator verification, no company-wide role and no clinical qualification. Two native submissions produce matched receipts and real recorded commands with reasons and newer document revisions. The unsent draft creates no submission or recorded command.
+- Native previews and reload/reopening retain the exact fictional title, introduction and content. The first save creates unpublished version 1; the separate PUBLISH/review/confirm action publishes that same template/version, records publication time/reason and leaves no draft. The content explicitly is not a real consent agreement or clinic policy.
+- Intake definitions, other branches’ templates/history, existing client intake answers and consent decisions, appointments and grant remain unchanged; no clinical submission or pathway variant is created. Client delivery/acceptance, legal/clinical review, superseding, intake workflows and invalid/rejected/conflicting/uncertain publication remain separate. The observed discard dialog is not pictured.
+- Mapped two generic consent/intake review and Create draft candidates to the actual Consent read/save tasks and added unsent/publication variants. Consolidations preserve 384 source entries across 285 checked tasks. The library has 701 checked decks and 2,444 reviewed captures; the expanded 1,518-path plan retains 817 pending Clinic candidates, including separate Intake-specific draft work. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Added Persona Guide 19 and linked location, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`54f0814`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/54f0814).
+
 ## 1 December 2026: Branch location definitions and reviewed activation
 
 - Added five Branch administrator location guides and thirty-five reviewed native captures: default Online read/reload, unsaved review/back-to-draft/discard and separately confirmed physical-location create, name/time-zone edit and archive.

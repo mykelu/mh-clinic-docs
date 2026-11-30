@@ -16031,6 +16031,98 @@
     "exported": true
   },
   {
+    "plan_key": "90e79ee71fc2a1d24106",
+    "id": "MHD-DCK-701",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate consent drafts and explicit reviewed publication",
+    "feature": "Read and reload an unpublished branch consent definition",
+    "route": "/branch-administration/client-forms",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0701-branch-administrator-read-and-reload-an-unpublished-branch-consent-definition.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c5fefbf40870c68348d4",
+    "id": "MHD-DCK-702",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate consent drafts and explicit reviewed publication",
+    "feature": "Return a reviewed consent draft to the editor and discard it unsent",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0702-branch-administrator-return-a-reviewed-consent-draft-to-the-editor-and-discard-it-unsent.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1fc8dc1f407a1ee57c6c",
+    "id": "MHD-DCK-703",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate consent drafts and explicit reviewed publication",
+    "feature": "Save a reviewed consent draft without publishing it",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0703-branch-administrator-save-a-reviewed-consent-draft-without-publishing-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1688cfa6caf2f4f9a5b4",
+    "id": "MHD-DCK-704",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Separate consent drafts and explicit reviewed publication",
+    "feature": "Publish a reviewed consent version and check retained content",
+    "route": "/branch-administration/client-forms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0704-branch-administrator-publish-a-reviewed-consent-version-and-check-retained-content.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20051,58 +20143,6 @@
     "area": "Administration and configuration",
     "feature": "Preview only — Preview staff workspaces",
     "route": "/admin/workspace-preview",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1bcdd5ccaa1d2df6eec1",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Consent and intake",
-    "route": "/branch-administration/client-forms",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b90d58dc69e3e5552f2f",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Create draft — Consent and intake",
-    "route": "/branch-administration/client-forms",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

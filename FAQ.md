@@ -813,6 +813,14 @@ The [checked default location](personas/18-branch-locations.md#1-check-the-assig
 
 The [checked name/time-zone edit](personas/18-branch-locations.md#4-edit-name-and-time-zone-with-code-unchanged) retains its new `UTC` value after reload and reopening, while existing appointment rows, availability rules and calendar blocks stay unchanged. Its synthetic location has no linked appointments, so linked-location rescheduling and incompatible code changes need separate evidence.
 
+## Is a saved consent draft already published?
+
+No. The [checked draft save](personas/19-branch-consent.md#3-confirm-an-unpublished-draft-save) retains **Draft version 1**, marked **not published**, after reload. Publication is a separate review with `PUBLISH` confirmation and **Confirm publication**.
+
+## Does publishing a consent definition prove client acceptance?
+
+The [checked publication](personas/19-branch-consent.md#4-explicitly-publish-the-reviewed-version) retains the fictional version and content after reload, while existing client consent decisions stay unchanged. Client delivery/acceptance and legal or clinical review are separate; confirm real wording with the clinic’s responsible reviewers, a lawyer or the Data Protection Officer (DPO).
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

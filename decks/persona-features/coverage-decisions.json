@@ -5984,6 +5984,44 @@
         "variant": "action"
       },
       "reason": "The generic location candidates become a checked exact-role default Online read/reload and actual reviewed physical-location creation. Separate guides retain an unsent draft then discard it, edit name/time zone with code unchanged, and archive. Native verified identity, one assigned branch, matched receipts and opaque revisions, three actual recorded commands/reasons and retained reload/reopened values are checked. The default Online definition, other branches locations, existing appointments, availability rules, calendar blocks and grant stay unchanged. The owned branch has no linked appointments. No actual booking, linked-record rescheduling, incompatible code change, reactivation, deletion, resource-booking behavior, rejected save or unknown recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1bcdd5ccaa1d2df6eec1",
+          "route": "/branch-administration/client-forms",
+          "feature": "Consent and intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/client-forms",
+        "feature": "Read and reload an unpublished branch consent definition",
+        "variant": "review"
+      },
+      "reason": "The generic consent/intake review and Create draft candidates become checked exact-role Consent-only initial read/reload and actual confirmed unpublished draft save. Separate guides retain and discard an unsent consent review and explicitly publish the saved version. Native verified identity, one branch grant, two actual recorded commands with matched receipts/revisions/reasons and retained version/content after reload are checked. Intake definitions, other branches templates/history, existing client intake answers, consent decisions, appointments and grant stay unchanged. No client delivery/acceptance, legal or clinical approval, pathway variants, superseding, rejected/conflicting publication or unknown recovery is inferred. The separate Review draft save candidate stays pending for Intake-specific work."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b90d58dc69e3e5552f2f",
+          "route": "/branch-administration/client-forms",
+          "feature": "Create draft — Consent and intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/client-forms",
+        "feature": "Save a reviewed consent draft without publishing it",
+        "variant": "action"
+      },
+      "reason": "The generic consent/intake review and Create draft candidates become checked exact-role Consent-only initial read/reload and actual confirmed unpublished draft save. Separate guides retain and discard an unsent consent review and explicitly publish the saved version. Native verified identity, one branch grant, two actual recorded commands with matched receipts/revisions/reasons and retained version/content after reload are checked. Intake definitions, other branches templates/history, existing client intake answers, consent decisions, appointments and grant stay unchanged. No client delivery/acceptance, legal or clinical approval, pathway variants, superseding, rejected/conflicting publication or unknown recovery is inferred. The separate Review draft save candidate stays pending for Intake-specific work."
     }
   ]
 }

@@ -37353,6 +37353,214 @@
         "UTC"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consent-core-view",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/19-branch-consent.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Read and reload an unpublished branch consent definition",
+      "area": "Separate consent drafts and explicit reviewed publication",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the branch and Consent selection",
+        "Read the current publication state",
+        "Reload and check the same consent state"
+      ],
+      "steps": [
+        "Open Consent and intake and check the exact assigned branch heading and Consent document selection. This fictional account has one branch grant and no company-wide or clinical role. Consent and intake remain separate documents.",
+        "Read No current published version. Clients will not receive an unpublished draft. This starting example has neither a saved consent draft nor a published version. Merely opening Create draft does not establish a saved definition.",
+        "Select Reload current document. Check the same branch and unchanged unpublished state. No editor, reviewed save or confirmed publication is used by this read."
+      ],
+      "result": "The native assigned-branch directory and empty consent definition remain unchanged after reload. No document submission or recorded save occurs. Intake, existing client answers and consent decisions, appointments and the grant remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This task checks an initially unpublished consent definition only. Intake, client delivery/acceptance and legal or clinical review are separate tasks.",
+      "ui_labels": [
+        "Consent and intake",
+        "Consent",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consent-core-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/19-branch-consent.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Return a reviewed consent draft to the editor and discard it unsent",
+      "area": "Separate consent drafts and explicit reviewed publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional consent draft",
+        "Review the draft save and choose Back to draft",
+        "Check retained fields and discard if intended"
+      ],
+      "steps": [
+        "Select Create draft for the intended branch’s Consent document. Enter a fictional Document title, Introduction, Document content and Change reason. Leave Publication confirmation empty; this example is interface-practice text, not a consent agreement or clinic policy.",
+        "Select Review draft save and check the branch, Consent label, content and reason. Select Back to draft instead of Confirm draft save. No save request is sent.",
+        "Check that the entered title, introduction, content and reason remain, with Publication confirmation still empty. To discard this unsent draft, select Reload current document and confirm its native discard prompt. The prompt is observed but not pictured. Check that the original unpublished state remains."
+      ],
+      "result": "Back to draft retains the entered consent fields without a submission. A later confirmed discard/reload removes that unsent draft and retains the original empty consent definition. No save command is recorded and the existing grant remains unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Returning to a draft and discarding it do not create a saved draft or publish a version. The native discard prompt is observed but not pictured.",
+      "ui_labels": [
+        "Consent and intake",
+        "Consent",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consent-core-save",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/19-branch-consent.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Save a reviewed consent draft without publishing it",
+      "area": "Separate consent drafts and explicit reviewed publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the fictional consent definition",
+        "Review and confirm the draft save",
+        "Reload, preview and reopen the saved draft"
+      ],
+      "steps": [
+        "Select Create draft on the intended branch’s Consent document. Enter the fictional Document title, Introduction, Document content and Change reason. This sample explicitly says it is training content, not a consent agreement or clinic policy. Leave Publication confirmation empty.",
+        "Select Review draft save. Check the branch, Consent label, rendered content and reason. Select Confirm draft save for those intended values. This action saves a draft only; the form and review alone do not save it.",
+        "Check Save receipt verified; the current catalog revision matches and Draft version 1, marked not published. Reload the page, open Preview saved draft and check the actual rendered content. Reopen Edit draft and check retained title, introduction and content; Change reason and Publication confirmation are empty for a new edit."
+      ],
+      "result": "A matched native receipt records an unpublished version 1 and a newer document revision. Reload and reopening retain the exact fictional definition. No published consent version exists at this stage. The reason remains in the recorded command; intake, existing client answers/decisions, other branches, appointments and grant stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Saving a draft is separate from publication. Client delivery, consent acceptance, legal/clinical review, intake fields, invalid inputs and uncertain outcomes are not demonstrated.",
+      "ui_labels": [
+        "Consent and intake",
+        "Consent",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-consent-core-publish",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/19-branch-consent.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/client-forms",
+      "feature": "Publish a reviewed consent version and check retained content",
+      "area": "Separate consent drafts and explicit reviewed publication",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the saved draft and enter publication confirmation",
+        "Review the complete publication and confirm",
+        "Reload and preview the published version"
+      ],
+      "steps": [
+        "Reopen Edit draft for the intended Consent document and check its retained fictional title and content. Enter a new Change reason and type PUBLISH exactly in Publication confirmation. The sample remains fictional interface-practice content, not an operational consent agreement.",
+        "Select Review publication. Check the target branch, Consent label, complete rendered content and reason. Select Confirm publication only for those intended values. Publication does not certify legal or clinical review; consult the clinic’s responsible reviewers before using real wording.",
+        "Check the verified receipt notice, Published version 1 and Publication reason. Open Preview published document. Reload the page, reopen that preview and check the same version and exact fictional content. This administrative publication does not demonstrate that a client received, read or accepted it."
+      ],
+      "result": "The native publication receipt matches the saved template and version 1, records a publication timestamp and a newer document revision. No draft remains. Reload retains the published definition and reason. Intake, existing client answers/consent decisions, other branches’ definitions, appointments and the branch grant remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This is publication of a fictional definition only. It does not establish client delivery/acceptance or legal/clinical review. Superseding a version, pathway intake variants, conflicts, rejected publication and unknown-outcome recovery need separate checked examples.",
+      "ui_labels": [
+        "Consent and intake",
+        "Consent",
+        "Document kind",
+        "Reload current document",
+        "Create draft",
+        "Edit draft",
+        "Document title",
+        "Introduction (Markdown)",
+        "Document content (Markdown)",
+        "Change reason",
+        "Publication confirmation",
+        "Review draft save",
+        "Confirm draft save",
+        "Back to draft",
+        "Review publication",
+        "Confirm publication",
+        "Preview saved draft",
+        "Preview published document"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"
