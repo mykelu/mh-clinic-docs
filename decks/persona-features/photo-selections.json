@@ -77544,5 +77544,901 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b7570ee1cdcf29130789f39df149a6fa5d39438fd0926eab6d28c7796e7c8dc6",
+    "alt": "Coordinator access is the branch workspace for existing staff delegation.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 1
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fc757ddd2d47b4df8b063be56f21c22951fc381ab9eb877d06127d686c14bd8c",
+    "alt": "The native explanation separates branch coordinator access from invitations and other roles.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 0
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-account-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "04844550f02d8471be0e0b74af40202b4e8c87b89c2178aa7b8c206bcc545e54",
+    "alt": "Staff account shows the existing fictional target and company; contact values are anonymized.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 0
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-mfa-warning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3fa2dffff581befeced4d9cd7cc49d751c933573f4e8ec7c107b9c12f833bcf9",
+    "alt": "The native warning requires target MFA enrollment and verification before using coordinator access.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 2
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fe8bde016141fd1c4ee61bffd2342a7d46a8ef3e1bf8cd11da6269fbeefcde2",
+    "alt": "The initial authorized branch has no active coordinator assignments.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 0
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-history-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "41171692c9bc4d0f6a87e3652b72870df4d14b9fbab6dbe164c32e430982d894",
+    "alt": "The scoped access history initially contains no recorded coordinator changes.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 0
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-read-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c4a5af59ff44da82a75bd2b484682f38454d0a88e961d3cc056260320ccb339",
+    "alt": "After reload the authorized branch still has no active coordinator assignments.",
+    "guide_features": [
+      "Read coordinator access in an assigned branch"
+    ],
+    "guide_steps": {
+      "Read coordinator access in an assigned branch": 3
+    },
+    "guide_phases": {
+      "Read coordinator access in an assigned branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d005d42176d55cf5123936080705336e54d92aef727b3f7277edc3d9b08f0a6a",
+    "alt": "The intended branch is checked only as an unsent local grant selection.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 1
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad62a546fd4bccbe2f2d15c28ed75334f61972aa6639d701ebb69325fe6062d1",
+    "alt": "The unsent review names the fictional account, company, Coordinator role, Grant action and branch.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 2
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0ccd51ca6ffd5f9e190dc208750064a77f9f4dda93db3970ec8b0a44d3bc59d2",
+    "alt": "Cancel unsent review returns without submitting a coordinator command.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-retained-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aaf25446e6758e71cebe288961debe5cd2a91569c79a3787e4839b4cce8aa7a5",
+    "alt": "After cancelling review the local brand selection remains checked.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8f6fb7107bec767c1100c6ca5ba8531b32d23ccdefee3812da75e42fbf290979",
+    "alt": "Reload current team access provides a separate discard of the unsent selection.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 3
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-draft-cleared-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0d1d76ca107abd57255c8eebf83520f1154d284c0a51e3828d5365b501b1cf0c",
+    "alt": "The reload/discard clears the selected brand without granting access.",
+    "guide_features": [
+      "Cancel an unsent coordinator review and clear the selection"
+    ],
+    "guide_steps": {
+      "Cancel an unsent coordinator review and clear the selection": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent coordinator review and clear the selection": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba55965dd21acf8d62b40b91af32c214deedbe3c2aa3af30bb49ba261c6d4815",
+    "alt": "The existing eligible staff account’s intended brand is selected for a coordinator grant.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 1
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad62a546fd4bccbe2f2d15c28ed75334f61972aa6639d701ebb69325fe6062d1",
+    "alt": "The reviewed coordinator grant shows its exact account, company, role, action and brand.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 2
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa5f36e306d5f69897939a2972f4f22e32124baa5aa228d4743c501cf97a4935",
+    "alt": "Confirm reviewed coordinator change explicitly submits the reviewed grant.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 0
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b0670bfe477f0daa1e0be0630066eabf8f2fdd3438b364f6dea55c165f41df3",
+    "alt": "The native client verifies the command receipt against current coordinator access.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 3
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f4ee382c78b8259331182ceededd436b6ac07056ef558406e4a4f4ed0af3f6ee",
+    "alt": "After reload the fictional account is a current coordinator for this brand, with MFA not enrolled.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 0
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-grant-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1565afdc5b13cd6e8f3591effb65f13bb2af1d1737881cf899db14a7c8be05b",
+    "alt": "The scoped history retains the granted event with anonymized fictional contacts.",
+    "guide_features": [
+      "Grant coordinator access to an existing eligible staff account"
+    ],
+    "guide_steps": {
+      "Grant coordinator access to an existing eligible staff account": 0
+    },
+    "guide_phases": {
+      "Grant coordinator access to an existing eligible staff account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f8d866745437444de2ed92655ac5c8ee2bec8517477fb658bfa76865d056e87f",
+    "alt": "Action is explicitly set to Revoke coordinator access.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 1
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dca990e1d7b4ac4cae8c501660f57c934b2b694bd970898b1fa2cfcc164dc44f",
+    "alt": "Only the intended existing branch assignment is selected for revocation.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 0
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "feabdf68432ffec91948be90c2c9dccdb12089579c4a533a82b1cf421799ebbd",
+    "alt": "The review identifies Revoke access for the exact coordinator account and branch.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 2
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa5f36e306d5f69897939a2972f4f22e32124baa5aa228d4743c501cf97a4935",
+    "alt": "The reviewed revoke has its own explicit confirmation.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 0
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b0670bfe477f0daa1e0be0630066eabf8f2fdd3438b364f6dea55c165f41df3",
+    "alt": "The native client verifies the revoke receipt against current coordinator access.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 3
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c4a5af59ff44da82a75bd2b484682f38454d0a88e961d3cc056260320ccb339",
+    "alt": "After revoke and reload this authorized branch has no active coordinator assignment.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 0
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-revoke-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d7b3b4e3a0945a567d4a4bd2b547c0976328ca5b6267279a3ba38acddcd20bf1",
+    "alt": "The scoped history preserves granted and adds revoked for the same branch assignment.",
+    "guide_features": [
+      "Revoke coordinator access only in the selected branch"
+    ],
+    "guide_steps": {
+      "Revoke coordinator access only in the selected branch": 0
+    },
+    "guide_phases": {
+      "Revoke coordinator access only in the selected branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d005d42176d55cf5123936080705336e54d92aef727b3f7277edc3d9b08f0a6a",
+    "alt": "Grant selects the previously revoked account’s same brand again.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 1
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad62a546fd4bccbe2f2d15c28ed75334f61972aa6639d701ebb69325fe6062d1",
+    "alt": "The reactivation proposal uses Grant access for the same coordinator account and branch.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 2
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa5f36e306d5f69897939a2972f4f22e32124baa5aa228d4743c501cf97a4935",
+    "alt": "Explicit confirmation submits the reviewed restoration of the existing assignment.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 0
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b0670bfe477f0daa1e0be0630066eabf8f2fdd3438b364f6dea55c165f41df3",
+    "alt": "The native client verifies the restored coordinator access against its receipt.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 3
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-retained-card-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f4ee382c78b8259331182ceededd436b6ac07056ef558406e4a4f4ed0af3f6ee",
+    "alt": "After reload the account is listed for the same brand again; target MFA remains not enrolled.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 0
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-team-access-reactivate-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/team-access",
+    "guide_routes": [
+      "/branch-administration/team-access"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0b06ab89903502402e472e64fbb2def946223862c0197182cc61850aa95ea305",
+    "alt": "The scoped history records reactivated, revoked and granted for the same assignment, with fictional contacts anonymized.",
+    "guide_features": [
+      "Reactivate a previously revoked coordinator assignment"
+    ],
+    "guide_steps": {
+      "Reactivate a previously revoked coordinator assignment": 0
+    },
+    "guide_phases": {
+      "Reactivate a previously revoked coordinator assignment": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

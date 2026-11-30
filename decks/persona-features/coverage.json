@@ -16652,6 +16652,121 @@
     "exported": true
   },
   {
+    "plan_key": "5946ed6e1663ece72c70",
+    "id": "MHD-DCK-728",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch coordinator access for existing eligible staff",
+    "feature": "Read coordinator access in an assigned branch",
+    "route": "/branch-administration/team-access",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0728-branch-administrator-read-coordinator-access-in-an-assigned-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "79e7aa215496161dfcf1",
+    "id": "MHD-DCK-729",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch coordinator access for existing eligible staff",
+    "feature": "Cancel an unsent coordinator review and clear the selection",
+    "route": "/branch-administration/team-access",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0729-branch-administrator-cancel-an-unsent-coordinator-review-and-clear-the-selection.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "44eb570b424131df5a25",
+    "id": "MHD-DCK-730",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch coordinator access for existing eligible staff",
+    "feature": "Grant coordinator access to an existing eligible staff account",
+    "route": "/branch-administration/team-access",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0730-branch-administrator-grant-coordinator-access-to-an-existing-eligible-staff-account.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "451a3abb793b61f914f5",
+    "id": "MHD-DCK-731",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch coordinator access for existing eligible staff",
+    "feature": "Revoke coordinator access only in the selected branch",
+    "route": "/branch-administration/team-access",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0731-branch-administrator-revoke-coordinator-access-only-in-the-selected-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "39e0a75feaed7fd011c0",
+    "id": "MHD-DCK-732",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch coordinator access for existing eligible staff",
+    "feature": "Reactivate a previously revoked coordinator assignment",
+    "route": "/branch-administration/team-access",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0732-branch-administrator-reactivate-a-previously-revoked-coordinator-assignment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20672,58 +20787,6 @@
     "area": "Administration and configuration",
     "feature": "Preview only — Preview staff workspaces",
     "route": "/admin/workspace-preview",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "eccc7b37361d3629f4a2",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Coordinator access",
-    "route": "/branch-administration/team-access",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6733d990b0db3c2cbf4b",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review coordinator change — Coordinator access",
-    "route": "/branch-administration/team-access",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

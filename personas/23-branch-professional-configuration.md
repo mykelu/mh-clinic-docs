@@ -102,6 +102,8 @@ Global profiles, schedules, qualifications, calendar identities, time off, exist
 
 In-clinic and specialty variants, multiple source intervals, all-occupied/no-copy results, removal, archived or invalid selections, missing prerequisites, overlap, conflicting saves and uncertain-result retry/recovery remain separate checked workflows. The observed unsent-discard dialog is not pictured; private authentication values are omitted. The initial source candidates do not establish exhaustive variant coverage.
 
+The separate [Branch Coordinator Access guide](24-branch-coordinator-access.md) covers an eligible existing staff account’s coordinator grant, revoke and reactivation. It does not invite staff or change professional qualifications.
+
 ## 9. Short task guides
 
 - [Read an assigned professional with unconfigured branch rates](../decks/persona-features/0721-branch-administrator-read-an-assigned-professional-with-unconfigured-branch-rates.md)
@@ -114,4 +116,4 @@ In-clinic and specialty variants, multiple source intervals, all-occupied/no-cop
 
 ---
 
-← Previous: [Branch Formulary Preparation](22-branch-formulary-preparation.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Formulary Preparation](22-branch-formulary-preparation.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Coordinator Access](24-branch-coordinator-access.md) →

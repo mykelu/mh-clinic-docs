@@ -38836,6 +38836,261 @@
         "PHP"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-team-access-read",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/24-branch-coordinator-access.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/team-access",
+      "feature": "Read coordinator access in an assigned branch",
+      "area": "Branch coordinator access for existing eligible staff",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the coordinator-access workspace and existing staff account",
+        "Read the target’s multi-factor requirement",
+        "Reload and inspect current assignments"
+      ],
+      "steps": [
+        "Open Coordinator access with your existing verified Branch administrator account. Choose the fictional Synthetic coordinator learner under Staff account. Check the intended company and the explicitly authorized brand; invitations and other roles have separate controls.",
+        "Read the warning that this fictional target has not enrolled in multi-factor authentication (MFA). Its existing staff relationship makes it eligible for a coordinator grant, but using coordinator access still requires enrollment and verification. Reading the directory does not grant a role.",
+        "Reload and check that Current coordinators still has no active assignment in this branch. No access command is sent. Reading creates scoped access-audit entries; it does not change a staff assignment."
+      ],
+      "result": "The assigned branch still has no active coordinator assignment or recorded coordinator change after reload. The empty history notice is illustrated here; step 3 shows the retained empty assignment list. Existing other-role and other-branch assignments stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional administrator has one assigned branch, no company-wide or professional role and no clinical qualification. The target’s existing staff relationship and separate other-branch coordinator grant are fixture setup. This task does not create an invitation, verify a clinical qualification or demonstrate the target signing in or using coordinator access.",
+      "ui_labels": [
+        "Coordinator access",
+        "Action",
+        "Grant coordinator access",
+        "Revoke coordinator access",
+        "Staff account",
+        "Brands to grant",
+        "Brands to revoke",
+        "Review coordinator change",
+        "Confirm reviewed coordinator change",
+        "Cancel unsent review",
+        "Reload current team access",
+        "Current coordinators",
+        "Access history",
+        "MFA not enrolled",
+        "granted",
+        "revoked",
+        "reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-team-access-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/24-branch-coordinator-access.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/team-access",
+      "feature": "Cancel an unsent coordinator review and clear the selection",
+      "area": "Branch coordinator access for existing eligible staff",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the intended existing account and branch",
+        "Review the proposal, then cancel the unsent review",
+        "Reload and discard the remaining local selection"
+      ],
+      "steps": [
+        "Choose Grant coordinator access and the existing fictional Synthetic coordinator learner. Check the one intended branch under Brands to grant. A checked box is a local selection, not an assignment.",
+        "Select Review coordinator change and read the account, company, Coordinator role, Grant access action and selected branch. Select Cancel unsent review. The brand remains checked so the local proposal can be revised; no access command is sent.",
+        "Select Reload current team access and accept the prompt to discard the unsent selection. Check that the brand box is now clear and the current assignment list remains empty. No grant, revoke or recorded access command occurs."
+      ],
+      "result": "Cancelling review preserves the local checked branch until the separate reload/discard action clears it. The target receives no assignment in this branch. Directory reads create access-audit entries, while access-command history remains empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional administrator has one assigned branch, no company-wide or professional role and no clinical qualification. The observed native discard prompt is not pictured. This example cancels before submission; known rejection, an uncertain result and retrying a retained command require separate checked tasks.",
+      "ui_labels": [
+        "Coordinator access",
+        "Action",
+        "Grant coordinator access",
+        "Revoke coordinator access",
+        "Staff account",
+        "Brands to grant",
+        "Brands to revoke",
+        "Review coordinator change",
+        "Confirm reviewed coordinator change",
+        "Cancel unsent review",
+        "Reload current team access",
+        "Current coordinators",
+        "Access history",
+        "MFA not enrolled",
+        "granted",
+        "revoked",
+        "reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-team-access-grant",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/24-branch-coordinator-access.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/team-access",
+      "feature": "Grant coordinator access to an existing eligible staff account",
+      "area": "Branch coordinator access for existing eligible staff",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the eligible account and the intended branch",
+        "Review the exact coordinator grant",
+        "Confirm, reload and inspect the retained assignment"
+      ],
+      "steps": [
+        "Choose Grant coordinator access, the existing fictional Synthetic coordinator learner and the intended Brands to grant checkbox. This target has an existing company staff relationship. Its multi-factor authentication (MFA) warning remains: enrollment and verification are required before using coordinator access.",
+        "Select Review coordinator change. Check the account, company, Coordinator role, Grant access action and exact branch. Leave other roles and branches to their separate controls. Select Confirm reviewed coordinator change only for the intended proposal.",
+        "Check The verified receipt matches current coordinator access. Reload and inspect Current coordinators. The same fictional target is listed for this branch with MFA not enrolled; Access history records granted. The grant does not enroll or sign in the target."
+      ],
+      "result": "One confirmed command records a matching grant receipt and a newer access revision. A fresh directory read and reload retain the new scoped assignment and its granted history event. Other roles, other branches and the administrator’s grant stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional administrator has one assigned branch, no company-wide or professional role and no clinical qualification. This grants an eligible existing account in one active brand. It does not send an invitation, verify clinical credentials, enroll the target in MFA or demonstrate actual coordinator use. The illustrated contacts are anonymized fictional values.",
+      "ui_labels": [
+        "Coordinator access",
+        "Action",
+        "Grant coordinator access",
+        "Revoke coordinator access",
+        "Staff account",
+        "Brands to grant",
+        "Brands to revoke",
+        "Review coordinator change",
+        "Confirm reviewed coordinator change",
+        "Cancel unsent review",
+        "Reload current team access",
+        "Current coordinators",
+        "Access history",
+        "MFA not enrolled",
+        "granted",
+        "revoked",
+        "reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-team-access-revoke",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/24-branch-coordinator-access.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/team-access",
+      "feature": "Revoke coordinator access only in the selected branch",
+      "area": "Branch coordinator access for existing eligible staff",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Revoke and the currently assigned account",
+        "Review the exact branch assignment to revoke",
+        "Confirm, reload and check the retained history"
+      ],
+      "steps": [
+        "Choose Revoke coordinator access, then the fictional account currently assigned in this branch. Check only the intended Brands to revoke checkbox. This example can revoke access even though the target has not enrolled in multi-factor authentication (MFA).",
+        "Select Review coordinator change. Check the account, company, Coordinator role, Revoke access action and exact branch. Select Confirm reviewed coordinator change for that intended assignment.",
+        "Check the verified-current-access notice, then reload. Current coordinators is empty for this branch. Access history retains the earlier granted event and adds revoked. The target’s separate other-brand coordinator grant and existing other role remain unchanged."
+      ],
+      "result": "A separate confirmed revoke records a matching receipt and newer revision. The same branch assignment remains stored as inactive; it is absent from the current coordinator list after reload. Its history remains visible, and other roles and branch assignments are preserved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional administrator has one assigned branch, no company-wide or professional role and no clinical qualification. This is one active-brand assignment. Archived-brand cleanup, multiple brands, stale access, uncertain results and retry/recovery require separate checked tasks. No clinical record or appointment is changed.",
+      "ui_labels": [
+        "Coordinator access",
+        "Action",
+        "Grant coordinator access",
+        "Revoke coordinator access",
+        "Staff account",
+        "Brands to grant",
+        "Brands to revoke",
+        "Review coordinator change",
+        "Confirm reviewed coordinator change",
+        "Cancel unsent review",
+        "Reload current team access",
+        "Current coordinators",
+        "Access history",
+        "MFA not enrolled",
+        "granted",
+        "revoked",
+        "reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-team-access-reactivate",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/24-branch-coordinator-access.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/team-access",
+      "feature": "Reactivate a previously revoked coordinator assignment",
+      "area": "Branch coordinator access for existing eligible staff",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Grant again for the previously revoked account",
+        "Review the intended restored coordinator scope",
+        "Confirm, reload and check reactivated history"
+      ],
+      "steps": [
+        "Choose Grant coordinator access, the same existing fictional account and the same intended brand. The earlier inactive assignment is retained from the revoke example. Rechecking its brand is still only a local proposal.",
+        "Select Review coordinator change. Check the same account, company, Coordinator role, Grant access action and exact branch. Select Confirm reviewed coordinator change. There is no separate Reactivate button in this interface.",
+        "Check the verified-current-access notice and reload. Current coordinators lists the account for this branch again. Access history shows reactivated above the earlier revoked and granted events. The target still has MFA not enrolled and has not signed in or used the role in this task."
+      ],
+      "result": "The third confirmed command reuses the existing assignment rather than creating a second one. Its matching receipt and newer revision agree with the reloaded active assignment and reactivated history. Other roles, branches, existing clinical snapshots and the administrator’s grant stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional administrator has one assigned branch, no company-wide or professional role and no clinical qualification. The target’s multi-factor authentication (MFA) enrollment and actual coordinator use remain separate. Multiple or archived brands, rejection, conflict, uncertain outcomes and retained-command retry/recovery are not demonstrated here.",
+      "ui_labels": [
+        "Coordinator access",
+        "Action",
+        "Grant coordinator access",
+        "Revoke coordinator access",
+        "Staff account",
+        "Brands to grant",
+        "Brands to revoke",
+        "Review coordinator change",
+        "Confirm reviewed coordinator change",
+        "Cancel unsent review",
+        "Reload current team access",
+        "Current coordinators",
+        "Access history",
+        "MFA not enrolled",
+        "granted",
+        "revoked",
+        "reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

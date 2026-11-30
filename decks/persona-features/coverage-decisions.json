@@ -6174,6 +6174,44 @@
         "variant": "action"
       },
       "reason": "The generic candidates are mapped to native exact-branch read of an already-assigned fictional counselor and an explicitly reviewed initial configuration. Five additional tasks distinguish unsent review/back/discard, explicit zero payout, by-appointment hours, regular-hours copying while keeping an occupied day, and a separate matching-target replacement. Native password/MFA and actor-pinned reads, successful submissions, client-verified notices, stored commands/receipts and retained opaque revisions are checked. Assignment/profile/qualification/global schedule/calendar identity are operator fixture setup. Copying alone is local. Global and other-scope snapshots and grants stay unchanged; note/version/appointment tables remain empty. No actual credential verification, client charge, payment, booking, specialty or in-clinic variant, conflict or uncertain-result recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "eccc7b37361d3629f4a2",
+          "route": "/branch-administration/team-access",
+          "feature": "Coordinator access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/team-access",
+        "feature": "Read coordinator access in an assigned branch",
+        "variant": "review"
+      },
+      "reason": "The generic candidates map to the actual exact-branch coordinator directory and explicitly reviewed grant to an existing eligible fictional staff account. Separate tasks distinguish unsent review cancellation with retained selection and separate reload/discard, scoped revocation, and reactivation of the same assignment. The actor has one branch grant and native verified password/MFA. Three real access commands have native client-verified notices, matching stored commands/receipts, newer revisions and retained state/history after reload. Existing target staff intent and other-brand coordinator assignment are fixture setup. The target is not MFA-enrolled; the native warning is checked but target login/use is not demonstrated. Reads create scoped access-audit entries without changing assignments. Other roles/brands and the actor grant stay unchanged; clinical tables remain empty. Invitations, clinical qualifications, multiple/archived brands, invalid/rejected/conflicting/uncertain outcomes and retry/recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6733d990b0db3c2cbf4b",
+          "route": "/branch-administration/team-access",
+          "feature": "Review coordinator change — Coordinator access",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/team-access",
+        "feature": "Grant coordinator access to an existing eligible staff account",
+        "variant": "action"
+      },
+      "reason": "The generic candidates map to the actual exact-branch coordinator directory and explicitly reviewed grant to an existing eligible fictional staff account. Separate tasks distinguish unsent review cancellation with retained selection and separate reload/discard, scoped revocation, and reactivation of the same assignment. The actor has one branch grant and native verified password/MFA. Three real access commands have native client-verified notices, matching stored commands/receipts, newer revisions and retained state/history after reload. Existing target staff intent and other-brand coordinator assignment are fixture setup. The target is not MFA-enrolled; the native warning is checked but target login/use is not demonstrated. Reads create scoped access-audit entries without changing assignments. Other roles/brands and the actor grant stay unchanged; clinical tables remain empty. Invitations, clinical qualifications, multiple/archived brands, invalid/rejected/conflicting/uncertain outcomes and retry/recovery remain separate."
     }
   ]
 }

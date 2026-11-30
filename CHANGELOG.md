@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch coordinator grants and retained history
+
+- Added five Branch administrator guides and thirty-two reviewed native captures: scoped read, unsent review cancellation with retained selection and separate reload/discard, confirmed coordinator grant, scoped revoke and same-assignment reactivation.
+- The exact administrator has one fictional branch grant, native password/authenticator verification and no company-wide, professional or clinical role. The target’s existing staff relationship and separate other-brand coordinator grant are fixture setup. The target remains not MFA-enrolled; the native warning is checked, while target login and actual coordinator use are not demonstrated.
+- Three confirmed commands have matching stored commands/receipts, native client-verified current-access notices and newer revisions. Reload retains the assignments and granted/revoked/reactivated history. The revoke retains the inactive row, and reactivation reuses it. Submission response bodies are not directly inspected by the capture.
+- Unsent cancellation keeps the brand selected until the separate reload/discard clears it; no access command occurs. Directory reads record scoped access audits. Other roles/brands, the administrator’s grant and existing clinical snapshots stay unchanged. Note/version/appointment tables remain empty, so populated clinical records are not exercised.
+- Mapped two initial source candidates and added three variants. Consolidations preserve 394 source entries across 295 checked tasks. The library has 729 checked decks and 2,656 reviewed captures; the expanded 1,536-path plan retains 807 pending Clinic candidates. Completing the initial Branch administrator candidates does not establish exhaustive variants: invitations, other roles, target enrollment/use, multiple/archived brands, invalid/rejected/conflicting/uncertain outcomes and retry/recovery remain separate.
+- Added Persona Guide 24 and linked professional-configuration, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 729 deck formats pass; the previous 724 retain content. Five complete browser walkthroughs, all 30 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,656-image gallery pass their checks. Every distinct new original capture, each new slide preview and the mobile gallery are manually reviewed. Some review-card secondary text is small; full originals remain available. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`1bff931`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/1bff931).
+
 ## 1 December 2026: Branch professional rates and weekly hours
 
 - Added seven Branch administrator guides and fifty-five reviewed native captures: unconfigured assigned-professional read, unsent review/back/discard, initial explicit rates and regular online hours, explicit zero payout, by-appointment hours and separate keep/replace copying.

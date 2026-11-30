@@ -861,6 +861,18 @@ No. The [checked keep and replace tasks](personas/23-branch-professional-configu
 
 The [checked by-appointment configuration](personas/23-branch-professional-configuration.md) retains the weekly interval without creating an appointment or reservation. The native explanation requires professional confirmation before reserving requested times; actual requesting and acceptance remain separate workflows.
 
+## Does Cancel unsent review clear the selected coordinator brands?
+
+The [checked branch workflow](personas/24-branch-coordinator-access.md) returns to the local selection with the brand still checked. **Reload current team access**, with its discard prompt accepted, clears that selection; neither step sends an access command.
+
+## Can a branch grant coordinator access before the target enrolls in MFA?
+
+The [checked eligible-existing-staff example](personas/24-branch-coordinator-access.md) records the grant while the target is not enrolled in multi-factor authentication (MFA). The native warning still requires enrollment and verification before using coordinator access; the grant does not enroll or sign in the target.
+
+## Does revoking one branch remove coordinator access everywhere?
+
+The [checked revoke](personas/24-branch-coordinator-access.md) changes only the selected branch assignment and retains its history. The fictional target’s separate other-brand coordinator grant and existing other role stay unchanged; granting the same branch again reactivates the retained assignment.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

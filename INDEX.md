@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Coordinator Access Route
+- `/branch-administration/team-access` — Scoped existing-staff read, unsent review/discard, grant/revoke and same-assignment reactivation ([Branch Coordinator Access](personas/24-branch-coordinator-access.md)). Invitations and other roles remain separate; target MFA enrollment and actual use are not demonstrated.
+
 ### Branch Professional Configuration Route
 - `/branch-administration/professionals` — Assigned-professional read, unsent review/discard, explicit rates, regular/by-appointment online hours and keep/replace copying ([Branch Professional Rates and Hours](personas/23-branch-professional-configuration.md)). Credentials, assignment and global account settings remain company-controlled prerequisites.
 
