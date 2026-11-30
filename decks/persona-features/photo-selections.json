@@ -69608,5 +69608,985 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cb892471c45ca1058cdc8f121652b82d89d4bd845bed91e536953a50f2efe1fc",
+    "alt": "Branch services identifies the service-definition workspace.",
+    "guide_features": [
+      "Read and reload the service catalog for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the service catalog for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the service catalog for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-view-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6d8083ebaa8c62f3289f596089da5924eeba5ad7ebfa3fbba4feea711d048434",
+    "alt": "The fictional assigned branch heading identifies the exact catalog scope.",
+    "guide_features": [
+      "Read and reload the service catalog for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the service catalog for your assigned branch": 1
+    },
+    "guide_phases": {
+      "Read and reload the service catalog for your assigned branch": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-view-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d3e1d1e49fcd1a499d64bdf8c1ee4532648ab7ceae0d9c6fd1b55431bbec8fca",
+    "alt": "No services configured for this brand is the actual empty starting catalog.",
+    "guide_features": [
+      "Read and reload the service catalog for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the service catalog for your assigned branch": 2
+    },
+    "guide_phases": {
+      "Read and reload the service catalog for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-view-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ef4dcf472d7dc3ea8bb4ed439c8cf2c36c3b08ea35391723604f04a2eac78185",
+    "alt": "Reload current services is the native read action.",
+    "guide_features": [
+      "Read and reload the service catalog for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the service catalog for your assigned branch": 3
+    },
+    "guide_phases": {
+      "Read and reload the service catalog for your assigned branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-view-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b489fe153aefe4b5990dfc2e3c67b90f539add3270cdb3fb2b5849c01a864ed3",
+    "alt": "The native reload notice confirms that current services reloaded; the empty catalog remains unchanged.",
+    "guide_features": [
+      "Read and reload the service catalog for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the service catalog for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the service catalog for your assigned branch": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b24c08d9e609fb3edd81212cb694d1b421d27a174a1aa7b1577e345475a030f1",
+    "alt": "The fictional service name is entered as an unsent draft.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 1
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52bdbcee6d9cdd3ba0579f998d54aa8e44ac19dba2c94e377bfb5f2318645cbe",
+    "alt": "Review service change identifies the review stage before any confirmed save.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 2
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1e824b93cb6c622dbc6934a02274b23b9cb44a1135f0796be00ddf77d5848d5",
+    "alt": "Back to draft is the offered native action for returning without saving.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "54fb8427b96478ef5dee7e9f7fb2b586a0a1afca4bddd3d0fa71131880063fcb",
+    "alt": "The fictional service name remains after Back to draft.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 3
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8363a01590c8c2826e987eedf84b93e608b7f168df6660fdf0467786523a293d",
+    "alt": "The entered fictional reason remains unsent after Back to draft.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-draft-discard-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a88b3b76e47a83eaa01a9d60a7c2b5a5de1028ec3a42acb51f768adac59f0b15",
+    "alt": "After confirmed discard and reload, the original empty service catalog remains.",
+    "guide_features": [
+      "Return a reviewed service to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed service to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed service to an unsaved draft and discard it": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d24c54994d679bdbedfa14a81245ded6ee6846a36e867d2f4317f28b2999f091",
+    "alt": "The fictional service name is entered for the intended branch.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 1
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3127e28eb13f30a4ae93278a42b7e2903b51d1faa5dcc9ade0538d3fc405b8f1",
+    "alt": "The fictional Client charge is PHP 100.00, separate from professional payout.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-modes-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad3aea98de7b61e9a8d6664358ba7e4b3ef092381458060c6f798f27607e47c7",
+    "alt": "Teleconsult is selected and In clinic remains unselected in this example.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-roles-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "88a3c9d1262f259f7a52804c4f8af87ef57e3e5f797ddc48e7548b651ea81b64",
+    "alt": "Counselor is the explicit selected eligible professional role in this example.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c528d22bbdec25113bec32f074a3cafab77d8f0ef35162efee3bf13be3e3abea",
+    "alt": "The native create review shows the target branch, before/after definition and fictional reason before confirmation.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c902a755a3532b462c416c30472fd1501695a3aedc7ff08fba8aec229462f464",
+    "alt": "Confirm reviewed service change is the actual native save action.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 2
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "44656e915974717ab59e2b81becb1424799d53f2c27713c41c2b98227797df68",
+    "alt": "The native verified-save notice confirms that the current catalog revision matches the receipt.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-result-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2ecec4ff9fa03048ab8fe8ceb574dbc152692b56bdf920b59d52a2e863aa815a",
+    "alt": "The new fictional service is listed after the confirmed save.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 0
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-create-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f58d39265e838fbf51b834189ec56940a24b4767c950727369f673f9fb82a30e",
+    "alt": "After page reload, the service retains PHP 100.00 client charge, 45 minutes and full payment.",
+    "guide_features": [
+      "Create a reviewed branch service with full-payment billing"
+    ],
+    "guide_steps": {
+      "Create a reviewed branch service with full-payment billing": 3
+    },
+    "guide_phases": {
+      "Create a reviewed branch service with full-payment billing": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2db9dde376eab38413ba64d9717b91f4f223d25ecdaab48e6df588132eae0bf7",
+    "alt": "The fictional Client charge draft changes to PHP 125.00.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 1
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-online-override-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "216f10be47352e1e98b56d99dbcfbf146079622cf70e1c2f4dbbbfe3158dd53b",
+    "alt": "The online cancellation override is explicitly zero hours, rather than blank inheritance.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 0
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-clinic-override-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0448dd9f2d29bdc2ae547952ce814a1791bad8ebd278d5151be457900d3dedd7",
+    "alt": "The in-clinic cancellation override draft is six hours.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 0
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8ca83f03a97fed77f1e339c6e4e1074391e4ccc6976447def535afa03d33e853",
+    "alt": "The native review shows charge, duration and inherited-to-explicit cancellation-override changes.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 2
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9251584f194c687056425fd86634ee44448c96790ab3b0e99fd35021fa5fb380",
+    "alt": "Confirm reviewed service change submits the reviewed update to this existing service.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 0
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "44656e915974717ab59e2b81becb1424799d53f2c27713c41c2b98227797df68",
+    "alt": "The native notice confirms the update receipt and current catalog revision match.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 0
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5f2f8d13f24c2751db6fe90350083423c28e6786e5b8812200527cedbc5b03ec",
+    "alt": "After page reload, the service summary retains PHP 125.00 charge and 50-minute duration.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 3
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-edit-reopened-zero-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "216f10be47352e1e98b56d99dbcfbf146079622cf70e1c2f4dbbbfe3158dd53b",
+    "alt": "Reopening the editor retains the explicit zero-hour online cancellation override.",
+    "guide_features": [
+      "Update a branch service charge and explicit cancellation overrides"
+    ],
+    "guide_steps": {
+      "Update a branch service charge and explicit cancellation overrides": 0
+    },
+    "guide_phases": {
+      "Update a branch service charge and explicit cancellation overrides": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "206c56b13fc99163c919caa7157405b6cb91e5f4b8a4dac09b2ae46e49a51b7e",
+    "alt": "The service starts with Active for future bookings selected.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 0
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-draft-inactive-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dbb7750519e972f0723c1faadda8815904cf764ab59f50d713498f646908564d",
+    "alt": "Active for future bookings is cleared in the unsaved draft.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 1
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a418a3fb39235e2baf7627651db0982bb88abf612459a4343fd9ee3f2afd122",
+    "alt": "The native review shows only the intended Active to Archived definition change.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 2
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "26dd83a41e1967620ded015dd60758e7cc3ae35748f88e06b1838f660b78e0c4",
+    "alt": "Confirm reviewed service change submits the reviewed activation change.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 0
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "44656e915974717ab59e2b81becb1424799d53f2c27713c41c2b98227797df68",
+    "alt": "The native notice verifies the archived-service save receipt against the current catalog revision.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 0
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-result-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4b0b6bb600f135b1bfe1ab822da32f0848271bf0547299d0800a327a60133430",
+    "alt": "The same fictional service is listed with its archived heading after confirmation.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 3
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-services-core-archive-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/services",
+    "guide_routes": [
+      "/branch-administration/services"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "708537562839b33993aa5466883fa88dac91f69217186cb4c2bd546c4092c787",
+    "alt": "The archived service heading remains after page reload.",
+    "guide_features": [
+      "Archive a branch service through a reviewed activation change"
+    ],
+    "guide_steps": {
+      "Archive a branch service through a reviewed activation change": 0
+    },
+    "guide_phases": {
+      "Archive a branch service through a reviewed activation change": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

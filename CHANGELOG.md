@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch service definitions and reviewed activation
+
+- Added five Branch administrator service guides and thirty-five reviewed native captures: empty catalog read/reload, unsaved review/back-to-draft/discard, and separately confirmed create, edit and archive.
+- The exact account has one assigned fictional branch, native password/authenticator verification, no company-wide role and no clinical qualification. Three native submissions produce matched receipts and three real stored commands with entered reasons and newer catalog revisions. The unsent draft produces no submission or recorded command.
+- Creation retains an active PHP 100.00 full-payment service, 45-minute duration, 5/10-minute buffers, Teleconsult/Counselor and blank inherited cancellation overrides. The distinct edit retains PHP 125.00, 50 minutes, explicit zero-hour online and six-hour in-clinic overrides after reload/reopening; the new-edit reason is empty. The distinct archive retains an inactive service with its archived heading after reload.
+- Existing appointments, professional rates, other branches’ services and grant remain unchanged; no appointment or clinical submission occurs. Actual booking/cancellation outcomes, no-charge policy, payer invoicing, specialty eligibility, reactivation, invalid/rejected/conflicting saves and uncertain outcomes remain separate tasks. The observed native discard prompt is not pictured.
+- Mapped two generic service candidates to the actual read/create tasks and added three variants. Consolidations preserve 380 source entries across 281 checked tasks. The library has 692 checked decks and 2,376 reviewed captures; the expanded 1,513-path plan retains 821 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Added Persona Guide 17 and linked configuration, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`52a2fd4`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/52a2fd4).
+
 ## 1 December 2026: Current branch configuration, drafts and confirmed saves
 
 - Added four Branch administrator guides with thirty-three reviewed native captures: current configuration read/reload, Back to draft with retained unsent fields and confirmed discard, a confirmed public-profile save and an independently confirmed booking-rule save.

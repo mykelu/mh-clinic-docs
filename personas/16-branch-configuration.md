@@ -36,7 +36,7 @@ The native receipt matches the submitted branch change and a newer policy revisi
 
 The four guides distinguish current reads, retained unsent drafts, confirmed discard and actual confirmed saves. Only two configuration submissions and two real recorded commands occur: one profile change and one booking-rule change. No clinical submission occurs, and no clinical permission is added.
 
-Rejected saves, invalid fields, revision conflicts, account changes, uncertain outcomes, revalidation and retained-command retry need separate checked examples. Logo and contact changes, services, locations, consent/intake, professional rates/hours, formulary and coordinator delegation also have separate workflows. The observed discard dialog is not pictured, and private authentication values are omitted from public images.
+Rejected saves, invalid fields, revision conflicts, account changes, uncertain outcomes, revalidation and retained-command retry need separate checked examples. The separate [Branch Services guide](17-branch-services.md) checks service reads, unsaved drafts and confirmed create/edit/archive. Logo/contact changes, locations, consent/intake, professional rates/hours, formulary and coordinator delegation remain separate workflows. The observed discard dialog is not pictured, and private authentication values are omitted from public images.
 
 ## 6. Short task guides
 
@@ -47,4 +47,4 @@ Rejected saves, invalid fields, revision conflicts, account changes, uncertain o
 
 ---
 
-← Previous: [Branch Administrator Authentication](15-branch-administrator-authentication.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Administrator Authentication](15-branch-administrator-authentication.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Services](17-branch-services.md) →

@@ -5908,6 +5908,44 @@
         "variant": "action"
       },
       "reason": "The generic branch-configuration candidate becomes a checked exact-role current read/reload or a native reviewed public-profile save. Separate guides distinguish returning to an unsaved draft and discarding it from a confirmed save, and independently confirm a booking-policy save. Only one assigned synthetic branch is returned; real MFA/session checks, matched receipts, reopened retained values, two real recorded commands and unchanged other branches/appointments/grant are checked. No logo upload/removal, public email edit, phone edit, public-portal rendering, actual booking/cancellation outcome, permission delegation, rejected save or unknown-outcome recovery is inferred. Other branch-configuration pages remain pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "34e63c4cf40c5db8e9f0",
+          "route": "/branch-administration/services",
+          "feature": "Branch services",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/services",
+        "feature": "Read and reload the service catalog for your assigned branch",
+        "variant": "review"
+      },
+      "reason": "The generic branch-services candidates become an exact-role empty-catalog read/reload and an actual reviewed native service creation. Separate checked guides return an unsent review to a draft and discard it, edit price/duration/explicit cancellation overrides, and archive the existing service. Real verified sign-in, exact assigned branch, three matched native receipts/recorded commands and retained values after reload are checked. Existing appointments, professional rates, other branches services and grant stay unchanged. No booking or cancellation outcome, no-charge policy, payer invoicing, specialty-service eligibility, reactivation, rejected/conflicting save or unknown-outcome recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fbd948e5aa396506e3b9",
+          "route": "/branch-administration/services",
+          "feature": "Review service change — Branch services",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/services",
+        "feature": "Create a reviewed branch service with full-payment billing",
+        "variant": "action"
+      },
+      "reason": "The generic branch-services candidates become an exact-role empty-catalog read/reload and an actual reviewed native service creation. Separate checked guides return an unsent review to a draft and discard it, edit price/duration/explicit cancellation overrides, and archive the existing service. Real verified sign-in, exact assigned branch, three matched native receipts/recorded commands and retained values after reload are checked. Existing appointments, professional rates, other branches services and grant stay unchanged. No booking or cancellation outcome, no-charge policy, payer invoicing, specialty-service eligibility, reactivation, rejected/conflicting save or unknown-outcome recovery is inferred."
     }
   ]
 }

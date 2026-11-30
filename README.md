@@ -176,6 +176,8 @@ Six Branch administrator guides separate authenticator enrollment, the inline pa
 
 Four Branch administrator configuration guides check current read/reload, returning a review to an unsaved draft and confirmed discard, and actual separately confirmed public-profile and booking-rule saves. Matched native receipts, retained reopened values and unchanged other branches, appointments and grant are checked for one explicitly assigned fictional branch.
 
+Five Branch administrator service guides check an empty catalog read/reload, an unsaved review/back-to-draft/discard and actual separately confirmed create, edit and archive commands. Matched receipts and retained reload/reopened values are checked for one assigned fictional branch; existing appointments, professional rates, other branches’ services and the grant remain unchanged.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -217,6 +219,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [14 · Platform Company Administrator Access](personas/14-platform-company-administrator-access.md)
 - [15 · Branch Administrator Authentication](personas/15-branch-administrator-authentication.md)
 - [16 · Branch Configuration](personas/16-branch-configuration.md)
+- [17 · Branch Services](personas/17-branch-services.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

@@ -15801,6 +15801,121 @@
     "exported": true
   },
   {
+    "plan_key": "ecfc9f4f7df3f193a396",
+    "id": "MHD-DCK-691",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch service definitions, unsaved drafts and reviewed activation",
+    "feature": "Read and reload the service catalog for your assigned branch",
+    "route": "/branch-administration/services",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0691-branch-administrator-read-and-reload-the-service-catalog-for-your-assigned-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5bb7e0702fa85ce9d47c",
+    "id": "MHD-DCK-692",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch service definitions, unsaved drafts and reviewed activation",
+    "feature": "Return a reviewed service to an unsaved draft and discard it",
+    "route": "/branch-administration/services",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0692-branch-administrator-return-a-reviewed-service-to-an-unsaved-draft-and-discard-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3f698bc1e8776425f1dd",
+    "id": "MHD-DCK-693",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch service definitions, unsaved drafts and reviewed activation",
+    "feature": "Create a reviewed branch service with full-payment billing",
+    "route": "/branch-administration/services",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0693-branch-administrator-create-a-reviewed-branch-service-with-full-payment-billing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "062f40ad02873572f6ff",
+    "id": "MHD-DCK-694",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch service definitions, unsaved drafts and reviewed activation",
+    "feature": "Update a branch service charge and explicit cancellation overrides",
+    "route": "/branch-administration/services",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0694-branch-administrator-update-a-branch-service-charge-and-explicit-cancellation-overrides.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ef262413f20333678e0c",
+    "id": "MHD-DCK-695",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch service definitions, unsaved drafts and reviewed activation",
+    "feature": "Archive a branch service through a reviewed activation change",
+    "route": "/branch-administration/services",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0695-branch-administrator-archive-a-branch-service-through-a-reviewed-activation-change.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20135,58 +20250,6 @@
     "area": "Administration and configuration",
     "feature": "Review professional change — Professional rates and hours",
     "route": "/branch-administration/professionals",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "34e63c4cf40c5db8e9f0",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Branch services",
-    "route": "/branch-administration/services",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fbd948e5aa396506e3b9",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review service change — Branch services",
-    "route": "/branch-administration/services",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

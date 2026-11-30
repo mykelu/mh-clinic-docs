@@ -797,6 +797,14 @@ No. In the [checked branch configuration tasks](personas/16-branch-configuration
 
 The [booking-rule task](personas/16-branch-configuration.md#4-confirm-a-booking-rule-save) checks saved configuration and unchanged existing appointments in the synthetic example. No appointment is created, confirmed or cancelled; booking eligibility, cancellation outcomes and uncertain-save recovery need separate checks.
 
+## Does a zero service cancellation override inherit the branch rule?
+
+No. The [checked service edit](personas/17-branch-services.md#4-edit-charge-duration-and-cancellation-overrides) retains an explicit zero-hour online override; a blank field inherits the brand rule. This task checks saved definition values, without creating or cancelling an appointment.
+
+## Does archiving a service delete it or change existing appointments?
+
+The [checked archive task](personas/17-branch-services.md#5-archive-the-service) retains the service with **(archived)** in its heading after reload, while existing appointments stay unchanged. The example does not attempt a new booking or demonstrate reactivation.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
