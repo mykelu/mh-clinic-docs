@@ -805,6 +805,14 @@ No. The [checked service edit](personas/17-branch-services.md#4-edit-charge-dura
 
 The [checked archive task](personas/17-branch-services.md#5-archive-the-service) retains the service with **(archived)** in its heading after reload, while existing appointments stay unchanged. The example does not attempt a new booking or demonstrate reactivation.
 
+## Is Online a physical clinic location?
+
+The [checked default location](personas/18-branch-locations.md#1-check-the-assigned-branch-and-default-online-location) uses code `online` and **Teleconsult**. The separate physical-location example uses a non-`online` code and **In clinic**, while retaining the existing Online definition.
+
+## Does the location time-zone example reschedule appointments?
+
+The [checked name/time-zone edit](personas/18-branch-locations.md#4-edit-name-and-time-zone-with-code-unchanged) retains its new `UTC` value after reload and reopening, while existing appointment rows, availability rules and calendar blocks stay unchanged. Its synthetic location has no linked appointments, so linked-location rescheduling and incompatible code changes need separate evidence.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

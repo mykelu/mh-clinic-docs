@@ -5946,6 +5946,44 @@
         "variant": "action"
       },
       "reason": "The generic branch-services candidates become an exact-role empty-catalog read/reload and an actual reviewed native service creation. Separate checked guides return an unsent review to a draft and discard it, edit price/duration/explicit cancellation overrides, and archive the existing service. Real verified sign-in, exact assigned branch, three matched native receipts/recorded commands and retained values after reload are checked. Existing appointments, professional rates, other branches services and grant stay unchanged. No booking or cancellation outcome, no-charge policy, payer invoicing, specialty-service eligibility, reactivation, rejected/conflicting save or unknown-outcome recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5927debbd7ade5f90b86",
+          "route": "/branch-administration/locations",
+          "feature": "Branch locations",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/locations",
+        "feature": "Read and reload the default Online location for your assigned branch",
+        "variant": "review"
+      },
+      "reason": "The generic location candidates become a checked exact-role default Online read/reload and actual reviewed physical-location creation. Separate guides retain an unsent draft then discard it, edit name/time zone with code unchanged, and archive. Native verified identity, one assigned branch, matched receipts and opaque revisions, three actual recorded commands/reasons and retained reload/reopened values are checked. The default Online definition, other branches locations, existing appointments, availability rules, calendar blocks and grant stay unchanged. The owned branch has no linked appointments. No actual booking, linked-record rescheduling, incompatible code change, reactivation, deletion, resource-booking behavior, rejected save or unknown recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d1331832dec1c66ad793",
+          "route": "/branch-administration/locations",
+          "feature": "Review location change — Branch locations",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/locations",
+        "feature": "Create a reviewed physical branch location and check retained values",
+        "variant": "action"
+      },
+      "reason": "The generic location candidates become a checked exact-role default Online read/reload and actual reviewed physical-location creation. Separate guides retain an unsent draft then discard it, edit name/time zone with code unchanged, and archive. Native verified identity, one assigned branch, matched receipts and opaque revisions, three actual recorded commands/reasons and retained reload/reopened values are checked. The default Online definition, other branches locations, existing appointments, availability rules, calendar blocks and grant stay unchanged. The owned branch has no linked appointments. No actual booking, linked-record rescheduling, incompatible code change, reactivation, deletion, resource-booking behavior, rejected save or unknown recovery is inferred."
     }
   ]
 }

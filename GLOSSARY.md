@@ -82,7 +82,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Telehealth room** | Appointment-scoped session at `/telehealth/[appointmentId]`. Clients also prepare from `/client/[brand]/appointments/[appointmentId]/prepare`. |
 | **CSV** | Comma-separated values: a text-table file format. Opening imports use the named template headers; a successful row check does not save a journal. |
 | **XLSX** | Excel workbook file format (`.xlsx`). The opening-import example uses an `Opening balances` worksheet and reviewed cell values instead of formulas. |
-| **UTC** | Coordinated Universal Time. The specialty credential review labels its valid-through date in UTC. |
+| **UTC** | Coordinated Universal Time. Used as a location time-zone value and to label the specialty credential review’s valid-through date. |
 | **WP-01–WP-32** | Work packages delivered across six waves. See the [Master Index](INDEX.md). |
 
 ---

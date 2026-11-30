@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch location definitions and reviewed activation
+
+- Added five Branch administrator location guides and thirty-five reviewed native captures: default Online read/reload, unsaved review/back-to-draft/discard and separately confirmed physical-location create, name/time-zone edit and archive.
+- The exact account has one assigned fictional branch, native password/authenticator verification, no company-wide role and no clinical qualification. Three native saves produce matched receipts and real recorded commands/reasons with changed opaque catalog revisions. The unsent draft creates no submission or recorded command.
+- Creation retains a physical location with non-online code, Asia/Manila time zone and active status. The separate edit retains a revised name and UTC after reload/reopening, with code unchanged and the new-edit reason empty. The separate archive retains the location with its archived heading after reload.
+- The default Online definition, other branches’ locations, existing appointment rows, availability rules, calendar blocks and grant stay unchanged. The owned branch has no linked appointments; no appointment or clinical submission occurs. Linked-record rescheduling, resources, actual booking/future-selection exclusion, reactivation, incompatible code changes and invalid/rejected/conflicting/uncertain saves remain separate tasks. The native discard dialog is observed but not pictured.
+- Mapped two generic location candidates to the actual read/create tasks and added three variants. Consolidations preserve 382 source entries across 283 checked tasks. The library has 697 checked decks and 2,411 reviewed captures; the expanded 1,516-path plan retains 819 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Added Persona Guide 18, broadened the verified UTC glossary definition and linked services, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`2e0392a`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/2e0392a).
+
 ## 1 December 2026: Branch service definitions and reviewed activation
 
 - Added five Branch administrator service guides and thirty-five reviewed native captures: empty catalog read/reload, unsaved review/back-to-draft/discard, and separately confirmed create, edit and archive.

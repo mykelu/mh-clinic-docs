@@ -70588,5 +70588,985 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9ca089aa14eac08ecbafd5f604778fd6f4a4efc79c4d14e13accc9093595cf5a",
+    "alt": "Branch locations identifies the location-definition workspace.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5bccceb26e3115f97afda9cb8f8699d52cf5b2857089089bfcf0724962221739",
+    "alt": "The assigned fictional branch heading identifies the exact location catalog scope.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 1
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-online-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "776766c1fff97dd9f5ccad37e3a9b75e8b7a59b6353db379edf05f433598dfc1",
+    "alt": "Online is the existing default virtual location in this new training branch.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-online-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14b2b295d28c396e282be8d0b2abc3c16adfce40d3170491c0cf57131207879b",
+    "alt": "The default Online definition is Teleconsult, code online and Asia/Manila time zone.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 2
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "49c9afe42ae45e18b47ac53910bcd5b9d520f135da03687c2fdb1974b5609359",
+    "alt": "Reload current locations is the native read action.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 3
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-view-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5faffa4dcad3214749722c2f63c0092736f7e0e335104131a89047ce25bad8e4",
+    "alt": "The same default Online definition remains after native reload.",
+    "guide_features": [
+      "Read and reload the default Online location for your assigned branch"
+    ],
+    "guide_steps": {
+      "Read and reload the default Online location for your assigned branch": 0
+    },
+    "guide_phases": {
+      "Read and reload the default Online location for your assigned branch": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-filled-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6ee1e9a82eef763f8ba5825aabdcc95f86d6d0b5bab3ba9b9f7e858103f8dbe",
+    "alt": "A fictional non-online location name/code, Asia/Manila time zone, active status and reason are entered as an unsent draft.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 1
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5947f24835f39fb652440f00128a4823570edfc9044f1268037eb8950cfc8154",
+    "alt": "The native review shows the fictional draft location and its branch, code/use, time zone, status and reason.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1e824b93cb6c622dbc6934a02274b23b9cb44a1135f0796be00ddf77d5848d5",
+    "alt": "Back to draft is the offered native action for returning to the editor without saving.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 2
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-returned-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "85b8c9aa0bc74e586dd3e03ab6f6822427a96322ff67ebff0e1fc7e86780f381",
+    "alt": "The entered location name, code, time zone and reason remain after Back to draft.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 3
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba0497579ca8fb78a122780568220c348aa482ad8aa7973e1e31ea5fd1aeafa7",
+    "alt": "The fictional reason remains in the unsent editor, without a recorded save.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-draft-discard-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5faffa4dcad3214749722c2f63c0092736f7e0e335104131a89047ce25bad8e4",
+    "alt": "After the observed confirmed discard/reload, the original default Online definition remains.",
+    "guide_features": [
+      "Return a reviewed location to an unsaved draft and discard it"
+    ],
+    "guide_steps": {
+      "Return a reviewed location to an unsaved draft and discard it": 0
+    },
+    "guide_phases": {
+      "Return a reviewed location to an unsaved draft and discard it": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eba3597ea884e2800111598b5576fca80fa0af70d3671df7939ba8cd4886d674",
+    "alt": "Add location opens the native new-location form before the fictional definition is entered.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 0
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-filled-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "07e7c64dbbd1d76c0d00d53245dcdbb875471cf65e43d3aba28c2691f4fc97bf",
+    "alt": "The fictional physical location has a non-online code, Asia/Manila time zone, active status and entered reason.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 1
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c569c59f2cae65b2113ced01c85b554bb6a129df65c2d1503c80d91cd9b2814",
+    "alt": "The native review identifies the target branch and intended physical-location definition before confirmation.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 0
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bec791614a4f57de9d51d1e4496ba5d65219839b739fb91d9f4984f93724d7f",
+    "alt": "Confirm reviewed location change submits the reviewed physical-location definition.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 2
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "627dad2526c4dc2da4feda736a087a8242d09e5d44ec9e5a77d3b5c190d1475e",
+    "alt": "The native notice verifies the save receipt and matching current catalog revision.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 0
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-result-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "97f69dcab7733b76fa8e74e5d79efc9e9829f84be9559f5850962ba5c8cb32df",
+    "alt": "The new fictional physical location is listed after the confirmed save.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 0
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5f919b365b4ec8863fcc8933be8fd322713f8b014940f5538f030ad078de7d7",
+    "alt": "After page reload, the created location retains In clinic use, its non-online code and Asia/Manila time zone.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 3
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-create-reopened-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1367dc255b7c11713b36557a53d0011ae81efc98b4c0a328a18aeb9c2f3ce4e",
+    "alt": "Reopening the created location retains name, code and time zone; the new-edit reason is empty.",
+    "guide_features": [
+      "Create a reviewed physical branch location and check retained values"
+    ],
+    "guide_steps": {
+      "Create a reviewed physical branch location and check retained values": 0
+    },
+    "guide_phases": {
+      "Create a reviewed physical branch location and check retained values": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-filled-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea9b4e307ff121dd9c617c4e58b3bf2ea82b93cb274efa8bd2b804d28cfbc291",
+    "alt": "The fictional location draft changes its name and time zone to UTC while retaining the physical-site code.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 1
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "354dc5ce17ebc7c11940ca28135d56e3f449a771866454c8d2fc802d0f3f2fcf",
+    "alt": "The native review shows the revised fictional name, unchanged In clinic code, UTC time zone and entered reason.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 0
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bec791614a4f57de9d51d1e4496ba5d65219839b739fb91d9f4984f93724d7f",
+    "alt": "Confirm reviewed location change submits the reviewed name/time-zone edit.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 2
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "627dad2526c4dc2da4feda736a087a8242d09e5d44ec9e5a77d3b5c190d1475e",
+    "alt": "The native notice verifies the update receipt against the current catalog revision.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 0
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-current-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "800a254498d674179defaaf88b2171bff605d72d54ec965d4d60dbe0ca9fa758",
+    "alt": "The location heading shows the saved revised fictional name.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 0
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-retained-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d68431b621f911b13304c35ab67d3206f616fec3cfa50188817dbececc0dc62",
+    "alt": "After page reload, the physical-location summary retains its unchanged code and UTC time zone.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 3
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-reopened-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e4e5b917e59c1abe5e27e9b536b80d147c88a98e72b7d1d703b2bdcb3e16b724",
+    "alt": "Reopening the edited location retains the revised name and UTC, keeps the code and leaves the new-edit reason empty.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 0
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-edit-retained-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c457fa8992d4310b68f658c7c64015e48ea4fddeff75d5b8fdb0c7219c95cb1b",
+    "alt": "The reopened Time zone field retains UTC after the confirmed edit and reload.",
+    "guide_features": [
+      "Update a physical location name and time zone without changing its code"
+    ],
+    "guide_steps": {
+      "Update a physical location name and time zone without changing its code": 0
+    },
+    "guide_phases": {
+      "Update a physical location name and time zone without changing its code": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05fee3ca5f033d3f36c507d5e1560fad8176bc392eb9d749f26a1212eae9f840",
+    "alt": "The physical location starts with Active for future selection selected.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 0
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-draft-inactive-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "61137a625551bf75d78ef5bddf12fe5f93154aeeb914fe0528bfc4d20376bb66",
+    "alt": "Active for future selection is cleared in the unsaved physical-location draft.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 1
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "124737f59ed676976c2cdc78f7e39766ea042e9cd061b2500b7772735f79b1dc",
+    "alt": "The native review identifies the intended location and Archived status before confirmation.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 0
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bec791614a4f57de9d51d1e4496ba5d65219839b739fb91d9f4984f93724d7f",
+    "alt": "Confirm reviewed location change submits the reviewed inactive status.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 2
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "627dad2526c4dc2da4feda736a087a8242d09e5d44ec9e5a77d3b5c190d1475e",
+    "alt": "The native notice confirms the archive receipt and current catalog revision match.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 0
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-result-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "16d00e97c969c72a20501213ec466b5c5d58c39c7b37d390a4f1f4a995584705",
+    "alt": "The same fictional physical location is listed with its archived heading after confirmation.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 3
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-locations-core-archive-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/locations",
+    "guide_routes": [
+      "/branch-administration/locations"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66b655d5b6f1889281c24406a1f9cf8c3012658b7f66ce56d0d1c8a177f43efa",
+    "alt": "The archived physical-location heading remains after page reload.",
+    "guide_features": [
+      "Archive a physical branch location through a reviewed status change"
+    ],
+    "guide_steps": {
+      "Archive a physical branch location through a reviewed status change": 0
+    },
+    "guide_phases": {
+      "Archive a physical branch location through a reviewed status change": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

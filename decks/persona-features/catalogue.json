@@ -37118,6 +37118,241 @@
         "PHP"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-locations-core-view",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/18-branch-locations.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/locations",
+      "feature": "Read and reload the default Online location for your assigned branch",
+      "area": "Branch location definitions, unsaved drafts and reviewed activation",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the branch location workspace",
+        "Read the existing Online definition",
+        "Reload and check the retained location"
+      ],
+      "steps": [
+        "Open Branch locations and check the assigned branch heading and Brand selection. This example returns exactly one fictional assigned branch. The account has no company-wide or clinical role.",
+        "Read the existing Online location and its summary: Teleconsult, code online and Asia/Manila time zone. This starting branch has one active default Online definition with no staff definition history. That default is not a newly created physical site.",
+        "Select Reload current locations and check the same Online definition and values. Reading and reloading do not submit a location change or create a recorded save command."
+      ],
+      "result": "The native assigned-branch directory and default Online definition remain unchanged after reload. No location submission or recorded save command is created by this read; the existing branch grant stays unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This task checks this branch’s default Online definition only. Physical-site creation, another branch, access failures and actual booking need separate evidence.",
+      "ui_labels": [
+        "Branch locations",
+        "Brand",
+        "Reload current locations",
+        "Add location",
+        "Location name",
+        "Location code",
+        "Time zone",
+        "Active for future selection",
+        "Change reason",
+        "Review location change",
+        "Back to draft",
+        "Confirm reviewed location change"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-locations-core-draft",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/18-branch-locations.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/locations",
+      "feature": "Return a reviewed location to an unsaved draft and discard it",
+      "area": "Branch location definitions, unsaved drafts and reviewed activation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional physical-location draft",
+        "Review and choose Back to draft",
+        "Check retained fields and discard if intended"
+      ],
+      "steps": [
+        "Select Add location on the intended branch. Enter a fictional Location name and a non-online Location code, keep Asia/Manila Time zone and active status, and enter Change reason. This example uses an unsent physical-location draft.",
+        "Select Review location change and check the target branch, code/use, time zone, status and reason. Select Back to draft instead of Confirm reviewed location change. No save request is sent.",
+        "Check that the entered name, code, time zone and reason remain. If you intend to discard this unsent draft, select Reload current locations and confirm the native discard prompt. The prompt is observed but not pictured. Check that the original Online-only catalog remains."
+      ],
+      "result": "Back to draft retains the entered unsent location fields. The later confirmed discard/reload removes the draft and keeps the original Online-only catalog. No location submission or recorded save command is created, and the existing branch grant stays unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. Returning to and discarding a draft do not create a location. The observed native discard dialog is not pictured.",
+      "ui_labels": [
+        "Branch locations",
+        "Brand",
+        "Reload current locations",
+        "Add location",
+        "Location name",
+        "Location code",
+        "Time zone",
+        "Active for future selection",
+        "Change reason",
+        "Review location change",
+        "Back to draft",
+        "Confirm reviewed location change"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-locations-core-create",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/18-branch-locations.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/locations",
+      "feature": "Create a reviewed physical branch location and check retained values",
+      "area": "Branch location definitions, unsaved drafts and reviewed activation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the intended physical-location definition",
+        "Review the exact branch and confirm",
+        "Reload and reopen the saved location"
+      ],
+      "steps": [
+        "Select Add location for the intended branch. This example enters Synthetic training room, code synthetic-training-room, Asia/Manila Time zone, active status and Change reason. The non-online code identifies In clinic; the existing Online definition stays separate.",
+        "Select Review location change. Check the branch, name, code/use, time zone, status and reason. Select Confirm reviewed location change only for those intended values. A draft or review alone does not create the location.",
+        "Check Save receipt verified; the current catalog revision matches and the new location heading. Reload the page and check In clinic, the unchanged code and Asia/Manila summary. Reopen Edit and check retained name, code and time zone. Change reason is empty for a new edit."
+      ],
+      "result": "A matched native receipt records the new physical location and a changed catalog revision. Reload and reopening retain its definition; the recorded command retains the submitted reason. The existing Online definition, other branches’ locations, existing appointments, availability rules, calendar blocks and grant stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This new physical location has no linked appointments. Rooms, equipment, professional assignment, actual booking and linked-record behavior are separate tasks.",
+      "ui_labels": [
+        "Branch locations",
+        "Brand",
+        "Reload current locations",
+        "Add location",
+        "Location name",
+        "Location code",
+        "Time zone",
+        "Active for future selection",
+        "Change reason",
+        "Review location change",
+        "Back to draft",
+        "Confirm reviewed location change"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-locations-core-edit",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/18-branch-locations.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/locations",
+      "feature": "Update a physical location name and time zone without changing its code",
+      "area": "Branch location definitions, unsaved drafts and reviewed activation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Edit the current name and time zone",
+        "Review the exact location and confirm",
+        "Reload and reopen to check retained values"
+      ],
+      "steps": [
+        "Open Edit for the intended physical location. This fictional example changes Location name to Synthetic reviewed room and Time zone from Asia/Manila to Coordinated Universal Time (UTC), keeps code synthetic-training-room and active status, and enters a new Change reason.",
+        "Select Review location change and check the intended branch, revised name, unchanged In clinic code, UTC time zone, active status and reason. Select Confirm reviewed location change only for those intended values.",
+        "Check the native verified receipt notice and revised name. Reload the page, check the In clinic/code/UTC summary and reopen Edit. The revised name and UTC remain, the code is unchanged and the new-edit Change reason is empty."
+      ],
+      "result": "A matched native receipt and changed catalog revision record the revised name and UTC time zone. Reload and reopening retain those values. The default Online location, other branches’ locations, existing appointment rows, availability rules, calendar blocks and grant remain unchanged; no appointment is created or rescheduled.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. The edited synthetic location has no linked appointments. This task does not demonstrate linked appointment time-zone changes, incompatible code changes, alias validation or uncertain-save recovery.",
+      "ui_labels": [
+        "Branch locations",
+        "Brand",
+        "Reload current locations",
+        "Add location",
+        "Location name",
+        "Location code",
+        "Time zone",
+        "Active for future selection",
+        "Change reason",
+        "Review location change",
+        "Back to draft",
+        "Confirm reviewed location change"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "branch-locations-core-archive",
+      "persona": "branch-administrator",
+      "persona_name": "Branch administrator",
+      "manual": "personas/18-branch-locations.md",
+      "scope": "your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role",
+      "application": "Clinic",
+      "route": "/branch-administration/locations",
+      "feature": "Archive a physical branch location through a reviewed status change",
+      "area": "Branch location definitions, unsaved drafts and reviewed activation",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Clear Active for future selection",
+        "Review the status change and confirm",
+        "Check archived status after reload"
+      ],
+      "steps": [
+        "Open Edit for the intended physical location. Clear Active for future selection and enter Change reason. This example keeps its name, non-online code and UTC time zone unchanged.",
+        "Select Review location change. Check the branch, location name, In clinic code, time zone, Archived status and reason. Select Confirm reviewed location change for the intended location. Clearing the checkbox alone does not save it.",
+        "Check the native verified receipt notice and the location heading marked (archived). Reload the page and check the same archived heading. The definition is still listed; this task does not delete it."
+      ],
+      "result": "A matched native receipt and changed catalog revision record inactive status. Reload retains the archived location and unchanged name, code and time zone. The default Online definition, other branches, existing appointments, availability rules, calendar blocks and account grant stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Branch administrator account with verified multi-factor authentication (MFA) and the intended explicit branch grant. This fictional account has one assigned branch, no company-wide role and no clinical qualification. This location has no linked appointments. Actual future-selection exclusion, reactivation, deletion, resource-booking effects and linked-record behavior require separate checked tasks.",
+      "ui_labels": [
+        "Branch locations",
+        "Brand",
+        "Reload current locations",
+        "Add location",
+        "Location name",
+        "Location code",
+        "Time zone",
+        "Active for future selection",
+        "Change reason",
+        "Review location change",
+        "Back to draft",
+        "Confirm reviewed location change"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "UTC"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

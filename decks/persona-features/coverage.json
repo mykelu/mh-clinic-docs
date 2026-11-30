@@ -15916,6 +15916,121 @@
     "exported": true
   },
   {
+    "plan_key": "e6ac5c16b73fd6516d07",
+    "id": "MHD-DCK-696",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch location definitions, unsaved drafts and reviewed activation",
+    "feature": "Read and reload the default Online location for your assigned branch",
+    "route": "/branch-administration/locations",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0696-branch-administrator-read-and-reload-the-default-online-location-for-your-assigned-branch.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b7ec58885048d294cbc0",
+    "id": "MHD-DCK-697",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch location definitions, unsaved drafts and reviewed activation",
+    "feature": "Return a reviewed location to an unsaved draft and discard it",
+    "route": "/branch-administration/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0697-branch-administrator-return-a-reviewed-location-to-an-unsaved-draft-and-discard-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "86098fc40e1e014c6b20",
+    "id": "MHD-DCK-698",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch location definitions, unsaved drafts and reviewed activation",
+    "feature": "Create a reviewed physical branch location and check retained values",
+    "route": "/branch-administration/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0698-branch-administrator-create-a-reviewed-physical-branch-location-and-check-retained-values.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "735f1890a75959d40e74",
+    "id": "MHD-DCK-699",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch location definitions, unsaved drafts and reviewed activation",
+    "feature": "Update a physical location name and time zone without changing its code",
+    "route": "/branch-administration/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0699-branch-administrator-update-a-physical-location-name-and-time-zone-without-changing-its-code.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d6cc8179da000593fd5c",
+    "id": "MHD-DCK-700",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch location definitions, unsaved drafts and reviewed activation",
+    "feature": "Archive a physical branch location through a reviewed status change",
+    "route": "/branch-administration/locations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0700-branch-administrator-archive-a-physical-branch-location-through-a-reviewed-status-change.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20146,58 +20261,6 @@
     "area": "Administration and configuration",
     "feature": "Preview worksheet — Review formulary entries",
     "route": "/branch-administration/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5927debbd7ade5f90b86",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Branch locations",
-    "route": "/branch-administration/locations",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d1331832dec1c66ad793",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review location change — Branch locations",
-    "route": "/branch-administration/locations",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

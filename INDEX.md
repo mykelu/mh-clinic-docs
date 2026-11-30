@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Location Route
+- `/branch-administration/locations` — Default Online read/reload, unsaved draft/discard and confirmed physical-location create/edit/archive ([Branch Locations](personas/18-branch-locations.md)). Linked-record behavior, resources, actual booking and uncertain saves remain separate.
+
 ### Branch Service Route
 - `/branch-administration/services` — Empty catalog read/reload, unsaved review/back-to-draft/discard and confirmed create/edit/archive ([Branch Services](personas/17-branch-services.md)). Actual booking/cancellation outcomes, other billing policies and uncertain saves remain separate tasks.
 

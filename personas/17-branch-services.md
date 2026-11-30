@@ -42,6 +42,8 @@ The five tasks use one actual assigned-branch identity with native password and 
 
 Existing appointments, professional rates, other branches’ services and the account grant remain unchanged. No appointment is created, repriced, cancelled or clinically documented by these tasks. Cancellation outcomes, payer invoicing, no-charge policy, specialty-service eligibility, reactivation, invalid fields, revision conflicts and uncertain-save recovery need separate checked examples. The native discard dialog and private authentication values are not pictured.
 
+The separate [Branch Locations guide](18-branch-locations.md) checks location definitions and retained create/edit/archive outcomes. It does not grant service or clinical access.
+
 ## 7. Short task guides
 
 - [Read and reload the service catalog for your assigned branch](../decks/persona-features/0691-branch-administrator-read-and-reload-the-service-catalog-for-your-assigned-branch.md)
@@ -52,4 +54,4 @@ Existing appointments, professional rates, other branches’ services and the ac
 
 ---
 
-← Previous: [Branch Configuration](16-branch-configuration.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Configuration](16-branch-configuration.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Locations](18-branch-locations.md) →
