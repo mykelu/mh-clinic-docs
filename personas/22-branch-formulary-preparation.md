@@ -83,6 +83,8 @@ The fixture’s note, note-version and appointment tables start empty and stay e
 
 Starter data, more products or batches, actual evidence verification, clinical review/publication, prescribing, invalid or conflicting submissions, uncertain outcomes, retries and recovery require separate checked tasks. Completing the initial source-derived branch formulary candidates does not establish exhaustive variants. Private authentication values are not pictured.
 
+The separate [Branch Professional Rates and Hours guide](23-branch-professional-configuration.md) covers local configuration for an already-assigned fictional professional; it does not grant access or verify credentials.
+
 ## 9. Short task guides
 
 - [Read and filter an empty branch preparation catalog](../decks/persona-features/0714-branch-administrator-read-and-filter-an-empty-branch-preparation-catalog.md)
@@ -95,4 +97,4 @@ Starter data, more products or batches, actual evidence verification, clinical r
 
 ---
 
-← Previous: [Branch Consult-Reason Catalog](21-branch-consult-reasons.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Consult-Reason Catalog](21-branch-consult-reasons.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Professional Rates and Hours](23-branch-professional-configuration.md) →

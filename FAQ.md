@@ -849,6 +849,18 @@ The page starts on **Create a new entry**. [Reselect the saved preparation](pers
 
 The [checked local preview](personas/22-branch-formulary-preparation.md#5-preview-a-worksheet-locally) creates no preparation request. Editing the cells clears the preview; preview again and deliberately select **Prepare worksheet entries** for an intended preparation batch, which still requires clinical review.
 
+## Does the professional client-rate reference set the client charge?
+
+The [checked branch configuration](personas/23-branch-professional-configuration.md) keeps the reference amount and professional payout separate from the service’s client charge. The illustrated amounts are fictional; saving them creates no charge or payment.
+
+## Does Copy hours to draft save the copied schedule?
+
+No. The [checked keep and replace tasks](personas/23-branch-professional-configuration.md) copy only local draft intervals; review and **Confirm reviewed professional change** are still required. Keep skips occupied target days, while Replace changes matching target-day hours in the chosen schedule kind, mode and location.
+
+## Do by-appointment hours reserve an appointment?
+
+The [checked by-appointment configuration](personas/23-branch-professional-configuration.md) retains the weekly interval without creating an appointment or reservation. The native explanation requires professional confirmation before reserving requested times; actual requesting and acceptance remain separate workflows.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

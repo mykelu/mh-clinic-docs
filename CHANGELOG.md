@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch professional rates and weekly hours
+
+- Added seven Branch administrator guides and fifty-five reviewed native captures: unconfigured assigned-professional read, unsent review/back/discard, initial explicit rates and regular online hours, explicit zero payout, by-appointment hours and separate keep/replace copying.
+- The exact account has one fictional branch grant, native password/authenticator verification and no professional qualification or company-wide role. The assigned fictional counselor’s profile, qualification, global schedule and calendar identity are fixture setup, not native branch assignment or credential verification.
+- Five reviewed confirmations create matched stored commands/receipts and newer opaque revisions. Native client-verified notices, fresh reads, page reload and reopened zero payout retain the intended fields. Submission response bodies are not directly inspected by the capture. Review, discard and draft copying create no save request.
+- Keep preserves an occupied Tuesday and adds Wednesday; Replace changes only the matching Tuesday regular interval. The separate Monday by-appointment hours, rates, global/other-scope snapshots and grants stay unchanged. No actual booking, client charge or payout is created; note/version/appointment tables stay empty, so populated clinical records are not exercised.
+- Mapped two generic source candidates and added five variants. Consolidations preserve 392 source entries across 293 checked tasks. The library has 724 checked decks and 2,624 reviewed captures; the expanded 1,533-path plan retains 809 pending Clinic candidates. Source candidates do not establish exhaustive variants: specialty/in-clinic hours, missing prerequisites, multiple intervals, removal, invalid or conflicting saves and uncertain-result retry remain separate.
+- Added Persona Guide 23 and linked formulary, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 724 deck formats pass; the previous 717 retain content. Seven complete browser walkthroughs, all 42 actual PowerPoint-rendered slide previews and the 2,624-image gallery pass their checks. Every distinct new original and each new slide preview is manually reviewed or SHA-identical to an accepted view. Missing repeated-image previews were corrected before publication. Some overview/review secondary text is small; full originals, close-ups and saved summaries remain available. Shared wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`371c566`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/371c566).
+
 ## 1 December 2026: Branch formulary preparation and publication boundary
 
 - Added seven Branch administrator guides and fifty-six reviewed native captures: empty preparation read/filter, unsent reload, single preparation/revision, local worksheet preview/invalidation, a two-row preparation batch and a read-only clinical-publication boundary.

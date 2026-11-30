@@ -6136,6 +6136,44 @@
         "variant": "review"
       },
       "reason": "Generic extraction labels are corrected against the actual branch-only preparation workspace. Read/filter and local worksheet preview are illustrated natively. The generic Publish reviewed version candidate becomes an explicitly read-only preparation-versus-publication boundary, not a successful branch publication: the branch page offers Save for review, its clinical-review directory is empty and it creates no published versions or publication receipts. Separate tasks check unsent reload, native single preparation revisions 1/2 and a two-row batch. Real password/MFA, one assigned branch, native successful responses, submitted commands and stored preparation rows with fresh catalog reads and retained fields after reload plus entry reselection are checked. Names, references and classification values are fictional; no regulatory evidence verification, psychiatrist review, prescription, starter worksheet or conflict/recovery is inferred. Other scopes/published catalog/grant stay unchanged; note/version/appointment tables remain empty."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4de375baeaab13bb2c3e",
+          "route": "/branch-administration/professionals",
+          "feature": "Professional rates and hours",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/professionals",
+        "feature": "Read an assigned professional with unconfigured branch rates",
+        "variant": "review"
+      },
+      "reason": "The generic candidates are mapped to native exact-branch read of an already-assigned fictional counselor and an explicitly reviewed initial configuration. Five additional tasks distinguish unsent review/back/discard, explicit zero payout, by-appointment hours, regular-hours copying while keeping an occupied day, and a separate matching-target replacement. Native password/MFA and actor-pinned reads, successful submissions, client-verified notices, stored commands/receipts and retained opaque revisions are checked. Assignment/profile/qualification/global schedule/calendar identity are operator fixture setup. Copying alone is local. Global and other-scope snapshots and grants stay unchanged; note/version/appointment tables remain empty. No actual credential verification, client charge, payment, booking, specialty or in-clinic variant, conflict or uncertain-result recovery is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7e36694eb7eb92d10473",
+          "route": "/branch-administration/professionals",
+          "feature": "Review professional change — Professional rates and hours",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/professionals",
+        "feature": "Save explicit professional rates and regular online hours",
+        "variant": "action"
+      },
+      "reason": "The generic candidates are mapped to native exact-branch read of an already-assigned fictional counselor and an explicitly reviewed initial configuration. Five additional tasks distinguish unsent review/back/discard, explicit zero payout, by-appointment hours, regular-hours copying while keeping an occupied day, and a separate matching-target replacement. Native password/MFA and actor-pinned reads, successful submissions, client-verified notices, stored commands/receipts and retained opaque revisions are checked. Assignment/profile/qualification/global schedule/calendar identity are operator fixture setup. Copying alone is local. Global and other-scope snapshots and grants stay unchanged; note/version/appointment tables remain empty. No actual credential verification, client charge, payment, booking, specialty or in-clinic variant, conflict or uncertain-result recovery is inferred."
     }
   ]
 }

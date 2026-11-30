@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Professional Configuration Route
+- `/branch-administration/professionals` — Assigned-professional read, unsent review/discard, explicit rates, regular/by-appointment online hours and keep/replace copying ([Branch Professional Rates and Hours](personas/23-branch-professional-configuration.md)). Credentials, assignment and global account settings remain company-controlled prerequisites.
+
 ### Branch Formulary Preparation Route
 - `/branch-administration/formulary` — Preparation read/filter, unsent reload, single revisions, worksheet preview/batch and a read-only clinical-publication boundary ([Branch Formulary Preparation](personas/22-branch-formulary-preparation.md)). The Branch administrator prepares evidence; the separately qualified psychiatrist reviewer workflow remains distinct.
 

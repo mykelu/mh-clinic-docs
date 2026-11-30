@@ -75994,5 +75994,1555 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d89dc48dc04d6b37ab7db65ee7e9a04500f545ce9d08119b7f66c0f48766c7b0",
+    "alt": "Professional rates and hours identifies the branch configuration workspace.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates",
+      "Copy regular hours while keeping occupied target days",
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 1,
+      "Copy regular hours while keeping occupied target days": 0,
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "entry"
+      ],
+      "Copy regular hours while keeping occupied target days": [
+        "entry"
+      ],
+      "Replace matching target-day regular hours with a copied interval": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eefae322f28c9ffe2b29ecda2d016466f828e3350cda66fcc004444c46cb5fd5",
+    "alt": "Only the fictional assigned brand is selected for this branch account.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 0
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-professional-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8559141cbc524233ff5f8a4fe8088304dd7c96d4719cfb1c8562fd5b2946eeb6",
+    "alt": "Configured professional shows the already-assigned fictional training professional.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 1
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-unconfigured-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5db0034832d337eadcd5d81bdc13f66f91cac7ed542c0129af7f8079b282dd2d",
+    "alt": "The initial catalog explicitly says rates are unconfigured and both amounts require an explicit value.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 0
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7c89f2ece6f9de666c482e8e0a44705833c4cc31c222ad594d8b6c9fb7548e5e",
+    "alt": "The global profile time zone is company-controlled; location time zones govern weekly hours.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 2
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-read-retained-edit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2eff35704bb7d4bcf2ead1093b199a8a9dac3b188118ba0da77cb65fd5b5747",
+    "alt": "After reload the same professional remains available for a new branch configuration edit.",
+    "guide_features": [
+      "Read an assigned professional with unconfigured branch rates"
+    ],
+    "guide_steps": {
+      "Read an assigned professional with unconfigured branch rates": 3
+    },
+    "guide_phases": {
+      "Read an assigned professional with unconfigured branch rates": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-rate-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f5ef4ac9e4f0c79fee916ca4149060fdc1620c86d8c871b25712eb069e3ed10",
+    "alt": "The unsent draft contains a fictional client-rate reference; it is not a saved rate.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 1
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "72ab962fa69b107645d24462c38553c9c6742d06162f8da80f1901895edd9bd0",
+    "alt": "The unsent example includes one Monday regular online interval.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 0
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "Review professional configuration is a local review before confirmation.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 0
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d91d582b16b9f612c308bc58ef334b3b13497a875f9fb60d8056d77a562e6bec",
+    "alt": "The local review lists both fictional rates, selected counselor and location, hours and reason before a save.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 2
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-back-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d456975767e1c9fc21b137de7ad10a762031e712f389866e7c039dedc922ffc3",
+    "alt": "Back to draft returns from review without confirming a change.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 0
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-retained-rate-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2cfbbd0727e81ee1703012a0d24e6a1b3508ca48faa996f350b69987962d2689",
+    "alt": "The fictional amount remains in the local draft after Back to draft.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 0
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-discard-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "abff4f6c3643cb742371e7b65e4eb4a341aff4ca90b018b383042d8b16c279b9",
+    "alt": "Discard draft is selected for the unsent example; its native confirmation dialog is not pictured.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 3
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-draft-cleared-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5db0034832d337eadcd5d81bdc13f66f91cac7ed542c0129af7f8079b282dd2d",
+    "alt": "After discard and reload, the professional still has no local configuration.",
+    "guide_features": [
+      "Review and discard an unsent professional configuration"
+    ],
+    "guide_steps": {
+      "Review and discard an unsent professional configuration": 0
+    },
+    "guide_phases": {
+      "Review and discard an unsent professional configuration": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f5ef4ac9e4f0c79fee916ca4149060fdc1620c86d8c871b25712eb069e3ed10",
+    "alt": "The fictional client-rate reference is explicit and separate from the service charge.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 1
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-payout-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c940b39ab8caf06d7fa3c028c99b95d929e42409be841fd8b2ad12923b7f941",
+    "alt": "The fictional professional payout is a separate explicit amount.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-specialization-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2209dad00358e3c780a2a6cd1a5a5d53e16c78897c6bc8ec3a2635dbbf526d63",
+    "alt": "The existing fictional eligible Counselor type is selected for this brand.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d965e41c459b64cf278c4a07919ea30d592efe9889be76a2b061bf589ca87f33",
+    "alt": "Online is selected as the location for the illustrated teleconsult hours.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "20dc269caba2a33c1419e005afdc492344ef0b2c983017bebbff55b01d58aee8",
+    "alt": "Monday 09:00–10:00 and Tuesday 11:00–12:00 are entered as regular online hours.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "Review professional configuration precedes the explicit confirmation.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5bd7ede3002be5b09b7e26a30dc97fce5361b2575a5fe159c3bf1bbffa6ff5da",
+    "alt": "The initial review shows exact fictional rates, selected type/location, both regular intervals and reason.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 2
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "593c542bd73e050ae14509ab2c9578a61b705bb82ee2264ddd8a70a84e7b0992",
+    "alt": "Confirm reviewed professional change submits the reviewed initial configuration.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cd3ad382f08687e974331adebd45e2f2c1718eab6c605dbc16b92caba07c0da7",
+    "alt": "The native notice verifies the save receipt and current configuration revision.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 3
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-retained-rates-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "632ac519baa0d15450084c77912afc32c22d912d724e0f9a4f539a715a3e8ccf",
+    "alt": "After reload the reference amount and payout retain their separate fictional values.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-initial-retained-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2206dabdef338a05b4a819a558a4371c8acd82916da6d3a8931e9a6c707c30a2",
+    "alt": "After reload both regular intervals remain in the location time zone.",
+    "guide_features": [
+      "Save explicit professional rates and regular online hours"
+    ],
+    "guide_steps": {
+      "Save explicit professional rates and regular online hours": 0
+    },
+    "guide_phases": {
+      "Save explicit professional rates and regular online hours": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-payout-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6468b81b160a857f48d95e02974442207e0ed87b9fc755574c4e40bb9748ad7",
+    "alt": "The proposed professional payout is explicitly zero, rather than blank.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 1
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "The separate zero-payout change enters review before confirmation.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 0
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "20dcf3fdaf5513a99209daf5eb509ca234b5f89e5b47ece15300001c83e673b6",
+    "alt": "The zero-payout review keeps the separate reference amount and existing hours.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 2
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a319a272891fbcc44b9267b6845b6bb67354326daf815d0ccf70efbfe211f04f",
+    "alt": "Confirm reviewed professional change submits the reviewed zero payout.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 0
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cd3ad382f08687e974331adebd45e2f2c1718eab6c605dbc16b92caba07c0da7",
+    "alt": "The native notice verifies the separate payout update and current revision.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 3
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-zero-reopened-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5e2940dd7dc950f172a9e6f363106eb8ae097e21778caa34b323f92bf166b21f",
+    "alt": "The reopened editor retains payout 0.00 after reload.",
+    "guide_features": [
+      "Set an explicit zero professional payout"
+    ],
+    "guide_steps": {
+      "Set an explicit zero professional payout": 0
+    },
+    "guide_phases": {
+      "Set an explicit zero professional payout": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "39e090b1a347c4ff2c8553ea034fb059d975b7763ef691ac68be6f3c623c6feb",
+    "alt": "A Monday 14:00–15:00 online interval is entered under By-appointment hours.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 1
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c7e2cc9e4089685d64ae333981f9bcabda28b26213d7f8f658970fc6ae2ee55d",
+    "alt": "The native explanation requires professional confirmation before reserving requested times.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 0
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "The added by-appointment interval enters the separate configuration review.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 0
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e03f05f1d75283643053b13138f237fb407f37ef2a605f8e45470bc7c45c1004",
+    "alt": "The review displays regular and by-appointment hours together before the save.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 2
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a319a272891fbcc44b9267b6845b6bb67354326daf815d0ccf70efbfe211f04f",
+    "alt": "The reviewed by-appointment configuration has an explicit confirmation control.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 0
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cd3ad382f08687e974331adebd45e2f2c1718eab6c605dbc16b92caba07c0da7",
+    "alt": "The native notice verifies the saved by-appointment configuration.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 3
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-assisted-retained-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45cd600c3c0cd3608f3b551140d4a9eaeb492fdc093ff45f04726daae626879a",
+    "alt": "After reload the Monday by-appointment interval remains without creating an appointment.",
+    "guide_features": [
+      "Add by-appointment online hours without reserving a booking"
+    ],
+    "guide_steps": {
+      "Add by-appointment online hours without reserving a booking": 0
+    },
+    "guide_phases": {
+      "Add by-appointment online hours without reserving a booking": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-choices-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1db8c501d1e08933d97a954bedbdab8d3fa5d67840ead8baac485264de6ccd94",
+    "alt": "Copy weekly hours selects regular online Monday as source, Tuesday and Wednesday as targets, and Keep existing hours.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 1
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-copy-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2a57d78c8df39992f6090de57c28290bb61a3b6d282948e536796e4dd188ac57",
+    "alt": "The copy notice reports a draft-only change and the occupied target day kept unchanged.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 0
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-draft-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b9e8e9ba5b3c2a6c69f71745f672f716cd4868a7a0f3b1e375ad7b6358a863bd",
+    "alt": "The draft keeps Tuesday 11:00–12:00 and adds Wednesday 09:00–10:00.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 0
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "The copied draft enters review before any configuration save.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 0
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1b9063cdd393d8b15d61a75e956716835c920cc627d128767a9387dee787858e",
+    "alt": "The review shows the copied Wednesday interval, retained Tuesday and separate by-appointment hours.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 2
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "593c542bd73e050ae14509ab2c9578a61b705bb82ee2264ddd8a70a84e7b0992",
+    "alt": "Explicit confirmation is still required after copying hours to the draft.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 0
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cd3ad382f08687e974331adebd45e2f2c1718eab6c605dbc16b92caba07c0da7",
+    "alt": "The native notice verifies the save after the Keep existing hours copy.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 3
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-keep-retained-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c9d2e6f361b6dd9147763729cd96b4754e462b5d6618244ec48ed4d3c9d25aa6",
+    "alt": "After reload Monday and Wednesday are 09:00–10:00 while Tuesday stays 11:00–12:00.",
+    "guide_features": [
+      "Copy regular hours while keeping occupied target days"
+    ],
+    "guide_steps": {
+      "Copy regular hours while keeping occupied target days": 0
+    },
+    "guide_phases": {
+      "Copy regular hours while keeping occupied target days": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-choices-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea7152ccdab0b14d3fc67fdae780e053e05ef71296bd1c0282ca1dc5bf6f2cd8",
+    "alt": "Copy weekly hours selects Monday as source, Tuesday only as target, and Replace matching target-day hours.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 1
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-copy-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f3e0272975fcfc4a8052b998b6dbe63bdb5e12cad2131478caabf739afe22d0c",
+    "alt": "The replacement notice describes a draft-only copy within the chosen schedule kind, mode and location.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-draft-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60599053a9839671b4c702a4a5714647cca19207585e0d2071eec0ffb0849f0a",
+    "alt": "The draft replaces Tuesday with 09:00–10:00 and keeps the other regular intervals.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-review-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "761904fd2dd51534327fb00d072960ade5635054f7d74cf999ad393a2ce6dbc3",
+    "alt": "The replacement draft enters review before its separate confirmation.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-review-content-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e830efd87ec2a033ee8ce1b2ef396456a32df563560fece35b27b57cd6734f12",
+    "alt": "The review shows the replacement regular interval and preserved by-appointment schedule.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 2
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a319a272891fbcc44b9267b6845b6bb67354326daf815d0ccf70efbfe211f04f",
+    "alt": "Confirm reviewed professional change submits the reviewed target-day replacement.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cd3ad382f08687e974331adebd45e2f2c1718eab6c605dbc16b92caba07c0da7",
+    "alt": "The native notice verifies the saved replacement configuration and current revision.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 3
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-retained-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64a82f1912e16e61d05fbf4bcdc9fefc4c507885bdc82050ca7a608133689f0d",
+    "alt": "After reload Monday, Tuesday and Wednesday each retain regular hours 09:00–10:00.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-professional-configuration-replace-retained-assisted-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/professionals",
+    "guide_routes": [
+      "/branch-administration/professionals"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45cd600c3c0cd3608f3b551140d4a9eaeb492fdc093ff45f04726daae626879a",
+    "alt": "The separate Monday 14:00–15:00 by-appointment interval remains after replacing regular target-day hours.",
+    "guide_features": [
+      "Replace matching target-day regular hours with a copied interval"
+    ],
+    "guide_steps": {
+      "Replace matching target-day regular hours with a copied interval": 0
+    },
+    "guide_phases": {
+      "Replace matching target-day regular hours with a copied interval": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
