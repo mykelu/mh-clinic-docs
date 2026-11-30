@@ -14904,6 +14904,144 @@
     "exported": true
   },
   {
+    "plan_key": "abb18216d56ee64d3365",
+    "id": "MHD-DCK-652",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Add a staff passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0652-company-administrator-add-a-staff-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c16b6e981e53f167d7fd",
+    "id": "MHD-DCK-653",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Sign in with a registered staff passkey on a virtual training device",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0653-company-administrator-sign-in-with-a-registered-staff-passkey-on-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7731543c1a0e899e6224",
+    "id": "MHD-DCK-654",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Remove a staff passkey and retain password and authenticator access",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0654-company-administrator-remove-a-staff-passkey-and-retain-password-and-authenticator-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7f2d31895a170054ad81",
+    "id": "MHD-DCK-655",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Add a staff passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0655-coordinator-add-a-staff-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "099fd975aa6e3cd9011c",
+    "id": "MHD-DCK-656",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Sign in with a registered staff passkey on a virtual training device",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0656-coordinator-sign-in-with-a-registered-staff-passkey-on-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9a378dcea600789d16d5",
+    "id": "MHD-DCK-657",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff passkey lifecycle with a virtual training device",
+    "feature": "Remove a staff passkey and retain password and authenticator access",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0657-coordinator-remove-a-staff-passkey-and-retain-password-and-authenticator-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20670,56 +20808,6 @@
     "exported": false
   },
   {
-    "plan_key": "46b004ee687f69597990",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0b73c063abd8507f71fd",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "7d10e6c87e9647ec86e1",
     "id": null,
     "persona": "psychiatrist",
@@ -20958,60 +21046,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "94fccc1283f7e0661670",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5e40f3afa30ffcda78e0",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

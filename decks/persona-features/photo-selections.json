@@ -61701,5 +61701,1035 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the page for the intended signed-in staff account.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet identifies the starting empty passkey list.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Passkey label and Add a passkey are the actual registration controls; the pictured label input is empty.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added. You can use it on the staff sign-in page. confirms the native training registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "The native passkey list contains the synthetic training credential name and its Remove control.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-register-retained-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The named training passkey remains in the native list after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-signin-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "de6a4b0403c8b620ea416daa9ae1e06f42bb08e6b8bbaab802463611d3262ffb",
+    "alt": "Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 2
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-signin-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted native passkey sign-in by the intended training account.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 3
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-signin-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50a6e42ffae5452154a9a8ea821e6b652c26ca4c3b8e4b60e720ee707d85486f",
+    "alt": "Your active roles retains the exact existing staff role after native passkey sign-in.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-signin-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace remains available after reload with the actual verified passkey session.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 1
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-signin-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in appears after the training passkey is removed and its created session ends.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-password-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "Sign in with email and password remains offered after passkey removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-result-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys opens after a separate native password and authenticator sign-in following removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 3
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms the only training credential was removed.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-retained-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The empty passkey-list message remains after reload following removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-company-administrator-remove-retained-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available after reload following password and authenticator sign-in.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the page for the intended signed-in staff account.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet identifies the starting empty passkey list.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Passkey label and Add a passkey are the actual registration controls; the pictured label input is empty.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added. You can use it on the staff sign-in page. confirms the native training registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "The native passkey list contains the synthetic training credential name and its Remove control.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-retained-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The named training passkey remains in the native list after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "de6a4b0403c8b620ea416daa9ae1e06f42bb08e6b8bbaab802463611d3262ffb",
+    "alt": "Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 2
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted native passkey sign-in by the intended training account.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 3
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5a8bcbb7178d1d3b79af4cc10177b2add6f9c5382fefd966478f4b6fa21f78d",
+    "alt": "Your active roles retains the exact existing staff role after native passkey sign-in.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace remains available after reload with the actual verified passkey session.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-list-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 1
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-signin-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in appears after the training passkey is removed and its created session ends.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-password-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "Sign in with email and password remains offered after passkey removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-result-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys opens after a separate native password and authenticator sign-in following removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 3
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms the only training credential was removed.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-retained-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The empty passkey-list message remains after reload following removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-retained-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available after reload following password and authenticator sign-in.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

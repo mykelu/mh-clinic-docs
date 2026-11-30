@@ -737,6 +737,14 @@ The [safe web-flow examples](manuals/01-getting-started-and-mfa.md#checked-authe
 
 No. Two [identity-recheck guides](manuals/01-getting-started-and-mfa.md#checked-identity-recheck-for-staff-passkeys) follow the offered link through **Verify your identity** and back to **Staff passkeys**, where **No passkeys added yet.** remains after reload. They check the Company administrator and Coordinator authenticator path; passkey registration and other identity-check purposes are separate tasks.
 
+## Do the passkey guides show my phone or security-key screens?
+
+No. The [six passkey guides](manuals/01-getting-started-and-mfa.md#checked-passkey-tasks-with-a-virtual-training-device) check the native web flow with a virtual training device, then label the device screens that are not pictured. Registration, passkey sign-in and removal are distinct tasks for Company administrator and Coordinator.
+
+## What happens when I remove the training passkey?
+
+In the [checked removal example](manuals/01-getting-started-and-mfa.md#checked-passkey-tasks-with-a-virtual-training-device), confirming **Remove** deletes the intended credential and ends its passkey-created session. A later password and authenticator sign-in still works, and **No passkeys added yet.** remains after reload; other credentials, devices and recovery states are separate tasks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

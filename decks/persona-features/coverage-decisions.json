@@ -5588,6 +5588,56 @@
         "variant": "action"
       },
       "reason": "The generic identity-page entry becomes the exact-role authenticator recheck through the actual Verify MFA again link offered on Staff passkeys, with an accepted native code, real verified session receipt and retained return after reload. Existing staff grants and empty passkey list remain unchanged. This purpose-specific task does not establish other identity-check purposes, expired-session handling, backup-code use, passkey registration or device screens."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "46b004ee687f69597990",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        },
+        {
+          "plan_key": "94fccc1283f7e0661670",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "The generic Staff passkeys page and Add a passkey button candidates become one exact-role native registration task using an explicitly virtual training device, actual owned credential and retained named list. Passkey sign-in and confirmed removal are additional distinct guides. Real device/biometric/chooser/confirmation-dialog images, other account/device states and failure variants are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0b73c063abd8507f71fd",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        },
+        {
+          "plan_key": "5e40f3afa30ffcda78e0",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "The generic Staff passkeys page and Add a passkey button candidates become one exact-role native registration task using an explicitly virtual training device, actual owned credential and retained named list. Passkey sign-in and confirmed removal are additional distinct guides. Real device/biometric/chooser/confirmation-dialog images, other account/device states and failure variants are not inferred."
     }
   ]
 }

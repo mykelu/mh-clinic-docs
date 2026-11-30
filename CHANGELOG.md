@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Staff passkey registration, sign-in and removal
+
+- Added six separate passkey guides and thirty-four reviewed native captures for Company administrator and Coordinator. Registration saves one owned credential and retains its named list entry; native passkey sign-in establishes a separately verified session and retains the existing workspace and role after reload.
+- Confirmed removal deletes the intended credential and ends its passkey-created session. A later native password and authenticator sign-in succeeds, and the empty passkey list remains after reload. Existing company/brand grants and authenticator enrollment stay unchanged, with no clinical submission.
+- Every guide labels the virtual training device. Real device, chooser, biometric and native browser confirmation-dialog screens are not pictured. Other credentials, devices, cancellation, recovery, synchronization and failure variants remain separate tasks; private authentication values are absent from public images.
+- Mapped four raw Staff passkeys/page-button candidates to two registration tasks. Sign-in and removal add four distinct variants. Consolidations preserve 359 source entries across 267 checked tasks. The library has 654 checked decks and 2,110 reviewed captures; the 1,496-path plan retains 842 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Updated Manual 01 and FAQ with separate passkey tasks, checked outcomes and device-image limits.
+
+- Updated wiki front doors at commit [`719555c`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/719555c).
+
 ## 30 November 2026: Authenticator identity recheck for Staff passkeys
 
 - Added two purpose-specific identity-recheck guides and sixteen reviewed native captures for Company administrator and Coordinator. Each follows the actual Verify MFA again link on Staff passkeys, accepts a current authenticator code on Verify your identity, and returns to Staff passkeys after reload with a verified session.
