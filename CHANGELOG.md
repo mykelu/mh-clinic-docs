@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Exact-reader subledger and invoice guides
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `97aef2d443bad9a84c18036c05c8481672cbf394`.
+
+- Added eight exact-reader guides and 36 reviewed synthetic captures. Auditor balances, earlier-cutoff recovery, registration and settlement-allocation boundaries remain distinct. Finance approvers and Auditors each have separate unrecorded-draft and retained-internal-invoice guides.
+- Mapped six source entries to six checked tasks. Reviewed consolidations cover 215 source entries and 187 tasks. The library contains 505 checked decks and 1,466 reviewed captures; the 1,489-path plan retains 984 pending candidates. Reader flows preserve both posted journals and send no recording commands. Internal numbering is a separate Bookkeeper prerequisite; printing, customer issuance and CRM handoffs remain separate.
+
 ## 30 November 2026: Financial report and preview guides
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `f300352c5de694a4680668c622a534410cd9c1ab`.

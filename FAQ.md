@@ -501,6 +501,18 @@ The [two reader-boundary guides](decks/04-persona-feature-library.md) show **Fin
 
 The [two preview guides](decks/04-persona-feature-library.md) keep the fictional PHP 25.00 preview separate from **Save journal draft**. Changing the memo clears the earlier preview and save control, requiring a fresh **Preview transaction** check. Neither illustrated preview creates a draft or demonstrates a real capital receipt or tax decision.
 
+## Auditors: can I register documents or allocate settlements from a balance view?
+
+The [exact-reader guides](decks/04-persona-feature-library.md) show the isolated Auditor’s cutoff, reconciliation, aging and document reads without **Register document** or **Allocate settlement** controls. Existing journal links and open amounts do not grant recording authority. Separate guides distinguish document-registration and settlement-allocation boundaries.
+
+## Accounting invoice readers: what changes when a Bookkeeper records an internal number?
+
+The [invoice-reader guides](decks/04-persona-feature-library.md) distinguish **Sales invoice draft** from **Internal sales invoice** for separate Finance approver and Auditor actors. A Bookkeeper records the prerequisite internal number; the readers then inspect **INV-0001** and the unchanged original PHP 17.00 total. The receivable remains open with no settlements. Internal numbering is separate from customer issuance; confirm statutory requirements with a lawyer or the Data Protection Officer.
+
+## Auditors: does an earlier empty cutoff mean the documents disappeared?
+
+The [cutoff-recovery guide](decks/04-persona-feature-library.md) uses 1 January 2001 to exclude fictional documents dated 30 November 2026. Restoring the later date returns the original PHP 17.00 receivable and PHP 15.00 payable without changing either document or its posted journal.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

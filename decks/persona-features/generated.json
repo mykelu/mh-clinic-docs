@@ -4968,5 +4968,85 @@
     "area": "Financial report types and unsaved guided transaction previews",
     "photo_count": 9,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-501",
+    "name": "0501-auditor-read-current-subledger-balances-with-isolated-auditor-access",
+    "persona": "auditor",
+    "feature": "Read current subledger balances with isolated Auditor access",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 9,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-502",
+    "name": "0502-auditor-recover-an-earlier-empty-cutoff-as-isolated-auditor",
+    "persona": "auditor",
+    "feature": "Recover an earlier empty cutoff as isolated Auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-503",
+    "name": "0503-auditor-recognize-document-registration-boundaries-as-isolated-auditor",
+    "persona": "auditor",
+    "feature": "Recognize document-registration boundaries as isolated Auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-504",
+    "name": "0504-auditor-recognize-settlement-allocation-boundaries-as-isolated-auditor",
+    "persona": "auditor",
+    "feature": "Recognize settlement-allocation boundaries as isolated Auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-505",
+    "name": "0505-auditor-read-an-unrecorded-sales-invoice-draft-as-isolated-auditor",
+    "persona": "auditor",
+    "feature": "Read an unrecorded sales invoice draft as isolated Auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-506",
+    "name": "0506-auditor-read-a-retained-internal-sales-invoice-as-isolated-auditor",
+    "persona": "auditor",
+    "feature": "Read a retained internal sales invoice as isolated Auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 8,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-507",
+    "name": "0507-finance-approver-read-an-unrecorded-sales-invoice-draft-as-isolated-finance-approver",
+    "persona": "finance-approver",
+    "feature": "Read an unrecorded sales invoice draft as isolated Finance approver",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-508",
+    "name": "0508-finance-approver-read-a-retained-internal-sales-invoice-as-isolated-finance-approver",
+    "persona": "finance-approver",
+    "feature": "Read a retained internal sales invoice as isolated Finance approver",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "photo_count": 8,
+    "slide_count": 6
   }
 ]

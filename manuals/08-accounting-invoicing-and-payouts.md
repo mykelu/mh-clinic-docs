@@ -216,6 +216,16 @@ The isolated Finance approver and Auditor views offer **Financial reports** with
 
 Downloads, report comparisons, branch/account drilldowns, additional guided recipes and operational income or expense examples remain separate paths. These report guides run native reads; their offered export controls are not used to download a file.
 
+## Exact-reader subledger and invoice paths
+
+Eight [reader guides](../decks/04-persona-feature-library.md) use separate isolated Auditor and Finance approver grants without ownership. PHP settings, numbering, accounts receivable/payable control accounts, an open period and a published fictional posting policy are prerequisites. A separate Bookkeeper has posted and registered a PHP 17.00 receivable for Synthetic customer and a PHP 15.00 payable for Synthetic supplier on 30 November 2026. Both documents are due that day, have their original amounts open and have no settlements.
+
+The Auditor’s current cutoff read shows matching subledger and general-ledger control amounts, zero differences and both aging amounts in **Current**. An earlier 1 January 2001 cutoff is empty; restoring the training date returns the documents. Separate reader-boundary guides show the available information without **Register document** or **Allocate settlement** controls. Agreement here concerns this selected fictional scope; it is separate from bank reconciliation, payments or document registration.
+
+Each reader has separate unrecorded-draft and retained-internal-copy guides. Before numbering, **Sales invoice draft** says the document has not been issued and offers no **Record internal invoice** control to either exact reader. After a separate Bookkeeper records the internal copy, the same reader sees **Internal sales invoice**, internal number **INV-0001** and Original total PHP 17.00. Returning to the receivable retains its original and open PHP 17.00 amounts with no settlements. The offered print controls are inspected without printing; this sequence does not establish a download or customer issuance. Confirm statutory issuance requirements with a lawyer or the Data Protection Officer.
+
+CRM handoffs, settlement creation, customer delivery and additional role combinations remain separate tasks.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

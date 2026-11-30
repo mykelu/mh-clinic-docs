@@ -11431,6 +11431,190 @@
     "exported": true
   },
   {
+    "plan_key": "f3a9fff58c1906c8c233",
+    "id": "MHD-DCK-501",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Read current subledger balances with isolated Auditor access",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0501-auditor-read-current-subledger-balances-with-isolated-auditor-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "91a05486cd697bfd1951",
+    "id": "MHD-DCK-502",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Recover an earlier empty cutoff as isolated Auditor",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0502-auditor-recover-an-earlier-empty-cutoff-as-isolated-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bf05164e4aacdc904e77",
+    "id": "MHD-DCK-503",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Recognize document-registration boundaries as isolated Auditor",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0503-auditor-recognize-document-registration-boundaries-as-isolated-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "25d1c4aba2fff7cf7b1b",
+    "id": "MHD-DCK-504",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Recognize settlement-allocation boundaries as isolated Auditor",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0504-auditor-recognize-settlement-allocation-boundaries-as-isolated-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5079ad92b2956fe5961c",
+    "id": "MHD-DCK-505",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Read an unrecorded sales invoice draft as isolated Auditor",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0505-auditor-read-an-unrecorded-sales-invoice-draft-as-isolated-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b76bf815d507a948670d",
+    "id": "MHD-DCK-506",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Read a retained internal sales invoice as isolated Auditor",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0506-auditor-read-a-retained-internal-sales-invoice-as-isolated-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1bf240f2eac678f2fbaf",
+    "id": "MHD-DCK-507",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Read an unrecorded sales invoice draft as isolated Finance approver",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0507-finance-approver-read-an-unrecorded-sales-invoice-draft-as-isolated-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "29824de8ecec27ddcc14",
+    "id": "MHD-DCK-508",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Exact-role subledger reads and internal invoice boundaries",
+    "feature": "Read a retained internal sales invoice as isolated Finance approver",
+    "route": "/invoice-preview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0508-finance-approver-read-a-retained-internal-sales-invoice-as-isolated-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -36368,108 +36552,6 @@
     "exported": false
   },
   {
-    "plan_key": "ebe493a604c2272f6ffc",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Sales invoice draft",
-    "route": "/invoice-preview",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "14fb786f28b1018b7cc8",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Sales invoice draft",
-    "route": "/invoice-preview",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3dcb5b698537a3686071",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Receivables and payables",
-    "route": "/subledgers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "861c13f3964c6b8c56ec",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Refresh balances — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "0fc665840182a3059c5c",
     "id": null,
     "persona": "bookkeeper",
@@ -36504,60 +36586,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Link CRM party — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3fe1f4470cc1f2c2ff7b",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Register document — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "981f7cffa934c4f8971c",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Allocate settlement — Receivables and payables",
     "route": "/subledgers",
     "variant": "action",
     "content_review": "pending",

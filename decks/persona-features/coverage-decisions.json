@@ -3608,6 +3608,120 @@
         "variant": "review"
       },
       "reason": "Native isolated role checks and exact report scope/value readbacks establish separate ledger, cutoff-report and preview/control-boundary tasks. Other report types have their own guides; exports, drilldown navigation, additional guided recipes and operational financial activity remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3dcb5b698537a3686071",
+          "route": "/subledgers",
+          "feature": "Receivables and payables",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Read current subledger balances with isolated Auditor access",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "861c13f3964c6b8c56ec",
+          "route": "/subledgers",
+          "feature": "Refresh balances — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Recover an earlier empty cutoff as isolated Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3fe1f4470cc1f2c2ff7b",
+          "route": "/subledgers",
+          "feature": "Register document — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Recognize document-registration boundaries as isolated Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "981f7cffa934c4f8971c",
+          "route": "/subledgers",
+          "feature": "Allocate settlement — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Recognize settlement-allocation boundaries as isolated Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ebe493a604c2272f6ffc",
+          "route": "/invoice-preview",
+          "feature": "Sales invoice draft",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/invoice-preview",
+        "feature": "Read an unrecorded sales invoice draft as isolated Finance approver",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "14fb786f28b1018b7cc8",
+          "route": "/invoice-preview",
+          "feature": "Sales invoice draft",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/invoice-preview",
+        "feature": "Read an unrecorded sales invoice draft as isolated Auditor",
+        "variant": "review"
+      },
+      "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
     }
   ]
 }

@@ -42454,5 +42454,1142 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c22ce1196c9d0efdec20b1b816488faa478e04d8f6c00be33bdbd985af61f43e",
+    "alt": "The native selected-book access card identifies the single reader grant; the synthetic member reference is hidden.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access",
+      "Recover an earlier empty cutoff as isolated Auditor",
+      "Recognize document-registration boundaries as isolated Auditor",
+      "Recognize settlement-allocation boundaries as isolated Auditor",
+      "Read an unrecorded sales invoice draft as isolated Auditor",
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 1,
+      "Recover an earlier empty cutoff as isolated Auditor": 0,
+      "Recognize document-registration boundaries as isolated Auditor": 1,
+      "Recognize settlement-allocation boundaries as isolated Auditor": 1,
+      "Read an unrecorded sales invoice draft as isolated Auditor": 1,
+      "Read a retained internal sales invoice as isolated Auditor": 1
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "entry"
+      ],
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "detail"
+      ],
+      "Recognize document-registration boundaries as isolated Auditor": [
+        "entry"
+      ],
+      "Recognize settlement-allocation boundaries as isolated Auditor": [
+        "entry"
+      ],
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "entry"
+      ],
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0c8ac54864b53acad59e1b10b0c2e7e37c38119d688c9a2a4556d6bd3d738da",
+    "alt": "The native Receivables and payables heading identifies the entered work area.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access",
+      "Recover an earlier empty cutoff as isolated Auditor",
+      "Recognize document-registration boundaries as isolated Auditor",
+      "Recognize settlement-allocation boundaries as isolated Auditor",
+      "Read an unrecorded sales invoice draft as isolated Auditor",
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0,
+      "Recover an earlier empty cutoff as isolated Auditor": 0,
+      "Recognize document-registration boundaries as isolated Auditor": 0,
+      "Recognize settlement-allocation boundaries as isolated Auditor": 0,
+      "Read an unrecorded sales invoice draft as isolated Auditor": 0,
+      "Read a retained internal sales invoice as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ],
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "detail"
+      ],
+      "Recognize document-registration boundaries as isolated Auditor": [
+        "detail"
+      ],
+      "Recognize settlement-allocation boundaries as isolated Auditor": [
+        "detail"
+      ],
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "detail"
+      ],
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c6253b564ca00aec3f3b73f5faf7fc4a00059025b62875b3ce85bfb5351cf0ee",
+    "alt": "The native invoice heading distinguishes the draft state.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-fields-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "658b5f8bc1b997de7f7f7f162f192ab9b0920edb9ae3da79427b2404f93e0c35",
+    "alt": "The native invoice fields show the fictional customer, original PHP 17.00 total and no internal number before recording.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": 2
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-purpose-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "edcae3636fa1891424f73ae745bed8e5817b5643d588be6cbce14e06c5428ea1",
+    "alt": "The native purpose text keeps the unissued review draft separate from customer issuance.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": 3
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-print-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f33ab92f49ba0f61e76e96563d9736cf529daeba7de305b43191b9f04bf7ab2a",
+    "alt": "The native draft print control is offered, without a print action in this sequence.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-retained-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f56babeea761bf979d5cd97e76988c764f7aca78042303bdf550124a01294db",
+    "alt": "The native invoice heading distinguishes the retained state.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-retained-fields-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d512e275719864d314643a54a30246237a0ff2ae14421e3c9c01be692f02bc4",
+    "alt": "The native invoice fields show the fictional customer, original PHP 17.00 total and retained internal number INV-0001.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 2
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-retained-purpose-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39c06f9ad6346b73a03839510f69e92c5786aca7b93d991c33d130f6f0bfdc64",
+    "alt": "The native purpose text keeps the internal accounting copy separate from customer issuance.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-retained-print-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5f3cf861ae60a964f86fa12c3aef9363df3232deae8b17e7e654255f0ee3d5a1",
+    "alt": "The native retained print control is offered, without a print action in this sequence.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-return-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "baace85a842dd6ccea649300901367ec383ea91457ca326b518ad167e94f2bd2",
+    "alt": "The native return link leads back to Receivables and payables for the selected book.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-unchanged-receivable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba705a97122f61d8c23065d00cbeaabf5b04208280dd506d793357be5f37e4f8",
+    "alt": "The native returned receivable retains its original and open PHP 17.00 amounts with no settlements.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Auditor": 3
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab0958c52045da779909d4c41f5920541b27d015b3090d6ae7846d3cd1b46822",
+    "alt": "The native selected-book access card identifies the single reader grant; the synthetic member reference is hidden.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver",
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 1,
+      "Read a retained internal sales invoice as isolated Finance approver": 1
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "entry"
+      ],
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f0c8ac54864b53acad59e1b10b0c2e7e37c38119d688c9a2a4556d6bd3d738da",
+    "alt": "The native Receivables and payables heading identifies the entered work area.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver",
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 0,
+      "Read a retained internal sales invoice as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "detail"
+      ],
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-draft-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c6253b564ca00aec3f3b73f5faf7fc4a00059025b62875b3ce85bfb5351cf0ee",
+    "alt": "The native invoice heading distinguishes the draft state.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-draft-fields-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "658b5f8bc1b997de7f7f7f162f192ab9b0920edb9ae3da79427b2404f93e0c35",
+    "alt": "The native invoice fields show the fictional customer, original PHP 17.00 total and no internal number before recording.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 2
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-draft-purpose-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "edcae3636fa1891424f73ae745bed8e5817b5643d588be6cbce14e06c5428ea1",
+    "alt": "The native purpose text keeps the unissued review draft separate from customer issuance.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 3
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-draft-print-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f33ab92f49ba0f61e76e96563d9736cf529daeba7de305b43191b9f04bf7ab2a",
+    "alt": "The native draft print control is offered, without a print action in this sequence.",
+    "guide_features": [
+      "Read an unrecorded sales invoice draft as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read an unrecorded sales invoice draft as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-retained-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f56babeea761bf979d5cd97e76988c764f7aca78042303bdf550124a01294db",
+    "alt": "The native invoice heading distinguishes the retained state.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-retained-fields-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d512e275719864d314643a54a30246237a0ff2ae14421e3c9c01be692f02bc4",
+    "alt": "The native invoice fields show the fictional customer, original PHP 17.00 total and retained internal number INV-0001.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 2
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-retained-purpose-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39c06f9ad6346b73a03839510f69e92c5786aca7b93d991c33d130f6f0bfdc64",
+    "alt": "The native purpose text keeps the internal accounting copy separate from customer issuance.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-retained-print-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5f3cf861ae60a964f86fa12c3aef9363df3232deae8b17e7e654255f0ee3d5a1",
+    "alt": "The native retained print control is offered, without a print action in this sequence.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-return-control-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/invoice-preview",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "baace85a842dd6ccea649300901367ec383ea91457ca326b518ad167e94f2bd2",
+    "alt": "The native return link leads back to Receivables and payables for the selected book.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 0
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-finance-approver-unchanged-receivable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba705a97122f61d8c23065d00cbeaabf5b04208280dd506d793357be5f37e4f8",
+    "alt": "The native returned receivable retains its original and open PHP 17.00 amounts with no settlements.",
+    "guide_features": [
+      "Read a retained internal sales invoice as isolated Finance approver"
+    ],
+    "guide_steps": {
+      "Read a retained internal sales invoice as isolated Finance approver": 3
+    },
+    "guide_phases": {
+      "Read a retained internal sales invoice as isolated Finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-current-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b79077bf3af59db860fc57921288f5a28d31b4dac85f38ba70509bd0e69cbcb",
+    "alt": "The native cutoff form selects 30 November 2026 before the current balance read.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access",
+      "Recognize document-registration boundaries as isolated Auditor",
+      "Recognize settlement-allocation boundaries as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 2,
+      "Recognize document-registration boundaries as isolated Auditor": 2,
+      "Recognize settlement-allocation boundaries as isolated Auditor": 2
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "form"
+      ],
+      "Recognize document-registration boundaries as isolated Auditor": [
+        "form"
+      ],
+      "Recognize settlement-allocation boundaries as isolated Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-reconciliation-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f1a9e9676d287c458040614f5fe3985dcdd2be5dbcbabfe41e27982de6b917b7",
+    "alt": "The native message states that subledger balances agree with the general ledger.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-totals-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3240c8649a76c32dce7740615ec2a9d2338a871ef9f60d0e337d64ca2db77d3e",
+    "alt": "The native current totals show PHP 17.00 receivables and PHP 15.00 payables with equal control balances and zero differences.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 3
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-aging-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5705afd92e4b84d24ecdb057ec0849c860110fa2fada7611a7c08857d00ea0fa",
+    "alt": "The native aging table places the two fictional amounts in Current for the selected cutoff.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-documents-count-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6b0571434651284c1465deb7e4aa594b5f9ee8b066081fa38157533f695bd02d",
+    "alt": "The native document count reports the two matching registered documents.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-receivable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba705a97122f61d8c23065d00cbeaabf5b04208280dd506d793357be5f37e4f8",
+    "alt": "The native existing receivable retains original and open PHP 17.00 amounts with its posted journal-line link.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access",
+      "Recognize document-registration boundaries as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0,
+      "Recognize document-registration boundaries as isolated Auditor": 3
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ],
+      "Recognize document-registration boundaries as isolated Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-payable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ef88614c4bc9bec1f6c1c5e334ceb275cf6d44f08e8f8567bb445c50682aecc7",
+    "alt": "The native existing payable retains original and open PHP 15.00 amounts and No settlements.",
+    "guide_features": [
+      "Read current subledger balances with isolated Auditor access",
+      "Recognize settlement-allocation boundaries as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Read current subledger balances with isolated Auditor access": 0,
+      "Recognize settlement-allocation boundaries as isolated Auditor": 3
+    },
+    "guide_phases": {
+      "Read current subledger balances with isolated Auditor access": [
+        "detail"
+      ],
+      "Recognize settlement-allocation boundaries as isolated Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-reader-workspace-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9ab518de20f4181e657636340371894ef05685222361b8fdb720ab73de9f1f38",
+    "alt": "The native isolated Auditor workspace offers current document and cutoff information without registration or settlement-allocation forms.",
+    "guide_features": [
+      "Recognize document-registration boundaries as isolated Auditor",
+      "Recognize settlement-allocation boundaries as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Recognize document-registration boundaries as isolated Auditor": 0,
+      "Recognize settlement-allocation boundaries as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Recognize document-registration boundaries as isolated Auditor": [
+        "detail"
+      ],
+      "Recognize settlement-allocation boundaries as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-earlier-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4bd3519165e7b4957feb03b077ae62a16f8aa9505e52e926eab345748f89d6d8",
+    "alt": "The native cutoff form prepares 1 January 2001 before an explicit refresh.",
+    "guide_features": [
+      "Recover an earlier empty cutoff as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty cutoff as isolated Auditor": 1
+    },
+    "guide_phases": {
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-earlier-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cc0b18f29cb8bb46592b4a332e5493f31df90a291b615fc907e8371b3c09f0fe",
+    "alt": "The native scoped result says that no documents are recorded through the earlier selected cutoff.",
+    "guide_features": [
+      "Recover an earlier empty cutoff as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty cutoff as isolated Auditor": 2
+    },
+    "guide_phases": {
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-restored-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ef4781774ecc2c336e0af84d126adb57ce1ac03181741f257bce854154a24e8f",
+    "alt": "The native cutoff form restores 30 November 2026 before refreshing.",
+    "guide_features": [
+      "Recover an earlier empty cutoff as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty cutoff as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-subledger-readers-auditor-restored-receivable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers",
+      "/invoice-preview"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "standalone Accounting Auditor only; separate exact-role actor",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ba705a97122f61d8c23065d00cbeaabf5b04208280dd506d793357be5f37e4f8",
+    "alt": "The native restored read returns the original fictional receivable without changing its open amount.",
+    "guide_features": [
+      "Recover an earlier empty cutoff as isolated Auditor"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty cutoff as isolated Auditor": 3
+    },
+    "guide_phases": {
+      "Recover an earlier empty cutoff as isolated Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
