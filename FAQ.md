@@ -657,6 +657,14 @@ Form visibility does not establish that the invitation remains usable. The [know
 
 The [missing-link guide](decks/04-persona-feature-library.md) shows **Open the invitation link in your email.**, with the password form hidden and no acceptance request. **Go to Accounting sign-in** opens the sign-in page without creating an account or signing you in. Real inbox delivery is not established by these synthetic examples.
 
+## Does an empty Reconciliation and close page mean the book is ready to close?
+
+No. The [three exact-role entry guides](decks/04-persona-feature-library.md) show a fresh book with no imported statements, configured bank accounts or accounting periods. **Choose a configured accounting period.** is an unconfigured selection state, not a readiness result, closed period or proof of export authority.
+
+## Why is the Bookkeeper’s bank import form missing in this fresh book?
+
+The [Bookkeeper entry guide](decks/04-persona-feature-library.md) shows preparation permission with no configured bank account. Its native message asks for bank-account setup in **Chart and journals** before importing, so coordinate setup with the authorized administrator. The missing form in this empty state does not mean that Bookkeeper preparation permission was removed.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -33526,6 +33526,129 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-entry-task-bookkeeper",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Entry Training book with Bookkeeper only and no ownership",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Review empty statement and period lists as Bookkeeper",
+      "area": "Reconciliation and close entry in a fresh book",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact book role and open Reconciliation and close",
+        "Inspect the empty bank-statement section",
+        "Recognize the unconfigured accounting-period state"
+      ],
+      "steps": [
+        "In Synthetic Controls Entry Training, check Bookkeeper only in Your access to this book, without ownership. Open Reconciliation and close from that book and check Accounting controls loaded.",
+        "Read No bank statements have been imported. The Statement list contains only Choose a statement, with no selected record. The page also asks for a bank account to be set up in Chart and journals before importing. This Bookkeeper has preparation permission, but the fresh book has no configured bank account, so the import form is hidden. Coordinate account setup with the authorized book administrator.",
+        "In Period close, the Accounting period list contains only Choose a period. Read Choose a configured accounting period. No period is selected or configured in this fresh book. Close, reopen, close-evidence and encrypted-pack controls are absent in this state; these images do not establish their availability for a configured or closed period."
+      ],
+      "result": "The fresh fictional book has no imported statements, configured bank accounts or accounting periods in this checked view. Reload retains the empty state and the original Bookkeeper grant. Inspection sends no financial command. Empty selections do not establish reconciliation, readiness to close, a closed period or export authority. Statement import, timing decisions, reconciliation review, period changes and downloads are separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This is an exact Bookkeeper-only standalone account without ownership. The fictional book was created and the role explicitly granted before this read-only walkthrough. No bank account, statement or period has been configured. Controls hidden because no record is selected must not be treated as a general permission test. Member IDs are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Bank statements",
+        "Statement",
+        "Choose a statement",
+        "Period close",
+        "Accounting period",
+        "Choose a period",
+        "Chart and journals"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-entry-task-finance-approver",
+      "persona": "finance-approver",
+      "persona_name": "Accounting finance approver",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Entry Training book with Finance approver only and no ownership",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Review empty statement and period lists as Finance approver",
+      "area": "Reconciliation and close entry in a fresh book",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact book role and open Reconciliation and close",
+        "Inspect the empty bank-statement section",
+        "Recognize the unconfigured accounting-period state"
+      ],
+      "steps": [
+        "In Synthetic Controls Entry Training, check Finance approver only in Your access to this book, without ownership. Open Reconciliation and close from that book and check Accounting controls loaded.",
+        "Read No bank statements have been imported. The Statement list contains only Choose a statement, with no selected record. No bank account is configured in this fresh book. Import and reconciliation controls are not shown in this empty view. This overview does not carry out a preparation or review action.",
+        "In Period close, the Accounting period list contains only Choose a period. Read Choose a configured accounting period. No period is selected or configured in this fresh book. Close, reopen, close-evidence and encrypted-pack controls are absent in this state; these images do not establish their availability for a configured or closed period."
+      ],
+      "result": "The fresh fictional book has no imported statements, configured bank accounts or accounting periods in this checked view. Reload retains the empty state and the original Finance approver grant. Inspection sends no financial command. Empty selections do not establish reconciliation, readiness to close, a closed period or export authority. Statement import, timing decisions, reconciliation review, period changes and downloads are separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This is an exact Finance approver-only standalone account without ownership. The fictional book was created and the role explicitly granted before this read-only walkthrough. No bank account, statement or period has been configured. Controls hidden because no record is selected must not be treated as a general permission test. Member IDs are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Bank statements",
+        "Statement",
+        "Choose a statement",
+        "Period close",
+        "Accounting period",
+        "Choose a period",
+        "Chart and journals"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-entry-task-auditor",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Entry Training book with Auditor only and no ownership",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Review empty statement and period lists as Auditor",
+      "area": "Reconciliation and close entry in a fresh book",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact book role and open Reconciliation and close",
+        "Inspect the empty bank-statement section",
+        "Recognize the unconfigured accounting-period state"
+      ],
+      "steps": [
+        "In Synthetic Controls Entry Training, check Auditor only in Your access to this book, without ownership. Open Reconciliation and close from that book and check Accounting controls loaded.",
+        "Read No bank statements have been imported. The Statement list contains only Choose a statement, with no selected record. No bank account is configured in this fresh book. Import and reconciliation controls are not shown in this empty view. This overview does not carry out a preparation or review action.",
+        "In Period close, the Accounting period list contains only Choose a period. Read Choose a configured accounting period. No period is selected or configured in this fresh book. Close, reopen, close-evidence and encrypted-pack controls are absent in this state; these images do not establish their availability for a configured or closed period."
+      ],
+      "result": "The fresh fictional book has no imported statements, configured bank accounts or accounting periods in this checked view. Reload retains the empty state and the original Auditor grant. Inspection sends no financial command. Empty selections do not establish reconciliation, readiness to close, a closed period or export authority. Statement import, timing decisions, reconciliation review, period changes and downloads are separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This is an exact Auditor-only standalone account without ownership. The fictional book was created and the role explicitly granted before this read-only walkthrough. No bank account, statement or period has been configured. Controls hidden because no record is selected must not be treated as a general permission test. Member IDs are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Bank statements",
+        "Statement",
+        "Choose a statement",
+        "Period close",
+        "Accounting period",
+        "Choose a period",
+        "Chart and journals"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

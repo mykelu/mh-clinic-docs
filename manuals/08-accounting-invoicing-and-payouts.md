@@ -360,6 +360,16 @@ The missing-link task opens the destination without a token, reads **Open the in
 
 The used-link task reopens the same invitation after its successful acceptance. The form remains visible before submission, but a repeated acceptance returns **Could not accept this invitation. Ask your Accounting administrator for help.** The message is generic; this known sequence identifies the link as already used. **Go to Accounting sign-in** remains available for the account created earlier. This task does not illustrate an expired or revoked link, does not sign the repeated-attempt browser session in, and does not establish book access. All original inviting-book grants remain unchanged, and these recipient workflows send no financial transaction.
 
+## Exact-role reconciliation entry in a fresh book
+
+Three [short entry guides](../decks/04-persona-feature-library.md) independently use **Bookkeeper**, **Finance approver** and **Auditor** accounts in **Synthetic Controls Entry Training**, each with only its named role and no ownership. The organization, book and explicit grants are prerequisites. These walkthroughs add no bank account, statement or accounting period.
+
+Check **Your access to this book**, then open **Reconciliation and close** and read **Accounting controls loaded.** In **Bank statements**, **Statement** contains only **Choose a statement** and the page reports **No bank statements have been imported.** The checked book also has no configured bank account. The Bookkeeper retains preparation permission, but its import form is hidden until the bank-account prerequisite is met; the native message directs setup to **Chart and journals**. Coordinate that setup with the authorized book administrator. This missing-account state must not be mistaken for removal of preparation permission.
+
+In **Period close**, **Accounting period** contains only **Choose a period** and the page says **Choose a configured accounting period.** No period is selected or configured in this fresh book. No close/reopen command, close-evidence link or encrypted-pack form is shown. Those absences do not establish the same role’s availability for a configured or closed period.
+
+Reload retains both empty states and each account’s original exact grant. The inspections send no financial command. Empty selections are not proof of reconciled statements, period readiness, a closed period or export authority. Import, matching, outstanding-movement decisions, independent reconciliation review, period changes and downloads remain separate tasks. Earlier combined-grant action examples are not used as proof for these isolated-role reads.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

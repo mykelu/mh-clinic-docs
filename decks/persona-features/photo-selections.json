@@ -55379,5 +55379,356 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The native standalone reader has Bookkeeper only and no ownership in the intended fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-bookkeeper-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2dd854399b1272ec55447432a22d18547a9ec2170c7c957e64684b14931053c",
+    "alt": "The exact Bookkeeper reader opens the native Reconciliation and close workspace in the selected fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-bookkeeper-empty-bank-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bff33a86b5f1ad52f781aaf95da6555aa956457c09627dda66aebedf5b109649",
+    "alt": "The native Bookkeeper view has no imported bank statements or configured bank accounts. The Bookkeeper preparation hint identifies the bank-account prerequisite; the import form is hidden in this empty state.",
+    "guide_features": [
+      "Review empty statement and period lists as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-bookkeeper-empty-period-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "59c3f70699bf2fa979c5a2d856d2883fb8e79d1c8018fb566ece390dee947f61",
+    "alt": "The native Bookkeeper view asks for a configured accounting period. No period is selected and no close or export action is shown.",
+    "guide_features": [
+      "Review empty statement and period lists as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-finance-approver-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The native standalone reader has Finance approver only and no ownership in the intended fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Finance approver"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Finance approver": 1
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-finance-approver-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2dd854399b1272ec55447432a22d18547a9ec2170c7c957e64684b14931053c",
+    "alt": "The exact Finance approver reader opens the native Reconciliation and close workspace in the selected fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Finance approver"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Finance approver": 0
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-finance-approver-empty-bank-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "805356a9292543e758991abeb101dfadc5c82a06420fc57e9bb2a6cc932cdf2e",
+    "alt": "The native Finance approver view has no imported bank statements or configured bank accounts.",
+    "guide_features": [
+      "Review empty statement and period lists as Finance approver"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Finance approver": 2
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-finance-approver-empty-period-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "59c3f70699bf2fa979c5a2d856d2883fb8e79d1c8018fb566ece390dee947f61",
+    "alt": "The native Finance approver view asks for a configured accounting period. No period is selected and no close or export action is shown.",
+    "guide_features": [
+      "Review empty statement and period lists as Finance approver"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Finance approver": 3
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The native standalone reader has Auditor only and no ownership in the intended fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Auditor"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Auditor": 1
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-auditor-scope-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2dd854399b1272ec55447432a22d18547a9ec2170c7c957e64684b14931053c",
+    "alt": "The exact Auditor reader opens the native Reconciliation and close workspace in the selected fictional book.",
+    "guide_features": [
+      "Review empty statement and period lists as Auditor"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Auditor": 0
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-auditor-empty-bank-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "805356a9292543e758991abeb101dfadc5c82a06420fc57e9bb2a6cc932cdf2e",
+    "alt": "The native Auditor view has no imported bank statements or configured bank accounts.",
+    "guide_features": [
+      "Review empty statement and period lists as Auditor"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Auditor": 2
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-entry-auditor-empty-period-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "59c3f70699bf2fa979c5a2d856d2883fb8e79d1c8018fb566ece390dee947f61",
+    "alt": "The native Auditor view asks for a configured accounting period. No period is selected and no close or export action is shown.",
+    "guide_features": [
+      "Review empty statement and period lists as Auditor"
+    ],
+    "guide_steps": {
+      "Review empty statement and period lists as Auditor": 3
+    },
+    "guide_phases": {
+      "Review empty statement and period lists as Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

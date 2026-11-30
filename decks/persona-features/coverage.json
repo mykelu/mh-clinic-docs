@@ -14053,6 +14053,75 @@
     "exported": true
   },
   {
+    "plan_key": "6097c94b06378de21cfd",
+    "id": "MHD-DCK-615",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Reconciliation and close entry in a fresh book",
+    "feature": "Review empty statement and period lists as Bookkeeper",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0615-bookkeeper-review-empty-statement-and-period-lists-as-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "36d453b725cb4fec36ac",
+    "id": "MHD-DCK-616",
+    "persona": "finance-approver",
+    "persona_name": "Accounting finance approver",
+    "application": "Accounting",
+    "area": "Reconciliation and close entry in a fresh book",
+    "feature": "Review empty statement and period lists as Finance approver",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0616-finance-approver-review-empty-statement-and-period-lists-as-finance-approver.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3200abd8e2f1500f5d5c",
+    "id": "MHD-DCK-617",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Reconciliation and close entry in a fresh book",
+    "feature": "Review empty statement and period lists as Auditor",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0617-auditor-review-empty-statement-and-period-lists-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -37885,81 +37954,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6d9f8dc23eb2bf394019",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Reconciliation and close",
-    "route": "/controls",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bcdaa74e4147f36f43fb",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Reconciliation and close",
-    "route": "/controls",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "85d53110986ce22047b2",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Reconciliation and close",
-    "route": "/controls",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

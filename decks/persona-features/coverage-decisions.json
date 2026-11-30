@@ -4752,6 +4752,63 @@
         "variant": "action"
       },
       "reason": "Six role-labeled candidates refer to the same unauthenticated standalone invitation setup before any book role is granted. Native acceptance creates an identity without automatic sign-in; separate native sign-in has zero assigned books and cannot open the inviting book. A neutral unassigned invitation-recipient task therefore represents this shared identity step without asserting ownership or any future finance role. Source persona labels are retained in source_paths for traceability."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6d9f8dc23eb2bf394019",
+          "route": "/controls",
+          "feature": "Reconciliation and close",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Review empty statement and period lists as Bookkeeper",
+        "variant": "review"
+      },
+      "reason": "Independent exact-role native workspace entry, empty bank-statement/account lists and unconfigured period list, with retained reload state, unchanged role and zero financial commands. This maps the route-entry candidate to its checked fresh-book read, not to completed reconciliation, period readiness or export authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bcdaa74e4147f36f43fb",
+          "route": "/controls",
+          "feature": "Reconciliation and close",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Review empty statement and period lists as Finance approver",
+        "variant": "review"
+      },
+      "reason": "Independent exact-role native workspace entry, empty bank-statement/account lists and unconfigured period list, with retained reload state, unchanged role and zero financial commands. This maps the route-entry candidate to its checked fresh-book read, not to completed reconciliation, period readiness or export authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "85d53110986ce22047b2",
+          "route": "/controls",
+          "feature": "Reconciliation and close",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Review empty statement and period lists as Auditor",
+        "variant": "review"
+      },
+      "reason": "Independent exact-role native workspace entry, empty bank-statement/account lists and unconfigured period list, with retained reload state, unchanged role and zero financial commands. This maps the route-entry candidate to its checked fresh-book read, not to completed reconciliation, period readiness or export authority."
     }
   ]
 }

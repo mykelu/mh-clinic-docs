@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Exact-role reconciliation entry in a fresh book
+
+- Added three short entry guides and twelve reviewed synthetic captures for independent Bookkeeper, Finance approver and Auditor accounts, each without ownership.
+- Native empty statement/account lists and an unconfigured period selector survive reload while original grants stay unchanged. Bookkeeper preparation permission is separate from its missing bank-account prerequisite. No financial command is sent; empty selections do not establish reconciliation, close readiness or export authority.
+- Mapped three route-entry candidates to their exact-role fresh-book read tasks. Consolidations cover 275 source entries and 242 tasks. The library has 614 checked decks and 1,877 reviewed captures; the 1,540-path plan retains 926 pending candidates.
+- Wiki front doors updated in commit `c71a88afa1f43652b77f23fea70066f6a31843c8`.
+
 ## 30 November 2026: Standalone invitation recipient identity setup
 
 - Added five short guides and fourteen reviewed synthetic captures for missing links, local mismatches, successful account setup, separate sign-in/member-ID reading and known used-link rejection.
