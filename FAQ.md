@@ -561,6 +561,22 @@ The [revocation and renewal guides](decks/04-persona-feature-library.md) show th
 
 The [acceptance guide](decks/04-persona-feature-library.md) records synthetic contribution-preview check evidence and retains **Acceptance recorded · awaiting release**. SSS still has **No active edition**. This state does not establish a release, filing, payment, agency acceptance or legal compliance determination.
 
+## Does zero book income mean that no tax is due?
+
+The [new-book tax-review guides](decks/04-persona-feature-library.md) show zero available posted activity in a fresh fictional book. Both fiscal-year rows start before the book opened. This is a coverage limitation, not complete historical evidence or a legal tax conclusion. Confirm applicable legal or regulatory requirements with a lawyer or the DPO.
+
+## Does the book-to-tax worksheet save adjustments or calculate tax?
+
+The [worksheet guides](decks/04-persona-feature-library.md) preview fictional Add **1000** and Subtract **250** minor units against zero book income, producing **750**. Editing the subtraction to **300** clears the result; explicit recalculation produces **700**, and removing the row clears it again. These calculations are temporary and send no statutory request, save no journal and calculate no tax rate or tax due.
+
+## Does the selected quarter show the historical filing setup?
+
+The [quarterly guides](decks/04-persona-feature-library.md) explicitly label **Current book filing setup**, which may differ from the selected quarter. The new book says **Registration status missing · Review Book settings** and has no recorded-tax rows or other tax-account movements. Choosing an earlier quarter does not reconstruct missing records or determine filing obligations.
+
+## Are the two withholding-certificate lookups the same?
+
+The [certificate-prerequisite guides](decks/04-persona-feature-library.md) distinguish the Finance approver’s **Find an older certificate** lookup for independently linking existing usage evidence from the Bookkeeper’s **Find receipts** search before certificate recording. The isolated Bookkeeper has no older-certificate usage lookup. In the fresh book, neither search finds an eligible record, and certificate recording stays disabled without a posted customer receipt.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Book-income and tax-review prerequisites
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `5935b5803468cc105fc65e1538b951c282bd1587`.
+- Added twelve short guides and 59 selected reviewed synthetic captures. Fiscal-year coverage warnings, current quarterly setup, local adjustment preparation/recalculation/removal, period recovery and empty supplier/received-withholding summaries remain distinct.
+- Separate exact-grant reviewer and Bookkeeper lookups distinguish missing older certificates, unavailable Bookkeeper usage lookup and missing receipt prerequisites. No journal, certificate, credit use or tax filing is created by these examples.
+- Mapped five source entries to five checked tasks. Reviewed consolidations cover 238 source entries and 210 tasks. The library contains 557 checked decks and 1,690 reviewed captures; the 1,518-path plan retains 961 pending candidates. Empty reports do not establish historical completeness or tax due; populated evidence workflows remain separate.
+
+- Three selected remaining-row and certificate-period field close-ups use separate verified native replays to improve PowerPoint readability. The original full worksheet and period form remain supporting context.
+
 ## 30 November 2026: Reviewed schedules and current designation
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `c0aa04315f34459e6b6595083d68f125504054b4`.

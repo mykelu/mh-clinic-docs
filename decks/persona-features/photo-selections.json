@@ -48511,5 +48511,1694 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native access card before the separate owner-recorded designation",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ab0958c52045da779909d4c41f5920541b27d015b3090d6ae7846d3cd1b46822",
+    "alt": "The separate nonowner Finance approver has only its named book grant. This card is captured before the owner’s separate fictional designation.",
+    "guide_features": [
+      "Review zero fiscal-year book income in a new book",
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review zero fiscal-year book income in a new book": 1,
+      "Review an empty quarter with missing filing setup": 1
+    },
+    "guide_phases": {
+      "Review zero fiscal-year book income in a new book": [
+        "entry"
+      ],
+      "Review an empty quarter with missing filing setup": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d8f7e88f1a6937e4b6e4758b29e302780f142f1659a30e8755b3030888c14aff",
+    "alt": "The separate nonowner Bookkeeper has only Bookkeeper access.",
+    "guide_features": [
+      "Recognize the Bookkeeper boundary for older-certificate lookup",
+      "Find no eligible receipt before certificate recording"
+    ],
+    "guide_steps": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": 1,
+      "Find no eligible receipt before certificate recording": 0
+    },
+    "guide_phases": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": [
+        "entry"
+      ],
+      "Find no eligible receipt before certificate recording": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-current-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "acf7ce97bd0a485866719510124f80b91b094a28d89697c4cb31b26665645fe4",
+    "alt": "The native book-income cutoff is 30 November 2026.",
+    "guide_features": [
+      "Review zero fiscal-year book income in a new book"
+    ],
+    "guide_steps": {
+      "Review zero fiscal-year book income in a new book": 2
+    },
+    "guide_phases": {
+      "Review zero fiscal-year book income in a new book": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-current-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "96fba40475682da69b375482d6ccf400fca6657bb64b357c4a02965a5852b134",
+    "alt": "The native new-book fiscal-year report has zero minor-unit totals and both periods start before the book opening date.",
+    "guide_features": [
+      "Review zero fiscal-year book income in a new book",
+      "Recognize missing book-to-tax adjustment inputs"
+    ],
+    "guide_steps": {
+      "Review zero fiscal-year book income in a new book": 3,
+      "Recognize missing book-to-tax adjustment inputs": 1
+    },
+    "guide_phases": {
+      "Review zero fiscal-year book income in a new book": [
+        "action",
+        "result"
+      ],
+      "Recognize missing book-to-tax adjustment inputs": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0ba4d03ff636ca4c01af49ad1aa81950ecd9b8359b2619b45f4511d680cd8533",
+    "alt": "The native fiscal-year review returns Fiscal-year book income ready.",
+    "guide_features": [
+      "Review zero fiscal-year book income in a new book"
+    ],
+    "guide_steps": {
+      "Review zero fiscal-year book income in a new book": 0
+    },
+    "guide_phases": {
+      "Review zero fiscal-year book income in a new book": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-earlier-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b11119987fef53943532150f067441e8ebc1c3ca7950daf19613e23223c71e20",
+    "alt": "The native earlier book-income cutoff is 1 January 2001.",
+    "guide_features": [
+      "Recover fiscal-year income after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover fiscal-year income after an earlier cutoff": 1
+    },
+    "guide_phases": {
+      "Recover fiscal-year income after an earlier cutoff": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-earlier-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0eee01452dde2245e8c44933f51c63adf9174bb45a6af7e90ecca82867539b92",
+    "alt": "The native earlier report retains zero available book activity and both before-opening warnings.",
+    "guide_features": [
+      "Recover fiscal-year income after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover fiscal-year income after an earlier cutoff": 2
+    },
+    "guide_phases": {
+      "Recover fiscal-year income after an earlier cutoff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-restored-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "acf7ce97bd0a485866719510124f80b91b094a28d89697c4cb31b26665645fe4",
+    "alt": "The native current book-income cutoff is restored to 30 November 2026.",
+    "guide_features": [
+      "Recover fiscal-year income after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover fiscal-year income after an earlier cutoff": 0
+    },
+    "guide_phases": {
+      "Recover fiscal-year income after an earlier cutoff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-fiscal-restored-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "96fba40475682da69b375482d6ccf400fca6657bb64b357c4a02965a5852b134",
+    "alt": "The original current and prior report periods return after restoring the cutoff.",
+    "guide_features": [
+      "Recover fiscal-year income after an earlier cutoff"
+    ],
+    "guide_steps": {
+      "Recover fiscal-year income after an earlier cutoff": 3
+    },
+    "guide_phases": {
+      "Recover fiscal-year income after an earlier cutoff": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-initial-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e017e9f2cb64f8ddebf3e9b21ee54845a37e9f3dea7fc22e713721cfd00e9f34",
+    "alt": "The native local book-to-tax worksheet starts with no adjustment rows.",
+    "guide_features": [
+      "Recognize missing book-to-tax adjustment inputs"
+    ],
+    "guide_steps": {
+      "Recognize missing book-to-tax adjustment inputs": 2
+    },
+    "guide_phases": {
+      "Recognize missing book-to-tax adjustment inputs": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-missing-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0f1bd9feea17a03becbbc86ee20a12b49c11f1a6da8c0b1810cd5361424032f0",
+    "alt": "Previewing without rows shows the native local preparation message and sends no request.",
+    "guide_features": [
+      "Recognize missing book-to-tax adjustment inputs"
+    ],
+    "guide_steps": {
+      "Recognize missing book-to-tax adjustment inputs": 3
+    },
+    "guide_phases": {
+      "Recognize missing book-to-tax adjustment inputs": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-add-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7c3956e7305fe0a670dc7d618c4e7dc0c1ce72ebf71f87039c9498147a982ed6",
+    "alt": "The native first adjustment is Add 1000 minor units with Synthetic add-back worksheet as its reference.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 0
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-add-amount-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d055a9e1d6ce06152227759cb50b0443ac8032129045983071955ba7c8b92b3c",
+    "alt": "The native addition amount is fictional 1000 minor units.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 1
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-subtract-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d3cc84e16c5ed3056a5ca84ca2462f25a0ccd6c134b257ec8d9c78a507a210fa",
+    "alt": "The native second adjustment is Subtract 250 minor units with Synthetic deduction worksheet as its reference.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 0
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-subtract-amount-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "879b4f2e88ec69bcf2c35a771141ec4ddf4e0c43065ece7802b539a9348a800a",
+    "alt": "The native subtraction amount is fictional 250 minor units.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 2
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-inputs-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "42bb1767a1b53323e8b5b575d2aa6c4ad84c625fd5126de8e4d0a2fb49ec3a5d",
+    "alt": "The native reviewed adjustment inputs retain 1000 and -250 against their fictional references.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 0
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c6e60a7748e72486528cccb3844604428d6e1b7c5ccbdd484225006822b5467f",
+    "alt": "The native temporary worksheet result is book income 0, net adjustment 750 and adjusted income 750.",
+    "guide_features": [
+      "Preview fictional book-to-tax additions and deductions",
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Preview fictional book-to-tax additions and deductions": 3,
+      "Refresh and clear a temporary adjustment preview": 0
+    },
+    "guide_phases": {
+      "Preview fictional book-to-tax additions and deductions": [
+        "action",
+        "result"
+      ],
+      "Refresh and clear a temporary adjustment preview": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-changed-amount-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6b56721e5a7942ed0fb0f34637da5d9a3eb52088821ac8f101fabcfeaa22fc7d",
+    "alt": "The native subtraction amount changes to 300 minor units and clears the existing result.",
+    "guide_features": [
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Refresh and clear a temporary adjustment preview": 1
+    },
+    "guide_phases": {
+      "Refresh and clear a temporary adjustment preview": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-cleared-after-edit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3eac51f925c11e992e9275e6adb852f07f84bbf74aaa3ea10f4bd1387e214ad4",
+    "alt": "The native edited worksheet has no retained preview result before recalculation.",
+    "guide_features": [
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Refresh and clear a temporary adjustment preview": 0
+    },
+    "guide_phases": {
+      "Refresh and clear a temporary adjustment preview": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-refreshed-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fa215c2fb83abb1d694f36954a0001f098bb44d489e048debe3590da90c4a49e",
+    "alt": "The native recalculated temporary result is 0, 700 and 700 minor units.",
+    "guide_features": [
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Refresh and clear a temporary adjustment preview": 2
+    },
+    "guide_phases": {
+      "Refresh and clear a temporary adjustment preview": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-removed-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5045861536acf7a1b426a0c30e4b42ad89df753f069134955f4d4a3a89ba068e",
+    "alt": "The native subtraction row is removed, leaving only the original addition row and no preview result.",
+    "guide_features": [
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Refresh and clear a temporary adjustment preview": 0
+    },
+    "guide_phases": {
+      "Refresh and clear a temporary adjustment preview": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3ce23ce4ef5ee71cfeee50e8d95e5d996aec0811e97c8c9e3fe2ee3d409e6ebe",
+    "alt": "The native 2026 Q4 quarterly review form is prepared.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 0
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-year-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c09a221457dd23e119df1df636ea620e62b080bbfe5c017088f390c2c28c7a8d",
+    "alt": "The native calendar year is 2026.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 0
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-quarter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ebb2a446e4411b23aa9a6f50dd70ecd284fe2a7379b216d28b115188fe968a8e",
+    "alt": "The native selected quarter is Q4.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 2
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-filing-setup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94e067960e41c8adf27be23e2ada1ae2539cf84935f033744ac8c55e0601f75c",
+    "alt": "The native current filing setup says Registration status missing · Review Book settings; it is not a historical declaration.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 0
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a6ff13ab7212cf578e14351a013431529190634f02f2b7877beab2e83c810c89",
+    "alt": "The native selected quarter has no recorded-tax rows.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 3
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-current-no-movements-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7eeed1e60cbae5d128a1c6751b1b5c6b0c90ef0a48bee40ae162e21841a9abf",
+    "alt": "The native selected quarter has no tax-account movements outside guided totals.",
+    "guide_features": [
+      "Review an empty quarter with missing filing setup"
+    ],
+    "guide_steps": {
+      "Review an empty quarter with missing filing setup": 0
+    },
+    "guide_phases": {
+      "Review an empty quarter with missing filing setup": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0bcf4a0ab91eb0b8d459d0457f9b073585cfc861ae5ec9399885bf091fd60f09",
+    "alt": "The native 2001 Q1 quarterly review form is prepared.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-year-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aedea83764eb9205af8ad9a1f46d7590f4bf048c5ed9d88df8fc771ba04aaea3",
+    "alt": "The native calendar year is 2001.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-quarter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bdccdffb4f0d9388f2fa91a1c6db7995da94e646ed072dc71ef80a9e296a7a01",
+    "alt": "The native selected quarter is Q1.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 1
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-filing-setup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94e067960e41c8adf27be23e2ada1ae2539cf84935f033744ac8c55e0601f75c",
+    "alt": "The native current filing setup says Registration status missing · Review Book settings; it is not a historical declaration.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a6ff13ab7212cf578e14351a013431529190634f02f2b7877beab2e83c810c89",
+    "alt": "The native selected quarter has no recorded-tax rows.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 2
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-earlier-no-movements-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7eeed1e60cbae5d128a1c6751b1b5c6b0c90ef0a48bee40ae162e21841a9abf",
+    "alt": "The native selected quarter has no tax-account movements outside guided totals.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "564432bbd42cc9e9ba8be69c0e60b3ac6c816ff012392079d8c5e6b1797af10e",
+    "alt": "The native 2026 Q4 quarterly review form is prepared.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-year-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c09a221457dd23e119df1df636ea620e62b080bbfe5c017088f390c2c28c7a8d",
+    "alt": "The native calendar year is 2026.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-quarter-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "18c74df0215bde0e923ba2cb85aa46a3438028ef720a1f951ba3f13856f868cf",
+    "alt": "The native selected quarter is Q4.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-filing-setup-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "94e067960e41c8adf27be23e2ada1ae2539cf84935f033744ac8c55e0601f75c",
+    "alt": "The native current filing setup says Registration status missing · Review Book settings; it is not a historical declaration.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a6ff13ab7212cf578e14351a013431529190634f02f2b7877beab2e83c810c89",
+    "alt": "The native selected quarter has no recorded-tax rows.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 3
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-quarter-restored-no-movements-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7eeed1e60cbae5d128a1c6751b1b5c6b0c90ef0a48bee40ae162e21841a9abf",
+    "alt": "The native selected quarter has no tax-account movements outside guided totals.",
+    "guide_features": [
+      "Restore the quarter after an earlier-year review"
+    ],
+    "guide_steps": {
+      "Restore the quarter after an earlier-year review": 0
+    },
+    "guide_phases": {
+      "Restore the quarter after an earlier-year review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-supplier-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "81a837b6991c46b797e6a90a48b29fcbc40c87077b30fb542a51265f3377c1e3",
+    "alt": "The native supplier-withholding review has a same-day fictional period.",
+    "guide_features": [
+      "Review a period with no posted supplier withholding"
+    ],
+    "guide_steps": {
+      "Review a period with no posted supplier withholding": 0
+    },
+    "guide_phases": {
+      "Review a period with no posted supplier withholding": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-supplier-from-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3845b81a8b60fb6f422af6712e8984a1494d45ec173b7f130027207a86924414",
+    "alt": "The native supplier-withholding period starts on 30 November 2026.",
+    "guide_features": [
+      "Review a period with no posted supplier withholding"
+    ],
+    "guide_steps": {
+      "Review a period with no posted supplier withholding": 1
+    },
+    "guide_phases": {
+      "Review a period with no posted supplier withholding": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-supplier-through-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3e5fdbab7e5e27b05292f98f8339f048c6c3254d8e9b2c7b8f0554c69d689f00",
+    "alt": "The native supplier-withholding period ends on 30 November 2026.",
+    "guide_features": [
+      "Review a period with no posted supplier withholding"
+    ],
+    "guide_steps": {
+      "Review a period with no posted supplier withholding": 2
+    },
+    "guide_phases": {
+      "Review a period with no posted supplier withholding": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-supplier-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e1d5bac48236734eb732c15a779cedf08dc9c27a045a1f94efdf559d1bbfbbb3",
+    "alt": "The native period has no posted supplier withholding.",
+    "guide_features": [
+      "Review a period with no posted supplier withholding"
+    ],
+    "guide_steps": {
+      "Review a period with no posted supplier withholding": 3
+    },
+    "guide_phases": {
+      "Review a period with no posted supplier withholding": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-supplier-no-evidence-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fd878e4e3a70e40804c658a1ba01d9ba40bea3a74d6dcda42cbd86290ea10426",
+    "alt": "The native period has no linked supplier withholding by tax identifier and classification.",
+    "guide_features": [
+      "Review a period with no posted supplier withholding"
+    ],
+    "guide_steps": {
+      "Review a period with no posted supplier withholding": 0
+    },
+    "guide_phases": {
+      "Review a period with no posted supplier withholding": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-received-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "317fae2f19db45494d020ddb61cdf08007ad07f99b7348a3e152f3acde20ae9d",
+    "alt": "The native received-certificate summary selects the same fictional day for both certificate boundaries and ledger cutoff.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 0
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-received-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1d63b4adea24bba57c149772e5d69a337b00b53537e211a8edc48266235b13f0",
+    "alt": "The native received-certificate ledger cutoff is 30 November 2026.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 2
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-received-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "96fd0d1185655823fb3030d9f7b24fd5e75f78e3a891a022bfd09ce874395788",
+    "alt": "The native received-certificate summary has no period totals.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 3
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-no-certificates-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5ff361b35f247d48ced2ff5187738bae7e6d71b49009dcdf3f0927dfa5f09dac",
+    "alt": "The new book has no received withholding certificates.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 0
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-older-payer-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "55100f48828651e54d03a112de22a437c80ebe052993599bada8721da56f9ef9",
+    "alt": "The native older-certificate lookup uses exact fictional payer SYN-PAYER-MISSING.",
+    "guide_features": [
+      "Look up an older certificate with no eligible match"
+    ],
+    "guide_steps": {
+      "Look up an older certificate with no eligible match": 1
+    },
+    "guide_phases": {
+      "Look up an older certificate with no eligible match": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-older-certificate-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3bb0d83149c6dd4691b96fcfb8104e2fd566028e5d01b11a42eab139d0d8d538",
+    "alt": "The native older-certificate lookup uses exact fictional certificate SYN-CERT-MISSING.",
+    "guide_features": [
+      "Look up an older certificate with no eligible match"
+    ],
+    "guide_steps": {
+      "Look up an older certificate with no eligible match": 2
+    },
+    "guide_phases": {
+      "Look up an older certificate with no eligible match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-older-missing-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39364de61858db1bf10662094e5208cd7a1f23f631dc3112c9d4162b088b361b",
+    "alt": "The native older-certificate lookup returns no eligible match and records no credit usage.",
+    "guide_features": [
+      "Look up an older certificate with no eligible match"
+    ],
+    "guide_steps": {
+      "Look up an older certificate with no eligible match": 3
+    },
+    "guide_phases": {
+      "Look up an older certificate with no eligible match": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-bookkeeper-forms-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb4b3231d5487e36a974b7676cbc727608b2762a7e94f5d286ed8d5090f80c82",
+    "alt": "The exact Bookkeeper native preparation list has no older-certificate usage lookup.",
+    "guide_features": [
+      "Recognize the Bookkeeper boundary for older-certificate lookup"
+    ],
+    "guide_steps": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": 2
+    },
+    "guide_phases": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-receipt-no-choices-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "664dfbe4c3555a440a03c9951e29d694e95f2cc1452c9f1141dcca2015c9241b",
+    "alt": "The native Bookkeeper receipt selector has no eligible posted customer receipt.",
+    "guide_features": [
+      "Recognize the Bookkeeper boundary for older-certificate lookup",
+      "Find no eligible receipt before certificate recording"
+    ],
+    "guide_steps": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": 3,
+      "Find no eligible receipt before certificate recording": 1
+    },
+    "guide_phases": {
+      "Recognize the Bookkeeper boundary for older-certificate lookup": [
+        "action",
+        "result"
+      ],
+      "Find no eligible receipt before certificate recording": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-receipt-disabled-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "439109fc8c8045d34920bf494a3660af308d35f676107b4add6ed469f85c488f",
+    "alt": "The native Record received withholding certificate button is disabled without an eligible receipt.",
+    "guide_features": [
+      "Find no eligible receipt before certificate recording"
+    ],
+    "guide_steps": {
+      "Find no eligible receipt before certificate recording": 0
+    },
+    "guide_phases": {
+      "Find no eligible receipt before certificate recording": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-receipt-lookup-reference-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dcca298e419d3732a18621548d244991a3fc55500144efab5d905104bb9c67ab",
+    "alt": "The native separate receipt search uses fictional receivable reference SYN-RECEIPT-MISSING.",
+    "guide_features": [
+      "Find no eligible receipt before certificate recording"
+    ],
+    "guide_steps": {
+      "Find no eligible receipt before certificate recording": 2
+    },
+    "guide_phases": {
+      "Find no eligible receipt before certificate recording": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-receipt-not-found-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership or statutory reviewer designation; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ffe2ecd926aee3c6d4ee8da5fdcccb2a6a58ba51fd9db9b73060672fbea1ebee",
+    "alt": "The native separate receipt search finds no matching receipt and creates no certificate.",
+    "guide_features": [
+      "Find no eligible receipt before certificate recording"
+    ],
+    "guide_steps": {
+      "Find no eligible receipt before certificate recording": 3
+    },
+    "guide_phases": {
+      "Find no eligible receipt before certificate recording": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-worksheet-retained-row-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate focused native replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2cd630a7b6b3170cc95926f84976db2ca485a1074548d8b071e438b48ed351b7",
+    "alt": "The native remaining Add row retains 1000 minor units and Synthetic add-back worksheet after the subtraction row is removed. This focused close-up is from a separate verified native replay with the same fictional inputs and grants; the full original worksheet remains supporting context.",
+    "guide_features": [
+      "Refresh and clear a temporary adjustment preview"
+    ],
+    "guide_steps": {
+      "Refresh and clear a temporary adjustment preview": 3
+    },
+    "guide_phases": {
+      "Refresh and clear a temporary adjustment preview": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-certificate-period-from-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate focused native replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "54876f64ab022ff958c04b278406683002704dbba887672fe47ade239b487d84",
+    "alt": "The native Certificate period from field contains 30 November 2026. This close-up comes from a separate full verified native replay with the same fictional dates and grants; the original complete form remains supporting context.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 1
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-tax-review-certificate-period-through-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate focused native replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb9621b2ef810f706b55272b85d30385aa84731b8630f4aefd05663bd5802871",
+    "alt": "The native Certificate period through field contains 30 November 2026. This close-up comes from a separate full verified native replay with the same fictional dates and grants; the original complete form remains supporting context.",
+    "guide_features": [
+      "Reconcile a period with no received withholding certificates"
+    ],
+    "guide_steps": {
+      "Reconcile a period with no received withholding certificates": 0
+    },
+    "guide_phases": {
+      "Reconcile a period with no received withholding certificates": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -12535,6 +12535,282 @@
     "exported": true
   },
   {
+    "plan_key": "5282e1b8bcadc5c40e18",
+    "id": "MHD-DCK-549",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Review zero fiscal-year book income in a new book",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0549-statutory-reviewer-review-zero-fiscal-year-book-income-in-a-new-book.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f37d2ece458f64d1f018",
+    "id": "MHD-DCK-550",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Recover fiscal-year income after an earlier cutoff",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0550-statutory-reviewer-recover-fiscal-year-income-after-an-earlier-cutoff.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "605c9b1a21a2bde72b2f",
+    "id": "MHD-DCK-551",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Recognize missing book-to-tax adjustment inputs",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0551-statutory-reviewer-recognize-missing-book-to-tax-adjustment-inputs.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9b69988105ec8aeca6c7",
+    "id": "MHD-DCK-552",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Preview fictional book-to-tax additions and deductions",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0552-statutory-reviewer-preview-fictional-book-to-tax-additions-and-deductions.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5abf90f1be92a42a27ed",
+    "id": "MHD-DCK-553",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Refresh and clear a temporary adjustment preview",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0553-statutory-reviewer-refresh-and-clear-a-temporary-adjustment-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "865d595b3f1e7ebdd4fb",
+    "id": "MHD-DCK-554",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Review an empty quarter with missing filing setup",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0554-statutory-reviewer-review-an-empty-quarter-with-missing-filing-setup.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ff38e4cbfb54f5407513",
+    "id": "MHD-DCK-555",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Restore the quarter after an earlier-year review",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0555-statutory-reviewer-restore-the-quarter-after-an-earlier-year-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "00ba4a977211161c1563",
+    "id": "MHD-DCK-556",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Review a period with no posted supplier withholding",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0556-statutory-reviewer-review-a-period-with-no-posted-supplier-withholding.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c705f2398125d6dab642",
+    "id": "MHD-DCK-557",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Reconcile a period with no received withholding certificates",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0557-statutory-reviewer-reconcile-a-period-with-no-received-withholding-certificates.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b08a8be807f55650a564",
+    "id": "MHD-DCK-558",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Look up an older certificate with no eligible match",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0558-statutory-reviewer-look-up-an-older-certificate-with-no-eligible-match.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0ad773a06db6944c8a37",
+    "id": "MHD-DCK-559",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Recognize the Bookkeeper boundary for older-certificate lookup",
+    "route": "/statutory",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0559-bookkeeper-recognize-the-bookkeeper-boundary-for-older-certificate-lookup.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "933a980f08994b27a973",
+    "id": "MHD-DCK-560",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Book-income, tax review and certificate prerequisites",
+    "feature": "Find no eligible receipt before certificate recording",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0560-bookkeeper-find-no-eligible-receipt-before-certificate-recording.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -37449,87 +37725,6 @@
     "exported": false
   },
   {
-    "plan_key": "8243232b16ba8103b52e",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Review fiscal-year book income",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c541d64fc2f62faf3a3b",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Review quarterly recorded tax",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "474e705d8deaa05f5721",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Review posted supplier withholding",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "af193c07e05f70b88aa8",
     "id": null,
     "persona": "statutory-reviewer",
@@ -37611,33 +37806,6 @@
     "exported": false
   },
   {
-    "plan_key": "8a6c825eed2435d37e1e",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Reconcile received withholding by period",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "26e974b19c5a542a29f1",
     "id": null,
     "persona": "statutory-reviewer",
@@ -37645,33 +37813,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Link posted withholding credit usage",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "473d88a53c32fff58c7d",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Find an older certificate",
     "route": "/statutory",
     "variant": "action",
     "content_review": "pending",

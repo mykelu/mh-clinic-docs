@@ -4064,6 +4064,101 @@
         "variant": "action"
       },
       "reason": "Native isolated Payroll operator preview uses the independently reviewed, currently designated accountant-signed synthetic schedule at an eligible cutoff. Exact nonowner preparation, designation boundaries, acceptance without activation, cutoff recovery, revocation and fresh-signoff renewal are separate verified tasks. Preview eligibility does not require module activation and does not determine live statutory contributions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8243232b16ba8103b52e",
+          "route": "/statutory",
+          "feature": "Review fiscal-year book income",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Review zero fiscal-year book income in a new book",
+        "variant": "action"
+      },
+      "reason": "The exact-grant native current/prior fiscal-year query returns zero available posted income with before-opening warnings in a fresh book. Worksheet and cutoff variants remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c541d64fc2f62faf3a3b",
+          "route": "/statutory",
+          "feature": "Review quarterly recorded tax",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Review an empty quarter with missing filing setup",
+        "variant": "action"
+      },
+      "reason": "The exact-grant native quarterly query returns empty guided tax and outside-tax movements with an explicit missing current filing setup. Populated journal and historical setup variants remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "474e705d8deaa05f5721",
+          "route": "/statutory",
+          "feature": "Review posted supplier withholding",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Review a period with no posted supplier withholding",
+        "variant": "action"
+      },
+      "reason": "The exact-grant native period query returns no posted or linked supplier-withholding evidence. Linking or settling populated evidence remains separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8a6c825eed2435d37e1e",
+          "route": "/statutory",
+          "feature": "Reconcile received withholding by period",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Reconcile a period with no received withholding certificates",
+        "variant": "action"
+      },
+      "reason": "The exact-grant native certificate-period and ledger-cutoff query returns no totals in a fresh book. Actual certificate recording and usage remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "473d88a53c32fff58c7d",
+          "route": "/statutory",
+          "feature": "Find an older certificate",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Recognize the Bookkeeper boundary for older-certificate lookup",
+        "variant": "review"
+      },
+      "reason": "Native Bookkeeper-only access has no independently reviewing older-certificate usage lookup. This source-derived persona candidate is an unavailable-control boundary; the separate Finance approver lookup is a distinct verified task."
     }
   ]
 }
