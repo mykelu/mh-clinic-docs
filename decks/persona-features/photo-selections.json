@@ -50200,5 +50200,781 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d8f7e88f1a6937e4b6e4758b29e302780f142f1659a30e8755b3030888c14aff",
+    "alt": "The native separate Bookkeeper account has only Bookkeeper access and no ownership.",
+    "guide_features": [
+      "View the published posting rule as isolated Bookkeeper",
+      "Recognize the Bookkeeper boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Bookkeeper": 1,
+      "Recognize the Bookkeeper boundary for Compare sample": 1
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Bookkeeper": [
+        "entry"
+      ],
+      "Recognize the Bookkeeper boundary for Compare sample": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-entry-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5c0a31d0f660fdd2f75dbfb2b49ed76952ca5b0725342c2a57b919e2c791351f",
+    "alt": "The native Bookkeeper selects Posting rules for Synthetic Rule Reader Training.",
+    "guide_features": [
+      "View the published posting rule as isolated Bookkeeper"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Bookkeeper": 0
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-current-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc84e0f35b88473eabd9629d325919ed0192376c505704a1207a4fc77f76ea76",
+    "alt": "The native Bookkeeper date form selects 30 November 2026 and offers View published rule; it does not offer draft comparison.",
+    "guide_features": [
+      "View the published posting rule as isolated Bookkeeper",
+      "Recognize the Bookkeeper boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Bookkeeper": 2,
+      "Recognize the Bookkeeper boundary for Compare sample": 2
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Bookkeeper": [
+        "form"
+      ],
+      "Recognize the Bookkeeper boundary for Compare sample": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-published-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0441880a045fc11eba8b01e39ef483edea998023edbdf47d583d56158beec9",
+    "alt": "The native Bookkeeper reads the independently published fictional 5000 PHP minor-unit threshold, source and effective/verification date.",
+    "guide_features": [
+      "View the published posting rule as isolated Bookkeeper",
+      "Recognize the Bookkeeper boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Bookkeeper": 3,
+      "Recognize the Bookkeeper boundary for Compare sample": 3
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Bookkeeper": [
+        "action",
+        "result"
+      ],
+      "Recognize the Bookkeeper boundary for Compare sample": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-read-only-panel-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c546f6186351fb763e9f1fc62a9b22b60596c233bdfd98be2c2f1592922a4061",
+    "alt": "The complete native Bookkeeper Posting rules panel has only the supported published-rule read; Compare sample, drafting and publication are unavailable.",
+    "guide_features": [
+      "Recognize the Bookkeeper boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "Recognize the Bookkeeper boundary for Compare sample": 0
+    },
+    "guide_phases": {
+      "Recognize the Bookkeeper boundary for Compare sample": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b0427881f0fed26cc1c46a6c1236e2719f4ed0b4ab1b5d970808b02bb4b3ab15",
+    "alt": "The native Bookkeeper prepares 1 January 2001, before the fictional rule’s effective date.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-none-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dd4dfde680a8ee173fcda850725ed0faa46996b6f362a965c925df00a4e0b168",
+    "alt": "The native Bookkeeper read states No published rule applies on 2001-01-01 without deleting the current rule.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-bookkeeper-restored-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0441880a045fc11eba8b01e39ef483edea998023edbdf47d583d56158beec9",
+    "alt": "The native Bookkeeper restores 30 November 2026 and reads the original threshold and source unchanged.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c22ce1196c9d0efdec20b1b816488faa478e04d8f6c00be33bdbd985af61f43e",
+    "alt": "The native separate Auditor account has only Auditor access and no ownership.",
+    "guide_features": [
+      "View the published posting rule as isolated Auditor",
+      "Recognize the Auditor boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Auditor": 1,
+      "Recognize the Auditor boundary for Compare sample": 1
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Auditor": [
+        "entry"
+      ],
+      "Recognize the Auditor boundary for Compare sample": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-entry-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5c0a31d0f660fdd2f75dbfb2b49ed76952ca5b0725342c2a57b919e2c791351f",
+    "alt": "The native Auditor selects Posting rules for Synthetic Rule Reader Training.",
+    "guide_features": [
+      "View the published posting rule as isolated Auditor"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Auditor": 0
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-current-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc84e0f35b88473eabd9629d325919ed0192376c505704a1207a4fc77f76ea76",
+    "alt": "The native Auditor date form selects 30 November 2026 and offers View published rule; it does not offer draft comparison.",
+    "guide_features": [
+      "View the published posting rule as isolated Auditor",
+      "Recognize the Auditor boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Auditor": 2,
+      "Recognize the Auditor boundary for Compare sample": 2
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Auditor": [
+        "form"
+      ],
+      "Recognize the Auditor boundary for Compare sample": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-published-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0441880a045fc11eba8b01e39ef483edea998023edbdf47d583d56158beec9",
+    "alt": "The native Auditor reads the independently published fictional 5000 PHP minor-unit threshold, source and effective/verification date.",
+    "guide_features": [
+      "View the published posting rule as isolated Auditor",
+      "Recognize the Auditor boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "View the published posting rule as isolated Auditor": 3,
+      "Recognize the Auditor boundary for Compare sample": 3
+    },
+    "guide_phases": {
+      "View the published posting rule as isolated Auditor": [
+        "action",
+        "result"
+      ],
+      "Recognize the Auditor boundary for Compare sample": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-read-only-panel-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c546f6186351fb763e9f1fc62a9b22b60596c233bdfd98be2c2f1592922a4061",
+    "alt": "The complete native Auditor Posting rules panel has only the supported published-rule read; Compare sample, drafting and publication are unavailable.",
+    "guide_features": [
+      "Recognize the Auditor boundary for Compare sample"
+    ],
+    "guide_steps": {
+      "Recognize the Auditor boundary for Compare sample": 0
+    },
+    "guide_phases": {
+      "Recognize the Auditor boundary for Compare sample": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-earlier-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b0427881f0fed26cc1c46a6c1236e2719f4ed0b4ab1b5d970808b02bb4b3ab15",
+    "alt": "The native Auditor prepares 1 January 2001, before the fictional rule’s effective date.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Auditor"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Auditor": 1
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-earlier-none-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dd4dfde680a8ee173fcda850725ed0faa46996b6f362a965c925df00a4e0b168",
+    "alt": "The native Auditor read states No published rule applies on 2001-01-01 without deleting the current rule.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Auditor"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Auditor": 2
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-auditor-restored-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0441880a045fc11eba8b01e39ef483edea998023edbdf47d583d56158beec9",
+    "alt": "The native Auditor restores 30 November 2026 and reads the original threshold and source unchanged.",
+    "guide_features": [
+      "Restore the published rule after an earlier date as Auditor"
+    ],
+    "guide_steps": {
+      "Restore the published rule after an earlier date as Auditor": 3
+    },
+    "guide_phases": {
+      "Restore the published rule after an earlier date as Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "967bfe6e7f6c4e6c174005e01638daa5b9390d0198702fe32cc38d8dc3ea0b47",
+    "alt": "The native original-book account has only Finance administrator access and no ownership before separate organization creation.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account",
+      "Recover an empty organization name before creating a book"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 1,
+      "Recover an empty organization name before creating a book": 0
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "entry"
+      ],
+      "Recover an empty organization name before creating a book": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-spaces-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7fc6137bde992ff960c92a3fbbcfc2c5f869693fe8ab4d20e903fc621f777047",
+    "alt": "The native organization-name input contains only accidental spaces, which the client trims to an empty name.",
+    "guide_features": [
+      "Recover an empty organization name before creating a book"
+    ],
+    "guide_steps": {
+      "Recover an empty organization name before creating a book": 1
+    },
+    "guide_phases": {
+      "Recover an empty organization name before creating a book": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-missing-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3c6419dd15d097a063e413b81744ff64bc618edb5aaf9771f1b9ade05a70d3cf",
+    "alt": "The native client returns Enter both names. without sending an organization-creation request.",
+    "guide_features": [
+      "Recover an empty organization name before creating a book"
+    ],
+    "guide_steps": {
+      "Recover an empty organization name before creating a book": 2
+    },
+    "guide_phases": {
+      "Recover an empty organization name before creating a book": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc64b8b88c3a231bf0eeac101facda302836d3575400b95289b7655690e03769",
+    "alt": "The native standalone form is prepared with Synthetic Separate Organization and Synthetic Separate Book, before creation.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 2
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-name-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "16379ec20c25ae404b978fbfad3c324efa0528899d1ec02e6f93fc08724df333",
+    "alt": "The native corrected organization name is Synthetic Separate Organization, prepared before the explicit creation command.",
+    "guide_features": [
+      "Recover an empty organization name before creating a book",
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Recover an empty organization name before creating a book": 3,
+      "Create a separate organization from a Finance administrator account": 0
+    },
+    "guide_phases": {
+      "Recover an empty organization name before creating a book": [
+        "action",
+        "result"
+      ],
+      "Create a separate organization from a Finance administrator account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-entity-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "73ed9f5c61904cebc980ff80a73d88bb5ec4ea386f3571ecfb709910532159ce",
+    "alt": "The native legal entity name is Synthetic Separate Book.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 0
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-organization-created-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c1879e8639a8ee54e6b47239aaa1aad6b3a9ac0d35f4a5519d36045a505a1df2",
+    "alt": "The explicit native creation command returns Organization and first book created.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 0
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-new-book-card-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "988afbba138b0025bb317bf5143bb0963188a5baeeb7b463f8447fe6120d416d",
+    "alt": "The native standalone list retains the newly created separate book and its separate organization name.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 0
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-new-book-owner-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8bd77a3c807a52c2614c40d7f93a88a7f26ac978cb6cdf1bc1e0e14e9dadbdcc",
+    "alt": "In the newly created book, the same account now has Organization owner access. This is a different book and organization from its original Finance administrator grant.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 3
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-root-readers-original-administrator-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only in the original book; no ownership there; original native sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "967bfe6e7f6c4e6c174005e01638daa5b9390d0198702fe32cc38d8dc3ea0b47",
+    "alt": "A later native return to the original book retains Finance administrator only and no ownership; new-organization ownership did not expand this grant.",
+    "guide_features": [
+      "Create a separate organization from a Finance administrator account"
+    ],
+    "guide_steps": {
+      "Create a separate organization from a Finance administrator account": 0
+    },
+    "guide_phases": {
+      "Create a separate organization from a Finance administrator account": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -4159,6 +4159,101 @@
         "variant": "review"
       },
       "reason": "Native Bookkeeper-only access has no independently reviewing older-certificate usage lookup. This source-derived persona candidate is an unavailable-control boundary; the separate Finance approver lookup is a distinct verified task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9de960654f4812a1dd0f",
+          "route": "/",
+          "feature": "View published rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "View the published posting rule as isolated Bookkeeper",
+        "variant": "action"
+      },
+      "reason": "Native Bookkeeper-only access reads the independently published fictional threshold for a chosen date without changing the rule or journals. Date recovery and unavailable comparison are distinct tasks."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e5d0ec794a8171fb3abe",
+          "route": "/",
+          "feature": "View published rule — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "View the published posting rule as isolated Auditor",
+        "variant": "action"
+      },
+      "reason": "Native Auditor-only access independently reads the published threshold for a selected date without inferring another role’s permissions."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "79deb481c4a3584ecf78",
+          "route": "/",
+          "feature": "Compare sample — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize the Bookkeeper boundary for Compare sample",
+        "variant": "review"
+      },
+      "reason": "The native Bookkeeper-only view has no sample-comparison control. This source-derived action candidate is accurately documented as an unavailable boundary, with the permitted published-rule read kept separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dbb9cf446c60a7259d1f",
+          "route": "/",
+          "feature": "Compare sample — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize the Auditor boundary for Compare sample",
+        "variant": "review"
+      },
+      "reason": "The native Auditor-only view has no sample-comparison control. The source candidate does not establish permission; the verified published-rule read is the supported alternative."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "85f1aeb4e278b754f4e0",
+          "route": "/",
+          "feature": "Create organization and book — Your accounting books",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a separate organization from a Finance administrator account",
+        "variant": "action"
+      },
+      "reason": "A standalone account with only Finance administrator in the original book creates a separate organization and becomes its Organization owner; the original grant remains unchanged. Missing-name feedback is a distinct no-request preparation task."
     }
   ]
 }

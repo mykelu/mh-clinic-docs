@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Published-rule readers and separate organization scope
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `78ad722dac34e21fa693ca888ade9a3fe7571c9a`.
+- Added eight short guides and 26 selected reviewed synthetic captures. Separate Bookkeeper and Auditor views preserve published-rule reading, unavailable sample comparison and earlier-date recovery.
+- A standalone Finance administrator’s missing-name feedback sends no creation request. Successful separate organization creation makes the account owner only in its new scope, while its original book grant stays unchanged.
+- Mapped five source entries to five checked tasks. Reviewed consolidations cover 243 source entries and 215 tasks. The library contains 565 checked decks and 1,716 reviewed captures; the 1,521-path plan retains 956 pending candidates. No reader rule or journal command is sent; new-book configuration remains separate.
+
 ## 30 November 2026: Book-income and tax-review prerequisites
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `5935b5803468cc105fc65e1538b951c282bd1587`.

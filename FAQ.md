@@ -577,6 +577,22 @@ The [quarterly guides](decks/04-persona-feature-library.md) explicitly label **C
 
 The [certificate-prerequisite guides](decks/04-persona-feature-library.md) distinguish the Finance approver’s **Find an older certificate** lookup for independently linking existing usage evidence from the Bookkeeper’s **Find receipts** search before certificate recording. The isolated Bookkeeper has no older-certificate usage lookup. In the fresh book, neither search finds an eligible record, and certificate recording stays disabled without a posted customer receipt.
 
+## Can a Bookkeeper or Auditor use Compare sample in Posting rules?
+
+The [exact-reader guides](decks/04-persona-feature-library.md) show **As-of date** and **View published rule** for each isolated reader. **Compare sample**, **Save rule draft** and **Publish rule** are unavailable. The source-derived button candidate does not establish a permission; viewing the separately published threshold is the supported read.
+
+## Does an earlier date with no published rule withdraw the current rule?
+
+The [date-recovery guides](decks/04-persona-feature-library.md) select **1 January 2001**, before the fictional rule starts, and read **No published rule applies on 2001-01-01.** Restoring **30 November 2026** returns the same **5000 PHP minor-unit** threshold and source. These date queries send no rule or journal command and delete nothing.
+
+## Does creating an organization expand the original Finance administrator grant?
+
+The [separate-organization guide](decks/04-persona-feature-library.md) starts from a standalone account with only **Finance administrator** in the original book. Creating **Synthetic Separate Organization / Synthetic Separate Book** makes that same account **Organization owner** in the newly created scope. Returning to the original book retains Finance administrator only and no ownership there. New-book configuration is separate work.
+
+## What happens if the organization name contains only spaces?
+
+The [missing-name guide](decks/04-persona-feature-library.md) shows **Enter both names.** after the client trims the accidental spaces. The rejected attempt sends no creation request and leaves the book list unchanged. Correcting the names prepares the form; explicit successful creation is a separate step.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
