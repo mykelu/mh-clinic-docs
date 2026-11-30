@@ -16330,6 +16330,167 @@
     "exported": true
   },
   {
+    "plan_key": "5f409bef900799f76b82",
+    "id": "MHD-DCK-714",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Read and filter an empty branch preparation catalog",
+    "route": "/branch-administration/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0714-branch-administrator-read-and-filter-an-empty-branch-preparation-catalog.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "45259e4c692ad38e3907",
+    "id": "MHD-DCK-715",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Discard an unsaved product preparation by reloading",
+    "route": "/branch-administration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0715-branch-administrator-discard-an-unsaved-product-preparation-by-reloading.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c967ee70b1492bcc5901",
+    "id": "MHD-DCK-716",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Prepare one fictional product for clinical review",
+    "route": "/branch-administration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0716-branch-administrator-prepare-one-fictional-product-for-clinical-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "78dc3e359cc6948e7a72",
+    "id": "MHD-DCK-717",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Revise an awaiting-review product preparation",
+    "route": "/branch-administration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0717-branch-administrator-revise-an-awaiting-review-product-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f3f58a2a28d745f91eb2",
+    "id": "MHD-DCK-718",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Preview a fictional formulary worksheet without saving",
+    "route": "/branch-administration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0718-branch-administrator-preview-a-fictional-formulary-worksheet-without-saving.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "76efafec9056ad064b34",
+    "id": "MHD-DCK-719",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Prepare two fictional worksheet rows for clinical review",
+    "route": "/branch-administration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0719-branch-administrator-prepare-two-fictional-worksheet-rows-for-clinical-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2ae5f5cf66eb61c06206",
+    "id": "MHD-DCK-720",
+    "persona": "branch-administrator",
+    "persona_name": "Branch administrator",
+    "application": "Clinic",
+    "area": "Branch product preparation and separate clinical publication",
+    "feature": "Distinguish branch preparation from clinical publication",
+    "route": "/branch-administration/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0720-branch-administrator-distinguish-branch-preparation-from-clinical-publication.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20350,85 +20511,6 @@
     "area": "Administration and configuration",
     "feature": "Preview only — Preview staff workspaces",
     "route": "/admin/workspace-preview",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ab82ed12977583b84971",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review formulary entries",
-    "route": "/branch-administration/formulary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0e9f27240fa484cdba21",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Publish reviewed version — Review formulary entries",
-    "route": "/branch-administration/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f68316c74c78a1a96f44",
-    "id": null,
-    "persona": "branch-administrator",
-    "persona_name": "Branch administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview worksheet — Review formulary entries",
-    "route": "/branch-administration/formulary",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

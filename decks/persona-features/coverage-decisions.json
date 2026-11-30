@@ -6079,6 +6079,63 @@
         "variant": "action"
       },
       "reason": "Exact-role native read of twenty inherited catalog definitions and direct create/save using one assigned branch. Separate tasks cover cancelling an unsent form, editing the same reason and retiring it while retaining its listed definition. Native password/MFA and actual scoped identity, three real PUT commands/matched receipts/newer revisions and page reload/reopened values are checked. There is no separate review-confirmation screen on this catalog. Other scopes/defaults, grant stays unchanged; note/version/appointment tables stay empty. No actual clinician selection, clinical note write, reactivation, inherited override or conflicting/uncertain save is inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ab82ed12977583b84971",
+          "route": "/branch-administration/formulary",
+          "feature": "Review formulary entries",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/formulary",
+        "feature": "Read and filter an empty branch preparation catalog",
+        "variant": "review"
+      },
+      "reason": "Generic extraction labels are corrected against the actual branch-only preparation workspace. Read/filter and local worksheet preview are illustrated natively. The generic Publish reviewed version candidate becomes an explicitly read-only preparation-versus-publication boundary, not a successful branch publication: the branch page offers Save for review, its clinical-review directory is empty and it creates no published versions or publication receipts. Separate tasks check unsent reload, native single preparation revisions 1/2 and a two-row batch. Real password/MFA, one assigned branch, native successful responses, submitted commands and stored preparation rows with fresh catalog reads and retained fields after reload plus entry reselection are checked. Names, references and classification values are fictional; no regulatory evidence verification, psychiatrist review, prescription, starter worksheet or conflict/recovery is inferred. Other scopes/published catalog/grant stay unchanged; note/version/appointment tables remain empty."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f68316c74c78a1a96f44",
+          "route": "/branch-administration/formulary",
+          "feature": "Preview worksheet — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/formulary",
+        "feature": "Preview a fictional formulary worksheet without saving",
+        "variant": "action"
+      },
+      "reason": "Generic extraction labels are corrected against the actual branch-only preparation workspace. Read/filter and local worksheet preview are illustrated natively. The generic Publish reviewed version candidate becomes an explicitly read-only preparation-versus-publication boundary, not a successful branch publication: the branch page offers Save for review, its clinical-review directory is empty and it creates no published versions or publication receipts. Separate tasks check unsent reload, native single preparation revisions 1/2 and a two-row batch. Real password/MFA, one assigned branch, native successful responses, submitted commands and stored preparation rows with fresh catalog reads and retained fields after reload plus entry reselection are checked. Names, references and classification values are fictional; no regulatory evidence verification, psychiatrist review, prescription, starter worksheet or conflict/recovery is inferred. Other scopes/published catalog/grant stay unchanged; note/version/appointment tables remain empty."
+    },
+    {
+      "application": "Clinic",
+      "persona": "branch-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0e9f27240fa484cdba21",
+          "route": "/branch-administration/formulary",
+          "feature": "Publish reviewed version — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/branch-administration/formulary",
+        "feature": "Distinguish branch preparation from clinical publication",
+        "variant": "review"
+      },
+      "reason": "Generic extraction labels are corrected against the actual branch-only preparation workspace. Read/filter and local worksheet preview are illustrated natively. The generic Publish reviewed version candidate becomes an explicitly read-only preparation-versus-publication boundary, not a successful branch publication: the branch page offers Save for review, its clinical-review directory is empty and it creates no published versions or publication receipts. Separate tasks check unsent reload, native single preparation revisions 1/2 and a two-row batch. Real password/MFA, one assigned branch, native successful responses, submitted commands and stored preparation rows with fresh catalog reads and retained fields after reload plus entry reselection are checked. Names, references and classification values are fictional; no regulatory evidence verification, psychiatrist review, prescription, starter worksheet or conflict/recovery is inferred. Other scopes/published catalog/grant stay unchanged; note/version/appointment tables remain empty."
     }
   ]
 }

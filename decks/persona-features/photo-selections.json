@@ -74425,5 +74425,1574 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "468c2a4724e7c168f683e7d77ecad59da6f836e8815dc3c3fbbd5bd8455010c5",
+    "alt": "Prepare formulary entries identifies the branch preparation workspace, not a clinical publication page.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 0
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "858ff38197c062280e8a13c8c1f4f563ea8a3919d25e354e0b17017043370607",
+    "alt": "Brand catalog identifies the one assigned fictional branch; the scope illustration is also used on the result slide.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 1
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-empty-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4b5d2fed242630114f9d5906802e98dd084050e45187048185e89f3135867ddd",
+    "alt": "Prepared entry initially offers Create a new entry without a saved preparation.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 0
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-search-filter-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c97a6da2417b2f05ec4f808a8dfd7827de149764ec2347ecaa211c8e1e90630",
+    "alt": "The fictional training-no-entry filter is entered without a save.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 0
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-find-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3bc9e4866f4ababb5399b7cb6974fbac31a2961d5c8bb2015baa6d807f9e4706",
+    "alt": "Find entries performs the native catalog filter read.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 2
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-read-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4b5d2fed242630114f9d5906802e98dd084050e45187048185e89f3135867ddd",
+    "alt": "After full reload the assigned catalog still has no saved prepared entry.",
+    "guide_features": [
+      "Read and filter an empty branch preparation catalog"
+    ],
+    "guide_steps": {
+      "Read and filter an empty branch preparation catalog": 3
+    },
+    "guide_phases": {
+      "Read and filter an empty branch preparation catalog": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-draft-key-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5f24adf73e5b3ff63f0e799ff7c6ea2f4118ff8da33267838e77266df1913850",
+    "alt": "The unsent fictional item key is a local input, not a saved preparation.",
+    "guide_features": [
+      "Discard an unsaved product preparation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsaved product preparation by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsaved product preparation by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-draft-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2f27c1a1e010f707278c4a5a22498265dcedbb20e50003f93772fe21d6ea40a",
+    "alt": "Unsent training product is entered locally in Generic name.",
+    "guide_features": [
+      "Discard an unsaved product preparation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsaved product preparation by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsaved product preparation by reloading": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-draft-save-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8ab686bfd99d49d394dc89cd70157fe88332def4c0b7127488a80d5be1801d9f",
+    "alt": "Save for review is left unselected while the unsent example is discarded by page reload.",
+    "guide_features": [
+      "Discard an unsaved product preparation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsaved product preparation by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsaved product preparation by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-draft-cleared-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "666e127125c42a6b069e0c9aa52507119f9bbfa5cc20de89b6422b214c8b00e9",
+    "alt": "After reload Generic name is empty again and no preparation has been saved.",
+    "guide_features": [
+      "Discard an unsaved product preparation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsaved product preparation by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsaved product preparation by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-draft-cleared-key-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "058ddc6537f629459e7371fd80fe6bee34ac7335bd411e10d5901a1af89d9005",
+    "alt": "After reload Item key is empty again in the new-entry form.",
+    "guide_features": [
+      "Discard an unsaved product preparation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsaved product preparation by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsaved product preparation by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-key-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a3993d324b5ff05d7974d1978c4de99d9082736d41c1f421bbaf714cbc7cbdd0",
+    "alt": "The fictional training-product-a key identifies this training preparation.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bbcd68eae1b645a2f104398f3bed901a80faa9ab9c3f3d8dacba64bc7cef0ad",
+    "alt": "Generic name contains the fictional Training product A example.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 1
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-strength-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "47b8c329253503c5dda4f45b8caa079c4d405c9110f357a557e4ffbf0ed611d1",
+    "alt": "Training strength is a fictional input, not a prescribing dose.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f28ea2c3663cd9ea11e008db409b031e01f6225ae3672ae638ddbfb00a63c",
+    "alt": "Training form is fictional demonstration text, not a verified dosage form.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "89200fcc3e2b73f3dd249caff4aaa033982d916ba242483bd443ffdd5d629bb4",
+    "alt": "The Food and Drug Administration reference field contains an explicitly fictional training address, not verified regulatory evidence.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-classification-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ef430b3cfff5a7e2fd9be95e65f74a27c63e14c5a32b9684c1b681d8ba8a96a1",
+    "alt": "The training preparation selects the over-the-counter or supplement option; no real product classification is established.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-evidence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eafa83f8c4afd05815cbbc54c67cfcc17fd477c502cfbd0aa7f028811f956897",
+    "alt": "Classification evidence explicitly says Synthetic training evidence only; not regulatory verification.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-available-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9ea69e5b0d6a020aff1d72bcc5c27330a4c85c02d689f0e9b195006922b60744",
+    "alt": "Available after publication is checked as a future-availability setting, not an actual release.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8c9fb867081cc8c60145a04212118a328045998db28faf1575c19e23c75bebc9",
+    "alt": "Save for review directly submits preparation evidence without publishing the entry.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 2
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "35ff5359d2b4d340fbb549f101af89d88ba3d43bcaeb07515772e43cc33c3f31",
+    "alt": "Saved for clinical review is the native successful preparation notice.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-retained-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "43accf17e72617e76fdd97590ac992c613d82cd2b3d224a5caa3ecf1687ad09b",
+    "alt": "After reload and reselection, Training product A is still marked Awaiting review.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 3
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-save-reopened-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bbcd68eae1b645a2f104398f3bed901a80faa9ab9c3f3d8dacba64bc7cef0ad",
+    "alt": "Reselecting the saved preparation retains its fictional generic name.",
+    "guide_features": [
+      "Prepare one fictional product for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare one fictional product for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare one fictional product for clinical review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bbcd68eae1b645a2f104398f3bed901a80faa9ab9c3f3d8dacba64bc7cef0ad",
+    "alt": "The existing fictional generic name is unchanged before revising the preparation.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-start-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "43accf17e72617e76fdd97590ac992c613d82cd2b3d224a5caa3ecf1687ad09b",
+    "alt": "The existing training-product-a selection is marked Awaiting review before the revision.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-strength-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2b493ca32506ac2eb8f2cfc0394b0dae7fe3786c282185e00dba1568e07ad0b",
+    "alt": "The fictional strength changes to Revised training strength without a clinical decision.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 1
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e8d3bd015fe699f6db18e26e2ae095eedde326ce9b39c0d55a23e1a061ffd02a",
+    "alt": "Optional Brand detail receives the fictional Training brand A value.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-unchecked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dddf73fcd48a18a32203bc4ce95190b39731934d52e7c665383ce4ad1eafa385",
+    "alt": "Available after publication is cleared in the intended revised preparation.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45bc6dd6e4d37507320f4b004642be0456b199fd688636728263bde60ce14613",
+    "alt": "Save for review submits a new preparation revision for the same item key.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 2
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "35ff5359d2b4d340fbb549f101af89d88ba3d43bcaeb07515772e43cc33c3f31",
+    "alt": "Saved for clinical review is shown after the matched recorded revision-two preparation.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-retained-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "43accf17e72617e76fdd97590ac992c613d82cd2b3d224a5caa3ecf1687ad09b",
+    "alt": "After reload and reselection the revised item still awaits review.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 3
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-reopened-strength-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2b493ca32506ac2eb8f2cfc0394b0dae7fe3786c282185e00dba1568e07ad0b",
+    "alt": "The revised fictional strength remains when the saved preparation is selected again.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-edit-reopened-unchecked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dddf73fcd48a18a32203bc4ce95190b39731934d52e7c665383ce4ad1eafa385",
+    "alt": "After reload and reselection the future-availability box remains unchecked; no published version exists.",
+    "guide_features": [
+      "Revise an awaiting-review product preparation"
+    ],
+    "guide_steps": {
+      "Revise an awaiting-review product preparation": 0
+    },
+    "guide_phases": {
+      "Revise an awaiting-review product preparation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "74b28b53f69097447cd3e03ecd7b02d9f23fa84c1d9126c36aa87377b6933982",
+    "alt": "Prepare several products opens the worksheet preparation area for the selected branch.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 0
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-header-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbc9e3223d8beb44abc2b4761715e1b62a18c670c8e5ebf76de8a0e37b926458",
+    "alt": "Download worksheet header supplies the native tab-separated column header.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 1
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-worksheet-label-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "01f6a57971067f14a14f8a0bc0a2428410f3a251b720e40151336b25a6f658a8",
+    "alt": "Worksheet cells is the input for the fictional tab-separated rows.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 0
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e3156f87f6791a0f4cb93bdf7bcdcfb5c10fbcbb9fc3a435ac2ff7d04c119b4a",
+    "alt": "Preview worksheet checks the local worksheet before any preparation request.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 0
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c97d12d386afdabe20cca31fb78e61248e27c7fff91cafd63e43cfa35192ef47",
+    "alt": "The local preview reports two rows ready for preparation, not two saved or published products.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 2
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9fafa5015e054ae1fa61b76266393c346e1716ff83d07b6112c4e09382e15e45",
+    "alt": "The local preview lists the fictional B and C products, distinct item keys and revision zero.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 0
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-cleared-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "077e7c4a56071c38ea59269f66a7b18c97146fd6bbb5e48395c70f38e1c4e14f",
+    "alt": "Editing the worksheet clears the earlier preview list and Prepare worksheet entries control; the cells themselves remain local.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 0
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-preview-cleared-preview-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e3156f87f6791a0f4cb93bdf7bcdcfb5c10fbcbb9fc3a435ac2ff7d04c119b4a",
+    "alt": "Preview worksheet remains available after editing; the changed cells must be previewed again.",
+    "guide_features": [
+      "Preview a fictional formulary worksheet without saving"
+    ],
+    "guide_steps": {
+      "Preview a fictional formulary worksheet without saving": 3
+    },
+    "guide_phases": {
+      "Preview a fictional formulary worksheet without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c97d12d386afdabe20cca31fb78e61248e27c7fff91cafd63e43cfa35192ef47",
+    "alt": "The reviewed local worksheet contains two rows ready for an intended preparation.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9fafa5015e054ae1fa61b76266393c346e1716ff83d07b6112c4e09382e15e45",
+    "alt": "The intended batch preview lists Training product B and C with distinct keys and revision zero.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 1
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-prepare-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5124cb3f5bf338872649e774992002a1c5cb787a742e5dc43d696307f2e6cefc",
+    "alt": "Prepare worksheet entries submits the intended two-row preparation batch.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 2
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2b001766dd242c7c10bfa291b0451304a61bf4a97348f667b9312dd4a5809cbe",
+    "alt": "The native notice says two product entries were prepared for clinical review, without publication.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-cleared-worksheet-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0ef1f9111d7f5c2c2faa3e075ba529b1b4cd274744714be00467bd52038276b",
+    "alt": "After the matched batch receipt Worksheet cells is empty and the earlier preview is cleared.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-retained-entry-b-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4148879d64ed82807294c09465f937276f6a3f6c13c7423416356c28635ece5e",
+    "alt": "After reload Training product B remains an Awaiting review entry.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 3
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-retained-title-b-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8049faa80057c781e6c4c27c97d671a46b67ec6ec14ba7679b3b4328bff4d232",
+    "alt": "Selecting the saved B entry retains its fictional generic name.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-retained-entry-c-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c5f959221e35c2a25415fbde94495aaff1e0b5917091ddb069bad6fee879ff03",
+    "alt": "After reload Training product C remains a separate Awaiting review entry.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-batch-retained-title-c-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5cf67946d41a14a61169f671903aad8b5a316290ad985153ef5121ce9e978c4",
+    "alt": "Selecting the saved C entry retains its fictional generic name.",
+    "guide_features": [
+      "Prepare two fictional worksheet rows for clinical review"
+    ],
+    "guide_steps": {
+      "Prepare two fictional worksheet rows for clinical review": 0
+    },
+    "guide_phases": {
+      "Prepare two fictional worksheet rows for clinical review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "468c2a4724e7c168f683e7d77ecad59da6f836e8815dc3c3fbbd5bd8455010c5",
+    "alt": "The branch-only account is in Prepare formulary entries; it is not in the clinical review workspace.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 0
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "655e2b1740bb31226fd3ba5d0e49982430caf6634e50257f17c1e77ab2e445de",
+    "alt": "The selected fictional item still says Awaiting review in the branch preparation page.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 1
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-save-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45bc6dd6e4d37507320f4b004642be0456b199fd688636728263bde60ce14613",
+    "alt": "Save for review is the offered branch preparation action; it is not a publication control.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 2
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-availability-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dddf73fcd48a18a32203bc4ce95190b39731934d52e7c665383ce4ad1eafa385",
+    "alt": "Available after publication is a preparation setting and is unchecked for this fictional revision.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 0
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-retained-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "655e2b1740bb31226fd3ba5d0e49982430caf6634e50257f17c1e77ab2e445de",
+    "alt": "After reload and reselection the same fictional item still awaits clinical review.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 3
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-formulary-preparation-boundary-retained-availability-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration/formulary",
+    "guide_routes": [
+      "/branch-administration/formulary"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one fictional assigned branch, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dddf73fcd48a18a32203bc4ce95190b39731934d52e7c665383ce4ad1eafa385",
+    "alt": "The retained unchecked future-availability setting does not establish publication or a published retirement.",
+    "guide_features": [
+      "Distinguish branch preparation from clinical publication"
+    ],
+    "guide_steps": {
+      "Distinguish branch preparation from clinical publication": 0
+    },
+    "guide_phases": {
+      "Distinguish branch preparation from clinical publication": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

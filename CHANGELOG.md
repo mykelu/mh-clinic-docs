@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Branch formulary preparation and publication boundary
+
+- Added seven Branch administrator guides and fifty-six reviewed native captures: empty preparation read/filter, unsent reload, single preparation/revision, local worksheet preview/invalidation, a two-row preparation batch and a read-only clinical-publication boundary.
+- The exact account has one fictional branch grant, real native password/authenticator verification and no professional qualification or company-wide role. Two single submissions retain preparation revisions 1 and 2 for the same key. One worksheet submission records a batch receipt and two new preparation rows at revision 1. Native successful responses/notices, submitted fields, stored preparations/batch receipt and freshly read catalog match; submission response bodies are not directly inspected by the capture.
+- Reload plus saved-entry reselection retains the fields and Awaiting review state. The worksheet header download is checked; local preview creates no submission, and editing cells clears it. Confirmed preparation clears the worksheet. No clinical publication version or receipt is created; the branch page offers Save for review and has no publication control or available clinical-review scope.
+- All product names, strengths, forms, references and classifications are fictional. No regulatory evidence verification, clinical review, prescribing, starter worksheet, invalid/conflicting submissions or uncertain-result recovery is inferred. Other scope/catalog snapshots and grant remain unchanged; note/version/appointment tables remain empty, so populated clinical records are not exercised.
+- Corrected generic source labels to actual preparation read, local worksheet preview and a read-only preparation-versus-publication boundary. This does not count a successful Branch administrator publication. Consolidations preserve 390 source entries across 291 checked tasks. The library has 717 checked decks and 2,569 reviewed captures; the expanded 1,528-path plan retains 811 pending Clinic candidates. Zero raw branch-formulary candidates does not establish exhaustive variants or complete the separate psychiatrist publication workflow.
+- Added Persona Guide 22, first-use glossary terms and linked consult-reason, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 717 deck formats pass; the previous 710 retain content. Seven complete browser walkthroughs, all 42 actual PowerPoint-rendered slide previews and the 2,569-image gallery pass their checks. Every distinct new original capture and each new slide preview is manually reviewed. Worksheet/form overview secondary text is small; originals and close-ups remain available. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`fc59ddd`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/fc59ddd).
+
 ## 1 December 2026: Branch consult-reason catalog definitions
 
 - Added five Branch administrator consult-reason guides and thirty-two reviewed native captures: inherited read/reload, unsent Cancel, direct create/edit/retire saves and retained availability.

@@ -837,6 +837,18 @@ The [checked Branch catalog tasks](personas/21-branch-consult-reasons.md#3-save-
 
 The [checked retirement](personas/21-branch-consult-reasons.md#5-retire-the-reason-and-keep-its-definition) retains the listed definition with **Retired** availability and an unchecked **Available for new notes** box after reload. The fixture’s note/version tables remain empty, so populated historical notes are not exercised; an actual clinician selecting a reason in a new note is outside this example.
 
+## Does Save for review publish a formulary product?
+
+The [checked branch preparation](personas/22-branch-formulary-preparation.md#3-save-one-preparation-for-review) retains an **Awaiting review** item and creates no published version. **Available after publication** is intended future availability; the separately qualified psychiatrist reviewer workflow is not demonstrated by the branch-only account.
+
+## Why is the product editor empty after a full page reload?
+
+The page starts on **Create a new entry**. [Reselect the saved preparation](personas/22-branch-formulary-preparation.md#3-save-one-preparation-for-review) under **Prepared entry** before checking its retained fields; the illustrated single item remains at its saved revision.
+
+## Does Preview worksheet save formulary entries?
+
+The [checked local preview](personas/22-branch-formulary-preparation.md#5-preview-a-worksheet-locally) creates no preparation request. Editing the cells clears the preview; preview again and deliberately select **Prepare worksheet entries** for an intended preparation batch, which still requires clinical review.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

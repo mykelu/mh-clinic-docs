@@ -186,6 +186,8 @@ Four Branch administrator Intake guides check explicit document selection/read, 
 
 Five Branch administrator consult-reason guides check inherited catalog read/reload, cancelling an unsent draft, and three direct saves: create, edit and retire. Native receipts and reload retain the same reason and availability; other scopes and grant stay unchanged; note/version/appointment tables stay empty. Actual clinician selection and clinical record writes are separate.
 
+Seven Branch administrator formulary guides check preparation read/filter, unsent reload, single-item revisions, local worksheet preview, a two-row preparation batch and the separate clinical-publication boundary. Saved entries remain Awaiting review. All product names, references and classifications are fictional; no regulatory verification, clinical publication or prescription is demonstrated.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -232,6 +234,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [19 · Branch Consent Drafts and Publication](personas/19-branch-consent.md)
 - [20 · Branch Intake Definitions and Optional Questions](personas/20-branch-intake.md)
 - [21 · Branch Consult-Reason Catalog](personas/21-branch-consult-reasons.md)
+- [22 · Branch Formulary Preparation](personas/22-branch-formulary-preparation.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

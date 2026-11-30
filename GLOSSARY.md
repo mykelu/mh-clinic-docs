@@ -31,6 +31,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **DSM-5-TR catalog** | The 68-measure APA Section III catalog at `/staff/assessments/dsm5tr`. Assignment and review use `/staff/assessments` and `/professional/assessments`. |
 | **Entitlement gate** | Helpline access control at `/helpline`. A corporate passcode or blinded member token opens an `ANON-xxxx` session. Unentitled visitors see the national crisis deflection card only. |
 | **eRx** | Electronic prescription under RA 6675 (Generics Act), prepared from the professional appointment note or `/staff/prescription-drafts`. |
+| **FDA** | Food and Drug Administration. The formulary preparation uses a product-reference field; a fictional training reference does not verify a real regulatory record or product classification. |
 | **GL** | General ledger. Accounting subledger comparisons show posted control balances alongside recorded receivable/payable evidence at the selected cutoff. Agreement does not establish completeness of real-world records. |
 | **IHC** | In-house counseling (institutional, typically non-billable). Counselors use `/professional/ihc`; coordinators use `/staff/ihc`. |
 
@@ -56,6 +57,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **PDF** | Portable Document Format, used for printable guides and uploaded evidence documents. A file’s format alone does not establish its authenticity. |
 | **PES** | Problem, etiology, and signs and symptoms. The nutrition chart requires this statement plus intervention and monitoring content before enabling its signing control. |
 | **PHI** | Personal health information. Training materials in this repository use synthetic data only. |
+| **OTC** | Over-the-counter. One selectable formulary classification; the synthetic preparation example does not establish a real product’s classification. |
 | **PHP** | Currency code for the Philippine peso. Fictional training amounts do not establish real rates, tax treatment or payment. |
 | **Philippine National Crisis Hotlines** | Public 24/7 crisis deflection directory (`911`, `NCMH 1553`, `In Touch`, `Hopeline PH`) shown to unentitled `/helpline` visitors. Numbers last verified against official sources on 25 November 2026 PHT (clinical reviewer confirmation required before live clinical deployment); see [Manual 07](manuals/07-helpline-learning-hub-and-ai-coordinator.md#verified-philippine-national-crisis-hotlines-checked-25-november-2026-pht). |
 | **PRC / PTR / S2** | Professional license, tax receipt, and dangerous-drug authority records, maintained at `/admin/professional-credential-validity`. |
@@ -82,6 +84,8 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Telehealth room** | Appointment-scoped session at `/telehealth/[appointmentId]`. Clients also prepare from `/client/[brand]/appointments/[appointmentId]/prepare`. |
 | **CSV** | Comma-separated values: a text-table file format. Opening imports use the named template headers; a successful row check does not save a journal. |
 | **XLSX** | Excel workbook file format (`.xlsx`). The opening-import example uses an `Opening balances` worksheet and reviewed cell values instead of formulas. |
+| **TSV** | Tab-separated values. The formulary worksheet uses a tab-separated header and product rows. Local preview does not save them, and preparation is separate from clinical publication. |
+| **URL** | Uniform resource locator: a web address. A syntactically accepted example address does not verify the referenced evidence. |
 | **UTC** | Coordinated Universal Time. Used as a location time-zone value and to label the specialty credential review’s valid-through date. |
 | **WP-01–WP-32** | Work packages delivered across six waves. See the [Master Index](INDEX.md). |
 

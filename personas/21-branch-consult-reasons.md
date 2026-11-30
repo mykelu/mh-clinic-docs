@@ -50,6 +50,8 @@ The global/default and other-scope catalogs and grant remain unchanged. The fixt
 
 Actual clinician selection, inherited-default overrides, company-wide administration, reactivation, invalid fields, conflicting revisions, uncertain results and retry/recovery require separate checked tasks. Finishing the initial source-derived catalog candidates does not establish exhaustive variant coverage. Private authentication values are not pictured.
 
+The separate [Branch Formulary Preparation guide](22-branch-formulary-preparation.md) covers awaiting-review product evidence, local worksheets and the clinical-publication boundary. It does not demonstrate regulatory verification or prescribing.
+
 ## 7. Short task guides
 
 - [Read the assigned branch consult-reason catalog](../decks/persona-features/0709-branch-administrator-read-the-assigned-branch-consult-reason-catalog.md)
@@ -60,4 +62,4 @@ Actual clinician selection, inherited-default overrides, company-wide administra
 
 ---
 
-← Previous: [Branch Intake](20-branch-intake.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Branch Intake](20-branch-intake.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Branch Formulary Preparation](22-branch-formulary-preparation.md) →
