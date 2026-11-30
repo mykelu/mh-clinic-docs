@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Branch Administrator Authentication Route
+- `/branch-administration` — Checked sign-in destination for one explicit Branch administrator grant; see [Branch Administrator Authentication](personas/15-branch-administrator-authentication.md). Configuration saves and delegation are separate tasks.
+
 ### Platform Company Access Route
 - `/admin/company-admins` — Unavailable grant/reactivation picker, native reasoned revocation of a prepared company grant and recent revocation history ([Platform Company Administrator Access](personas/14-platform-company-administrator-access.md)).
 

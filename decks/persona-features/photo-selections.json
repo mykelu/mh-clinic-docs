@@ -67460,5 +67460,1229 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-setup-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d46a0bfce4672c082b0fff77745d827f8ab999bb186daca216d56f66713506b7",
+    "alt": "Set up staff MFA identifies the intended fictional branch administrator account; its email is anonymized.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-setup-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "003ce46985e79245d278c1d0ae63bd430de425c2a392ac697691ff725e02e32e",
+    "alt": "Set up authenticator offers the Current password control with its private value concealed.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 1
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-enrollment-code-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "74ecf569934af18c47681c1510fd585cbd9374b093fe856568e00bedc9160ab0",
+    "alt": "The enrollment form offers Authenticator code and Verify and continue; its private input is empty and concealed, with setup key, QR and backup-code list outside the capture.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 2
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-backup-instructions-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b5754d0d5b5645df0794c34767d379349405a02678f60e3f7e5063c0a8df581",
+    "alt": "The native instruction says to save the one-time backup codes now; no code value is pictured.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-setup-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration opens after accepted native authenticator enrollment.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 3
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-setup-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c56ee7667b95e8f3560dd1520e67a2e5f75e368540c8b1b3f442a9dc99d41ca3",
+    "alt": "The exact assigned branch heading is retained after authenticator enrollment.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-setup-retained-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration remains after reload with the verified enrollment session.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2a0465d093cf07c1e4fe4bdb7a380fea3a7df0d4fb43c4dc75fe15e7f51b9130",
+    "alt": "Verify your sign-in identifies the inline staff password challenge.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-method-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0abf900d33a264f27088fe9315f39bc4b4ccbdd592a26dcf142f6f247f6352f6",
+    "alt": "Verification method selects Authenticator code for the inline password challenge.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 1
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-code-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0964e77b307aee7af667ffd477c3db150046bf398b74d0fa14639cefe00dd4c6",
+    "alt": "The actual inline challenge offers Authenticator code and Verify code; its private code input is empty and concealed.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 2
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration opens after accepted inline authenticator verification.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 3
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c56ee7667b95e8f3560dd1520e67a2e5f75e368540c8b1b3f442a9dc99d41ca3",
+    "alt": "The exact assigned branch heading remains after the fresh password challenge.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-retained-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration remains after reload with the fresh verified session.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-entry-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the starting page for the already signed-in branch administrator account.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-entry-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c8b56f56b6539afd616af20a8e014ab2142992e6396f760363e2dc4b88044c5",
+    "alt": "Verify MFA again is the actual offered link to the separate identity recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 1
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-identity-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4fd06d94875befe868b011308ab501f8e6ca4e0c421231b3947f8710b1c2d1a8",
+    "alt": "Verify your identity identifies the separate identity-check page; the fictional email is anonymized.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-identity-method-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e3c77c808a622cfd2cb48fd4d4a8c621daa4bf411d5f1076e0ec2384eb2932de",
+    "alt": "Verification method selects Authenticator code for the separate recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-identity-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "abc0a624250c0e5cfaab48a959d15f60c7680320fe1da9d3f82502e263b589aa",
+    "alt": "The separate identity-check form offers Authenticator code and Verify and continue; the private code field is empty and concealed.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 2
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-result-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys reopens after the accepted purpose-specific identity recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 3
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-result-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms this recheck did not register a credential.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains after reload following the separate identity recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the native registration page for the branch administrator account.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet identifies the starting empty credential list.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "75041ca432ad977163f125cfdf57949b02da810a57640e06bc5c1813a1a4f576",
+    "alt": "Passkey label and Add a passkey are the native registration controls; the pictured label field is empty.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added. You can use it on the staff sign-in page. confirms native training registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "The named Synthetic training laptop entry and Remove control appear after native registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-retained-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The same named training credential remains after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-signin-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de6a4b0403c8b620ea416daa9ae1e06f42bb08e6b8bbaab802463611d3262ffb",
+    "alt": "Sign in with a passkey is the actual web control for the owned virtual training credential; a real device chooser is not pictured.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 2
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-signin-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration opens after the actual native passkey sign-in.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 3
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-signin-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c56ee7667b95e8f3560dd1520e67a2e5f75e368540c8b1b3f442a9dc99d41ca3",
+    "alt": "The same assigned branch heading remains after native passkey sign-in.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-signin-retained-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/branch-administration",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f5f8ec77e1571041753628ad8ee58fd8cf6a9e3c12f0efaf592e288870eb443",
+    "alt": "Branch administration remains after reload with the verified passkey session.",
+    "guide_features": [
+      "Sign in with a registered staff passkey on a virtual training device"
+    ],
+    "guide_steps": {
+      "Sign in with a registered staff passkey on a virtual training device": 0
+    },
+    "guide_phases": {
+      "Sign in with a registered staff passkey on a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The exact named Synthetic training laptop entry and Remove control identify the intended credential; the native browser confirmation dialog is not pictured.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 1
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-signin-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in appears after confirmed removal ends the passkey-created session.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-password-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "Sign in with email and password remains offered after passkey removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-result-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys opens following a separate successful password and authenticator sign-in after removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 3
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms the only training credential was removed.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The empty passkey list remains after reload following removal.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-remove-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/setup",
+      "/mfa/verify",
+      "/mfa/passkeys",
+      "/sign-in",
+      "/branch-administration"
+    ],
+    "persona": "branch-administrator",
+    "shared": false,
+    "capture_persona": "Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains after reload with password and authenticator access retained.",
+    "guide_features": [
+      "Remove a staff passkey and retain password and authenticator access"
+    ],
+    "guide_steps": {
+      "Remove a staff passkey and retain password and authenticator access": 0
+    },
+    "guide_phases": {
+      "Remove a staff passkey and retain password and authenticator access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

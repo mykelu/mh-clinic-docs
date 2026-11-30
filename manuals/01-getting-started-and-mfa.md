@@ -114,6 +114,10 @@ Device prompts, biometric/chooser screens and the removal confirmation dialog ar
 - [Use an HMO passkey to open the assigned program](../decks/persona-features/0679-hmo-scheduler-use-an-hmo-passkey-to-open-the-assigned-program.md)
 - [Remove an HMO passkey and confirm password access remains](../decks/persona-features/0680-hmo-scheduler-remove-an-hmo-passkey-and-confirm-password-access-remains.md)
 
+## Checked Branch administrator authentication
+
+The [Branch Administrator Authentication guide](../personas/15-branch-administrator-authentication.md) and its six short decks independently check an exact `branch_administrator` account with one explicit branch grant, no company-wide administrator role and no clinical qualification. Native authenticator enrollment, inline password verification and later passkey sign-in reach **Branch administration** and the same assigned branch after reload. The offered **Verify MFA again** link has its own passkeys-purpose identity check; registration and confirmed removal have separate guides. The grant and branch configuration stay unchanged. These authentication tasks do not demonstrate configuration saves or clinical work; real device/app screens and the observed removal dialog are not pictured.
+
 ---
 
 [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 02: Scheduling, Waitlist & 7-Step Aventus HMO Operations](02-scheduling-and-hmo-operations.md) →

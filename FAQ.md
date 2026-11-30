@@ -785,6 +785,10 @@ No. The [recent revocation-history guide](personas/14-platform-company-administr
 
 The [checked HMO-only account](manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) has one assigned contract and no privileged staff role. Its actual **Staff passkeys** page offers **Sign out and verify again**: it ends the current session and uses a fresh native password sign-in to return. No authenticator setup form or MFA verification receipt is demonstrated. Accounts with additional roles can differ. Passkey registration, sign-in and removal have separate short guides and a virtual training-device scope.
 
+## Does Branch administrator sign-in grant company-wide or clinical access?
+
+No. The [checked Branch administrator account](personas/15-branch-administrator-authentication.md) has one existing explicit branch grant, and the native authentication tasks preserve that grant and branch configuration. The six guides distinguish authenticator setup, inline password verification, the passkeys-purpose identity recheck and virtual passkey registration/sign-in/removal; configuration edits, delegation and clinical work are separate tasks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

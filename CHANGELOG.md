@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Exact Branch administrator authentication
+
+- Added six independently captured Branch administrator authentication guides and thirty-eight reviewed native captures: authenticator enrollment, inline password verification, the offered passkeys-purpose identity recheck, virtual passkey registration, native passkey sign-in and confirmed removal.
+- The exact `branch_administrator` identity has one explicit branch grant, no company-wide administrator role and no clinical qualification. Native accepted verification produces real verified sessions. The same assigned branch is visible at Branch administration after sign-in and reload; the grant and configuration remain unchanged.
+- Native registration retains its labeled virtual credential; passkey sign-in creates a different recorded and verified session. Confirmed removal deletes the credential and revokes its passkey-created session, while password plus authenticator access and the empty passkey list remain after reload. Clinical and branch-configuration submissions are zero.
+- Setup values, filled passwords/codes, QR and backup-code values are omitted. Real device/app/chooser/biometric screens and the observed native removal dialog are not pictured. Recovery, invalid inputs, other devices, delegation and configuration saves remain separate tasks.
+- These six authentication variants were absent from the initial Branch administrator plan. The eighteen raw branch-configuration candidates remain pending. The library has 683 checked decks and 2,308 reviewed captures; the expanded 1,508-path plan retains 825 pending Clinic candidates. Consolidations remain 376 source entries across 277 checked tasks. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Added Persona Guide 15, the catalogue persona entry and README/index/manual/FAQ/register/wiki routes. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`3416b4f`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/3416b4f).
+
 ## 1 December 2026: HMO-only password and passkey lifecycle
 
 - Added five HMO scheduler guides with thirty-one reviewed native captures: password destination/setup boundary, the actual offered sign-out/fresh-password check, and separate virtual passkey registration, sign-in and confirmed removal.
