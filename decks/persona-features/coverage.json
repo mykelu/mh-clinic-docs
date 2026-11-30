@@ -17296,6 +17296,121 @@
     "exported": true
   },
   {
+    "plan_key": "8d7ade52dda2b68ebeb3",
+    "id": "MHD-DCK-756",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location room definitions",
+    "feature": "Read an empty room catalog for an active physical location",
+    "route": "/admin/rooms",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0756-company-administrator-read-an-empty-room-catalog-for-an-active-physical-location.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bbc2f103898744a95516",
+    "id": "MHD-DCK-757",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location room definitions",
+    "feature": "Cancel an unsent room draft and reopen a blank editor",
+    "route": "/admin/rooms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0757-company-administrator-cancel-an-unsent-room-draft-and-reopen-a-blank-editor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "62eef82bd4f356578cf6",
+    "id": "MHD-DCK-758",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location room definitions",
+    "feature": "Add an active room to a preconfigured physical location",
+    "route": "/admin/rooms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0758-company-administrator-add-an-active-room-to-a-preconfigured-physical-location.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2237d83d32c19e466b90",
+    "id": "MHD-DCK-759",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location room definitions",
+    "feature": "Rename an active room and check the saved name",
+    "route": "/admin/rooms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0759-company-administrator-rename-an-active-room-and-check-the-saved-name.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3e734498a3b797ae4b6c",
+    "id": "MHD-DCK-760",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location room definitions",
+    "feature": "Deactivate an unused room and retain its saved details and history",
+    "route": "/admin/rooms",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0760-company-administrator-deactivate-an-unused-room-and-retain-its-saved-details-and-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -20514,31 +20629,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b35ce576f329580d53c4",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Rooms",
-    "route": "/admin/rooms",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

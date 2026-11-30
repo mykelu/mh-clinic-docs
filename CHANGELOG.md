@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator room definitions
+
+- Added five exact-role Company administrator guides and thirty-one reviewed native captures: empty room catalog, unsent Cancel/reopen, direct room creation, rename and deactivation retaining saved details/history.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. The intended brand and physical site are explicitly selected and pictured. Parent-location creation is preconfigured fixture setup, not demonstrated in these room guides.
+- One create and two updates have native receipt-matched notices, matched full stored commands/receipts, fresh directory revisions, full reloads and retained reopened fields. The company editor saves directly without a separate review confirmation or reason field. Submission response bodies are not inspected directly by the capture.
+- Unsent Cancel/reopen restores a blank name and selected active checkbox without a command. Parent locations/history, other rooms/history, equipment/history, grants, schedules, clinical snapshots and landing publications stay unchanged. Reads record access audits. Note/version/appointment tables remain empty, so actual booking choices, room assignment, buffers, overlap, populated historical preservation and active-appointment rejection are not exercised.
+- Mapped one source candidate and added four variants. Consolidations preserve 402 source entries across 303 checked tasks. The library has 757 checked decks and 2,835 reviewed captures; the expanded 1,556-path plan retains 799 pending Clinic candidates. Other locations, reactivation, rejected/conflicting saves and uncertain-result recovery remain separate.
+- Added Persona Guide 29 and linked locations, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 757 deck formats pass; the previous 752 retain content. Five complete browser walkthroughs, all 30 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,835-image gallery are checked. Every distinct new original, each final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. A missing repeated-image preview was corrected with an explicitly labeled rule-note illustration; the retained empty catalog remains in the walkthrough/gallery. Two crowded sentences and partial UI-label formatting were corrected before publication. Some prerequisite text remains small and enlarged controls soft; full originals remain available. Shared summary wording/casing, repetitive prerequisites and entry-heading illustrations remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`47cfeeb`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/47cfeeb).
+
 ## 1 December 2026: Company administrator location definitions
 
 - Added five exact-role Company administrator guides and thirty-two reviewed native captures: default Online read/reload, unsent Cancel/reopen, direct physical-location creation, name/timezone edit and deactivation retaining row/history.

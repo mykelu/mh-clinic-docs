@@ -6345,6 +6345,25 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator has one company-wide grant and native password/MFA. This candidate maps to the native company location route, separately from Branch administrator workflows. Five tasks check default Online read/reload, unsent Cancel/reopen, direct new physical-location save, name/timezone update with unchanged code and deactivation retaining the row/history. One POST and two PUTs have native receipt-matched notices, stored full commands/receipts, fresh directory revision matches, reloads and reopened fields. The editor has no separate review confirmation or editable reason; the source supplies a fixed reason. The target brand is explicitly selected; the grant stays company-wide. Default Online, other location/history, grants, schedules, clinical snapshots and publications stay unchanged. Note/version/appointment tables remain empty, so populated-history preservation and actual booking-choice behavior are not exercised. Reads create access audits. Conflicting, rejected or uncertain-result saves and retry/recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b35ce576f329580d53c4",
+          "route": "/admin/rooms",
+          "feature": "Rooms",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/rooms",
+        "feature": "Read an empty room catalog for an active physical location",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator has one company-wide grant and native password/MFA. The Rooms candidate maps to the native empty room-directory read under one explicitly selected fictional brand and active physical location. Parent-location creation is fixture setup, not demonstrated here. Four additional tasks check unsent Cancel/reopen, direct active-room create, rename and deactivation retaining saved details/history. One POST and two PATCHes have native receipt-matched notices, matched full stored commands/receipts, fresh directory revisions, full reloads and reopened fields. There is no separate review confirmation or reason field. The selected location is pictured, and existing-location selection is disabled while editing a saved room. Parent locations, other rooms/history, equipment, grants, schedules, clinical snapshots and landing publications stay unchanged. Note/version/appointment tables remain empty, so actual bookings, room assignment/overlap, populated-history preservation and active-appointment rejection are not exercised. Reads create access audits. Other locations, reactivation, rejected/conflicting or uncertain outcomes and retry/recovery remain separate."
     }
   ]
 }

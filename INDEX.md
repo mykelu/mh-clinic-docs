@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Rooms Route
+- `/admin/rooms` — Empty catalog, unsent Cancel/reopen, direct room create/rename and deactivation ([Company Administrator Location Rooms](personas/29-company-rooms.md)). The active physical location is a prerequisite; saved configuration does not establish a booking or overlap result.
+
 ### Company Administrator Locations Route
 - `/admin/locations` — Company directory read, unsent Cancel/reopen, direct physical-location save/update and deactivation ([Company Administrator Brand Locations](personas/28-company-locations.md)). Brand selection targets a definition while administrator authority remains company-wide.
 

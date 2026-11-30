@@ -82664,5 +82664,894 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8bc923899f4fb29ff3b59a8160909d474850e18953e0428d5dc593de74038958",
+    "alt": "Rooms is the Company administrator room-configuration entry point.",
+    "guide_features": [
+      "Read an empty room catalog for an active physical location",
+      "Cancel an unsent room draft and reopen a blank editor",
+      "Add an active room to a preconfigured physical location",
+      "Rename an active room and check the saved name",
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Read an empty room catalog for an active physical location": 0,
+      "Cancel an unsent room draft and reopen a blank editor": 0,
+      "Add an active room to a preconfigured physical location": 0,
+      "Rename an active room and check the saved name": 0,
+      "Deactivate an unused room and retain its saved details and history": 0
+    },
+    "guide_phases": {
+      "Read an empty room catalog for an active physical location": [
+        "entry"
+      ],
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "entry"
+      ],
+      "Add an active room to a preconfigured physical location": [
+        "entry"
+      ],
+      "Rename an active room and check the saved name": [
+        "entry"
+      ],
+      "Deactivate an unused room and retain its saved details and history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-read-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ca13da6249dd828029f38b9e96a13c00397257c325ec4287a6fb52a1107c01a7",
+    "alt": "The native note describes conditional in-person room requirements and states that teleconsults do not reserve rooms.",
+    "guide_features": [
+      "Read an empty room catalog for an active physical location"
+    ],
+    "guide_steps": {
+      "Read an empty room catalog for an active physical location": 2
+    },
+    "guide_phases": {
+      "Read an empty room catalog for an active physical location": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-read-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "29baa23aadbb539f09f9b0dff4c784aef5093c6261e45228ed984e9158f4441e",
+    "alt": "The fictional brand and preconfigured active physical location identify the intended room catalog.",
+    "guide_features": [
+      "Read an empty room catalog for an active physical location"
+    ],
+    "guide_steps": {
+      "Read an empty room catalog for an active physical location": 1
+    },
+    "guide_phases": {
+      "Read an empty room catalog for an active physical location": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c788efb982bdb4fd910544d78f1992cbb561a12cc4ff8b894b9c95c22b6ce95",
+    "alt": "The intended physical location initially has no rooms configured.",
+    "guide_features": [
+      "Read an empty room catalog for an active physical location"
+    ],
+    "guide_steps": {
+      "Read an empty room catalog for an active physical location": 0
+    },
+    "guide_phases": {
+      "Read an empty room catalog for an active physical location": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-read-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c788efb982bdb4fd910544d78f1992cbb561a12cc4ff8b894b9c95c22b6ce95",
+    "alt": "Reload retains the empty room catalog without a configuration save.",
+    "guide_features": [
+      "Read an empty room catalog for an active physical location"
+    ],
+    "guide_steps": {
+      "Read an empty room catalog for an active physical location": 3
+    },
+    "guide_phases": {
+      "Read an empty room catalog for an active physical location": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b5637f58c1aeddfb35fc5aec4006bd2479811c5b9d23fd166c368bc77075d0c",
+    "alt": "Add room opens a new room draft.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f9ad1c6df045055db6d8520d395aeacb4e90f9bc4d75eaf4281eca32a32a317f",
+    "alt": "The native Location selector targets the intended fictional brand and physical site.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e00f8341d1f580a157ec383d604f22f063b565332c72e894482a8bf74e48ef42",
+    "alt": "Demo unsent room is a local draft that has not been saved.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 1
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a5ca9b3ac4a60d1e7b2cf2ea9f74422552d7418b3b62ba53f7bdf58dcf6e33f",
+    "alt": "Cancel closes the editor before Save room.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 2
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-restored-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ac721eafcd44a1b797d60abfb6780339fb4bc498c241203e65d9adbaa7dd816",
+    "alt": "Reopening a new editor restores an empty Room name.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 3
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-draft-restored-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d87110c7c6906e59dd2771c0f8d89329af6df12740ca11842d9210299b319034",
+    "alt": "A fresh room draft restores the selected Active for booking checkbox.",
+    "guide_features": [
+      "Cancel an unsent room draft and reopen a blank editor"
+    ],
+    "guide_steps": {
+      "Cancel an unsent room draft and reopen a blank editor": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent room draft and reopen a blank editor": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f9ad1c6df045055db6d8520d395aeacb4e90f9bc4d75eaf4281eca32a32a317f",
+    "alt": "The selected fictional brand and physical site identify where the new room will be added.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 1
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f3bf25405e36350c412c24433579110b7110ea663d50ffb63f31706a4372af41",
+    "alt": "Demo consulting room is the explicit fictional room name.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 2
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d87110c7c6906e59dd2771c0f8d89329af6df12740ca11842d9210299b319034",
+    "alt": "The new room draft has Active for booking selected.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 0
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11eecce2cc104af23c14ede41bad2b2033dad9fd0d77993944a939726dd13eb0",
+    "alt": "Save room directly submits the new room definition.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 0
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c383722c457c0977749479451750cb69848fb803b622be72cc8bd7490f6b757",
+    "alt": "Room added follows native matching of the room-create receipt.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 3
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ddb28e7c41eed6e5ce0a01d28e510f6aaeeaf204730f67811dad7c7ca190224a",
+    "alt": "Reload retains the fictional room name under the same physical location.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 0
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-create-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "38135e4477b4562e370e594f3c18c353b796e94036ee53a05ef19d51e507ed11",
+    "alt": "Reopening shows the saved fictional room and Active state.",
+    "guide_features": [
+      "Add an active room to a preconfigured physical location"
+    ],
+    "guide_steps": {
+      "Add an active room to a preconfigured physical location": 0
+    },
+    "guide_phases": {
+      "Add an active room to a preconfigured physical location": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-before-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "38135e4477b4562e370e594f3c18c353b796e94036ee53a05ef19d51e507ed11",
+    "alt": "The saved summary identifies the room before its name is changed.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 1
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70ddef7bc5f0c5d857954c797a04d745342ba495e62f1d979f79d45f29e41961",
+    "alt": "Demo revised room is the new fictional name in the unsent edit.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 2
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f57f144b64293cf1cd27ea3d8ac14e82c950e9590469f412d28f40bf20e65371",
+    "alt": "Save room directly submits the name update.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 0
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "96b6011022a73e7c93420be2fd1832b07017c8337e3a6ec877427f26a389c9a7",
+    "alt": "Room updated follows native matching of the rename receipt.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 3
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7359c8c031a02d65da7ea2a39fa115f032fee6626ea757c114b689f684d84be2",
+    "alt": "Reload retains the renamed room at the same physical location.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 0
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-edit-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c3b4aac719319d7c16c3e799175eac402f8bc5dcb02f1ec83940432356af324",
+    "alt": "Reopening retains the revised name and Active state.",
+    "guide_features": [
+      "Rename an active room and check the saved name"
+    ],
+    "guide_steps": {
+      "Rename an active room and check the saved name": 0
+    },
+    "guide_phases": {
+      "Rename an active room and check the saved name": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3007408d40f8e22aa439fba90a3ceb447860c68900b84e18a241aee2189c7007",
+    "alt": "The room starts with Active for booking selected.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 1
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-draft-inactive-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "90e9739f216fbc9ef736616880129837462c4db0948add546a6383437a522ebf",
+    "alt": "Clearing Active for booking is a local change until saved.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 2
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c0d32cd6fdd0bb9d40ba29b78240a32bb0b9bcf956471368710c87009bccd002",
+    "alt": "Save room directly submits the inactive state.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 0
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "96b6011022a73e7c93420be2fd1832b07017c8337e3a6ec877427f26a389c9a7",
+    "alt": "Room updated follows native matching of the inactive-state receipt.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 3
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d1620c16a3c0f231c31ca339356eb7aa97ed5686c54267127e1a08b1ac75c6a7",
+    "alt": "Reload shows the same fictional room as Inactive.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 0
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de77437b059d724207925a4a0d4a04d416387bee7bf7a20a0457adeb0e68c413",
+    "alt": "Reopening retains the fictional room name and Inactive state.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 0
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-rooms-deactivate-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/rooms",
+    "guide_routes": [
+      "/admin/rooms"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe93f6e57de2012e6f4437978cc61b9b0a9ce8ae071b815ed4587c534ceca107",
+    "alt": "Recent history retains one created and two updated entries for the fictional room.",
+    "guide_features": [
+      "Deactivate an unused room and retain its saved details and history"
+    ],
+    "guide_steps": {
+      "Deactivate an unused room and retain its saved details and history": 0
+    },
+    "guide_phases": {
+      "Deactivate an unused room and retain its saved details and history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

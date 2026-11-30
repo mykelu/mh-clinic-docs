@@ -925,6 +925,18 @@ The [checked location tasks](personas/28-company-locations.md) explicitly select
 
 The [checked deactivation](personas/28-company-locations.md) retains the same inactive definition and its created/updated history. The fixture has no appointments, so actual booking-choice behavior and populated historical preservation are not exercised.
 
+## What must exist before I configure a room?
+
+The [room guides](personas/29-company-rooms.md) start with an active physical location in the intended brand. That prerequisite is preconfigured synthetic setup in the examples; the separate [location guide](personas/28-company-locations.md) shows location creation.
+
+## Does saving a room book an appointment or test overlapping reservations?
+
+The [checked room tasks](personas/29-company-rooms.md) save configuration and verify retained fields/history. They do not create an appointment or exercise room assignment, buffers or overlap enforcement.
+
+## Can I deactivate a room that has active appointments?
+
+The [room guide](personas/29-company-rooms.md) documents the source restriction when assigned active appointments have not ended. The captured example deactivates an unused room; the rejection path and populated historical preservation are not demonstrated.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -80,6 +80,8 @@ Deactivation retains the same row and three created/updated history entries. The
 
 All pictured names are fictional. No physical room, equipment, professional schedule, appointment or clinical note is created. Other brands, timezone rendering, virtual-location edits, reactivation, invalid/rejected/conflicting saves and retained uncertain-command recovery require separate checked tasks. Authentication setup values are omitted. These examples do not establish exhaustive Company administrator coverage.
 
+After configuring an active physical location, use [Company Administrator Location Rooms](29-company-rooms.md) to configure its rooms. Room configuration is separate from the parent location and actual appointment booking.
+
 ## 7. Short task guides
 
 - [Read and reload a brand’s default Online location as Company administrator](../decks/persona-features/0751-company-administrator-read-and-reload-a-brand-s-default-online-location-as-company-administr.md)
@@ -90,4 +92,4 @@ All pictured names are fictional. No physical room, equipment, professional sche
 
 ---
 
-← Previous: [Private Company and Brand Document Headers](27-company-document-headers.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Private Company and Brand Document Headers](27-company-document-headers.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Location Rooms](29-company-rooms.md) →
