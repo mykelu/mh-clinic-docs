@@ -36259,5 +36259,1234 @@
       ]
     },
     "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69a6bed3e3dc6b33efc6b050e68902df70086c13afeeaa5a1e70224e838cf7d",
+    "alt": "The native heading identifies the fictional connection-training workspace.",
+    "guide_features": [
+      "Create a fictional Clinic status connection",
+      "Link a fictional received Clinic status to CRM records",
+      "Remove a fictional received status’s CRM record links",
+      "Save a default assignee for fictional Clinic outreach",
+      "Disconnect a fictional Clinic status connection",
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Clinic status connection": 0,
+      "Link a fictional received Clinic status to CRM records": 0,
+      "Remove a fictional received status’s CRM record links": 0,
+      "Save a default assignee for fictional Clinic outreach": 0,
+      "Disconnect a fictional Clinic status connection": 0,
+      "Create a fictional Accounting party reference as CRM Administrator": 0
+    },
+    "guide_phases": {
+      "Create a fictional Clinic status connection": [
+        "detail"
+      ],
+      "Link a fictional received Clinic status to CRM records": [
+        "detail"
+      ],
+      "Remove a fictional received status’s CRM record links": [
+        "detail"
+      ],
+      "Save a default assignee for fictional Clinic outreach": [
+        "detail"
+      ],
+      "Disconnect a fictional Clinic status connection": [
+        "detail"
+      ],
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f1af2bf4fb6a5e3da103ca47d9b013c66f2a2424956e791178325244e68bb58d",
+    "alt": "The native access label states the exact current membership before the relevant controls are inspected.",
+    "guide_features": [
+      "Create a fictional Clinic status connection",
+      "Link a fictional received Clinic status to CRM records",
+      "Remove a fictional received status’s CRM record links",
+      "Save a default assignee for fictional Clinic outreach",
+      "Disconnect a fictional Clinic status connection",
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Clinic status connection": 0,
+      "Link a fictional received Clinic status to CRM records": 0,
+      "Remove a fictional received status’s CRM record links": 0,
+      "Save a default assignee for fictional Clinic outreach": 0,
+      "Disconnect a fictional Clinic status connection": 1,
+      "Create a fictional Accounting party reference as CRM Administrator": 0
+    },
+    "guide_phases": {
+      "Create a fictional Clinic status connection": [
+        "detail"
+      ],
+      "Link a fictional received Clinic status to CRM records": [
+        "detail"
+      ],
+      "Remove a fictional received status’s CRM record links": [
+        "detail"
+      ],
+      "Save a default assignee for fictional Clinic outreach": [
+        "detail"
+      ],
+      "Disconnect a fictional Clinic status connection": [
+        "entry"
+      ],
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69a6bed3e3dc6b33efc6b050e68902df70086c13afeeaa5a1e70224e838cf7d",
+    "alt": "The native heading identifies the fictional connection-training workspace.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Manager",
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": 0,
+      "Create a fictional Accounting party reference as CRM Manager": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": [
+        "detail"
+      ],
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6b3387bb5024f830db13dbea89fd1aea0ed26ed90d416952cca62270cd7f42af",
+    "alt": "The native access label states the exact current membership before the relevant controls are inspected.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Manager",
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": 1,
+      "Create a fictional Accounting party reference as CRM Manager": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": [
+        "entry"
+      ],
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69a6bed3e3dc6b33efc6b050e68902df70086c13afeeaa5a1e70224e838cf7d",
+    "alt": "The native heading identifies the fictional connection-training workspace.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Member",
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": 0,
+      "Create a fictional Accounting party reference as CRM Member": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": [
+        "detail"
+      ],
+      "Create a fictional Accounting party reference as CRM Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f7720c48163a410cd794d4d5a6150bbffdfd3294e7d8738f6fa37cf8467cd51",
+    "alt": "The native access label states the exact current membership before the relevant controls are inspected.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Member",
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": 1,
+      "Create a fictional Accounting party reference as CRM Member": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": [
+        "entry"
+      ],
+      "Create a fictional Accounting party reference as CRM Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-read-only-workspace-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69a6bed3e3dc6b33efc6b050e68902df70086c13afeeaa5a1e70224e838cf7d",
+    "alt": "The native heading identifies the fictional connection-training workspace.",
+    "guide_features": [
+      "Recognize Read-only CRM connector and handoff boundaries"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM connector and handoff boundaries": 0
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM connector and handoff boundaries": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-read-only-access-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3f1f9936b0cd5408e04b606660740d33681e8ae24354654ac97b121fb626bd16",
+    "alt": "The native access label states the exact current membership before the relevant controls are inspected.",
+    "guide_features": [
+      "Recognize Read-only CRM connector and handoff boundaries"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM connector and handoff boundaries": 1
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM connector and handoff boundaries": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-connect-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "874e66a7a4958cf92f1bb676a3240472a4a2db62182c18d7a637fd51ec386233",
+    "alt": "The native connect form is prepared before its explicit save.",
+    "guide_features": [
+      "Create a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Create a fictional Clinic status connection": 1
+    },
+    "guide_phases": {
+      "Create a fictional Clinic status connection": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-connect-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f857df907723ea2de9300cc5c96084466b19cf7a3c613d68a65008ba59de28be",
+    "alt": "The native explicit connect save returns its own status receipt.",
+    "guide_features": [
+      "Create a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Create a fictional Clinic status connection": 2
+    },
+    "guide_phases": {
+      "Create a fictional Clinic status connection": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-connect-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c68c27c31fc2a42f4abefe7bb0f5bd1e5e59bc908913e3ecc757a8e39302d4f7",
+    "alt": "After reopening, the native connect result retains the exact illustrated configuration or associations.",
+    "guide_features": [
+      "Create a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Create a fictional Clinic status connection": 3
+    },
+    "guide_phases": {
+      "Create a fictional Clinic status connection": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-link-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efa0a18d41dffa52915566ac9ca0436e1a46ef43472ae71f993e1220597d52da",
+    "alt": "The native link form is prepared before its explicit save.",
+    "guide_features": [
+      "Link a fictional received Clinic status to CRM records"
+    ],
+    "guide_steps": {
+      "Link a fictional received Clinic status to CRM records": 1
+    },
+    "guide_phases": {
+      "Link a fictional received Clinic status to CRM records": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-link-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf25e51a2c64324782e8cd265d6a94eb3a7ee68c0e887290e2ca82dfce491e7b",
+    "alt": "The native explicit link save returns its own status receipt.",
+    "guide_features": [
+      "Link a fictional received Clinic status to CRM records"
+    ],
+    "guide_steps": {
+      "Link a fictional received Clinic status to CRM records": 2
+    },
+    "guide_phases": {
+      "Link a fictional received Clinic status to CRM records": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-link-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e173c2881859d9ce8eff6a0211e90f611e5f1111f86d8bbadaeac5a0d1e0e65b",
+    "alt": "After reopening, the native link result retains the exact illustrated configuration or associations.",
+    "guide_features": [
+      "Link a fictional received Clinic status to CRM records"
+    ],
+    "guide_steps": {
+      "Link a fictional received Clinic status to CRM records": 3
+    },
+    "guide_phases": {
+      "Link a fictional received Clinic status to CRM records": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-unlink-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9f5a78e23afbc08cc69f30e295893495a8005e8a67a092b9a5a6a6eb695ec7e1",
+    "alt": "The native unlink form is prepared before its explicit save.",
+    "guide_features": [
+      "Remove a fictional received status’s CRM record links"
+    ],
+    "guide_steps": {
+      "Remove a fictional received status’s CRM record links": 1
+    },
+    "guide_phases": {
+      "Remove a fictional received status’s CRM record links": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-unlink-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf25e51a2c64324782e8cd265d6a94eb3a7ee68c0e887290e2ca82dfce491e7b",
+    "alt": "The native explicit unlink save returns its own status receipt.",
+    "guide_features": [
+      "Remove a fictional received status’s CRM record links"
+    ],
+    "guide_steps": {
+      "Remove a fictional received status’s CRM record links": 2
+    },
+    "guide_phases": {
+      "Remove a fictional received status’s CRM record links": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-unlink-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5aa14fdef3a272ed5b79df16e343009981092bdad36eb173bf7bf3c14f711ebb",
+    "alt": "After reopening, the native unlink result retains the exact illustrated configuration or associations.",
+    "guide_features": [
+      "Remove a fictional received status’s CRM record links"
+    ],
+    "guide_steps": {
+      "Remove a fictional received status’s CRM record links": 3
+    },
+    "guide_phases": {
+      "Remove a fictional received status’s CRM record links": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-assignee-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "382383310be1ec20190e150a4ba1b3e40579ca03fa10c1a6371a666887f4fc10",
+    "alt": "The native assignee form is prepared before its explicit save.",
+    "guide_features": [
+      "Save a default assignee for fictional Clinic outreach"
+    ],
+    "guide_steps": {
+      "Save a default assignee for fictional Clinic outreach": 1
+    },
+    "guide_phases": {
+      "Save a default assignee for fictional Clinic outreach": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-assignee-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "25c01bcdb1da9dbf090a3ee7180a1324df13051a2fbd255dcd6cd0da4034f3e3",
+    "alt": "The native explicit assignee save returns its own status receipt.",
+    "guide_features": [
+      "Save a default assignee for fictional Clinic outreach"
+    ],
+    "guide_steps": {
+      "Save a default assignee for fictional Clinic outreach": 2
+    },
+    "guide_phases": {
+      "Save a default assignee for fictional Clinic outreach": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-assignee-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "382383310be1ec20190e150a4ba1b3e40579ca03fa10c1a6371a666887f4fc10",
+    "alt": "After reopening, the native assignee result retains the exact illustrated configuration or associations.",
+    "guide_features": [
+      "Save a default assignee for fictional Clinic outreach"
+    ],
+    "guide_steps": {
+      "Save a default assignee for fictional Clinic outreach": 3
+    },
+    "guide_phases": {
+      "Save a default assignee for fictional Clinic outreach": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-handoff-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "24255db6bab3441e348ba512c37cee6c2283cb679184571162de93f5f28dab66",
+    "alt": "The native Accounting party handoff form names the actual existing fictional contact before reference creation.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Administrator": 1
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-handoff-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65ecba70113123a7a09da0cf532c2d1552be66fcc0261083b2231ebdae3c1e02",
+    "alt": "The native explicit action returns Handoff reference ready.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Administrator": 2
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-handoff-field-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3ea7cd2c0b7a7481926331523a9cdf9b02bcfcb81a40badbb9c97e6ad71e516",
+    "alt": "The native current reference field is shown with the generated value minimized; the placeholder must not be copied.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Administrator": 3
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-handoff-guidance-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "094c4cf04badd2c306b4cf2ba7427ba441a2c3c2fa3070708f1a9fd0926878c2",
+    "alt": "The native guidance states the 15-minute use period and separate Accounting book-access requirement.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Administrator"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Administrator": 0
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-handoff-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3598bf54381fde02a7ff8f4afcff246ac99001abae646eb9214d46af7527eb08",
+    "alt": "The native Accounting party handoff form names the actual existing fictional contact before reference creation.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Manager": 1
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-handoff-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65ecba70113123a7a09da0cf532c2d1552be66fcc0261083b2231ebdae3c1e02",
+    "alt": "The native explicit action returns Handoff reference ready.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Manager": 2
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-handoff-field-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3ea7cd2c0b7a7481926331523a9cdf9b02bcfcb81a40badbb9c97e6ad71e516",
+    "alt": "The native current reference field is shown with the generated value minimized; the placeholder must not be copied.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Manager": 3
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-handoff-guidance-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "98ae76de713dfb4fbf809801646b8de54e0a7a6a0888280a7168e648bef1912c",
+    "alt": "The native guidance states the 15-minute use period and separate Accounting book-access requirement.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Manager"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Manager": 0
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Manager": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-handoff-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "24255db6bab3441e348ba512c37cee6c2283cb679184571162de93f5f28dab66",
+    "alt": "The native Accounting party handoff form names the actual existing fictional contact before reference creation.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Member": 1
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Member": [
+        "entry"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-handoff-receipt-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65ecba70113123a7a09da0cf532c2d1552be66fcc0261083b2231ebdae3c1e02",
+    "alt": "The native explicit action returns Handoff reference ready.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Member": 2
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-handoff-field-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3ea7cd2c0b7a7481926331523a9cdf9b02bcfcb81a40badbb9c97e6ad71e516",
+    "alt": "The native current reference field is shown with the generated value minimized; the placeholder must not be copied.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Member": 3
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-handoff-guidance-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "094c4cf04badd2c306b4cf2ba7427ba441a2c3c2fa3070708f1a9fd0926878c2",
+    "alt": "The native guidance states the 15-minute use period and separate Accounting book-access requirement.",
+    "guide_features": [
+      "Create a fictional Accounting party reference as CRM Member"
+    ],
+    "guide_steps": {
+      "Create a fictional Accounting party reference as CRM Member": 0
+    },
+    "guide_phases": {
+      "Create a fictional Accounting party reference as CRM Member": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-connection-boundary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8bbdde1d9eb48780e3b6db6ca1f645b0d02878ebb69aa67001f09407c448d81e",
+    "alt": "The native current-role outreach panel has no default configuration and no visible tasks in this fixture.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Manager"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-manager-retained-contact-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-manager",
+    "shared": false,
+    "capture_persona": "standalone CRM Manager state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "40e09972c0c6bcb2b47c857682f34fac465f4b0dd86faaba9b8688301bdf20d7",
+    "alt": "The native fictional contact remains visible during the connection-control boundary inspection.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Manager"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Manager": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-connection-boundary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "71f3e78b0771fb907a24bb5a8caa64ed0b33de1293b1a81f5df778660365beec",
+    "alt": "The native current-role outreach panel has no default configuration and no visible tasks in this fixture.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Member"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-member-retained-contact-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-member",
+    "shared": false,
+    "capture_persona": "standalone CRM Member state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8863b7d88f5a11640578433a7867a458ebae40201fddb356afbf671fc0bd8aaa",
+    "alt": "The native fictional contact remains visible during the connection-control boundary inspection.",
+    "guide_features": [
+      "Recognize unavailable Clinic record-link controls as CRM Member"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinic record-link controls as CRM Member": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-read-only-boundary-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "69ba4ce153772547ee8c998a90ea1b2d7c7b45f57be3cd7c62034c0242e65859",
+    "alt": "The native Read-only directory remains visible without connector, outreach or handoff writer panels.",
+    "guide_features": [
+      "Recognize Read-only CRM connector and handoff boundaries"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM connector and handoff boundaries": 2
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM connector and handoff boundaries": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-read-only-retained-contact-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-read-only",
+    "shared": false,
+    "capture_persona": "standalone CRM Read-only state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "40e09972c0c6bcb2b47c857682f34fac465f4b0dd86faaba9b8688301bdf20d7",
+    "alt": "The native Read-only directory retains the fictional contact and its email.",
+    "guide_features": [
+      "Recognize Read-only CRM connector and handoff boundaries"
+    ],
+    "guide_steps": {
+      "Recognize Read-only CRM connector and handoff boundaries": 3
+    },
+    "guide_phases": {
+      "Recognize Read-only CRM connector and handoff boundaries": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-disconnect-prepared-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c68c27c31fc2a42f4abefe7bb0f5bd1e5e59bc908913e3ecc757a8e39302d4f7",
+    "alt": "The native exact Active connection offers Disconnect before the browser confirmation.",
+    "guide_features": [
+      "Disconnect a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Disconnect a fictional Clinic status connection": 2
+    },
+    "guide_phases": {
+      "Disconnect a fictional Clinic status connection": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-disconnect-result-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4d0d3dc5d4352c8772bc6afe5b9692f788eedf3959d2d73c0a8fce1009f61ed6",
+    "alt": "After native confirmation, the connection row shows Disconnected.",
+    "guide_features": [
+      "Disconnect a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Disconnect a fictional Clinic status connection": 0
+    },
+    "guide_phases": {
+      "Disconnect a fictional Clinic status connection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/crm-connection-admin-disconnect-retained-2026-11-30.png",
+    "application": "CRM",
+    "route": "/",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "crm-administrator",
+    "shared": false,
+    "capture_persona": "standalone CRM Administrator state; same peer memberships used sequentially",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4d0d3dc5d4352c8772bc6afe5b9692f788eedf3959d2d73c0a8fce1009f61ed6",
+    "alt": "After reopening, the native same connection remains Disconnected.",
+    "guide_features": [
+      "Disconnect a fictional Clinic status connection"
+    ],
+    "guide_steps": {
+      "Disconnect a fictional Clinic status connection": 3
+    },
+    "guide_phases": {
+      "Disconnect a fictional Clinic status connection": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

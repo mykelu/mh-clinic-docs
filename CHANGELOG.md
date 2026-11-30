@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: CRM connection and handoff guides
+
+- Added eleven exact-role connection and handoff guides with 41 reviewed synthetic captures: Active connection readback, saved/removed received-record links, a retained default assignee, Disconnected history, three writer handoffs and unavailable control boundaries. Credentials and generated reference values remain minimized or excluded; fictional ingress is a prerequisite.
+- Mapped eight source controls to eight checked tasks. Reviewed consolidations cover 186 source entries and 159 tasks. The library contains 453 checked decks and 1,270 reviewed captures; the 1,466-path plan retains 1,013 pending candidates. An empty CRM button-candidate list does not establish complete state-path coverage. Source approval, sender configuration, actual delivery and Accounting redemption remain separate.
+- Updated the wiki connection and handoff front door, FAQ, sidebar and changelog in wiki commit `a7687ec664f9c8e3b00943fb5f5ae436182cf6ef`.
+
 ## 30 November 2026: Scoped CRM reporting guides
 
 - Added eighteen exact-role reporting guides with 64 reviewed synthetic captures: current totals, empty prior-period activity and recovery, an empty Closed-stage filter, actual native CSV downloads and Administrator/Manager selected-owner views. Current snapshots remain distinct from selected-period history.

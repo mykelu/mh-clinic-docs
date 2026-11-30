@@ -3032,6 +3032,158 @@
         "variant": "review"
       },
       "reason": "The exact current role has native reporting evidence and scoped current totals/activity. Historical empty activity, selected stage, actual scoped CSV and team-owner filtering have separate checked task guides. Source-discovered roles are not authorization proof."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7122381ca0eb6b975ed1",
+          "route": "/",
+          "feature": "Create connection",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a fictional Clinic status connection",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "09fc1a78d147cd9c4ffc",
+          "route": "/",
+          "feature": "Save link",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Link a fictional received Clinic status to CRM records",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "06d96dd294caa25b2aa9",
+          "route": "/",
+          "feature": "Save link",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize unavailable Clinic record-link controls as CRM Manager",
+        "variant": "review"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b65df1b32c70255a543f",
+          "route": "/",
+          "feature": "Save link",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize unavailable Clinic record-link controls as CRM Member",
+        "variant": "review"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e3151786bc574bf28150",
+          "route": "/",
+          "feature": "Save default assignee",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Save a default assignee for fictional Clinic outreach",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d4b0dd0dbe84a46f3a20",
+          "route": "/",
+          "feature": "Create handoff reference",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a fictional Accounting party reference as CRM Administrator",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9a34b5b0693adcc46acf",
+          "route": "/",
+          "feature": "Create handoff reference",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a fictional Accounting party reference as CRM Manager",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f8b8baf481b8b4908d28",
+          "route": "/",
+          "feature": "Create handoff reference",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Create a fictional Accounting party reference as CRM Member",
+        "variant": "action"
+      },
+      "reason": "The exact native role is checked. Illustrated connection/link/default configuration and short-lived handoff have distinct explicit actions and readbacks; unavailable Manager/Member link controls map to accurate boundary guides. Fictional ingress, real source approval, credential installation, external delivery and Accounting redemption remain separate."
     }
   ]
 }

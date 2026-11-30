@@ -151,6 +151,18 @@ Administrator and Manager reports show **Workspace pipeline** with three current
 
 Four separate **Download pipeline CSV** guides verify actual native downloads for their exact roles. The checked file has two stage-summary rows with the selected activity dates, present snapshot date, workspace and lead scope. Current counts, overdue counts, entries and moves match each scoped report. This file does not contain the detailed on-screen activity list. Initial lead creation and stage configuration are prerequisites; these examples do not illustrate stage transitions, a historical snapshot, completed contact or clinical care.
 
+## Clinic status connections, record links and party references
+
+Eleven [connection and handoff guides](../decks/04-persona-feature-library.md) use one standalone synthetic workspace with an Administrator owner and a peer in successive Manager, Member and Read-only states. A fictional directory organization, peer-owned contact and received inquiry are prerequisites. The received inquiry does not demonstrate a real Clinic export or real scope approval. Public identifiers and generated values are minimized; use the actual intended records in an authorized workspace rather than copying placeholders.
+
+The Administrator’s **Create connection** guide separates prepared fields, **Connection created.** and the reopened **Active** connection. The one-time credential and its transfer are excluded from public captures. Separate guides select the received inquiry and existing CRM records, save both associations, then remove both by selecting that inquiry and leaving the two record-ID fields blank before **Save link**. Reopened received statuses retain each distinct result. An Active connection is a CRM configuration state, not proof that a source is configured or delivering statuses.
+
+Another Administrator guide saves a default outreach assignee and checks the same selected member after reopening. The peer has Manager access when that default is captured, and the fixture has no outreach tasks. This example does not demonstrate new-request routing, reassignment of existing tasks or contact. A separate native disconnect confirmation leaves the connection **Disconnected** after reload while retaining the earlier received status. The confirmation text is checked natively; pictures show its before and after states.
+
+Manager and Member examples retain the fictional contact without Clinic status-connection, received-record-link or default-assignee controls. Each of those memberships has a separate native **Accounting party handoff** guide, as does the Administrator. **Create handoff reference** produces a current value without changing the contact. The native guidance requires use within 15 minutes and separate Accounting book access; the public image is a minimized value, not a reusable reference. Issuance does not demonstrate Accounting redemption, party registration, financial posting or client contact.
+
+The later Read-only view keeps the directory record visible without connector, outreach or handoff writer panels. Existing ownership and earlier writer access do not restore those controls. Other workspaces, expired-reference recovery, sender configuration and operational delivery remain separate paths.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

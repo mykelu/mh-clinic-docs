@@ -445,6 +445,22 @@ The [exact-role report guides](decks/04-persona-feature-library.md) show Adminis
 
 The [download guides](decks/04-persona-feature-library.md) check actual downloaded stage-summary rows, dates, workspace and role scope. The file separates current totals from selected-period entries and moves. It does not export the detailed on-screen activity list or turn current totals into a historical snapshot.
 
+## CRM administrators: does an Active connection prove Clinic is sending statuses?
+
+The [connection guides](decks/04-persona-feature-library.md) distinguish saved Active configuration from real scope approval, credential installation and source delivery. Their received inquiry is a fictional fixture prerequisite. The one-time credential and its transfer are excluded from the public captures.
+
+## CRM administrators: how do I remove a received status’s record links?
+
+The [unlink guide](decks/04-persona-feature-library.md) selects the intended **Received reference**, leaves both **CRM contact ID** and **CRM organization ID** blank, then selects **Save link**. Reopening retains the received status without those associations. Link removal and retention disposition remain separate tasks.
+
+## CRM managers and members: does contact ownership grant status-link controls?
+
+The [exact-role boundary guides](decks/04-persona-feature-library.md) show no Clinic status-connection, record-link or default-assignee controls for those memberships. The existing fictional contact remains visible, and native Accounting handoff has its own role-specific guides. Ask an Administrator through your organization’s process for separate connector administration.
+
+## CRM writers: does a handoff reference create an Accounting party?
+
+The [three writer guides](decks/04-persona-feature-library.md) issue a current reference for an existing contact without changing its directory record. Native guidance says to use the actual value in Accounting within 15 minutes, with separate book access. Public values are minimized placeholders; these guides do not demonstrate Accounting redemption, party registration or financial posting.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
