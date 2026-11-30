@@ -6269,6 +6269,25 @@
         "variant": "review"
       },
       "reason": "These source candidates map to an exact Company administrator reading the brand profile directory, directly saving one fictional brand public identity, and inspecting its separate administrator-only preview. The generic Brandid label is corrected to the actual authenticated preview; it does not publish a visitor page or display configured email. Separate tasks cover unsent Close editor/reopen and clearing optional contacts to null. Two native saves have client-verified notices, matched stored commands/receipts, newer revisions and retained fields/history after reload. The account has one company-wide grant and real native password/MFA, no clinical role; company authority is not reduced by inspecting one brand. Company/other-brand profiles, grants, clinical snapshots and landing publications stay unchanged; clinical tables remain empty. Reads create access audits. Company profile save, logos, themes, document headers, real visitor delivery, conflicts and uncertain-command recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d8fe5c09ff628342dd3b",
+          "route": "/admin/brand-portals",
+          "feature": "Save theme — Brand portal profiles",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-portals",
+        "feature": "Save a separate brand palette with valid contrast",
+        "variant": "action"
+      },
+      "reason": "The generic Save theme candidate maps to the exact Company administrator directly saving one fictional brand palette. Separate tasks cover default read/reload, invalid unsent contrast with a native accessible suggestion and close/reopen discard, brand reset, and separate company palette save/reset. One company-wide grant and native password/MFA are verified. Four actual POSTs have native client-verified revision notices, matched stored theme-history fields and request digests, fresh reads and retained reopened colors. Theme history is not a full command/receipt ledger. Brand and company changes preserve one another’s separate state, other themes, identity profiles, grants, clinical snapshots and landing publications. Clinical tables remain empty. Reads create scoped audits. Editor swatches do not establish visitor styles, publication, inheritance, whole-page accessibility, conflicts or uncertain-command recovery."
     }
   ]
 }

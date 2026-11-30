@@ -6,6 +6,18 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Separate company and brand color themes
+
+- Added six exact-role Company administrator guides and forty reviewed native captures: default brand-color read, unsent low-contrast correction/discard, brand save/reset and separate company save/reset.
+- The fictional account has one company-wide administrator grant, native password/authenticator verification and no clinical qualification. A low-contrast primary choice disables Save and shows an accessible alternative sample; using the native suggestion corrects local fields only. Close/reopen discards the unsent correction without a theme submission or history entry.
+- Four direct submissions have native revision-verified notices, matched stored history scopes/palette fields/reasons/request digests, fresh reads and retained reopened values. Theme history is not a full command/receipt ledger, and submission response bodies are not inspected directly by the capture. Resets save empty palette configurations and reopening shows built-in defaults.
+- Brand changes preserve company theme state, and company changes preserve brand theme state. Other themes, public identity profiles, grants, existing clinical snapshots and landing publications stay unchanged. Note/version/appointment tables remain empty, so populated clinical records are not exercised. Reads create scoped access audits.
+- Mapped one generic Save theme candidate to the actual brand save and added five variants. Consolidations preserve 398 source entries across 299 checked tasks. The library has 740 checked decks and 2,726 reviewed captures; the expanded 1,543-path plan retains 803 pending Clinic candidates. Editor swatches do not establish visitor styles, publication, inheritance, whole-page accessibility, server rejection, conflicts or uncertain-command recovery.
+- Added Persona Guide 26 and linked brand profiles, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- All 740 deck formats pass; the previous 734 retain content. Six complete browser walkthroughs, all 36 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,726-image gallery are checked. Every distinct new original capture, each final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. Company color-field and editor-control views were enlarged before publication. Some prerequisite text remains small and enlarged controls/notices slightly soft; full originals remain available. Shared summary wording/casing and entry-state illustration reuse remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`e9d9841`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/e9d9841).
+
 ## 1 December 2026: Company administrator brand public profiles
 
 - Added five exact-role Company administrator guides and thirty reviewed native captures: initial saved profile read, unsent Close editor/reopen, direct brand identity save, administrator-only preview and optional-contact removal.

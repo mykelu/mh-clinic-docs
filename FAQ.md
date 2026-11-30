@@ -885,6 +885,18 @@ The [administrator-only preview](personas/25-company-brand-profiles.md) does not
 
 [Clear the optional fields and save](personas/25-company-brand-profiles.md), then reload and check the retained card and preview explanation. Closing an unsent editor instead discards the local draft; reopening restores saved values.
 
+## Does the accessible-color suggestion save my palette?
+
+The [checked theme example](personas/26-company-brand-themes.md) corrects an unsent low-contrast color without saving it. **Close brand theme** and reopening restore the original defaults; **Save theme** is a separate direct submission with a required reason.
+
+## Why does the sample remain readable while the chosen color fails contrast?
+
+The [checked low-contrast example](personas/26-company-brand-themes.md) uses an **Accessible alternative preview** while the selected values remain invalid and **Save theme** is disabled. **Use accessible primary color** replaces those local values; the editor’s four checks do not establish whole-page accessibility.
+
+## Does restoring company colors reset the brand palette too?
+
+The [checked company and brand workflows](personas/26-company-brand-themes.md) save and reset separate theme records; each preserves the other scope’s state. **Restore default colors** saves an empty palette configuration, and reopening shows built-in defaults; visitor appearance and inheritance are not demonstrated by these editor checks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

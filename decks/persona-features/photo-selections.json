@@ -79285,5 +79285,1150 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a7a52af629ca47865b6f1e94a2a716df522c872220b072de778f9e5147245518",
+    "alt": "Brand portal profiles contains separate company and brand theme controls.",
+    "guide_features": [
+      "Read default brand theme colors without saving",
+      "Correct an unsent low-contrast brand color and discard it",
+      "Save a separate brand palette with valid contrast",
+      "Restore default brand colors after a saved palette",
+      "Save the company palette separately from a brand palette",
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 0,
+      "Correct an unsent low-contrast brand color and discard it": 0,
+      "Save a separate brand palette with valid contrast": 0,
+      "Restore default brand colors after a saved palette": 0,
+      "Save the company palette separately from a brand palette": 0,
+      "Restore default company colors without changing the brand theme": 0
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "entry"
+      ],
+      "Correct an unsent low-contrast brand color and discard it": [
+        "entry"
+      ],
+      "Save a separate brand palette with valid contrast": [
+        "entry"
+      ],
+      "Restore default brand colors after a saved palette": [
+        "entry"
+      ],
+      "Save the company palette separately from a brand palette": [
+        "entry"
+      ],
+      "Restore default company colors without changing the brand theme": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "99f8fd3fdaf38ee1d563531b2b44b8cdfdec25b4ce97ee1fbb51ce57b3e411eb",
+    "alt": "Edit brand theme opens the intended fictional brand’s palette editor.",
+    "guide_features": [
+      "Read default brand theme colors without saving"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 1
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8175f039576e71bad636db31b3fe54feae86f29da0738b144df0dc5969844b24",
+    "alt": "The native editor requires at least 4.5:1 contrast for primary and accent text against each background.",
+    "guide_features": [
+      "Read default brand theme colors without saving"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 0
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-light-primary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "The unsaved default light Primary color shows its numeric fields and native contrast feedback.",
+    "guide_features": [
+      "Read default brand theme colors without saving"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 2
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-dark-primary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "afde9f4d0f54fca24027ca5a50e6ca771397e2d14aad78fc0fbf47cc83b17243",
+    "alt": "The separate default dark Primary color shows its fields and contrast feedback.",
+    "guide_features": [
+      "Read default brand theme colors without saving"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 3
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-read-retained-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "After reload and reopening the light Primary default remains unchanged without a theme save.",
+    "guide_features": [
+      "Read default brand theme colors without saving"
+    ],
+    "guide_steps": {
+      "Read default brand theme colors without saving": 0
+    },
+    "guide_phases": {
+      "Read default brand theme colors without saving": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "The light Primary fields begin at the editor’s built-in default values.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 0
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-invalid-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c0af450bfe7a2a4b36588b854aad50f5370ce17e013039bb863726757d12b064",
+    "alt": "The unsent light Primary values yield 1.00:1 contrast; the sample uses an accessible alternative preview.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 1
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-save-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "81a626af5019fdce83ea42a91163084970c335685d43e5898e51ef116b69bf08",
+    "alt": "Save theme is disabled while the unsent palette has insufficient contrast.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 0
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-suggestion-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05038c276dddd813d4015763f76606a3e590e419e03d8ac3bd7cf4cc0e35048c",
+    "alt": "Use accessible primary color offers a correction for the unsent low-contrast example.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 0
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-corrected-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a23b715d32a340e7ccaab0d79be1c6865ec8ae845366ecb04391135229b68861",
+    "alt": "The native correction produces a valid local light Primary color before any save.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 2
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-close-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f054d1abaeea124069dc0ead9bc90a4fb146ddc1ec20e2302bb88a83597b43b",
+    "alt": "Close brand theme discards the still-unsaved palette edits.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 3
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-draft-reopened-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "Reopening restores the original built-in default color rather than the discarded suggestion.",
+    "guide_features": [
+      "Correct an unsent low-contrast brand color and discard it"
+    ],
+    "guide_steps": {
+      "Correct an unsent low-contrast brand color and discard it": 0
+    },
+    "guide_phases": {
+      "Correct an unsent low-contrast brand color and discard it": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "The brand theme editor starts with its current default light Primary color.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 1
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a23b715d32a340e7ccaab0d79be1c6865ec8ae845366ecb04391135229b68861",
+    "alt": "The fictional brand palette uses a neutral light Primary color with sufficient contrast.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 2
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-dark-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "059355a918ad460680e66fccf5c2e8d940a3ea9e36a1eedb470ffe7e04516794",
+    "alt": "The fictional brand’s dark Primary color independently meets the editor’s contrast check.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 0
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9c10c761c03430e11085eb1861f34af7c5fdaa33316ecb081640db44afa7f94e",
+    "alt": "A fictional reason accompanies the brand palette save.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 0
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "890000520afcd441a54a2574f4ff01c82156a0c434ead5bd5761d80855600c8f",
+    "alt": "Save theme directly submits the intended brand palette.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 0
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ebcce9ea296a49c3f196793835e358713b906239d67821a574124906ee4f957b",
+    "alt": "Theme saved follows native client verification of the new brand revision.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 3
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-retained-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a23b715d32a340e7ccaab0d79be1c6865ec8ae845366ecb04391135229b68861",
+    "alt": "Reload and reopening retain the brand’s chosen light Primary color.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 0
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-brand-retained-dark-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0cde8ff4855e5c426e91a29566576fcdb339e7490055cd7152c4b222d4ea3ad1",
+    "alt": "Reload and reopening retain the brand’s chosen dark Primary color.",
+    "guide_features": [
+      "Save a separate brand palette with valid contrast"
+    ],
+    "guide_steps": {
+      "Save a separate brand palette with valid contrast": 0
+    },
+    "guide_phases": {
+      "Save a separate brand palette with valid contrast": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-reset-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a23b715d32a340e7ccaab0d79be1c6865ec8ae845366ecb04391135229b68861",
+    "alt": "The brand editor begins with the separately saved fictional neutral palette.",
+    "guide_features": [
+      "Restore default brand colors after a saved palette"
+    ],
+    "guide_steps": {
+      "Restore default brand colors after a saved palette": 1
+    },
+    "guide_phases": {
+      "Restore default brand colors after a saved palette": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-reset-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "df29a9eecb71519baa6ede2496f40840c6789419a052b6038f408d9710831e34",
+    "alt": "A separate fictional reason records restoration of default brand colors.",
+    "guide_features": [
+      "Restore default brand colors after a saved palette"
+    ],
+    "guide_steps": {
+      "Restore default brand colors after a saved palette": 0
+    },
+    "guide_phases": {
+      "Restore default brand colors after a saved palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-reset-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f9fcb79dec07ecc4e502625a01d9926c2219dc71a9b78181cede9afffdcc102",
+    "alt": "Restore default colors directly submits an empty brand palette configuration.",
+    "guide_features": [
+      "Restore default brand colors after a saved palette"
+    ],
+    "guide_steps": {
+      "Restore default brand colors after a saved palette": 2
+    },
+    "guide_phases": {
+      "Restore default brand colors after a saved palette": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-reset-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e06ddb64372d79ca921b3f46e612b6e92bd4c64b2849ae713cf0bf4541d1b614",
+    "alt": "The native notice confirms Default colors restored for the brand scope.",
+    "guide_features": [
+      "Restore default brand colors after a saved palette"
+    ],
+    "guide_steps": {
+      "Restore default brand colors after a saved palette": 3
+    },
+    "guide_phases": {
+      "Restore default brand colors after a saved palette": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-reset-retained-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6a7f294e98c8252e192f65cc2f97631a0eec8282a8b3a9c663fcaa6fcc079fd",
+    "alt": "After brand reset and reload the light Primary built-in default returns.",
+    "guide_features": [
+      "Restore default brand colors after a saved palette"
+    ],
+    "guide_steps": {
+      "Restore default brand colors after a saved palette": 0
+    },
+    "guide_phases": {
+      "Restore default brand colors after a saved palette": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa998773da577b06d6fea8f96288a9d97b7e7e280520ea5e3c0f7cdf4bd23ce5",
+    "alt": "Edit company theme opens a company-level editor separate from brand theme controls.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 1
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c405b04aa072d95c9f35a9386583e9abe7fadb17d944a6b5c361dee32cd90f91",
+    "alt": "The company editor initially displays its built-in light Primary default.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d7c9118c937d2c05aa3597f4cc251c8a9c91bdb2eaa3f66becc4ba6d139b34c",
+    "alt": "The company palette has a distinct fictional light Primary color and valid contrast.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 2
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-dark-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "94502e5b3c2adc7d91acacbbcc41782f4ced0fb6cfeec861cb906d640b565f82",
+    "alt": "The company’s distinct fictional dark Primary color has independent valid contrast.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9037f868f5135a6cebb10957f5ed1e729f953d945c644a0cf610cf5b5e987308",
+    "alt": "A fictional reason accompanies the separate company palette save.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c7a12bece06b0e62780ede28dbe49e2cdc1aace73a49b21922a726e1bfbe5100",
+    "alt": "Save theme submits the company palette without changing the separate brand theme.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7ecbc6e70b6616b405e5469c76db6c8ae8aaf8789f4523fac0ad3c252c012be2",
+    "alt": "Theme saved follows native client verification of the new company revision.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 3
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-retained-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d7c9118c937d2c05aa3597f4cc251c8a9c91bdb2eaa3f66becc4ba6d139b34c",
+    "alt": "Reload and reopening retain the company’s chosen light Primary color.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-retained-dark-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "30289bf0d4a36678282fecd0c71aee35207d0f29216f9591e94e2b2b686bd18d",
+    "alt": "Reload and reopening retain the company’s chosen dark Primary color.",
+    "guide_features": [
+      "Save the company palette separately from a brand palette"
+    ],
+    "guide_steps": {
+      "Save the company palette separately from a brand palette": 0
+    },
+    "guide_phases": {
+      "Save the company palette separately from a brand palette": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reset-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d7c9118c937d2c05aa3597f4cc251c8a9c91bdb2eaa3f66becc4ba6d139b34c",
+    "alt": "The company editor begins with its own separately saved palette.",
+    "guide_features": [
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Restore default company colors without changing the brand theme": 1
+    },
+    "guide_phases": {
+      "Restore default company colors without changing the brand theme": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reset-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aa823baeea417402777cdbd0be4a4b4bf8eac07f308e65fa36bf2a54ee0dfd0c",
+    "alt": "A separate fictional reason records restoration of company default colors.",
+    "guide_features": [
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Restore default company colors without changing the brand theme": 0
+    },
+    "guide_phases": {
+      "Restore default company colors without changing the brand theme": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reset-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5195d513a0989d8ede46f4adffa29da28434bfbd886f6dd67113eb4909aca14d",
+    "alt": "Restore default colors submits an empty palette only for the company scope.",
+    "guide_features": [
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Restore default company colors without changing the brand theme": 2
+    },
+    "guide_phases": {
+      "Restore default company colors without changing the brand theme": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reset-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7d5d68e5418fdea1f51c432d5f4a0d22f93e4edc54ed863338d0d6176a3dab77",
+    "alt": "The company editor confirms Default colors restored.",
+    "guide_features": [
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Restore default company colors without changing the brand theme": 3
+    },
+    "guide_phases": {
+      "Restore default company colors without changing the brand theme": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-theme-company-reset-retained-light-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-portals",
+    "guide_routes": [
+      "/admin/brand-portals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with separate fictional company and brand theme targets, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c405b04aa072d95c9f35a9386583e9abe7fadb17d944a6b5c361dee32cd90f91",
+    "alt": "Reload and reopening display the company’s built-in default after its reset.",
+    "guide_features": [
+      "Restore default company colors without changing the brand theme"
+    ],
+    "guide_steps": {
+      "Restore default company colors without changing the brand theme": 0
+    },
+    "guide_phases": {
+      "Restore default company colors without changing the brand theme": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

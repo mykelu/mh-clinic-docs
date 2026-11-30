@@ -78,6 +78,8 @@ Company and other-brand profiles, grants, booking policy, clinical snapshots and
 
 Company-profile saves, logo upload/removal, themes, document headers, design previews, anonymous visitor delivery, custom hostnames, invalid/rejected/conflicting saves and retained uncertain-command recovery require separate checked tasks. Private authentication values are omitted. These examples do not establish exhaustive company-administrator coverage.
 
+The separate [Company and Brand Color Themes guide](26-company-brand-themes.md) covers editor contrast feedback and distinct company/brand palette saves and resets. It does not change public identity fields or publish a visitor page.
+
 ## 7. Short task guides
 
 - [Read a brand public profile in the company directory](../decks/persona-features/0733-company-administrator-read-a-brand-public-profile-in-the-company-directory.md)
@@ -88,4 +90,4 @@ Company-profile saves, logo upload/removal, themes, document headers, design pre
 
 ---
 
-← Previous: [Company and Branch Administrator](01-company-and-branch-administrator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company and Branch Administrator](01-company-and-branch-administrator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company and Brand Color Themes](26-company-brand-themes.md) →
