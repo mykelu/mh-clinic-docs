@@ -131,6 +131,16 @@ Administrator and Manager queues read team leads; Member and Read-only queues re
 
 Global standalone **Create workspace** remains separate from pipeline capabilities. The Read-only starting-state example creates another workspace where the creator is Administrator, then verifies that the original workspace remains Read-only. It does not add other members, configure stages or create leads in the new workspace, and it does not illustrate Clinic-connected creation.
 
+## Contact CSV preview, explicit import and reviewed merge
+
+Eight [contact-data guides](../decks/04-persona-feature-library.md) check an exact Manager view and later Member and Read-only states of the same synthetic peer. An Administrator creates the training workspace and membership grants as prerequisites. These standalone examples keep current role controls separate from contact ownership and do not demonstrate Clinic-connected access.
+
+The Manager selects a fictional CSV, maps name and email columns and leaves the organization column unselected. Its preview shows one Ready row, one repeated email and one invalid email. The initially empty Contacts list remains **None yet** after preview. A separate **Import ready rows** action returns **1 contacts imported.**; reopening retains exactly the ready contact with its fictional email, current-member owner and no organization link.
+
+A separate duplicate contact already exists for the Manager’s pair-review guides. **Preview merge** names the exact Keep and Archive pair with their shared fictional email and leaves both active. After reviewing the pair and entering a reason, explicit **Merge contacts** returns **Contacts merged.**; reopening retains the selected contact and excludes the reviewed duplicate from the active list. Public IDs are minimized, so inspect actual records in the selected workspace rather than copying a placeholder. Merge does not carry out retention disposition or clean up external copies.
+
+The current Manager view has import controls without retention recording. The Member view has no CSV-import or retention-recording controls; manual directory entry remains a separate Member task. Read-only inspection retains the contact-data panel and earlier owned contact without import or retention writer forms. These boundary guides show the visible **Download contacts CSV** control without performing that download or establishing its file contents. Existing ownership does not restore absent controls, and each inspection leaves the contact and membership unchanged.
+
 ---
 
 ← Previous: [Manual 08: Accounting, Invoicing & Journal Mapping](08-accounting-invoicing-and-payouts.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding](10-saas-clients-and-tenant-onboarding.md) →

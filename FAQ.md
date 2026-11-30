@@ -417,6 +417,22 @@ The [lead-recording guides](decks/04-persona-feature-library.md) save fictional 
 
 The [separate creation guide](decks/04-persona-feature-library.md) verifies Administrator access only in the new standalone workspace; the original workspace remains Read-only. Its earlier owned leads remain readable there without stage or lead writer controls. Clinic-connected creation and promotion in the original workspace remain separate.
 
+## CRM managers: does a CSV or merge preview commit the change?
+
+The [Manager contact-data guides](decks/04-persona-feature-library.md) separate **Preview import** from **Import ready rows**, and **Preview merge** from **Merge contacts**. The checked CSV preview leaves the initially empty directory unchanged, and the pair preview leaves both contacts active. Explicit confirmation and reopened results have separate guides.
+
+## CRM members: can I import CSV because I can enter directory contacts?
+
+The [Member import-boundary guide](decks/04-persona-feature-library.md) shows **Download contacts CSV** without file, mapping or preview-import controls. Manual directory entry has its own Member guide. Existing contact ownership does not grant CSV import or retention recording.
+
+## CRM managers and members: where are the retention-request controls?
+
+The [exact-role boundary guides](decks/04-persona-feature-library.md) show no **Retention requests**, **Record request** or **Record outcome** controls in these Manager and Member views. Their fictional contact remains active; ask an Administrator through your organization’s process if a separate request is needed. These inspection guides do not record disposition, remove data or change access.
+
+## CRM Read-only users: does retained contact ownership restore import controls?
+
+The [Read-only contact-data guide](decks/04-persona-feature-library.md) retains the current directory record and visible CSV-download control without import or retention forms. It does not download a file or change contacts or membership. Ownership and the current role remain separate.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

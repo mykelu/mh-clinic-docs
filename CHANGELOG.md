@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: CRM contact-data and role-boundary guides
+
+- Added eight guides with 22 reviewed synthetic captures: Manager CSV preview and explicit import, reviewed-pair preview and confirmed merge, unavailable Member import, Manager/Member retention recording and Read-only contact-data boundaries. The empty directory after preview and retained records after commits remain distinct.
+- Mapped six source controls to six checked tasks, including accurately unavailable role states. Reviewed consolidations cover 174 source entries and 147 tasks. The library contains 424 checked decks and 1,165 reviewed captures; the 1,449-path plan retains 1,025 pending candidates. File download, external contact, access restoration and completed retention disposition remain separate.
+- Updated the wiki contact-data front door, FAQ, sidebar and changelog in wiki commit `1224dfd3aebdb484366a159401307c645513d361`.
+
 ## 30 November 2026: Scoped CRM pipeline guides
 
 - Updated the wiki pipeline front door, FAQ, sidebar and changelog in wiki commit `e2cad7a3e1ecb9bcf1637c0378516291b87b3e8d`.

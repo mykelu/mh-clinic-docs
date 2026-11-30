@@ -9568,6 +9568,190 @@
     "exported": true
   },
   {
+    "plan_key": "96948ee649a718cabc87",
+    "id": "MHD-DCK-420",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Preview a fictional contact CSV before importing",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0420-crm-manager-preview-a-fictional-contact-csv-before-importing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "57b42b4e38e9073e926b",
+    "id": "MHD-DCK-421",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Import the ready contact row from a reviewed CSV",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0421-crm-manager-import-the-ready-contact-row-from-a-reviewed-csv.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b03aea425208776cc390",
+    "id": "MHD-DCK-422",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Preview a fictional duplicate contact pair",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0422-crm-manager-preview-a-fictional-duplicate-contact-pair.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bfc810a794456b9f8fdc",
+    "id": "MHD-DCK-423",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Merge the reviewed fictional duplicate contact pair",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0423-crm-manager-merge-the-reviewed-fictional-duplicate-contact-pair.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7992e1f0795c9088c6a5",
+    "id": "MHD-DCK-424",
+    "persona": "crm-manager",
+    "persona_name": "CRM manager",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Recognize unavailable retention recording as a CRM Manager",
+    "route": "/",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0424-crm-manager-recognize-unavailable-retention-recording-as-a-crm-manager.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d0cd23111daeaac5ec91",
+    "id": "MHD-DCK-425",
+    "persona": "crm-member",
+    "persona_name": "CRM member",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Recognize unavailable CRM CSV import as a Member",
+    "route": "/",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0425-crm-member-recognize-unavailable-crm-csv-import-as-a-member.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eaa5b425f0bcaf21356c",
+    "id": "MHD-DCK-426",
+    "persona": "crm-member",
+    "persona_name": "CRM member",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Recognize unavailable retention recording as a CRM Member",
+    "route": "/",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0426-crm-member-recognize-unavailable-retention-recording-as-a-crm-member.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6327edf855f09dee8fa9",
+    "id": "MHD-DCK-427",
+    "persona": "crm-read-only",
+    "persona_name": "CRM read-only member",
+    "application": "CRM",
+    "area": "CRM contact import, reviewed merge and retention boundaries",
+    "feature": "Recognize Read-only CRM contact-data controls",
+    "route": "/",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0427-crm-read-only-recognize-read-only-crm-contact-data-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -36107,114 +36291,6 @@
     "exported": false
   },
   {
-    "plan_key": "48f88341ed3d001e2f51",
-    "id": null,
-    "persona": "crm-manager",
-    "persona_name": "CRM manager",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Preview import",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0751ca8adc237c4f4ad8",
-    "id": null,
-    "persona": "crm-member",
-    "persona_name": "CRM member",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Preview import",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0afbf11c357e6ccd7d20",
-    "id": null,
-    "persona": "crm-manager",
-    "persona_name": "CRM manager",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Record request",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3ae41d9bbdc49691ac4a",
-    "id": null,
-    "persona": "crm-member",
-    "persona_name": "CRM member",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Record request",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "7122381ca0eb6b975ed1",
     "id": null,
     "persona": "crm-administrator",
@@ -36411,60 +36487,6 @@
     "application": "CRM",
     "area": "CRM and outreach",
     "feature": "Create handoff reference",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f5a839b65f267000c400",
-    "id": null,
-    "persona": "crm-manager",
-    "persona_name": "CRM manager",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Preview merge",
-    "route": "/",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4fcbafc86cd8f0a58c32",
-    "id": null,
-    "persona": "crm-manager",
-    "persona_name": "CRM manager",
-    "application": "CRM",
-    "area": "CRM and outreach",
-    "feature": "Merge contacts",
     "route": "/",
     "variant": "action",
     "content_review": "pending",

@@ -2842,6 +2842,120 @@
         "variant": "action"
       },
       "reason": "The exact standalone role and native task are checked. Stage configuration retains the open stage; explicit-date lead recording retains the exact owner and one creation event; filtering verifies the qualifying team or owned lead IDs without writes. Separate Overdue, Read-only boundary and global new-workspace creation paths preserve different instructions. No inferred other-role, default-date, contact or completion outcomes."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "48f88341ed3d001e2f51",
+          "route": "/",
+          "feature": "Preview import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Preview a fictional contact CSV before importing",
+        "variant": "action"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f5a839b65f267000c400",
+          "route": "/",
+          "feature": "Preview merge",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Preview a fictional duplicate contact pair",
+        "variant": "action"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4fcbafc86cd8f0a58c32",
+          "route": "/",
+          "feature": "Merge contacts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Merge the reviewed fictional duplicate contact pair",
+        "variant": "action"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0afbf11c357e6ccd7d20",
+          "route": "/",
+          "feature": "Record request",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize unavailable retention recording as a CRM Manager",
+        "variant": "review"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0751ca8adc237c4f4ad8",
+          "route": "/",
+          "feature": "Preview import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize unavailable CRM CSV import as a Member",
+        "variant": "review"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
+    },
+    {
+      "application": "CRM",
+      "persona": "crm-member",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3ae41d9bbdc49691ac4a",
+          "route": "/",
+          "feature": "Record request",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Recognize unavailable retention recording as a CRM Member",
+        "variant": "review"
+      },
+      "reason": "The same-persona exact native role is checked. Manager preview and reviewed merge have distinct noncommit/explicit confirmation outcomes; current unavailable Member import and Manager/Member retention controls map to their accurately illustrated boundaries. The source-derived role list is not permission evidence. No other grants, file-download contents, external contact or completed disposition are inferred."
     }
   ]
 }
