@@ -55730,5 +55730,534 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The native exact Bookkeeper grant is shown without ownership.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable",
+      "Change receivables and recheck the handoff reference",
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 1,
+      "Change receivables and recheck the handoff reference": 1,
+      "Recover from a rejected CRM party reference": 1
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "entry"
+      ],
+      "Change receivables and recheck the handoff reference": [
+        "entry"
+      ],
+      "Recover from a rejected CRM party reference": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-unlinked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "40716f639f825d8d3f0672267358ce9dcb5e9dbf6cf49d9c2a2eaea5b8c25202",
+    "alt": "The selected fictional receivable has no CRM party link.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable",
+      "Change receivables and recheck the handoff reference",
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 1,
+      "Change receivables and recheck the handoff reference": 1,
+      "Recover from a rejected CRM party reference": 1
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "detail"
+      ],
+      "Change receivables and recheck the handoff reference": [
+        "detail"
+      ],
+      "Recover from a rejected CRM party reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-reference-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b73863340f828f57e4f06b0247813d6f92ac19958a69b30679d99d31d5bd7b5f",
+    "alt": "The selected receivable has a concealed synthetic handoff reference ready for deliberate submission.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable",
+      "Change receivables and recheck the handoff reference"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 0,
+      "Change receivables and recheck the handoff reference": 0
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "detail"
+      ],
+      "Change receivables and recheck the handoff reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-linked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f5b5ea3c9495904f84cf157f3ebd6f53abdd4c59ea383d0b68535feeb678741f",
+    "alt": "The selected fictional receivable shows a saved CRM contact and handoff association; identifiers are concealed.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 3
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-linked-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f5b5ea3c9495904f84cf157f3ebd6f53abdd4c59ea383d0b68535feeb678741f",
+    "alt": "The same fictional link is retained after a native workspace reload; identifiers are concealed.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 3
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-other-unlinked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "044999e5b8cf29b8068e4ebc083d4a06c6b57626fae7833b205f9e1b2fce77c1",
+    "alt": "The separately selected second fictional receivable remains unlinked.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 0
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-switched-clear-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0c86e0472539a3bc47ea4dcd5fb2f27f80a2c6705b521cff5a71ca989fcce575",
+    "alt": "Selecting the other receivable clears the reference and retains its unlinked state.",
+    "guide_features": [
+      "Change receivables and recheck the handoff reference"
+    ],
+    "guide_steps": {
+      "Change receivables and recheck the handoff reference": 0
+    },
+    "guide_phases": {
+      "Change receivables and recheck the handoff reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-invalid-input-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8da6a185db55f0a330acfdf818a485f82e0a4259e44df23150183367e37da63b",
+    "alt": "The selected receivable has a deliberately invalid training reference before submission.",
+    "guide_features": [
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Recover from a rejected CRM party reference": 0
+    },
+    "guide_phases": {
+      "Recover from a rejected CRM party reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-bookkeeper-invalid-rejected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "66935e3ed547f20a76ceb15ea157c595100a0886d59041d7fd54a5c4738969b2",
+    "alt": "The native invalid-or-expired rejection retains the rejected value and creates no link.",
+    "guide_features": [
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Recover from a rejected CRM party reference": 0
+    },
+    "guide_phases": {
+      "Recover from a rejected CRM party reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The native exact Auditor grant is shown without ownership.",
+    "guide_features": [
+      "Review an unlinked CRM party reference as Auditor",
+      "Review a retained CRM party link as Auditor"
+    ],
+    "guide_steps": {
+      "Review an unlinked CRM party reference as Auditor": 1,
+      "Review a retained CRM party link as Auditor": 1
+    },
+    "guide_phases": {
+      "Review an unlinked CRM party reference as Auditor": [
+        "entry"
+      ],
+      "Review a retained CRM party link as Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-auditor-unlinked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dff7e0a1d91c6fc425da48fbd65c544040250a21ef304ff56ab608c6e3b93268",
+    "alt": "The selected fictional receivable has no CRM party link.",
+    "guide_features": [
+      "Review an unlinked CRM party reference as Auditor"
+    ],
+    "guide_steps": {
+      "Review an unlinked CRM party reference as Auditor": 2
+    },
+    "guide_phases": {
+      "Review an unlinked CRM party reference as Auditor": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-auditor-linked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f84c311a20d56406fc2ab2770f86152f0232a79afaa401a8866f65f0873f375b",
+    "alt": "The selected fictional receivable shows a saved CRM contact and handoff association; identifiers are concealed.",
+    "guide_features": [
+      "Review a retained CRM party link as Auditor"
+    ],
+    "guide_steps": {
+      "Review a retained CRM party link as Auditor": 2
+    },
+    "guide_phases": {
+      "Review a retained CRM party link as Auditor": [
+        "form",
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-auditor-linked-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/subledgers"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f84c311a20d56406fc2ab2770f86152f0232a79afaa401a8866f65f0873f375b",
+    "alt": "The same fictional link is retained after a native workspace reload; identifiers are concealed.",
+    "guide_features": [
+      "Review a retained CRM party link as Auditor"
+    ],
+    "guide_steps": {
+      "Review a retained CRM party link as Auditor": 3
+    },
+    "guide_phases": {
+      "Review a retained CRM party link as Auditor": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-closeup-reference-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; focused native capture from a separate fictional replay, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "86f5dacf705521ae4755a939461686503422693e0c1d8d682fda29ca086a2bef",
+    "alt": "A native close-up shows the Handoff reference form filled with a concealed synthetic value before submission; the separately verified selection is SYN-PARTY-A.",
+    "guide_features": [
+      "Link a CRM party to the selected receivable",
+      "Change receivables and recheck the handoff reference"
+    ],
+    "guide_steps": {
+      "Link a CRM party to the selected receivable": 2,
+      "Change receivables and recheck the handoff reference": 2
+    },
+    "guide_phases": {
+      "Link a CRM party to the selected receivable": [
+        "form"
+      ],
+      "Change receivables and recheck the handoff reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-closeup-switched-empty-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; focused native capture from a separate fictional replay, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "736ee23a89c5b60d69b62ad4b6d0d8fca19f19eadaea339aa64d973ed1cbf1e1",
+    "alt": "A native close-up shows the empty Handoff reference form after changing the selected receivable to SYN-PARTY-B without submitting.",
+    "guide_features": [
+      "Change receivables and recheck the handoff reference"
+    ],
+    "guide_steps": {
+      "Change receivables and recheck the handoff reference": 3
+    },
+    "guide_phases": {
+      "Change receivables and recheck the handoff reference": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-closeup-invalid-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; focused native capture from a separate fictional replay, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e31aaa0d1eb0a538a69ee386bb382d99c88890a00cca2133cea91d6eb90d89ea",
+    "alt": "A native close-up shows the deliberately invalid synthetic reference before selecting Link CRM party.",
+    "guide_features": [
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Recover from a rejected CRM party reference": 2
+    },
+    "guide_phases": {
+      "Recover from a rejected CRM party reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-crm-party-closeup-invalid-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; focused native capture from a separate fictional replay, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1b564100d047f5dc883025cf0ef467e0d5f778cd6ce1d369f6519f1733757acc",
+    "alt": "A native close-up shows the exact invalid-or-expired rejection from the deliberately invalid training value; no link is created.",
+    "guide_features": [
+      "Recover from a rejected CRM party reference"
+    ],
+    "guide_steps": {
+      "Recover from a rejected CRM party reference": 3
+    },
+    "guide_phases": {
+      "Recover from a rejected CRM party reference": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

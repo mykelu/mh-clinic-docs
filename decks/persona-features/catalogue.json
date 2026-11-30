@@ -33649,6 +33649,206 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "crm-party-task-link",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Ledger Book with Bookkeeper only and no ownership",
+      "application": "Accounting",
+      "route": "/subledgers",
+      "feature": "Link a CRM party to the selected receivable",
+      "area": "CRM party references on posted receivables",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the Bookkeeper role and select the receivable",
+        "Enter the reference for this selected receivable",
+        "Link and check the retained result"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. Open Receivables and payables for Synthetic Ledger Book. In CRM party reference, select SYN-PARTY-A and read No CRM party is linked.",
+        "Confirm SYN-PARTY-A in Receivable document. Enter the handoff reference supplied for this fictional customer in Handoff reference. The training value is concealed in the capture. This guide starts at Accounting and does not illustrate obtaining the reference from CRM.",
+        "Select Link CRM party. Check Linked · CRM contact and Handoff in the result. The entry form disappears for this linked receivable. Reload, select SYN-PARTY-A again and check the retained link. The identifiers are concealed in the public capture."
+      ],
+      "result": "SYN-PARTY-A retains the selected synthetic CRM party link after reload. The separately selected SYN-PARTY-B remains unlinked. The link does not create an invoice, allocate a settlement or change either posted receivable balance.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Customer relationship management (CRM) party references associate a posted receivable with a party reference. The fictional book, explicit role grants and two posted receivables are prerequisites. This walkthrough uses one exact standalone role without ownership. References are supplied as synthetic destination-side training inputs; no CRM source launch or real customer handoff is illustrated. Identifiers and usable references are concealed. Linking is separate from invoice issuance and settlement.",
+      "ui_labels": [
+        "Your access to this book",
+        "Receivables and payables",
+        "CRM party reference",
+        "Receivable document",
+        "Handoff reference",
+        "Link CRM party"
+      ],
+      "glossary_terms": [
+        "Customer relationship management"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "crm-party-task-clear",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Ledger Book with Bookkeeper only and no ownership",
+      "application": "Accounting",
+      "route": "/subledgers",
+      "feature": "Change receivables and recheck the handoff reference",
+      "area": "CRM party references on posted receivables",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the Bookkeeper role and intended document",
+        "Enter a reference without submitting",
+        "Change the document and inspect the cleared field"
+      ],
+      "steps": [
+        "Check Bookkeeper only, without ownership. In CRM party reference, select SYN-PARTY-A. Both fictional receivables are unlinked at the start of this sequence.",
+        "Enter the supplied synthetic reference in Handoff reference for SYN-PARTY-A. Leave Link CRM party unselected. The training reference is concealed in the image.",
+        "Select SYN-PARTY-B in Receivable document. Check No CRM party is linked. Handoff reference is now empty. Recheck the customer and obtain the reference appropriate to this newly selected document before any separate link action."
+      ],
+      "result": "Changing the selected receivable clears the pasted reference. No link request is sent in this selection-only sequence and both records remain unlinked. Clearing a field does not transfer or reuse a party link.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Customer relationship management (CRM) party references associate a posted receivable with a party reference. The fictional book, explicit role grants and two posted receivables are prerequisites. This walkthrough uses one exact standalone role without ownership. References are supplied as synthetic destination-side training inputs; no CRM source launch or real customer handoff is illustrated. Identifiers and usable references are concealed. Linking is separate from invoice issuance and settlement.",
+      "ui_labels": [
+        "Your access to this book",
+        "Receivables and payables",
+        "CRM party reference",
+        "Receivable document",
+        "Handoff reference",
+        "Link CRM party"
+      ],
+      "glossary_terms": [
+        "Customer relationship management"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "crm-party-task-invalid",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Ledger Book with Bookkeeper only and no ownership",
+      "application": "Accounting",
+      "route": "/subledgers",
+      "feature": "Recover from a rejected CRM party reference",
+      "area": "CRM party references on posted receivables",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Bookkeeper access and the selected receivable",
+        "Submit the deliberately invalid training value",
+        "Read the rejection before correcting the input"
+      ],
+      "steps": [
+        "Check Bookkeeper only without ownership. In CRM party reference, select SYN-PARTY-A and confirm that the receivable is unlinked.",
+        "Enter synthetic-invalid-reference in Handoff reference and select Link CRM party. This value is deliberately invalid for the fictional example; use the reference supplied through your authorized workflow in normal work.",
+        "Read The handoff reference is invalid or expired. The submitted value remains in Handoff reference, the link form remains available and the receivable is still unlinked. Recheck the selected document and replace the rejected reference before a separate, deliberate submission."
+      ],
+      "result": "The invalid submission is rejected and creates no party link or financial change. This example checks an invalid value; it does not separately demonstrate an expired-reference workflow or a successful correction.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Customer relationship management (CRM) party references associate a posted receivable with a party reference. The fictional book, explicit role grants and two posted receivables are prerequisites. This walkthrough uses one exact standalone role without ownership. References are supplied as synthetic destination-side training inputs; no CRM source launch or real customer handoff is illustrated. Identifiers and usable references are concealed. Linking is separate from invoice issuance and settlement.",
+      "ui_labels": [
+        "Your access to this book",
+        "Receivables and payables",
+        "CRM party reference",
+        "Receivable document",
+        "Handoff reference",
+        "Link CRM party"
+      ],
+      "glossary_terms": [
+        "Customer relationship management"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "crm-party-task-auditor-unlinked",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Ledger Book with Auditor only and no ownership",
+      "application": "Accounting",
+      "route": "/subledgers",
+      "feature": "Review an unlinked CRM party reference as Auditor",
+      "area": "CRM party references on posted receivables",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact Auditor role",
+        "Select the unlinked receivable",
+        "Recognize the read-only boundary"
+      ],
+      "steps": [
+        "Check Auditor only in Your access to this book, without ownership. The fictional book already contains posted receivables; this is a selected-record read, not an empty-book example.",
+        "Open Receivables and payables. In CRM party reference, select SYN-PARTY-A in Receivable document and read No CRM party is linked.",
+        "The selected receivable is visible but no Handoff reference entry form or Link CRM party control is offered to this Auditor. Leave linking to the authorized Bookkeeper through a separate task."
+      ],
+      "result": "The Auditor reads the known unlinked receivable without sending a link or financial command. The missing entry form is observed with an actual selected record. This walkthrough grants no linking authority and does not test a direct write request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Customer relationship management (CRM) party references associate a posted receivable with a party reference. The fictional book, explicit role grants and two posted receivables are prerequisites. This walkthrough uses one exact standalone role without ownership. References are supplied as synthetic destination-side training inputs; no CRM source launch or real customer handoff is illustrated. Identifiers and usable references are concealed. Linking is separate from invoice issuance and settlement.",
+      "ui_labels": [
+        "Your access to this book",
+        "Receivables and payables",
+        "CRM party reference",
+        "Receivable document",
+        "Handoff reference",
+        "Link CRM party"
+      ],
+      "glossary_terms": [
+        "Customer relationship management"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "crm-party-task-auditor-linked",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Ledger Book with Auditor only and no ownership",
+      "application": "Accounting",
+      "route": "/subledgers",
+      "feature": "Review a retained CRM party link as Auditor",
+      "area": "CRM party references on posted receivables",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm Auditor access and the existing-link prerequisite",
+        "Select the linked receivable and read its reference",
+        "Reload and check the retained read-only result"
+      ],
+      "steps": [
+        "Check Auditor only, without ownership. A Bookkeeper has separately linked the fictional SYN-PARTY-A receivable. This guide reads that retained result; it does not perform the Bookkeeper action.",
+        "Open Receivables and payables and select SYN-PARTY-A in CRM party reference. Check Linked · CRM contact and Handoff. Public images conceal the identifiers. No reference-entry form or Link CRM party control is offered.",
+        "Reload the workspace and select SYN-PARTY-A again. Check that the same party link remains. Read-only inspection neither replaces the link nor changes the posted financial evidence."
+      ],
+      "result": "The exact Auditor reads the same retained link after reload with no link or financial command. Posted journals, document amounts and original grants stay unchanged. The link is a reference association; it does not prove customer notification, invoice issuance or CRM source launch.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Customer relationship management (CRM) party references associate a posted receivable with a party reference. The fictional book, explicit role grants and two posted receivables are prerequisites. This walkthrough uses one exact standalone role without ownership. References are supplied as synthetic destination-side training inputs; no CRM source launch or real customer handoff is illustrated. Identifiers and usable references are concealed. Linking is separate from invoice issuance and settlement.",
+      "ui_labels": [
+        "Your access to this book",
+        "Receivables and payables",
+        "CRM party reference",
+        "Receivable document",
+        "Handoff reference",
+        "Link CRM party"
+      ],
+      "glossary_terms": [
+        "Customer relationship management"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

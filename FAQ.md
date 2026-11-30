@@ -665,6 +665,14 @@ No. The [three exact-role entry guides](decks/04-persona-feature-library.md) sho
 
 The [Bookkeeper entry guide](decks/04-persona-feature-library.md) shows preparation permission with no configured bank account. Its native message asks for bank-account setup in **Chart and journals** before importing, so coordinate setup with the authorized administrator. The missing form in this empty state does not mean that Bookkeeper preparation permission was removed.
 
+## Does a CRM party link change a receivable’s balance?
+
+No financial change is shown in the [CRM party-reference guides](decks/04-persona-feature-library.md). The exact Bookkeeper links the selected fictional receivable, while the other receivable stays unlinked; posted journals and document balances remain unchanged. An Auditor reads the reference association without a link-entry form.
+
+## Why did Handoff reference clear when I changed receivables?
+
+The [selection-change guide](decks/04-persona-feature-library.md) shows that changing **Receivable document** clears the pasted reference before any submission. Recheck the newly selected customer and use the reference appropriate to that document. The separate invalid-reference example retains its rejected input and creates no link.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

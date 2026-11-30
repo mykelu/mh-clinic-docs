@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Selected-receivable CRM party references
+
+- Added five exact-role Bookkeeper/Auditor guides and seventeen reviewed native synthetic captures for linking, selection clearing, invalid-reference rejection and read-only unlinked/retained states.
+- The saved link survives reload while the second receivable stays unlinked. Changing documents clears the pasted reference without submission. Invalid input is rejected with its value retained. The Auditor has no entry form or link control for the selected records and sends no write.
+- Four focused close-ups from a separately labeled native replay make reference entry, cleared input and rejection feedback readable in the exported slides. The thirteen initial original captures remain available as supporting evidence.
+- Posted financial evidence, receivable balances and original grants stay unchanged. References are synthetic destination-side inputs; no CRM source launch, real handoff, independently expired-reference flow, invoice issuance or settlement is claimed.
+- Mapped two source entries to their checked Bookkeeper link and Auditor read-only boundary, with three distinct additional tasks. Consolidations cover 277 source entries and 244 tasks. The library has 619 checked decks and 1,894 reviewed captures; the 1,543-path plan retains 924 pending candidates.
+- Wiki front doors updated in commit `2add71610a68c3217400d7cbbc0e7918ec8063f7`.
+
 ## 30 November 2026: Exact-role reconciliation entry in a fresh book
 
 - Added three short entry guides and twelve reviewed synthetic captures for independent Bookkeeper, Finance approver and Auditor accounts, each without ownership.

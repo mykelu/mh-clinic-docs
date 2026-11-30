@@ -370,6 +370,18 @@ In **Period close**, **Accounting period** contains only **Choose a period** and
 
 Reload retains both empty states and each account’s original exact grant. The inspections send no financial command. Empty selections are not proof of reconciled statements, period readiness, a closed period or export authority. Import, matching, outstanding-movement decisions, independent reconciliation review, period changes and downloads remain separate tasks. Earlier combined-grant action examples are not used as proof for these isolated-role reads.
 
+## CRM party references on selected receivables
+
+Five [short reference guides](../decks/04-persona-feature-library.md) use exact standalone **Bookkeeper** and **Auditor** grants, without ownership, in **Synthetic Ledger Book**. Its configuration, explicit grants and two posted receivables are prerequisites. Synthetic reference inputs begin at Accounting; the walkthroughs do not show CRM source launch, reference issuance or a real customer handoff. Identifiers and usable references are concealed in the images.
+
+As **Bookkeeper**, open **Receivables and payables** and select the intended **Receivable document** under **CRM party reference**. For the unlinked **SYN-PARTY-A**, read **No CRM party is linked.** Enter the supplied **Handoff reference**, recheck the selected receivable and select **Link CRM party**. Check **Linked · CRM contact** and **Handoff**. The entry form disappears for the linked record. Reload and select it again to check retention; the separate **SYN-PARTY-B** remains unlinked.
+
+The selection-only example pastes a reference for **SYN-PARTY-A**, then switches to **SYN-PARTY-B**. The field clears and both remain unlinked without any submitted request. Recheck the new selection and obtain its appropriate reference before a separate link action. The deliberately invalid-input example submits **synthetic-invalid-reference** and receives **The handoff reference is invalid or expired.** Its entered value remains and no link is created. This example demonstrates invalid input, not an independently exercised expired-reference workflow or successful correction.
+
+Four focused form/feedback close-ups use a separately labeled native replay of this synthetic workflow. The initial full-card originals remain supporting evidence in the gallery.
+
+The **Auditor** separately reads the known selected unlinked receivable with no entry form or **Link CRM party** control. After the Bookkeeper’s separate action, the Auditor reads the retained link and checks it again after reload. These are selected-record reads, not inferences from an empty book. The Auditor sends no write; no direct write-request denial is claimed. Link and read walkthroughs preserve posted financial evidence, document balances and original grants. A party association is separate from invoice issuance, settlement, customer notification and any CRM source workflow.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

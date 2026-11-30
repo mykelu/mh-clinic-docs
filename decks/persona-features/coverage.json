@@ -14122,6 +14122,121 @@
     "exported": true
   },
   {
+    "plan_key": "b17d529b258388fe2e5b",
+    "id": "MHD-DCK-618",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "CRM party references on posted receivables",
+    "feature": "Link a CRM party to the selected receivable",
+    "route": "/subledgers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0618-bookkeeper-link-a-crm-party-to-the-selected-receivable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bc80c7cd04827aeb0a7d",
+    "id": "MHD-DCK-619",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "CRM party references on posted receivables",
+    "feature": "Change receivables and recheck the handoff reference",
+    "route": "/subledgers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0619-bookkeeper-change-receivables-and-recheck-the-handoff-reference.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4c94d0740fea81886907",
+    "id": "MHD-DCK-620",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "CRM party references on posted receivables",
+    "feature": "Recover from a rejected CRM party reference",
+    "route": "/subledgers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0620-bookkeeper-recover-from-a-rejected-crm-party-reference.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3d407ebc76ada7806aad",
+    "id": "MHD-DCK-621",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "CRM party references on posted receivables",
+    "feature": "Review an unlinked CRM party reference as Auditor",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/0621-auditor-review-an-unlinked-crm-party-reference-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bba339d4b1fe9cedb435",
+    "id": "MHD-DCK-622",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "CRM party references on posted receivables",
+    "feature": "Review a retained CRM party link as Auditor",
+    "route": "/subledgers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0622-auditor-review-a-retained-crm-party-link-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -38060,60 +38175,6 @@
     "area": "Accounting and finance",
     "feature": "Download encrypted close pack — Reconciliation and close",
     "route": "/controls",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0fc665840182a3059c5c",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link CRM party — Receivables and payables",
-    "route": "/subledgers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c26994311ab9fee78c3b",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link CRM party — Receivables and payables",
-    "route": "/subledgers",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

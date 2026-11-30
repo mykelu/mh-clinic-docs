@@ -4809,6 +4809,44 @@
         "variant": "review"
       },
       "reason": "Independent exact-role native workspace entry, empty bank-statement/account lists and unconfigured period list, with retained reload state, unchanged role and zero financial commands. This maps the route-entry candidate to its checked fresh-book read, not to completed reconciliation, period readiness or export authority."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0fc665840182a3059c5c",
+          "route": "/subledgers",
+          "feature": "Link CRM party — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Link a CRM party to the selected receivable",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner Bookkeeper links the selected posted receivable using a synthetic destination-side reference, with reload retention and the other receivable unlinked."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c26994311ab9fee78c3b",
+          "route": "/subledgers",
+          "feature": "Link CRM party — Receivables and payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/subledgers",
+        "feature": "Review an unlinked CRM party reference as Auditor",
+        "variant": "review"
+      },
+      "reason": "The source-derived action label does not establish Auditor write authority. Native exact nonowner Auditor reads a known selected unlinked receivable with no entry form or Link CRM party control and sends no write; the task accurately documents that read-only boundary."
     }
   ]
 }
