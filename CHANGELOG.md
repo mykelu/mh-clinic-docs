@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Exact-grant payroll core guides
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `6c6038d0f2d8569f696ef1cdcd0de913268d39b3`.
+- Added sixteen payroll-core guides and 62 reviewed selected synthetic captures. Exact operator and combined-reviewer grants remain explicit, with a separate unavailable Bookkeeper path. Employee entry and inclusive employment-end dates, retained drafts, overlap feedback, discard/replacement, independent review, missing-match preparation, journal linking and cutoff recovery have distinct guides.
+- Seven selected wider close-ups use a separate verified fictional replay, replacing earlier narrow or clipped frames. Original forms and status summaries remain unchanged. Expanded context images and explicit unchanged-state provenance support the reused short summaries.
+- Mapped nine source entries to nine checked tasks. Reviewed consolidations cover 224 source entries and 196 tasks. The library contains 521 checked decks and 1,528 reviewed captures; the 1,496-path plan retains 975 pending candidates. Statement export, contribution calculations, remittances and actual wage payment remain separate.
+
 ## 30 November 2026: Exact-reader subledger and invoice guides
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `97aef2d443bad9a84c18036c05c8481672cbf394`.

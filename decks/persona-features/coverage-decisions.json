@@ -3722,6 +3722,177 @@
         "variant": "review"
       },
       "reason": "Native separate exact-role checks establish reader-only subledger scope, cutoff recovery, absent recording controls or unrecorded invoice inspection. Two retained internal-invoice states have additional distinct guides; integration handoffs, print/download completion and customer issuance remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fbb5de2d59c933b5a2d1",
+          "route": "/payroll",
+          "feature": "Payroll",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Inspect an initially empty Payroll workspace as Payroll operator",
+        "variant": "review"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3fa2dc6c0fcd6b0a17a7",
+          "route": "/payroll",
+          "feature": "Payroll",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Inspect an initially empty Payroll workspace as Payroll reviewer",
+        "variant": "review"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "839a800b2e33e3ee6289",
+          "route": "/payroll",
+          "feature": "Apply cutoff — Payroll",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Recognize unavailable Payroll with only Bookkeeper access",
+        "variant": "review"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8b3dc3a5ec1d8880eb82",
+          "route": "/payroll",
+          "feature": "Add employee",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Add a fictional employee as isolated Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "43b7227122602d590b57",
+          "route": "/payroll",
+          "feature": "Record employment end",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Record an inclusive employment end date as Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dafbe16a34c87278cc50",
+          "route": "/payroll",
+          "feature": "Prepare pay run",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Prepare an exact fictional pay draft as Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5e993da17495283a4161",
+          "route": "/payroll",
+          "feature": "Discard pay draft",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Discard a fictional pay draft with a reason",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "97845f15d8bd4d6d240e",
+          "route": "/payroll",
+          "feature": "Approve pay run",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Independently review a fictional pay run with combined grants",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5b68a016540e1e559c99",
+          "route": "/payroll",
+          "feature": "Link posted payroll journal",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Link exact posted payroll evidence with combined reviewer grants",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
     }
   ]
 }

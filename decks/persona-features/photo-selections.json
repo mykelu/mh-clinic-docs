@@ -43591,5 +43591,1877 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f72d1d2bada4e67558e3ab59efba666eeec87f808d596df9c71166526fd591d2",
+    "alt": "The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll operator",
+      "Add a fictional employee as isolated Payroll operator",
+      "Record an inclusive employment end date as Payroll operator",
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Recognize an overlapping pay-draft conflict as Payroll operator",
+      "Discard a fictional pay draft with a reason",
+      "Create a replacement after discarding a pay draft",
+      "Read linked payroll and annual totals as Payroll operator",
+      "Recover an earlier empty pay-run cutoff as Payroll operator"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": 1,
+      "Add a fictional employee as isolated Payroll operator": 1,
+      "Record an inclusive employment end date as Payroll operator": 1,
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 0,
+      "Discard a fictional pay draft with a reason": 1,
+      "Create a replacement after discarding a pay draft": 0,
+      "Read linked payroll and annual totals as Payroll operator": 1,
+      "Recover an earlier empty pay-run cutoff as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": [
+        "entry"
+      ],
+      "Add a fictional employee as isolated Payroll operator": [
+        "entry"
+      ],
+      "Record an inclusive employment end date as Payroll operator": [
+        "entry"
+      ],
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "detail"
+      ],
+      "Discard a fictional pay draft with a reason": [
+        "entry"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ],
+      "Read linked payroll and annual totals as Payroll operator": [
+        "entry"
+      ],
+      "Recover an earlier empty pay-run cutoff as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-empty-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4cea0df39d92ae6a8fac3061dcf7efcd21547cf6cf72a78581af4a3c8d95d416",
+    "alt": "The native Payroll as of field selects 30 November 2026 in the initial empty workspace.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll operator"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-empty-employees-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e0e989d82eecf52a2ea6b005e90555d72e08ee0018af1e8463b208f1aa468714",
+    "alt": "The native initially empty book says No employees recorded.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll operator"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-empty-runs-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e7b917d1b77578d30a6558d750da1c1ca3df9fd8d2d01b350d6858298ae2789a",
+    "alt": "The native initial pay-run list says No pay runs recorded for the selected book and cutoff.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll operator"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69861d7a3bd4c24e9a5dfa3a3cd13f8fce01c2a55feaa973e8be501415de3dd",
+    "alt": "The native selected-book access card identifies both Finance approver and Payroll operator grants; the synthetic member reference is hidden.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll reviewer",
+      "Inspect another author’s payroll draft with combined reviewer grants",
+      "Independently review a fictional pay run with combined grants",
+      "Recognize missing posted payroll evidence before linking",
+      "Link exact posted payroll evidence with combined reviewer grants",
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": 1,
+      "Inspect another author’s payroll draft with combined reviewer grants": 1,
+      "Independently review a fictional pay run with combined grants": 0,
+      "Recognize missing posted payroll evidence before linking": 1,
+      "Link exact posted payroll evidence with combined reviewer grants": 1,
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": 0
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": [
+        "entry"
+      ],
+      "Inspect another author’s payroll draft with combined reviewer grants": [
+        "entry"
+      ],
+      "Independently review a fictional pay run with combined grants": [
+        "detail"
+      ],
+      "Recognize missing posted payroll evidence before linking": [
+        "entry"
+      ],
+      "Link exact posted payroll evidence with combined reviewer grants": [
+        "entry"
+      ],
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-empty-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4cea0df39d92ae6a8fac3061dcf7efcd21547cf6cf72a78581af4a3c8d95d416",
+    "alt": "The native Payroll as of field selects 30 November 2026 in the initial empty workspace.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": 2
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-empty-runs-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e7b917d1b77578d30a6558d750da1c1ca3df9fd8d2d01b350d6858298ae2789a",
+    "alt": "The native initial pay-run list says No pay runs recorded for the selected book and cutoff.",
+    "guide_features": [
+      "Inspect an initially empty Payroll workspace as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": 3
+    },
+    "guide_phases": {
+      "Inspect an initially empty Payroll workspace as Payroll reviewer": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d8f7e88f1a6937e4b6e4758b29e302780f142f1659a30e8755b3030888c14aff",
+    "alt": "The native selected-book access card identifies only Bookkeeper access; the synthetic member reference is hidden.",
+    "guide_features": [
+      "Recognize unavailable Payroll with only Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Payroll with only Bookkeeper access": 1
+    },
+    "guide_phases": {
+      "Recognize unavailable Payroll with only Bookkeeper access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-payroll-unavailable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b5faf8a8f4aa7f2a156692c9eefa83bfc7ccd72fa09a5bff9cc5aa223250fbc1",
+    "alt": "The native unavailable Payroll message appears for the isolated Bookkeeper without payroll access.",
+    "guide_features": [
+      "Recognize unavailable Payroll with only Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Payroll with only Bookkeeper access": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable Payroll with only Bookkeeper access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-ledger-fallback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "standalone Accounting Bookkeeper only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43e45e15bc5cf2837966e8d8af61ea2d5e74debbaf30bb1039f60aa4681608c3",
+    "alt": "The native Chart and journals heading identifies the supported Bookkeeper ledger entrance.",
+    "guide_features": [
+      "Recognize unavailable Payroll with only Bookkeeper access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Payroll with only Bookkeeper access": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable Payroll with only Bookkeeper access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employee-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50e6a16539b4c906bd36f2f444deb8310d30f156794bc4232aa4ba6cfe98829c",
+    "alt": "The native Add employee fields contain the fictional employee code, name and hire date before saving.",
+    "guide_features": [
+      "Add a fictional employee as isolated Payroll operator"
+    ],
+    "guide_steps": {
+      "Add a fictional employee as isolated Payroll operator": 2
+    },
+    "guide_phases": {
+      "Add a fictional employee as isolated Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employee-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native employee save returns Record saved.",
+    "guide_features": [
+      "Add a fictional employee as isolated Payroll operator"
+    ],
+    "guide_steps": {
+      "Add a fictional employee as isolated Payroll operator": 0
+    },
+    "guide_phases": {
+      "Add a fictional employee as isolated Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employee-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "961d2a859eb062369eeb4d16dd0d9e54e64f7dc7bfd01bad5e73cc9af2fd5dd4",
+    "alt": "The native Employees table retains the fictional name, hire date and initial Active status after reload.",
+    "guide_features": [
+      "Add a fictional employee as isolated Payroll operator"
+    ],
+    "guide_steps": {
+      "Add a fictional employee as isolated Payroll operator": 3
+    },
+    "guide_phases": {
+      "Add a fictional employee as isolated Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employee-reference-table-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d4073ab531112206d62897f1ba3f5313aefadc673040f2627a04da112fd103f8",
+    "alt": "The native Employee references table identifies the current book-specific pay-line reference; its training value is hidden.",
+    "guide_features": [
+      "Add a fictional employee as isolated Payroll operator",
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Recognize an overlapping pay-draft conflict as Payroll operator",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Add a fictional employee as isolated Payroll operator": 0,
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 0,
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Add a fictional employee as isolated Payroll operator": [
+        "detail"
+      ],
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "detail"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employment-end-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aabe068ddd197a0ca88ce31248523356b8d2c7e9a96b0916e451134e7439507b",
+    "alt": "The native employment-end form selects the intended fictional employee and same-day end date.",
+    "guide_features": [
+      "Record an inclusive employment end date as Payroll operator"
+    ],
+    "guide_steps": {
+      "Record an inclusive employment end date as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Record an inclusive employment end date as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employment-end-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native employment-end save returns Record saved.",
+    "guide_features": [
+      "Record an inclusive employment end date as Payroll operator"
+    ],
+    "guide_steps": {
+      "Record an inclusive employment end date as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Record an inclusive employment end date as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-employment-end-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0682aeed89dbcd0e1247e6ef70e5ed249aa7960b385ebd7e64c97a334f08db24",
+    "alt": "The native Employees table retains the end date while Active remains correct for that same inclusive cutoff.",
+    "guide_features": [
+      "Record an inclusive employment end date as Payroll operator"
+    ],
+    "guide_steps": {
+      "Record an inclusive employment end date as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Record an inclusive employment end date as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-period-start-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4483ca477a151a5cadcb59d7d8d1ff73a6aa57a4b1da20a765c0bde80a2af7bb",
+    "alt": "The native Period start field selects 30 November 2026 before preparing the draft.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-period-end-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "31081951daed2c136c60599ce854489fa55253df1efde3c4de6a90ff5cd03e19",
+    "alt": "The native Period end field selects the same completed training date.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-expense-account-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e63fdaa9b382af8cc9b90acc606e60c2f6f3761434661cef6f5c6db8504943eb",
+    "alt": "The native payroll expense choice selects the fictional SYN500 expense account.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-net-account-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7baca49ceb0adc954cd0a6d6177d25268597e80d60332f139aa2ee4716841f81",
+    "alt": "The native net-pay choice selects the fictional SYN210 liability account.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-no-deduction-account-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d526a0a3852d626025bc62a84ab7f6d004342d7b62c1c838c232de4db1d4c761",
+    "alt": "The native optional deduction-liability choice is None for this zero-entered-deduction example.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0,
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-pay-lines-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "15c4ac8c57232a7e9d6638543d0b94746ee4d1aa62aaa25552c89cfbf4881bce",
+    "alt": "The native tab-separated pay-line field retains the hidden training employee reference, salary 1000, allowance 250 and deduction 0 minor units.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native pay-draft save returns Record saved.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a07add967c854640b6ca65feabaad5be17ca7811b53f209a2d63a448212e7fe0",
+    "alt": "The short native original-draft summary was captured at initial retained readback; native before-and-after reads prove it remains unchanged after the rejected overlap.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator",
+      "Recognize an overlapping pay-draft conflict as Payroll operator"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 3,
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "action",
+        "result"
+      ],
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-draft-journal-preview-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "13fd6d8b4aea79c25650037dfc66382f714b8495687c011d833ee0ece270d9ed",
+    "alt": "The native first-draft preview shows the exact expense debit and net-pay-liability credit of 1250 minor units.",
+    "guide_features": [
+      "Prepare an exact fictional pay draft as Payroll operator"
+    ],
+    "guide_steps": {
+      "Prepare an exact fictional pay draft as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Prepare an exact fictional pay draft as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-overlap-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b7da4a7c77726dbb5cb58660e9fbff6ecfcae1330093323050dde06d0384ed8",
+    "alt": "The native repeat pay-line preparation uses the already included employee and same fictional amounts.",
+    "guide_features": [
+      "Recognize an overlapping pay-draft conflict as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-overlap-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "27b389a589f523d8e33e61f207699b8583194c2fbe8a49ddc5973186e7f4d187",
+    "alt": "The native overlapping request reports a conflict with a saved record rather than a successful duplicate save.",
+    "guide_features": [
+      "Recognize an overlapping pay-draft conflict as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-overlap-unchanged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f4f89ff490c0f47c969a55dc72b4c7c3234b31e20ff195b51add5453e133bda8",
+    "alt": "The separate expanded native context retains the original draft and its details after the rejected overlap.",
+    "guide_features": [
+      "Recognize an overlapping pay-draft conflict as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Recognize an overlapping pay-draft conflict as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-discard-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fb192632d31f9ae01530a733e37e8bfb69d985c2ce8cc8253eef2214835c18ea",
+    "alt": "The native discard form selects the intended draft and records the fictional replacement reason before submission.",
+    "guide_features": [
+      "Discard a fictional pay draft with a reason"
+    ],
+    "guide_steps": {
+      "Discard a fictional pay draft with a reason": 2
+    },
+    "guide_phases": {
+      "Discard a fictional pay draft with a reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-discard-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native discard command returns Record saved.",
+    "guide_features": [
+      "Discard a fictional pay draft with a reason"
+    ],
+    "guide_steps": {
+      "Discard a fictional pay draft with a reason": 0
+    },
+    "guide_phases": {
+      "Discard a fictional pay draft with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-discard-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b1c1bc848f47199a697cdebd82ee3df726c00a4b9019d695258b9424b55212b",
+    "alt": "The native original-run summary is retained as discarded with its original 1250 gross and net minor units.",
+    "guide_features": [
+      "Discard a fictional pay draft with a reason",
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Discard a fictional pay draft with a reason": 3,
+      "Create a replacement after discarding a pay draft": 1
+    },
+    "guide_phases": {
+      "Discard a fictional pay draft with a reason": [
+        "action",
+        "result"
+      ],
+      "Create a replacement after discarding a pay draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-discard-audit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fbcb570499dc3a3749e9adc3ad74bfd5a227728b4fcb4745ed6c39d139591194",
+    "alt": "The native wider audit close-up retains the discard action and fictional reason in a separately verified replay.",
+    "guide_features": [
+      "Discard a fictional pay draft with a reason"
+    ],
+    "guide_steps": {
+      "Discard a fictional pay draft with a reason": 0
+    },
+    "guide_phases": {
+      "Discard a fictional pay draft with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-replacement-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b7da4a7c77726dbb5cb58660e9fbff6ecfcae1330093323050dde06d0384ed8",
+    "alt": "The native replacement preparation uses the same employee and reviewed fictional minor-unit inputs after discard.",
+    "guide_features": [
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Create a replacement after discarding a pay draft": 2
+    },
+    "guide_phases": {
+      "Create a replacement after discarding a pay draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-replacement-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6ee18cfa66e8750b48b58eb52ccb05fe0a8d34d775a5dd569540a958ea584a2e",
+    "alt": "The native replacement run is a new draft while the original discarded run remains recorded.",
+    "guide_features": [
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Create a replacement after discarding a pay draft": 3
+    },
+    "guide_phases": {
+      "Create a replacement after discarding a pay draft": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-replacement-journal-preview-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9aa7d5ea7680d2206ed4e998194f316f02d884b018e802886b32649a4db276c1",
+    "alt": "The native replacement preview retains the two matching fictional 1250-minor-unit lines.",
+    "guide_features": [
+      "Create a replacement after discarding a pay draft"
+    ],
+    "guide_steps": {
+      "Create a replacement after discarding a pay draft": 0
+    },
+    "guide_phases": {
+      "Create a replacement after discarding a pay draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-incoming-draft-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6ee18cfa66e8750b48b58eb52ccb05fe0a8d34d775a5dd569540a958ea584a2e",
+    "alt": "The native combined-reviewer view identifies the other author’s current draft and entered totals before approval.",
+    "guide_features": [
+      "Inspect another author’s payroll draft with combined reviewer grants",
+      "Independently review a fictional pay run with combined grants"
+    ],
+    "guide_steps": {
+      "Inspect another author’s payroll draft with combined reviewer grants": 0,
+      "Independently review a fictional pay run with combined grants": 1
+    },
+    "guide_phases": {
+      "Inspect another author’s payroll draft with combined reviewer grants": [
+        "detail"
+      ],
+      "Independently review a fictional pay run with combined grants": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-employee-pay-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7e1fe3aca85ff2a05b0aff73196c11b146e3aff6ab321b6a2b5840da41d020b5",
+    "alt": "The native wider employee-pay close-up shows salary 1000, allowance 250, deduction 0 and net 1250 minor units in a separate verified replay.",
+    "guide_features": [
+      "Inspect another author’s payroll draft with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Inspect another author’s payroll draft with combined reviewer grants": 2
+    },
+    "guide_phases": {
+      "Inspect another author’s payroll draft with combined reviewer grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-journal-preview-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9aa7d5ea7680d2206ed4e998194f316f02d884b018e802886b32649a4db276c1",
+    "alt": "The native reviewer preview identifies the exact expense-debit and net-pay-liability-credit lines before approval.",
+    "guide_features": [
+      "Inspect another author’s payroll draft with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Inspect another author’s payroll draft with combined reviewer grants": 3
+    },
+    "guide_phases": {
+      "Inspect another author’s payroll draft with combined reviewer grants": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-draft-audit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9809cb0053aba2f78d02f69dd79081d2703fbea227497ade4a2a502d9c4bb5cb",
+    "alt": "The native wider audit close-up identifies the drafted state before independent approval in a separate verified replay.",
+    "guide_features": [
+      "Inspect another author’s payroll draft with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Inspect another author’s payroll draft with combined reviewer grants": 0
+    },
+    "guide_phases": {
+      "Inspect another author’s payroll draft with combined reviewer grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-approval-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8ff1861d3eb9b779e7e94857ef30fbb2e535c4dac62c3f40f70bbafab61a2328",
+    "alt": "The native approval form selects the intended other-author draft and prepares the independent review reason.",
+    "guide_features": [
+      "Independently review a fictional pay run with combined grants"
+    ],
+    "guide_steps": {
+      "Independently review a fictional pay run with combined grants": 2
+    },
+    "guide_phases": {
+      "Independently review a fictional pay run with combined grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-approval-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native independent payroll approval returns Record saved.",
+    "guide_features": [
+      "Independently review a fictional pay run with combined grants"
+    ],
+    "guide_steps": {
+      "Independently review a fictional pay run with combined grants": 0
+    },
+    "guide_phases": {
+      "Independently review a fictional pay run with combined grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-approval-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5cd7a816517f654df26da71265bf1866e43d847e3546b7c98819c849169b51bb",
+    "alt": "The short native approved summary was captured at approval readback; native before-and-after reads confirm the later empty linking preparation leaves it unchanged.",
+    "guide_features": [
+      "Independently review a fictional pay run with combined grants",
+      "Recognize missing posted payroll evidence before linking"
+    ],
+    "guide_steps": {
+      "Independently review a fictional pay run with combined grants": 3,
+      "Recognize missing posted payroll evidence before linking": 3
+    },
+    "guide_phases": {
+      "Independently review a fictional pay run with combined grants": [
+        "action",
+        "result"
+      ],
+      "Recognize missing posted payroll evidence before linking": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-approval-audit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "79b3168bfee872a096ee02ed596d00fa1f57b817a426c77de94f1942c3899251",
+    "alt": "The native wider audit close-up retains the independent review action and reason in a separate verified replay.",
+    "guide_features": [
+      "Independently review a fictional pay run with combined grants"
+    ],
+    "guide_steps": {
+      "Independently review a fictional pay run with combined grants": 0
+    },
+    "guide_phases": {
+      "Independently review a fictional pay run with combined grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-no-match-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ebced60b707bd955a0dc8b6d2ac672885e22137869568c105a50a4a8a1ddcc7b",
+    "alt": "The native linking form retains Choose a posted journal and explains that no matching posted evidence exists yet.",
+    "guide_features": [
+      "Recognize missing posted payroll evidence before linking"
+    ],
+    "guide_steps": {
+      "Recognize missing posted payroll evidence before linking": 2
+    },
+    "guide_phases": {
+      "Recognize missing posted payroll evidence before linking": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-no-match-guidance-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6871e6b7cd5fee328da80ff7674c1e87d614931dd328d9b07abe49601a2a37e9",
+    "alt": "The native missing-match guidance separates an approved payroll preview from a posted journal.",
+    "guide_features": [
+      "Recognize missing posted payroll evidence before linking"
+    ],
+    "guide_steps": {
+      "Recognize missing posted payroll evidence before linking": 0
+    },
+    "guide_phases": {
+      "Recognize missing posted payroll evidence before linking": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-no-match-unchanged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f8dd07229c7817a74565a9e18f0aa4b2bfbec28c3815a118bf07fbcda040ab84",
+    "alt": "The expanded native no-match context retains the approved run while no linking request is sent.",
+    "guide_features": [
+      "Recognize missing posted payroll evidence before linking"
+    ],
+    "guide_steps": {
+      "Recognize missing posted payroll evidence before linking": 0
+    },
+    "guide_phases": {
+      "Recognize missing posted payroll evidence before linking": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "55c01dbb54f63362669bad640b937e287cf716fe9e820c99d7a59bb1f3796d98",
+    "alt": "The native linking form selects the exact matching fictional posted journal for PHP 12.50.",
+    "guide_features": [
+      "Link exact posted payroll evidence with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Link exact posted payroll evidence with combined reviewer grants": 2
+    },
+    "guide_phases": {
+      "Link exact posted payroll evidence with combined reviewer grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2cd000cc2bcd0e91d00c935a500e21a3cb251eb7523c47aa4c14469a6961a62",
+    "alt": "The explicit native payroll-journal linking command returns Record saved.",
+    "guide_features": [
+      "Link exact posted payroll evidence with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Link exact posted payroll evidence with combined reviewer grants": 0
+    },
+    "guide_phases": {
+      "Link exact posted payroll evidence with combined reviewer grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7e1f8738d0267afb5c2f24809bfdd8cd269287bcd29c4cf5671a2562e4f995a",
+    "alt": "The native pay-run summary retains linked status and the original fictional amounts after reload.",
+    "guide_features": [
+      "Link exact posted payroll evidence with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Link exact posted payroll evidence with combined reviewer grants": 3
+    },
+    "guide_phases": {
+      "Link exact posted payroll evidence with combined reviewer grants": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-link-audit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d37daba999c13dbaa65c418eee8b0238e892ac207cef30f98a1617c2b483daa8",
+    "alt": "The native wider audit close-up retains independent review and Journal linked in a separate verified replay.",
+    "guide_features": [
+      "Link exact posted payroll evidence with combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Link exact posted payroll evidence with combined reviewer grants": 0
+    },
+    "guide_phases": {
+      "Link exact posted payroll evidence with combined reviewer grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-linked-read-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7e1f8738d0267afb5c2f24809bfdd8cd269287bcd29c4cf5671a2562e4f995a",
+    "alt": "The native Payroll operator read retains the same linked run, 1250 gross and net, and zero entered deductions.",
+    "guide_features": [
+      "Read linked payroll and annual totals as Payroll operator"
+    ],
+    "guide_steps": {
+      "Read linked payroll and annual totals as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Read linked payroll and annual totals as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-linked-audit-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d37daba999c13dbaa65c418eee8b0238e892ac207cef30f98a1617c2b483daa8",
+    "alt": "The native operator audit close-up retains the separate review and journal-link actions in a verified wider replay.",
+    "guide_features": [
+      "Read linked payroll and annual totals as Payroll operator"
+    ],
+    "guide_steps": {
+      "Read linked payroll and annual totals as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Read linked payroll and annual totals as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-year-to-date-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; separate wider fictional replay",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c7b7e26a0e444616ebe27bb8b7a85352e7594e978b46537ca3972ee19b6305e6",
+    "alt": "The native wider annual accounting table shows one linked run and the exact fictional minor-unit totals; print and CSV controls are not used.",
+    "guide_features": [
+      "Read linked payroll and annual totals as Payroll operator"
+    ],
+    "guide_steps": {
+      "Read linked payroll and annual totals as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Read linked payroll and annual totals as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-earlier-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "569b60b93b66bfd11c21afdf47a4f56322a6ff92e5bc84e1408227925ed67efe",
+    "alt": "The native payroll cutoff prepares 1 January 2001 before applying the scoped read.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-earlier-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e7b917d1b77578d30a6558d750da1c1ca3df9fd8d2d01b350d6858298ae2789a",
+    "alt": "The native earlier-period pay-run list is empty; the separate employee record remains available.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-restored-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3b919cd0cdcd234a71185c5c1b7dc9fa7dcbcf304ed28089de3543abdd9e6201",
+    "alt": "The native payroll cutoff restores 30 November 2026 before applying the read.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-operator-restored-linked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7e1f8738d0267afb5c2f24809bfdd8cd269287bcd29c4cf5671a2562e4f995a",
+    "alt": "The native restored pay-run list returns the same linked run and original fictional minor-unit totals.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll operator"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-earlier-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "569b60b93b66bfd11c21afdf47a4f56322a6ff92e5bc84e1408227925ed67efe",
+    "alt": "The native payroll cutoff prepares 1 January 2001 before applying the scoped read.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": 1
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-earlier-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e7b917d1b77578d30a6558d750da1c1ca3df9fd8d2d01b350d6858298ae2789a",
+    "alt": "The native earlier-period pay-run list is empty; the separate employee record remains available.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": 2
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-restored-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3b919cd0cdcd234a71185c5c1b7dc9fa7dcbcf304ed28089de3543abdd9e6201",
+    "alt": "The native payroll cutoff restores 30 November 2026 before applying the read.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": 0
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-core-reviewer-restored-linked-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d7e1f8738d0267afb5c2f24809bfdd8cd269287bcd29c4cf5671a2562e4f995a",
+    "alt": "The native restored pay-run list returns the same linked run and original fictional minor-unit totals.",
+    "guide_features": [
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer"
+    ],
+    "guide_steps": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": 3
+    },
+    "guide_phases": {
+      "Recover an earlier empty pay-run cutoff as Payroll reviewer": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

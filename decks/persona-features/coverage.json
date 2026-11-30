@@ -11615,6 +11615,374 @@
     "exported": true
   },
   {
+    "plan_key": "ce7f36bcb50db7e80878",
+    "id": "MHD-DCK-509",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Inspect an initially empty Payroll workspace as Payroll operator",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0509-payroll-operator-inspect-an-initially-empty-payroll-workspace-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e60a3214e89a4d26e09f",
+    "id": "MHD-DCK-510",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Inspect an initially empty Payroll workspace as Payroll reviewer",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0510-payroll-reviewer-inspect-an-initially-empty-payroll-workspace-as-payroll-reviewer.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d2d32d5cdf45657c68ea",
+    "id": "MHD-DCK-511",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Recognize unavailable Payroll with only Bookkeeper access",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0511-bookkeeper-recognize-unavailable-payroll-with-only-bookkeeper-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e9874e8f38ce57dac0b7",
+    "id": "MHD-DCK-512",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Add a fictional employee as isolated Payroll operator",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0512-payroll-operator-add-a-fictional-employee-as-isolated-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b2082aa999c8abc0a63c",
+    "id": "MHD-DCK-513",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Record an inclusive employment end date as Payroll operator",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0513-payroll-operator-record-an-inclusive-employment-end-date-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "548f1501ca19abb42a5b",
+    "id": "MHD-DCK-514",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Prepare an exact fictional pay draft as Payroll operator",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0514-payroll-operator-prepare-an-exact-fictional-pay-draft-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f4e7a9d7cdf92587c678",
+    "id": "MHD-DCK-515",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Recognize an overlapping pay-draft conflict as Payroll operator",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0515-payroll-operator-recognize-an-overlapping-pay-draft-conflict-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2bf7ee9bffc047859625",
+    "id": "MHD-DCK-516",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Discard a fictional pay draft with a reason",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0516-payroll-operator-discard-a-fictional-pay-draft-with-a-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eaf094c64fb8c88ff506",
+    "id": "MHD-DCK-517",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Create a replacement after discarding a pay draft",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0517-payroll-operator-create-a-replacement-after-discarding-a-pay-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "059cba2d1093a33315aa",
+    "id": "MHD-DCK-518",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Inspect another author’s payroll draft with combined reviewer grants",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0518-payroll-reviewer-inspect-another-author-s-payroll-draft-with-combined-reviewer-grants.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1d8c302c2b5cab8fee9c",
+    "id": "MHD-DCK-519",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Independently review a fictional pay run with combined grants",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0519-payroll-reviewer-independently-review-a-fictional-pay-run-with-combined-grants.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "27bcfe3ede9192973837",
+    "id": "MHD-DCK-520",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Recognize missing posted payroll evidence before linking",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0520-payroll-reviewer-recognize-missing-posted-payroll-evidence-before-linking.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "720fb7074c5a7263b24f",
+    "id": "MHD-DCK-521",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Link exact posted payroll evidence with combined reviewer grants",
+    "route": "/payroll",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0521-payroll-reviewer-link-exact-posted-payroll-evidence-with-combined-reviewer-grants.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2a5243b2dfb8623a1870",
+    "id": "MHD-DCK-522",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Read linked payroll and annual totals as Payroll operator",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0522-payroll-operator-read-linked-payroll-and-annual-totals-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "10f764b5ea5c50140222",
+    "id": "MHD-DCK-523",
+    "persona": "payroll-operator",
+    "persona_name": "Payroll operator",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Recover an earlier empty pay-run cutoff as Payroll operator",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0523-payroll-operator-recover-an-earlier-empty-pay-run-cutoff-as-payroll-operator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "015cbf60ef8be756025d",
+    "id": "MHD-DCK-524",
+    "persona": "payroll-reviewer",
+    "persona_name": "Payroll reviewer",
+    "application": "Accounting",
+    "area": "Exact payroll grants, draft lifecycle and linked journal evidence",
+    "feature": "Recover an earlier empty pay-run cutoff as Payroll reviewer",
+    "route": "/payroll",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0524-payroll-reviewer-recover-an-earlier-empty-pay-run-cutoff-as-payroll-reviewer.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -36292,83 +36660,6 @@
     "exported": false
   },
   {
-    "plan_key": "fbb5de2d59c933b5a2d1",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Payroll",
-    "route": "/payroll",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3fa2dc6c0fcd6b0a17a7",
-    "id": null,
-    "persona": "payroll-reviewer",
-    "persona_name": "Payroll reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Payroll",
-    "route": "/payroll",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "839a800b2e33e3ee6289",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Apply cutoff — Payroll",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6d9f8dc23eb2bf394019",
     "id": null,
     "persona": "bookkeeper",
@@ -37099,168 +37390,6 @@
     "application": "Accounting",
     "area": "Accounting and finance",
     "feature": "Correct remittance amount",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8b3dc3a5ec1d8880eb82",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Add employee",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "43b7227122602d590b57",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Record employment end",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "dafbe16a34c87278cc50",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Prepare pay run",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5e993da17495283a4161",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Discard pay draft",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "97845f15d8bd4d6d240e",
-    "id": null,
-    "persona": "payroll-reviewer",
-    "persona_name": "Payroll reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Approve pay run",
-    "route": "/payroll",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5b68a016540e1e559c99",
-    "id": null,
-    "persona": "payroll-reviewer",
-    "persona_name": "Payroll reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link posted payroll journal",
     "route": "/payroll",
     "variant": "action",
     "content_review": "pending",

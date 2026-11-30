@@ -120,6 +120,8 @@ Twenty-two financial-report and preview guides now separate five report types ac
 
 Eight exact-reader guides add Auditor subledger balances, earlier-cutoff recovery and unavailable registration/allocation controls. Finance approvers and Auditors have separate unrecorded-draft and retained-internal-invoice paths; their reads do not record a number or issue an invoice.
 
+Sixteen payroll-core guides distinguish an isolated Payroll operator, a reviewer with both required grants and unavailable Bookkeeper payroll access. Employee entry, inclusive end dates, draft overlap, discard/replacement, independent review, missing posted evidence, exact journal linking and scoped recovery remain separate from payment or remittance.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

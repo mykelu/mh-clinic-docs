@@ -513,6 +513,22 @@ The [invoice-reader guides](decks/04-persona-feature-library.md) distinguish **S
 
 The [cutoff-recovery guide](decks/04-persona-feature-library.md) uses 1 January 2001 to exclude fictional documents dated 30 November 2026. Restoring the later date returns the original PHP 17.00 receivable and PHP 15.00 payable without changing either document or its posted journal.
 
+## Payroll reviewers: which grants does the illustrated review account have?
+
+The [payroll-core guides](decks/04-persona-feature-library.md) use both **Finance approver** and **Payroll operator**, with no ownership. The reviewer inspects another actor’s draft before recording an independent reason and later linking matching posted evidence. A separate guide shows an isolated Bookkeeper’s unavailable Payroll outcome and supported ledger entrance.
+
+## Payroll operators: why does an employee remain Active on the recorded end date?
+
+The [employment-end guide](decks/04-persona-feature-library.md) records 30 November 2026 and reads the same inclusive cutoff. **Ended** retains that date while **Status** remains **Active** at the cutoff. This does not delete the employee or establish active employment after the recorded end date.
+
+## Payroll operators: did the overlapping draft request create another run?
+
+The [overlap and replacement guides](decks/04-persona-feature-library.md) distinguish a rejected overlapping request from an explicit discard with a reason and a new replacement draft. The conflict leaves the original run unchanged. The replacement does not overwrite its discarded predecessor or its audit history.
+
+## Does linked payroll evidence mean wages were paid?
+
+The [linking and annual-total guides](decks/04-persona-feature-library.md) show a run linked to matching posted expense and net-pay-liability journal lines. Linking is distinct from a bank movement, wage payment or agency remittance. The sample minor-unit inputs and entered zero deduction are fictional; they do not calculate applicable tax or contributions.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

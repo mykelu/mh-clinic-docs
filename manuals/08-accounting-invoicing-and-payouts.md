@@ -226,6 +226,22 @@ Each reader has separate unrecorded-draft and retained-internal-copy guides. Bef
 
 CRM handoffs, settlement creation, customer delivery and additional role combinations remain separate tasks.
 
+## Payroll core with exact nonowner grants
+
+Sixteen [payroll-core guides](../decks/04-persona-feature-library.md) use an isolated **Payroll operator**, a reviewer with both **Finance approver** and **Payroll operator**, and an isolated **Bookkeeper**. None of these actors owns the book. The operator has payroll preparation access without journal approval. The combined reviewer reads another author’s draft and records an independent review. An isolated Bookkeeper cannot open the illustrated Payroll content or cutoff, while its **Chart and journals** entrance remains available.
+
+The fictional book’s PHP settings, chart accounts, open period and separately published training policy are prerequisites. **SYN-EMP-01 · Synthetic payroll employee** is entered with hire date 30 November 2026. Recording that same date as the employment end persists the date, while **Active** remains correct for the same inclusive cutoff. The employee is not deleted.
+
+The pay-line example uses salary **1000**, allowance **250** and deduction **0** minor units: gross and net **1250**, or PHP 12.50. The chosen accounts are **SYN500 · Synthetic payroll expense** and **SYN210 · Synthetic net pay liability**, with **None** for the optional deduction-liability account. These are manually entered fictional amounts; the example does not calculate real wages, tax or contributions.
+
+A first draft is retained. Repeating the overlapping employee and period produces conflict feedback without changing that draft. An explicit **Discard pay draft** command retains the original as discarded with a reason. A replacement for the same fictional period creates a new draft while the discarded history remains. The reviewer separately checks **Employee pay**, **Journal preview** and the retained independent review.
+
+An approved payroll preview is distinct from a posted journal. The missing-match guide keeps the link unrecorded. A separate Bookkeeper then posts the exact expense-debit and net-pay-liability-credit evidence as a prerequisite; the reviewer selects it through **Matching posted journal** and records the link. The retained payroll state is **linked**, with its original amounts. The operator’s **Year-to-date posted pay** agrees with the one linked run; the offered statement controls are inspected without printing or downloading.
+
+Both payroll actors have separate earlier-cutoff recovery guides. Selecting 1 January 2001 leaves the pay-run and annual-total lists empty while the employee remains listed. Restoring 30 November 2026 returns the same discarded and linked runs without a payroll recording command. Linked journal evidence does not establish wage payment, bank settlement or agency remittance.
+
+Seven selected audit, employee-pay and annual-total close-ups come from a separately verified wider fictional replay of the same inputs and grants. Original form and status images remain unchanged. The overlap and missing-match guides explicitly identify short summaries captured at earlier retained readbacks, supported by unchanged before-and-after run reads; expanded context images remain available. Audit times are displayed in the captured browser’s stated time zone, without an asserted conversion.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →
