@@ -14582,6 +14582,75 @@
     "exported": true
   },
   {
+    "plan_key": "eb3bc961423998194ccd",
+    "id": "MHD-DCK-638",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Neurological exam from My schedule when generic session notes are unavailable",
+    "route": "/professional/schedule",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0638-neurologist-open-neurological-exam-from-my-schedule-when-generic-session-notes-are-unavailab.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7b06decd21895d0b717b",
+    "id": "MHD-DCK-639",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Nutrition chart from My schedule when generic session notes are unavailable",
+    "route": "/professional/schedule",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0639-dietitian-open-nutrition-chart-from-my-schedule-when-generic-session-notes-are-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "66f127a389a028c146f6",
+    "id": "MHD-DCK-640",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Acupuncture chart from My schedule when generic session notes are unavailable",
+    "route": "/professional/schedule",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0640-acupuncturist-open-acupuncture-chart-from-my-schedule-when-generic-session-notes-are-unavail.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -22477,81 +22546,6 @@
     "exported": false
   },
   {
-    "plan_key": "7531ec03020a1d2a3a91",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fd422de0f38ca92dfd00",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6db8d62db38ba82e23d0",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ab933b601039aecb4ce4",
     "id": null,
     "persona": "psychiatrist",
@@ -22637,87 +22631,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c6f1f72b10b3cea1a85b",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5469ecf286e3b1fde791",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "41186184cbfddc91d278",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save certificate draft — Session notes",
@@ -22849,87 +22762,6 @@
     "exported": false
   },
   {
-    "plan_key": "3b168ab03464524befcc",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ea18fa89b944b2d079a4",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "13ad3521bd6bbd2e0894",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "363ea1c8ea5f76aac91a",
     "id": null,
     "persona": "psychiatrist",
@@ -23015,87 +22847,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ca04b24f5141884dfb81",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1fef040b68748996f820",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b5edbfe2b1e0c849e856",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Sign and save observation — Session notes",
@@ -23227,87 +22978,6 @@
     "exported": false
   },
   {
-    "plan_key": "642eeb29604258df8e39",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4124da99f00a6ae8fa9b",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f9496d6474f32cfec6ae",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "4f5b3f86de38174fa873",
     "id": null,
     "persona": "psychiatrist",
@@ -23393,87 +23063,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bcbac59819579230a584",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9c7cfd1ebc7e9ec455a5",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2b20280769060bed9742",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Sign and record GASS score — Session notes",
@@ -23605,87 +23194,6 @@
     "exported": false
   },
   {
-    "plan_key": "3076399e5dba639a4d35",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "584b4ecc3d46fe64d03e",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "04bd79334479e18f6c91",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "e76d885821728ebebde2",
     "id": null,
     "persona": "ihc-professional",
@@ -23713,172 +23221,10 @@
     "exported": false
   },
   {
-    "plan_key": "2b03fdc927c110921bf4",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e7ca65f7e7cfe77314f1",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d2ad05d73ecb3e3342ab",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6f8ca19eb33c9f9751d5",
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "33ed951cd1c950abbbb4",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "84fdc9284dbde0cdb7a2",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0f16d994889aa4dd1bae",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save current changes — Session notes",
@@ -24010,87 +23356,6 @@
     "exported": false
   },
   {
-    "plan_key": "f5564284d8db7f218a1f",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review MSE narrative — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bf76fa09474257f1cd26",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review MSE narrative — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "442870ce871d989fcadd",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review MSE narrative — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "0daf5617904f42df1a65",
     "id": null,
     "persona": "psychiatrist",
@@ -24176,87 +23441,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Add follow-up to SOAP draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "12cafb58c75543547631",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Add follow-up to SOAP draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e2b8c50fb7ca981ed711",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Add follow-up to SOAP draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "04e035b8ebd08b3e234a",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Add follow-up to SOAP draft — Session notes",
@@ -31405,81 +30589,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "My schedule",
-    "route": "/professional/schedule",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "92b871a576ad3a8909c6",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "My schedule",
-    "route": "/professional/schedule",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bd81023f1ad185ea275d",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "My schedule",
-    "route": "/professional/schedule",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "367a1455b22170fd6434",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "My schedule",

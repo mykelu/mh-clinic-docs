@@ -709,6 +709,10 @@ The [duplicate-certificate guide](decks/04-persona-feature-library.md) shows the
 
 The training request uses 101 minor units against only 100 remaining on the certificate and posted line. The native feedback is **Check the submitted fields, current status, and review requirements.** The [separate valid-usage guide](decks/04-persona-feature-library.md) links a checked 100 minor units and verifies the posted usage history.
 
+## Why can I see my specialist appointment but not generic Session notes?
+
+The [specialist routing guides](decks/04-persona-feature-library.md) show one scoped configuration: Professional staff access, a current reviewed specialty and a matching confirmed staff booking, without additional general clinical qualification or broad care access. **My schedule** offers **Neurological exam**, **Nutrition chart** or **Acupuncture chart**, depending on the specialist. **Session notes** is absent from the row. A saved generic notes URL returns **PAGE NOT FOUND / This page isn’t available**, including after reload. That general message does not prove the known appointment is missing. Return to **My schedule**, select the offered chart and match the client, service and time. Other grant combinations and chart editing or signing are separate, unverified tasks in these examples.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

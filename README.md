@@ -150,6 +150,8 @@ Six supplier-withholding guides separate single-bill and corrected multi-bill ev
 
 Four received-withholding guides distinguish Bookkeeper certificate recording, a duplicate refusal, an excessive credit-usage refusal and a separate independent reviewer’s valid link to an existing posted credit line.
 
+Three specialist routing guides show the known assigned appointment in My schedule, an unavailable generic Session notes link, and the actual offered Neurological exam, Nutrition chart or Acupuncture chart destination. Each uses a separate fictional specialist and stops before clinical editing or signing.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

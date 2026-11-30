@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Specialist schedule and chart routing
+
+- Added three scoped specialist routing guides with twenty-four independently captured and reviewed synthetic images. Each shows the actual appointment, unavailable generic notes destination and offered dedicated chart entry. No clinical editing or signing is claimed.
+- Preserved thirty-three generic notes-page candidates and three My schedule candidates in explicit coverage decisions for three checked routing tasks. The generic form actions are unavailable in the captured pure specialist configuration, not successful writes. Other grant combinations remain unverified; dedicated-chart actions and client-history routes stay separate.
+- Corrected the specialty persona workspace table to show the dedicated chart routes and documented the checked entry configuration. Consolidations now preserve 322 source entries across 256 checked tasks. The library has 637 checked decks and 1,996 reviewed captures; the 1,516-path plan retains 879 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Updated wiki front doors at commit [`74e2596ce2a15a5e6c3a93ea7426952ddfdce196`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/74e2596ce2a15a5e6c3a93ea7426952ddfdce196).
+
 ## 30 November 2026: Received certificates and posted credit usage
 
 - Added four received-withholding guides and twenty-eight reviewed native synthetic captures for certificate recording, duplicate refusal, excessive usage refusal and independent valid posted-credit linking.

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ---
 
@@ -15,11 +15,21 @@ MH-Clinic supports integrated **whole-person behavioral health** through three s
 
 | Track | Primary Workspaces | Core Work Packages | Signing & Ordering Scope |
 | :--- | :--- | :--- | :--- |
-| **Neurology (`MD`)** | `/professional/appointments/[appointmentId]/notes`, `/professional/appointments/[appointmentId]/neurology-chart` | `WP-21`, `WP-23`, `WP-28` | Neuro exam, `ICD-10-CM` diagnoses, `RA 6675` eRx, diagnostic orders |
-| **Nutrition (`RND`)** | `/professional/appointments/[appointmentId]/notes`, `/professional/appointments/[appointmentId]/nutrition-chart`, `/client/[brand]/lifestyle-rx` | `WP-26`, `WP-28` | Nutrition Care Process (`ADIME`), Lifestyle Rx nutrition pillar |
+| **Neurology (`MD`)** | `/professional/appointments/[appointmentId]/neurology-chart` | `WP-21`, `WP-23`, `WP-28` | Neuro exam, `ICD-10-CM` diagnoses, `RA 6675` eRx, diagnostic orders |
+| **Nutrition (`RND`)** | `/professional/appointments/[appointmentId]/nutrition-chart`, `/client/[brand]/lifestyle-rx` | `WP-26`, `WP-28` | Nutrition Care Process (`ADIME`), Lifestyle Rx nutrition pillar |
 | **Medical Acupuncture (`CMA`)** | `/professional/appointments/[appointmentId]/acupuncture-chart`, `/professional/acupuncture-protocols`, `/professional/acupuncture-ratings` | `WP-28` | Protocol selection, needle-count safety lock, session ratings |
 
 ---
+
+## Verified entry from My schedule
+
+Three [short visual guides](../decks/04-persona-feature-library.md) independently capture a neurologist, registered nutritionist-dietitian and medical acupuncturist. Each has **Professional** staff access, a current reviewed specialty, exact service and brand scope and an assigned confirmed staff booking of that specialty. No additional general clinical qualification or broad care access is present. These are fictional training prerequisites, not evidence of real professional or legal eligibility.
+
+1. In **My schedule**, match the client, service, time and **Confirmed** status. The captured visit is **3 December 2026, 8:31–9:16 PM Philippine Time (Asia/Manila)**.
+2. The row offers **Neurological exam**, **Nutrition chart** or **Acupuncture chart** respectively. It does not offer **Session notes**. A saved generic notes URL opens **PAGE NOT FOUND / This page isn’t available**, including after reload; none of the generic page’s draft, revision, finalization or correction controls is shown.
+3. Return to **My schedule** and select the actual offered chart link. Check its heading and matching client, service and appointment time. The known appointment remains unchanged.
+
+This checked task ends at chart entry, with no clinical submission or session-note creation. The unavailable page gives a general message rather than a specific access-rule explanation. Additional qualification/grant combinations and the clinical editing, signing, prescribing and completion workflows below need their own evidence; chart entry alone does not verify those actions.
 
 ## 2. Core Workflows by Track
 

@@ -34459,6 +34459,120 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-note-access-neurologist",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned confirmed specialty appointment with the Professional grant and matching current specialty review",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Open Neurological exam from My schedule when generic session notes are unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned confirmed appointment",
+        "Recognize an unavailable generic notes link",
+        "Return to My schedule and open Neurological exam"
+      ],
+      "steps": [
+        "Open My schedule. Match the client, service, date, time and Confirmed status to your assigned appointment. This example shows 3 December 2026, 8:31–9:16 PM Philippine Time (Asia/Manila). The appointment row offers Neurological exam; it does not offer Session notes.",
+        "If a saved generic Session notes link opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains this page in the illustrated configuration. No basic note draft, revision, finalization or correction controls are shown. This response does not prove that the known appointment is missing.",
+        "Return to My schedule and find the same appointment. Select Neurological exam in its row. Check the Neurological exam heading, same fictional client and service, and 3 December 2026, 8:31 PM Philippine Time. This guide ends at chart entry; recording or signing clinical content is a separate task."
+      ],
+      "result": "The offered Neurological exam opens for the known assigned appointment. The generic notes page remains unavailable in this captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Other grant combinations and dedicated-chart editing, signing, sharing, certificates or consultation completion are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Neurologist has Professional staff access, a current reviewed specialty, matching service and brand scope, and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad care access is present. Training setup does not establish real professional or legal eligibility. The generic notes page response is general; its wording does not identify a specific access rule.",
+      "ui_labels": [
+        "My schedule",
+        "Confirmed",
+        "Session notes",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Neurological exam"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-note-access-dietitian",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned confirmed specialty appointment with the Professional grant and matching current specialty review",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Open Nutrition chart from My schedule when generic session notes are unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned confirmed appointment",
+        "Recognize an unavailable generic notes link",
+        "Return to My schedule and open Nutrition chart"
+      ],
+      "steps": [
+        "Open My schedule. Match the client, service, date, time and Confirmed status to your assigned appointment. This example shows 3 December 2026, 8:31–9:16 PM Philippine Time (Asia/Manila). The appointment row offers Nutrition chart; it does not offer Session notes.",
+        "If a saved generic Session notes link opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains this page in the illustrated configuration. No basic note draft, revision, finalization or correction controls are shown. This response does not prove that the known appointment is missing.",
+        "Return to My schedule and find the same appointment. Select Nutrition chart in its row. Check the Nutrition chart heading, same fictional client and service, and 3 December 2026, 8:31 PM Philippine Time. This guide ends at chart entry; recording or signing clinical content is a separate task."
+      ],
+      "result": "The offered Nutrition chart opens for the known assigned appointment. The generic notes page remains unavailable in this captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Other grant combinations and dedicated-chart editing, signing, sharing, certificates or consultation completion are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Registered nutritionist-dietitian has Professional staff access, a current reviewed specialty, matching service and brand scope, and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad care access is present. Training setup does not establish real professional or legal eligibility. The generic notes page response is general; its wording does not identify a specific access rule.",
+      "ui_labels": [
+        "My schedule",
+        "Confirmed",
+        "Session notes",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Nutrition chart"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "specialist-note-access-acupuncturist",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned confirmed specialty appointment with the Professional grant and matching current specialty review",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Open Acupuncture chart from My schedule when generic session notes are unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned confirmed appointment",
+        "Recognize an unavailable generic notes link",
+        "Return to My schedule and open Acupuncture chart"
+      ],
+      "steps": [
+        "Open My schedule. Match the client, service, date, time and Confirmed status to your assigned appointment. This example shows 3 December 2026, 8:31–9:16 PM Philippine Time (Asia/Manila). The appointment row offers Acupuncture chart; it does not offer Session notes.",
+        "If a saved generic Session notes link opens PAGE NOT FOUND / This page isn’t available, read the message. Reloading retains this page in the illustrated configuration. No basic note draft, revision, finalization or correction controls are shown. This response does not prove that the known appointment is missing.",
+        "Return to My schedule and find the same appointment. Select Acupuncture chart in its row. Check the Acupuncture chart heading, same fictional client and service, and 3 December 2026, 8:31 PM Philippine Time. This guide ends at chart entry; recording or signing clinical content is a separate task."
+      ],
+      "result": "The offered Acupuncture chart opens for the known assigned appointment. The generic notes page remains unavailable in this captured grant configuration. No clinical submission or session-note creation occurs; the appointment and grants remain unchanged. Other grant combinations and dedicated-chart editing, signing, sharing, certificates or consultation completion are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This independently captured fictional Medical acupuncturist has Professional staff access, a current reviewed specialty, matching service and brand scope, and a confirmed staff booking of that specialty. The review covers the full appointment interval. No additional general clinical qualification or broad care access is present. Training setup does not establish real professional or legal eligibility. The generic notes page response is general; its wording does not identify a specific access rule.",
+      "ui_labels": [
+        "My schedule",
+        "Confirmed",
+        "Session notes",
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Acupuncture chart"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

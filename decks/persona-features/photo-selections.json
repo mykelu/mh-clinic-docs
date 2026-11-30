@@ -58611,5 +58611,728 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "192007b6a4d472db50f52bc7039d686cf0729692867fe89d05618441d6d24413",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Neurological exam offered and no Session notes link.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 1
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-basic-notes-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 2
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-basic-notes-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "192007b6a4d472db50f52bc7039d686cf0729692867fe89d05618441d6d24413",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Neurological exam offered and no Session notes link.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2016f83df9729c705b6305cfa4d5b03ace52cc427e0c149a296e21018a87424",
+    "alt": "The actual appointment-row link is labeled Neurological exam.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "605665dc1f29f2a379187af94f3c5d91c18cf388f59ba9b27fe440a1846297ce",
+    "alt": "Neurological exam opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 3
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-neurologist-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/1/neurology-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/neurology-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d595bc6aae857a0ce99a268a5674d993852ef7de0ec749e9a87c2c86d7ecfdee",
+    "alt": "The offered dedicated destination has the native heading Neurological exam.",
+    "guide_features": [
+      "Open Neurological exam from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Neurological exam from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d9f4e757761e18537947d1e6c669371effd9b22728172c946cf88a02dead392",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Nutrition chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 1
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-basic-notes-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 2
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-basic-notes-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d9f4e757761e18537947d1e6c669371effd9b22728172c946cf88a02dead392",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Nutrition chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5aebcf88d1b1281ced0b098d8ac573b367a0414d6f96d0b5f4c5383aa14fe389",
+    "alt": "The actual appointment-row link is labeled Nutrition chart.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/nutrition-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "44c879a7d7c8aea2c932d0c3ce9959271f7a69332ee1e564dec10714defa070d",
+    "alt": "Nutrition chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 3
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-dietitian-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/2/nutrition-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "01d4a089e45befcf9c75530d4c5ddaac0daff546490bfcecd8bb0855e06f1a7c",
+    "alt": "The offered dedicated destination has the native heading Nutrition chart.",
+    "guide_features": [
+      "Open Nutrition chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Nutrition chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-schedule-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8eb72df634786b88a446ec8d96a3750c8a5e368c8bd3c1e9540b1d18552482a8",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Acupuncture chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 1
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-schedule-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule is the native starting page for this specialist’s assigned appointment.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-basic-notes-unavailable-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 2
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-basic-notes-retained-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/notes",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "eb7c3d5661094205a33f33ccf0754f2ede0e75917660ddcaf617f63bade270b0",
+    "alt": "The native generic notes destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-returned-appointment-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8eb72df634786b88a446ec8d96a3750c8a5e368c8bd3c1e9540b1d18552482a8",
+    "alt": "The confirmed fictional appointment row shows its client, service and Philippine Time, with Acupuncture chart offered and no Session notes link.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-offered-chart-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3ddbc9b0f72fb6069e7796d3a3d301b8b366df3f2994ee65cf16e3cf6cba4bfd",
+    "alt": "The actual appointment-row link is labeled Acupuncture chart.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-chart-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/acupuncture-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f003fdfccb3b3cac484b0d3f455cc5648879eea1b56bbdb5bafd72b46a926378",
+    "alt": "Acupuncture chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 3
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialist-note-access-acupuncturist-chart-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/3/acupuncture-chart",
+    "guide_routes": [
+      "/professional/schedule",
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/appointments/[appointmentId]/acupuncture-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with Professional grant and matching reviewed specialty booking; native capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bf9a2170940ca9d5cb7716b2d05aff2b1bf48afe82832936e918d455631909d5",
+    "alt": "The offered dedicated destination has the native heading Acupuncture chart.",
+    "guide_features": [
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable"
+    ],
+    "guide_steps": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": 0
+    },
+    "guide_phases": {
+      "Open Acupuncture chart from My schedule when generic session notes are unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
