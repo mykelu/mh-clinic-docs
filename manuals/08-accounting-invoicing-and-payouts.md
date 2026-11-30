@@ -302,6 +302,16 @@ The standalone Finance administrator starts with only **Finance administrator** 
 
 Successful creation returns **Organization and first book created.** and adds exactly one separate organization and book. Opening **Synthetic Separate Book** shows the same account as **Organization owner** there. A later return to the original book retains only Finance administrator and no ownership; the new ownership does not expand the original grant. Captions distinguish the original grant card, prepared names, creation receipt, new-book ownership and later original-book readback. New-book settings, chart preparation, journal history and additional grants are separate setup work.
 
+## Standalone Accounting password recovery
+
+Eighteen [short guides](../decks/04-persona-feature-library.md) separate three tasks for each of six independently verified personas: **Accounting book owner**, **Finance administrator**, **Bookkeeper**, **Finance approver**, **Auditor** and **Payroll operator**. Each uses a fictional verified standalone Accounting account with its original access to **Synthetic Recovery Training**. The owner has Organization owner access without an additional book role; the other five have only their respective role and no ownership.
+
+At **Sign in to Accounting**, select **Forgot your password?**, enter **Accounting email**, then select **Send reset link**. The acknowledgement is conditional: **If your verified account is eligible**. It does not prove account existence or real inbox delivery. These captures use a synthetic email relay; actual inbox delivery is not established. Requesting a link does not itself change the password or book grant.
+
+From a fresh link for that account, enter **New password** and **Confirm new password** with at least **15 characters** each. A deliberately different confirmation returns **The passwords must match.** locally, without a password-reset request. Re-entering a matching confirmation only prepares the form; it requires a separate **Save new password**. Password values are concealed in every illustration, and no usable reset link, token or password is published.
+
+After the explicit save, check **Password saved. Sign in with your new password.** Select **Back to sign-in**, use the same Accounting address and the new password, then select **Sign in**. Open the same fictional book and inspect **Your access to this book**. Each independent sequence verifies that the earlier session ends and the original grant stays unchanged after the new sign-in. Password recovery adds no book role or ownership. This standalone recovery does not change a Clinic sign-in password; unavailable email, expired links and actual inbox delivery are outside these illustrated successful sequences.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

@@ -593,6 +593,18 @@ The [separate-organization guide](decks/04-persona-feature-library.md) starts fr
 
 The [missing-name guide](decks/04-persona-feature-library.md) shows **Enter both names.** after the client trims the accidental spaces. The rejected attempt sends no creation request and leaves the book list unchanged. Correcting the names prepares the form; explicit successful creation is a separate step.
 
+## Does the Accounting reset acknowledgement prove that an email was delivered?
+
+The [standalone recovery guides](decks/04-persona-feature-library.md) show a conditional acknowledgement beginning **If your verified account is eligible**. It does not confirm account existence or real inbox delivery. These fictional examples use a synthetic email relay; completing a reset requires a fresh link and a separate explicit save.
+
+## What should I do when the reset screen says the passwords must match?
+
+In **Confirm new password**, re-enter the same value as **New password**, using at least **15 characters**. The [mismatch guides](decks/04-persona-feature-library.md) show that the mismatch sends no reset request, and correcting a field does not save it. Select **Save new password** separately, then check its result.
+
+## Does resetting my Accounting password change my Clinic password or book role?
+
+The [six-persona recovery guides](decks/04-persona-feature-library.md) use the separate standalone **Sign in to Accounting** flow. After the explicit reset, the earlier Accounting session ends, a new sign-in succeeds, and **Your access to this book** retains the original grant. This flow does not change a Clinic sign-in password or add Accounting roles or ownership.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

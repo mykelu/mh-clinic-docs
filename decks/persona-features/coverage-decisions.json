@@ -4254,6 +4254,234 @@
         "variant": "action"
       },
       "reason": "A standalone account with only Finance administrator in the original book creates a separate organization and becomes its Organization owner; the original grant remains unchanged. Missing-name feedback is a distinct no-request preparation task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6e84bb9fb831bea55dea",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as finance administrator",
+        "variant": "action"
+      },
+      "reason": "Separate native finance administrator account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8c6590150e734cb009d9",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as finance administrator",
+        "variant": "action"
+      },
+      "reason": "Separate native finance administrator account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fb1189dad0d4350c36b8",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as bookkeeper",
+        "variant": "action"
+      },
+      "reason": "Separate native bookkeeper account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1991bac12b74b89972bb",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as bookkeeper",
+        "variant": "action"
+      },
+      "reason": "Separate native bookkeeper account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5e39ffb5722c22f1980b",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as finance approver",
+        "variant": "action"
+      },
+      "reason": "Separate native finance approver account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "61070d8416d10e157e3f",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as finance approver",
+        "variant": "action"
+      },
+      "reason": "Separate native finance approver account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4a3f69b2a0116e2dc937",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as auditor",
+        "variant": "action"
+      },
+      "reason": "Separate native auditor account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "auditor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "160dad46a047ebdeed51",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as auditor",
+        "variant": "action"
+      },
+      "reason": "Separate native auditor account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "449a5425b28e70817c81",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Separate native Payroll operator account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "159d4ca2f4d0cfd79be6",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as Payroll operator",
+        "variant": "action"
+      },
+      "reason": "Separate native Payroll operator account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc6f18798b1b8606af37",
+          "route": "/recover",
+          "feature": "Send reset link — Reset your Accounting password",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Request an Accounting password reset link as book owner",
+        "variant": "action"
+      },
+      "reason": "Separate native book owner account verifies the request and conditional acknowledgement with a synthetic relay; no real inbox delivery claim."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e9287066e330179e4f99",
+          "route": "/recover",
+          "feature": "Reset your Accounting password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/recover",
+        "feature": "Save a new Accounting password and retain access as book owner",
+        "variant": "action"
+      },
+      "reason": "Separate native book owner account verifies explicit password save, old-session revocation, new native sign-in and unchanged book access. Local mismatch correction is a distinct no-request task."
     }
   ]
 }

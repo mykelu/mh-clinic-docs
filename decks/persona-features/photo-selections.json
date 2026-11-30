@@ -50976,5 +50976,1733 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The separate native finance administrator account starts with Finance administrator only; no ownership in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance administrator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance administrator": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for finance administrator.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance administrator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance administrator": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b4b02ccee3d7bb5b88e4ec3a6f6375bec0226506a450778eae3197e49d543690",
+    "alt": "The native recovery form is prepared with the fictional verified address for finance administrator.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance administrator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance administrator": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance administrator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance administrator": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs finance administrator to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance administrator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance administrator": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native finance administrator form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance administrator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance administrator": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native finance administrator recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance administrator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance administrator": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native finance administrator password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance administrator",
+      "Save a new Accounting password and retain access as finance administrator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance administrator": 3,
+      "Save a new Accounting password and retain access as finance administrator": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance administrator": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native finance administrator reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance administrator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance administrator": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-admin-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "After saving and signing in with the new password, the native finance administrator account retains Finance administrator only; no ownership in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance administrator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance administrator": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The separate native bookkeeper account starts with Bookkeeper only; no ownership in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as bookkeeper"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as bookkeeper": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for bookkeeper.",
+    "guide_features": [
+      "Request an Accounting password reset link as bookkeeper"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as bookkeeper": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "dc6c445967d260fe3e3dd267bf6f0c91518a6ed055a72cb25c743b8db66d06bb",
+    "alt": "The native recovery form is prepared with the fictional verified address for bookkeeper.",
+    "guide_features": [
+      "Request an Accounting password reset link as bookkeeper"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as bookkeeper": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as bookkeeper"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as bookkeeper": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs bookkeeper to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as bookkeeper"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as bookkeeper": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native bookkeeper form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as bookkeeper"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native bookkeeper recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as bookkeeper"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native bookkeeper password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as bookkeeper",
+      "Save a new Accounting password and retain access as bookkeeper"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": 3,
+      "Save a new Accounting password and retain access as bookkeeper": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as bookkeeper": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native bookkeeper reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as bookkeeper"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as bookkeeper": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-bookkeeper-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "After saving and signing in with the new password, the native bookkeeper account retains Bookkeeper only; no ownership in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as bookkeeper"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as bookkeeper": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The separate native finance approver account starts with Finance approver only; no ownership in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance approver"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance approver": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for finance approver.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance approver"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance approver": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "87a1b0e7785546505c18f618fc6b7d980c8d8dd223987f22a08fd87b0352fbdf",
+    "alt": "The native recovery form is prepared with the fictional verified address for finance approver.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance approver"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance approver": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as finance approver"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as finance approver": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs finance approver to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance approver"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance approver": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native finance approver form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance approver"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance approver": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance approver": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native finance approver recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance approver"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance approver": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native finance approver password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as finance approver",
+      "Save a new Accounting password and retain access as finance approver"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as finance approver": 3,
+      "Save a new Accounting password and retain access as finance approver": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as finance approver": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as finance approver": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native finance approver reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance approver"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance approver": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance approver": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-finance-approver-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "After saving and signing in with the new password, the native finance approver account retains Finance approver only; no ownership in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as finance approver"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as finance approver": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as finance approver": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The separate native auditor account starts with Auditor only; no ownership in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as auditor"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as auditor": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for auditor.",
+    "guide_features": [
+      "Request an Accounting password reset link as auditor"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as auditor": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c780310340d9dc3e064d83d47f428e6d67e182085543d9ce6e9d956c1389832a",
+    "alt": "The native recovery form is prepared with the fictional verified address for auditor.",
+    "guide_features": [
+      "Request an Accounting password reset link as auditor"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as auditor": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as auditor"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as auditor": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs auditor to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as auditor"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as auditor": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native auditor form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as auditor"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as auditor": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native auditor recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as auditor"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as auditor": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native auditor password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as auditor",
+      "Save a new Accounting password and retain access as auditor"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as auditor": 3,
+      "Save a new Accounting password and retain access as auditor": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as auditor": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native auditor reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as auditor"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as auditor": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-auditor-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "After saving and signing in with the new password, the native auditor account retains Auditor only; no ownership in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as auditor"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as auditor": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efcb06de1387cca012c64b35d8b2c928a70093ba0bb55fc5a8efc432dab83493",
+    "alt": "The separate native Payroll operator account starts with Payroll operator only; no ownership in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as Payroll operator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for Payroll operator.",
+    "guide_features": [
+      "Request an Accounting password reset link as Payroll operator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bb8ff18dcdb5b0077b56badcb8d85921af86d1cdfcb4f6da82c4e2cc46977000",
+    "alt": "The native recovery form is prepared with the fictional verified address for Payroll operator.",
+    "guide_features": [
+      "Request an Accounting password reset link as Payroll operator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as Payroll operator"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs Payroll operator to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as Payroll operator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native Payroll operator form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as Payroll operator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native Payroll operator recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as Payroll operator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native Payroll operator password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as Payroll operator",
+      "Save a new Accounting password and retain access as Payroll operator"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": 3,
+      "Save a new Accounting password and retain access as Payroll operator": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as Payroll operator": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as Payroll operator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native Payroll operator reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as Payroll operator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as Payroll operator": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as Payroll operator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-payroll-operator-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "Payroll operator only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efcb06de1387cca012c64b35d8b2c928a70093ba0bb55fc5a8efc432dab83493",
+    "alt": "After saving and signing in with the new password, the native Payroll operator account retains Payroll operator only; no ownership in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as Payroll operator"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as Payroll operator": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as Payroll operator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-before-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "The separate native book owner account starts with Organization owner; no additional book role in Synthetic Recovery Training.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as book owner"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as book owner": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as book owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-forgot-link-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b46b95646f9f7c10a1ec117663c992e311676a8e0d3e9385017a404f26c19522",
+    "alt": "The native standalone sign-in offers Forgot your password? for book owner.",
+    "guide_features": [
+      "Request an Accounting password reset link as book owner"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as book owner": 1
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as book owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-request-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5e4e31cc373fab77569055c23e92a1f3a7d7c4dbe96594bfcf43bca76973c89b",
+    "alt": "The native recovery form is prepared with the fictional verified address for book owner.",
+    "guide_features": [
+      "Request an Accounting password reset link as book owner"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as book owner": 2
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as book owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-request-acknowledged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "121ba0fa2019dde17da872b26091301bff1c7f3631a8f8790b7d0bfaf14b1e09",
+    "alt": "The native conditional acknowledgement does not confirm account existence or real inbox delivery.",
+    "guide_features": [
+      "Request an Accounting password reset link as book owner"
+    ],
+    "guide_steps": {
+      "Request an Accounting password reset link as book owner": 3
+    },
+    "guide_phases": {
+      "Request an Accounting password reset link as book owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-reset-empty-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1992f1b8c24f18cc85cc3ea1be74045cdefee769d5f57ed3bed3b80f6ff0b36a",
+    "alt": "The native fresh-link password form instructs book owner to choose at least 15 characters.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as book owner"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as book owner": 1
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as book owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6e4f0e9abc4e2ff114065e43427ec961480ed80c91a9589a5664374c42b94d32",
+    "alt": "The native book owner form has deliberately different password entries; both values are concealed for privacy.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as book owner"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as book owner": 1
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as book owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b3be79eb929ea70cee5c298663624438fbd4da519f57e7e8da5f4a598fb42aa9",
+    "alt": "The native book owner recovery returns The passwords must match. locally without a reset request.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as book owner"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as book owner": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as book owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d504b6bf0b59b364b3ffea412f5e956a2fd11b944e1fd9bd6b7bf3e8cffb4857",
+    "alt": "The native book owner password entries now match and are ready for a separate explicit save; values are concealed.",
+    "guide_features": [
+      "Correct mismatched Accounting reset passwords as book owner",
+      "Save a new Accounting password and retain access as book owner"
+    ],
+    "guide_steps": {
+      "Correct mismatched Accounting reset passwords as book owner": 3,
+      "Save a new Accounting password and retain access as book owner": 2
+    },
+    "guide_phases": {
+      "Correct mismatched Accounting reset passwords as book owner": [
+        "action",
+        "result"
+      ],
+      "Save a new Accounting password and retain access as book owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/recover",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e162e4017e36dbe9c0edb9ba471a7e7577d9e4e88d5f3d1a8bd3a9b1373f46d9",
+    "alt": "The explicit native book owner reset returns Password saved. Sign in with your new password.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as book owner"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as book owner": 0
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as book owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-recovery-owner-retained-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/recover"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "After saving and signing in with the new password, the native book owner account retains Organization owner; no additional book role in the same fictional book.",
+    "guide_features": [
+      "Save a new Accounting password and retain access as book owner"
+    ],
+    "guide_steps": {
+      "Save a new Accounting password and retain access as book owner": 3
+    },
+    "guide_phases": {
+      "Save a new Accounting password and retain access as book owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

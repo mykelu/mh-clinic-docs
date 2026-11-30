@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Standalone Accounting password recovery
+
+- Added eighteen short recovery guides and 60 selected reviewed synthetic captures. Six independent personas request links, correct local password mismatches, and explicitly save and sign in again with their original book grants.
+- Concealed password entries and omitted usable links and tokens. Conditional acknowledgements do not establish account existence or real inbox delivery; the examples use a synthetic email relay. The earlier session ends after the explicit reset.
+- Mapped twelve source entries to twelve checked tasks, with six separate mismatch-correction tasks. Reviewed consolidations cover 255 source entries and 227 tasks. The library contains 583 checked decks and 1,776 reviewed captures; the 1,527-path plan retains 944 pending candidates. Clinic sign-in passwords and book grants are not changed by this standalone recovery flow.
+- Updated the wiki library, FAQ, sidebar and changelog in [wiki commit `9299ba3dba3b55e9413d547c7ec9e92205626b5c`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/9299ba3dba3b55e9413d547c7ec9e92205626b5c).
+
 ## 30 November 2026: Published-rule readers and separate organization scope
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `78ad722dac34e21fa693ca888ade9a3fe7571c9a`.
