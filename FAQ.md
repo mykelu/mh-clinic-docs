@@ -697,6 +697,18 @@ The training batch has 1200 gross, 1079 cash and 120 withheld minor units on its
 
 The [already-applied guide](decks/04-persona-feature-library.md) shows **This withholding journal is already fully applied.** The repeat creates no new allocation and leaves the illustrated open balances at zero; this does not cover every partial-application or reversal case.
 
+## Does recording a received withholding certificate create a payment or apply credit?
+
+No. The [received-certificate guides](decks/04-persona-feature-library.md) record evidence against an existing posted customer receipt, then separately link an already posted credit line through an independent reviewer. Neither task creates another journal or customer payment allocation, files a return or remits tax.
+
+## Can I record the same payer and withholding certificate twice?
+
+The [duplicate-certificate guide](decks/04-persona-feature-library.md) shows the repeat refused with **The request conflicts with a saved record. Refresh before retrying.** The original fictional record and its unused balance remain unchanged; refresh and review the saved record.
+
+## Why was the illustrated withholding credit-usage request refused?
+
+The training request uses 101 minor units against only 100 remaining on the certificate and posted line. The native feedback is **Check the submitted fields, current status, and review requirements.** The [separate valid-usage guide](decks/04-persona-feature-library.md) links a checked 100 minor units and verifies the posted usage history.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

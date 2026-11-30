@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Received certificates and posted credit usage
+
+- Added four received-withholding guides and twenty-eight reviewed native synthetic captures for certificate recording, duplicate refusal, excessive usage refusal and independent valid posted-credit linking.
+- Exact nonowner Bookkeeper records one fictional certificate against an existing customer receipt. The duplicate is refused, leaving one record. A different nonowner Finance approver with a separate reviewer designation first receives the general excessive-usage refusal, then links a fresh checked amount to the existing posted tax-credit credit line.
+- The retained history shows PHP 1.00 used and zero remaining. Original journals, the original receivable and its two prerequisite allocations, original grants and designation stay unchanged. Certificate recording and usage linking do not post another journal, allocate another payment, file a return or remit tax.
+- Mapped the final two raw Accounting source entries and added two distinct refusal variants. Consolidations cover 286 source entries and 253 tasks. The library has 634 checked decks and 1,972 reviewed captures; the 1,549-path plan retains 915 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Updated wiki front doors at commit [`b86ecd091e2785b938e3cd1896c2e912298b4b9e`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/b86ecd091e2785b938e3cd1896c2e912298b4b9e).
+
 ## 30 November 2026: Supplier withholding links and Payables application
 
 - Added six distinct supplier-withholding guides with thirty-one reviewed native synthetic captures: single link, inconsistent-batch rejection, corrected batch link, single application, batch application and already-applied repeat.

@@ -422,6 +422,29 @@ Linking evidence does not apply it to Payables. Bookkeeper uses **Apply reviewed
 
 Application is not tax-authority remittance or return filing. The withholding liability remains in the unchanged posted journal. The fictional tax identifiers, classifications and qualification references are training inputs, not legal or professional eligibility evidence. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer. Partial applications and reversals are outside these six examples.
 
+## Received withholding certificates and posted credit usage
+
+Four [short guides](../decks/04-persona-feature-library.md) use **Synthetic Inbound Withholding Training**. The nonowner **Bookkeeper** records received evidence. A different nonowner with **Finance approver** only and a separately recorded statutory-reviewer designation reviews and links the posted usage. The designation and fictional qualification reference do not establish professional or legal eligibility.
+
+The registered **SYN-RECEIPT-INVOICE** receivable is PHP 10.00. Its existing posted customer receipt contains PHP 9.00 cash, PHP 1.00 tax-credit asset debit and PHP 10.00 receivable credit. Separate prerequisite allocations use PHP 9.00 payment and PHP 1.00 withholding credit, leaving the receivable at zero open. The existing usage journal separately credits the tax-credit asset by PHP 1.00 on line 2. These prerequisite postings and allocations are not performed by the certificate-recording or usage-link tasks.
+
+| Distinct task | Checked native outcome |
+| :--- | :--- |
+| Record received certificate | One retained **SYN-CERT / SYN-PAYER** record, **Amount PHP 1.00**, **Used PHP 0.00**, **Remaining PHP 1.00**. |
+| Repeat the same payer/certificate reference | Refused; one original record and its unused balance remain. |
+| Request 101 minor units of credit usage | Refused against the 100-minor-unit certificate balance and existing posted line; no usage is added. |
+| Independently link 100 minor units | **Used PHP 1.00**, **Remaining PHP 0.00**; **Recorded credit usage** shows **PHP 1.00**, **Line 2**, **Posted**. |
+
+In **Statutory preparation**, Bookkeeper opens **Record received withholding certificate** and chooses the existing **Posted customer receipt** for **SYN-RECEIPT-INVOICE** and **Synthetic certificate payer**. The fictional inputs are **Payer reference SYN-PAYER**, **Certificate reference SYN-CERT**, the illustrated **Certificate period end**, and **Withholding in minor units 100**. Check the received source evidence, submit, and read **Record saved.** Check the row in **Received withholding certificates** and reload to confirm retention. Recording the certificate does not link usage automatically.
+
+The deliberate repeated certificate uses the same payer, reference, receipt, period and amount. It reports **The request conflicts with a saved record. Refresh before retrying.** The reference remains entered, and the register retains one record. Refresh and review the original; do not assume a second record was saved.
+
+The independent reviewer opens **Link posted withholding credit usage**, chooses **Received certificate SYN-CERT · SYN-PAYER**, enters the existing **Posted usage journal ID** and **Tax-credit line position 2**, then verifies the posted asset-credit evidence. The deliberately excessive **Credit used in minor units 101** reports **Check the submitted fields, current status, and review requirements.** The general message does not identify the precise arithmetic limit; this controlled example checks it separately. No usage is added, and **Used PHP 0.00 / Remaining PHP 1.00** remain.
+
+A separate fresh submission uses **Credit used in minor units 100**, representing PHP 1.00. Read **Record saved.**, check the amount/used/remaining totals, then open **Credit usage history** to inspect **Recorded credit usage**. The row shows the existing posted journal on **Line 2** and **Posted**. Reload preserves the resulting **Used PHP 1.00 / Remaining PHP 0.00**. This walkthrough does not cover reversals, partial usage, older-certificate lookup or every eligibility combination.
+
+Original journal records, the receivable and its two allocations, original grants and reviewer designation stay unchanged through certificate recording and evidence linking. These tasks do not post another journal, allocate another payment, file a return or remit tax. All references are fictional; no legal eligibility or qualification is established. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

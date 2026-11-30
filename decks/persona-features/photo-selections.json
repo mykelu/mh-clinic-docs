@@ -57789,5 +57789,827 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": true,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The native account has Bookkeeper only, without ownership in the intended fictional book.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt",
+      "Recognize a duplicate received withholding certificate without adding another record"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 1,
+      "Recognize a duplicate received withholding certificate without adding another record": 1
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "entry"
+      ],
+      "Recognize a duplicate received withholding certificate without adding another record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-receipt-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "81492f9cabe53daf0b37b309e00c48995cc6349ca6ddec00528db43700901639",
+    "alt": "The native certificate form selects the existing posted receipt for SYN-RECEIPT-INVOICE and Synthetic certificate payer.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 2
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-payer-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "56a3352f96f13176ca1f4b6b428a973b423f5ca870b74817167c03b47c3abc63",
+    "alt": "The certificate uses the fictional payer reference SYN-PAYER.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-reference-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "657c345bae102e543d85a364ab744ec912121791151158b37c2c3ce92ae10471",
+    "alt": "The certificate uses the fictional reference SYN-CERT.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-period-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "52cebcb4f290767996ebfc4800bb96578ab47c198e3e17478a8cc3d3331830da",
+    "alt": "The native certificate form specifies the illustrated certificate period end.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-amount-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a2052d91468f164c6c84e94e8f81876d763e6c6fc1576103a55afe1336d8d6a1",
+    "alt": "The native certificate amount is 100 minor units, representing PHP 1.00.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-form-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ef711df593091430a285263c40d09b06146b960bd64c4fa2eeda17ed5fca1207",
+    "alt": "The native received-certificate form contains the selected posted receipt and fictional payer, certificate, period and amount inputs.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-recorded-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a77e5ab06c76ef04d47a8b298e0e108cc82b887106e5737c79cc6b82b013d0e",
+    "alt": "The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 3
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "67e7266139311f0d72d5da8d407f5f0df986f2bd5bf9f9032182eb5ae3337871",
+    "alt": "The native evidence submission reports Record saved.; the separate certificate register shows the resulting balance.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-table-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e4964c75922884d7ed5f287b01c682fefbee12e0eda482131e9c03f8133fdc72",
+    "alt": "The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-certificate-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a77e5ab06c76ef04d47a8b298e0e108cc82b887106e5737c79cc6b82b013d0e",
+    "alt": "The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.",
+    "guide_features": [
+      "Record received withholding certificate against a posted customer receipt"
+    ],
+    "guide_steps": {
+      "Record received withholding certificate against a posted customer receipt": 0
+    },
+    "guide_phases": {
+      "Record received withholding certificate against a posted customer receipt": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "657c345bae102e543d85a364ab744ec912121791151158b37c2c3ce92ae10471",
+    "alt": "The repeat submission contains the same fictional certificate reference SYN-CERT as the existing record.",
+    "guide_features": [
+      "Recognize a duplicate received withholding certificate without adding another record"
+    ],
+    "guide_steps": {
+      "Recognize a duplicate received withholding certificate without adding another record": 2
+    },
+    "guide_phases": {
+      "Recognize a duplicate received withholding certificate without adding another record": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-rejected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "166f39bd129f9d7ce8d77f78779785a3f56bd3128a6e58b376b45df1846f5e7c",
+    "alt": "The native duplicate certificate submission reports The request conflicts with a saved record. Refresh before retrying.",
+    "guide_features": [
+      "Recognize a duplicate received withholding certificate without adding another record"
+    ],
+    "guide_steps": {
+      "Recognize a duplicate received withholding certificate without adding another record": 3
+    },
+    "guide_phases": {
+      "Recognize a duplicate received withholding certificate without adding another record": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-unchanged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a77e5ab06c76ef04d47a8b298e0e108cc82b887106e5737c79cc6b82b013d0e",
+    "alt": "The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.",
+    "guide_features": [
+      "Recognize a duplicate received withholding certificate without adding another record"
+    ],
+    "guide_steps": {
+      "Recognize a duplicate received withholding certificate without adding another record": 0
+    },
+    "guide_phases": {
+      "Recognize a duplicate received withholding certificate without adding another record": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": true,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The native account has Finance approver only, without ownership, with a separate statutory-reviewer designation in the intended fictional book; the designation is checked separately.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance",
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 1,
+      "Link independently reviewed posted withholding credit usage": 1
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "entry"
+      ],
+      "Link independently reviewed posted withholding credit usage": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-amount-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cc1b4545c4c6840ac96a8f210fa5e2a17cecf1f8ab38b285a3948373cd10b049",
+    "alt": "The deliberate usage request is 101 minor units against a certificate and posted line of 100 minor units.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 2
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-certificate-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cf01ec6d3976cc688e0fd9c331219a71a0be308a823995fc06201439a590db7c",
+    "alt": "The independent reviewer selects the existing fictional SYN-CERT for SYN-PAYER.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 0
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-journal-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b884231fd455b69115ce7820930130946c24c21903ef1659bb2a0789593a70f8",
+    "alt": "The private identifier of the existing posted usage journal is concealed.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 0
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-line-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6a0f9cbaa77e3834746df97444b356976b90437b0e6aa41f8c68ed4a0e8d24b1",
+    "alt": "The posted usage evidence identifies tax-credit line position 2.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 0
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "c21a6e457fb45311a79c8096eedaf02acf85f9f92f243fb9f702e41ccee7e778",
+    "alt": "The independent reviewer prepares the existing posted credit-usage evidence; its private journal identifier is concealed.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 0
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-rejected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8f4b472e1c3ea671406ab5db534b8c357f8ff82d117438b157bdb2c574ed54af",
+    "alt": "The native excessive credit-usage submission reports Check the submitted fields, current status, and review requirements.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 3
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-unchanged-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5a77e5ab06c76ef04d47a8b298e0e108cc82b887106e5737c79cc6b82b013d0e",
+    "alt": "The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.",
+    "guide_features": [
+      "Recognize withholding credit usage that exceeds the recorded balance"
+    ],
+    "guide_steps": {
+      "Recognize withholding credit usage that exceeds the recorded balance": 0
+    },
+    "guide_phases": {
+      "Recognize withholding credit usage that exceeds the recorded balance": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-valid-amount-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b0564d065bf7f2ba6a992de44787b921015be70884fb81f3d4d3cbac1d6a1482",
+    "alt": "The corrected usage amount is 100 minor units, representing PHP 1.00.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 2
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-valid-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2d7ae3b24760301120117d2540c564e18f0a649373b087dd338be9dae1f50a60",
+    "alt": "The independent reviewer prepares the existing posted credit-usage evidence; its private journal identifier is concealed.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 0
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-linked-table-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ebcdfdbb79263ab9b0b7104c6d55818d737e44360d536f10fdadcda829c4c127",
+    "alt": "After the independent link, SYN-CERT / SYN-PAYER shows PHP 1.00 amount, PHP 1.00 used and PHP 0.00 remaining, including after reload.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 3
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "67e7266139311f0d72d5da8d407f5f0df986f2bd5bf9f9032182eb5ae3337871",
+    "alt": "The native evidence submission reports Record saved.; the separate certificate register shows the resulting balance.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 0
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-history-posted-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00c82903b9f434773547236a32ff9b0c70fca7ebe30bb0513f81401389d50880",
+    "alt": "The native Recorded credit usage history shows PHP 1.00 on Line 2 with status Posted.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 0
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-inbound-withholding-usage-retained-table-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ebcdfdbb79263ab9b0b7104c6d55818d737e44360d536f10fdadcda829c4c127",
+    "alt": "After the independent link, SYN-CERT / SYN-PAYER shows PHP 1.00 amount, PHP 1.00 used and PHP 0.00 remaining, including after reload.",
+    "guide_features": [
+      "Link independently reviewed posted withholding credit usage"
+    ],
+    "guide_steps": {
+      "Link independently reviewed posted withholding credit usage": 0
+    },
+    "guide_phases": {
+      "Link independently reviewed posted withholding credit usage": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

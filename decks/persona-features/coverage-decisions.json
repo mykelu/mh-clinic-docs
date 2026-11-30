@@ -4980,6 +4980,44 @@
         "variant": "action"
       },
       "reason": "Native exact nonowner grants and separate reviewer designation distinguish evidence linking from Payables application. Single and corrected batch links retain reviewed minor-unit groups without changing bill balances. The Bookkeeper single application applies existing cash and withholding allocations; distinct rejected-batch, multi-bill application and already-applied variants are separate checked tasks. No tax filing, remittance or real eligibility is established."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1fdff3e2f9760938d355",
+          "route": "/statutory",
+          "feature": "Record received withholding certificate",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Record received withholding certificate against a posted customer receipt",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner Bookkeeper records received evidence against an existing posted customer receipt. A different nonowner Finance approver with a separate reviewer designation links an existing posted tax-credit credit line. Retained register and usage-history balances are checked without creating journals or another payment allocation. Duplicate-certificate and excessive-usage refusals are distinct additional guides, not successful saves or tax filings."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "26e974b19c5a542a29f1",
+          "route": "/statutory",
+          "feature": "Link posted withholding credit usage",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Link independently reviewed posted withholding credit usage",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner Bookkeeper records received evidence against an existing posted customer receipt. A different nonowner Finance approver with a separate reviewer designation links an existing posted tax-credit credit line. Retained register and usage-history balances are checked without creating journals or another payment allocation. Duplicate-certificate and excessive-usage refusals are distinct additional guides, not successful saves or tax filings."
     }
   ]
 }

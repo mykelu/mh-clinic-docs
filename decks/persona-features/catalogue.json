@@ -34299,6 +34299,166 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "inbound-withholding-task-record",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Record received withholding certificate against a posted customer receipt",
+      "area": "Received withholding certificates and posted credit usage",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Bookkeeper access and the intended book",
+        "Prepare the received certificate record",
+        "Record and check the retained certificate"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. Open Statutory preparation for the fictional book. The posted customer receipt and its allocation must already exist; recording this certificate does not perform those prerequisite tasks.",
+        "In Record received withholding certificate, choose the Posted customer receipt for SYN-RECEIPT-INVOICE and Synthetic certificate payer. Enter Payer reference SYN-PAYER, Certificate reference SYN-CERT, the illustrated Certificate period end and Withholding in minor units 100. That amount represents PHP 1.00. Check the received source evidence before submission.",
+        "Select Record received withholding certificate and check Record saved. In Received withholding certificates, check SYN-CERT, SYN-PAYER, the period end and Amount PHP 1.00, Used PHP 0.00 and Remaining PHP 1.00. Reload and check the same row remains. Credit usage is a separate independently reviewed task."
+      ],
+      "result": "One received-certificate record is retained after reload with PHP 1.00 amount, zero recorded usage and PHP 1.00 remaining. The existing receivable and customer payment and withholding-credit allocations stay unchanged. The posted usage journal is a separate prerequisite; its evidence has not yet been linked to this certificate. These tasks record and link evidence against existing posted journals; they do not create another journal, allocate another customer payment, file a return or remit tax. Certificate and payer references are fictional. No legal eligibility or professional qualification is established. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Inbound Withholding Training, this account has Bookkeeper only and no ownership. A registered PHP 10.00 receivable, its existing posted customer receipt and its cash-payment and withholding-credit allocations, and a separately posted credit-usage journal are prerequisites. The receipt contains PHP 9.00 cash and a PHP 1.00 tax-credit asset debit. The receivable is already at zero open balance. The fictional certificate is recorded as evidence, not a new payment.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Record received withholding certificate",
+        "Link posted withholding credit usage",
+        "Received withholding certificates",
+        "Credit usage history",
+        "Recorded credit usage",
+        "Record saved."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "inbound-withholding-task-duplicate",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Recognize a duplicate received withholding certificate without adding another record",
+      "area": "Received withholding certificates and posted credit usage",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check Bookkeeper access and the existing certificate",
+        "Identify the repeated certificate reference",
+        "Read the duplicate refusal and review the original"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. In Statutory preparation, check that the existing SYN-CERT record for SYN-PAYER has PHP 1.00 amount, zero used and PHP 1.00 remaining.",
+        "In Record received withholding certificate, the illustrated repeat uses the same posted receipt, SYN-PAYER, SYN-CERT, period end and 100 minor units as the saved record. Check the repeated Certificate reference before interpreting this as a new piece of evidence.",
+        "Select Record received withholding certificate. Read The request conflicts with a saved record. Refresh before retrying. The repeated reference remains in the form. Check Received withholding certificates: only the original SYN-CERT remains, with its amount and unused balance unchanged. Refresh and review the original record rather than assuming another save."
+      ],
+      "result": "The repeated certificate reference is refused. The native register still has one SYN-PAYER / SYN-CERT record with PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining. No duplicate certificate, journal or payment allocation is created. These tasks record and link evidence against existing posted journals; they do not create another journal, allocate another customer payment, file a return or remit tax. Certificate and payer references are fictional. No legal eligibility or professional qualification is established. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Inbound Withholding Training, this account has Bookkeeper only and no ownership. A registered PHP 10.00 receivable, its existing posted customer receipt and its cash-payment and withholding-credit allocations, and a separately posted credit-usage journal are prerequisites. The receipt contains PHP 9.00 cash and a PHP 1.00 tax-credit asset debit. The receivable is already at zero open balance. The fictional certificate is recorded as evidence, not a new payment. The original SYN-PAYER / SYN-CERT record already exists and has no linked usage. This deliberate duplicate is a separate training outcome, not an instruction to record the evidence twice.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Record received withholding certificate",
+        "Link posted withholding credit usage",
+        "Received withholding certificates",
+        "Credit usage history",
+        "Recorded credit usage",
+        "Record saved."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "inbound-withholding-task-excess",
+      "persona": "statutory-reviewer",
+      "persona_name": "Statutory configuration reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Recognize withholding credit usage that exceeds the recorded balance",
+      "area": "Received withholding certificates and posted credit usage",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the independent reviewer and certificate balance",
+        "Inspect the deliberately excessive usage amount",
+        "Read the refusal and check unchanged credit evidence"
+      ],
+      "steps": [
+        "Check Finance approver only in Your access to this book, without ownership, using the separately designated reviewer. Open Statutory preparation. Check the existing SYN-CERT for SYN-PAYER has PHP 1.00 remaining and no linked usage.",
+        "In Link posted withholding credit usage, choose Received certificate SYN-CERT · SYN-PAYER. Enter the existing Posted usage journal ID, Tax-credit line position 2 and Credit used in minor units 101. The posted line credits the tax-credit asset by only 100 minor units, and the certificate has only 100 remaining. The public journal identifier is concealed.",
+        "Select Link posted withholding credit usage. Read Check the submitted fields, current status, and review requirements. The entered 101 remains visible. Check Received withholding certificates: Used stays PHP 0.00 and Remaining stays PHP 1.00, with no new usage history. This guide stops at rejection; use the separate valid-usage guide for a fresh checked submission."
+      ],
+      "result": "The excessive request creates no linked usage and leaves the certificate balance unchanged. The visible message is general; this controlled example separately establishes that 101 minor units exceeds both the 100-minor-unit certificate balance and posted line. No new posting or payment is made. These tasks record and link evidence against existing posted journals; they do not create another journal, allocate another customer payment, file a return or remit tax. Certificate and payer references are fictional. No legal eligibility or professional qualification is established. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Inbound Withholding Training, this nonowner has Finance approver only plus a separately recorded statutory-reviewer designation. Bookkeeper recorded the existing fictional certificate and prepared the posted journals separately. This reviewer is a different account from the certificate recorder. The designation and fictional qualification reference do not establish real professional or legal eligibility. The certificate has PHP 1.00 remaining, and the existing posted tax-credit credit line is also PHP 1.00. This deliberate 101-minor-unit request is separate from the valid 100-minor-unit task.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Record received withholding certificate",
+        "Link posted withholding credit usage",
+        "Received withholding certificates",
+        "Credit usage history",
+        "Recorded credit usage",
+        "Record saved."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "inbound-withholding-task-link",
+      "persona": "statutory-reviewer",
+      "persona_name": "Statutory configuration reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Link independently reviewed posted withholding credit usage",
+      "area": "Received withholding certificates and posted credit usage",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the independent reviewer and existing certificate",
+        "Prepare the checked posted credit usage",
+        "Link and check the retained usage history"
+      ],
+      "steps": [
+        "Check Finance approver only in Your access to this book, without ownership, with the separate reviewer designation. Open Statutory preparation and reload before the fresh valid submission. Check SYN-CERT for SYN-PAYER has PHP 1.00 remaining. The reviewer is different from the Bookkeeper who recorded the certificate.",
+        "In Link posted withholding credit usage, choose Received certificate SYN-CERT · SYN-PAYER. Enter the existing Posted usage journal ID, Tax-credit line position 2 and Credit used in minor units 100. Verify this is the posted credit line on the tax-credit asset account and that 100 minor units equals PHP 1.00. The public image conceals the journal identifier.",
+        "Select Link posted withholding credit usage and check Record saved. In Received withholding certificates, check Amount PHP 1.00, Used PHP 1.00 and Remaining PHP 0.00. Open Credit usage history and check Recorded credit usage shows PHP 1.00, Line 2 and Posted. Reload and check the same amount, used and remaining totals persist."
+      ],
+      "result": "One independently reviewed usage link is retained: PHP 1.00 used and PHP 0.00 remaining on the fictional certificate. Its history points to the existing posted journal credit on line 2. Journal records, the original receivable and its two allocations, original grants and reviewer designation stay unchanged. These tasks record and link evidence against existing posted journals; they do not create another journal, allocate another customer payment, file a return or remit tax. Certificate and payer references are fictional. No legal eligibility or professional qualification is established. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Inbound Withholding Training, this nonowner has Finance approver only plus a separately recorded statutory-reviewer designation. Bookkeeper recorded the existing fictional certificate and prepared the posted journals separately. This reviewer is a different account from the certificate recorder. The designation and fictional qualification reference do not establish real professional or legal eligibility. The existing SYN-CERT has PHP 1.00 remaining. Its separately posted usage journal already credits the tax-credit asset by PHP 1.00 on line 2. This guide links that posted evidence; it does not post the usage journal.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Record received withholding certificate",
+        "Link posted withholding credit usage",
+        "Received withholding certificates",
+        "Credit usage history",
+        "Recorded credit usage",
+        "Record saved."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

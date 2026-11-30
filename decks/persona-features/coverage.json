@@ -14490,6 +14490,98 @@
     "exported": true
   },
   {
+    "plan_key": "53ea8f7c47d24fef3334",
+    "id": "MHD-DCK-634",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Received withholding certificates and posted credit usage",
+    "feature": "Record received withholding certificate against a posted customer receipt",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0634-bookkeeper-record-received-withholding-certificate-against-a-posted-customer-receipt.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dd1243b0b6ab72f1331c",
+    "id": "MHD-DCK-635",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Received withholding certificates and posted credit usage",
+    "feature": "Recognize a duplicate received withholding certificate without adding another record",
+    "route": "/statutory",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0635-bookkeeper-recognize-a-duplicate-received-withholding-certificate-without-adding-another-rec.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3ed7f87e146051f4e681",
+    "id": "MHD-DCK-636",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Received withholding certificates and posted credit usage",
+    "feature": "Recognize withholding credit usage that exceeds the recorded balance",
+    "route": "/statutory",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0636-statutory-reviewer-recognize-withholding-credit-usage-that-exceeds-the-recorded-balance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0e3e27c5e4d681b6931d",
+    "id": "MHD-DCK-637",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Received withholding certificates and posted credit usage",
+    "feature": "Link independently reviewed posted withholding credit usage",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0637-statutory-reviewer-link-independently-reviewed-posted-withholding-credit-usage.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -38327,60 +38419,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "26e974b19c5a542a29f1",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link posted withholding credit usage",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1fdff3e2f9760938d355",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Record received withholding certificate",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
