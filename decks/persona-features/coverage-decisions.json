@@ -5273,6 +5273,44 @@
         "variant": "review"
       },
       "reason": "One actual My schedule review and eleven source candidates on the same generic notes page become one scoped routing and availability task. In the captured pure Professional plus reviewed-specialty booking configuration, My schedule offers the dedicated chart and omits Session notes; the generic notes URL returns the native unavailable page after reload, so none of its source form actions is offered or claimed successful. The offered chart opens for the same client and service without a clinical submission. Original candidate names and paths are retained here. Additional qualification/grant combinations remain unverified; dedicated-chart actions and client-history routes remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9cb03e081b0ce6b107ab",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Review your own retained session notes in Clinical history",
+        "variant": "review"
+      },
+      "reason": "The native Clinical history page entry is checked as one scoped own-note reading task: exact assigned client, actual Session notes section navigation, original and reasoned-addendum versions retained after reload, with no clinical POST during reading. Four prerequisite basic-note writes are separate existing tasks. Other document, signing, assessment, follow-up and another-author access actions are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9edc4bcbe68a9acb8886",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Review your own retained session notes in Clinical history",
+        "variant": "review"
+      },
+      "reason": "The native Clinical history page entry is checked as one scoped own-note reading task: exact assigned client, actual Session notes section navigation, original and reasoned-addendum versions retained after reload, with no clinical POST during reading. Four prerequisite basic-note writes are separate existing tasks. Other document, signing, assessment, follow-up and another-author access actions are not inferred."
     }
   ]
 }

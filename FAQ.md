@@ -713,6 +713,10 @@ The training request uses 101 minor units against only 100 remaining on the cert
 
 The [specialist routing guides](decks/04-persona-feature-library.md) show one scoped configuration: Professional staff access, a current reviewed specialty and a matching confirmed staff booking, without additional general clinical qualification or broad care access. **My schedule** offers **Neurological exam**, **Nutrition chart** or **Acupuncture chart**, depending on the specialist. **Session notes** is absent from the row. A saved generic notes URL returns **PAGE NOT FOUND / This page isn’t available**, including after reload. That general message does not prove the known appointment is missing. Return to **My schedule**, select the offered chart and match the client, service and time. Other grant combinations and chart editing or signing are separate, unverified tasks in these examples.
 
+## Does opening Session notes in Clinical history change the record?
+
+The [two own-note reading guides](decks/04-persona-feature-library.md) show a Counselor and a Coach selecting **Session notes** within **Client history sections**. Each reads an already saved original version and a later reasoned addendum, then reloads the unchanged record. The four prerequisite note saves are separate existing tasks. Opening this section does not save, finalize, correct or sign anything. Another professional’s record requires separate approved, time-limited access; these examples read only the captured author’s own note.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

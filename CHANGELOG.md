@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Own-note reading in Clinical history
+
+- Added two distinct Clinical history reading guides and fourteen reviewed synthetic captures, independently verified for Counselor and Coach. Each matches the assigned client, selects the actual Session notes section link and reads retained original/addendum versions after reload.
+- Exact Professional accounts have matching fictional verified qualifications and explicit active client care. Four basic-note submissions are separate prerequisites; the history read itself makes no clinical submission and preserves notes, appointment and grants. Other-author access and other document actions remain separate.
+- Mapped two raw Clinical history page entries into two checked read tasks. Existing basic-note guides are retained without duplication. Consolidations preserve 324 source entries across 258 checked tasks. The library has 639 checked decks and 2,010 reviewed captures; the 1,516-path plan retains 877 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Updated wiki front doors at commit [`4c90d00bfce6e851d9d5052bfac19711afabeaa3`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/4c90d00bfce6e851d9d5052bfac19711afabeaa3).
+
 ## 30 November 2026: Specialist schedule and chart routing
 
 - Added three scoped specialist routing guides with twenty-four independently captured and reviewed synthetic images. Each shows the actual appointment, unavailable generic notes destination and offered dedicated chart entry. No clinical editing or signing is claimed.

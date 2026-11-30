@@ -61,6 +61,16 @@ The **Counselor & In-House Counselor (`IHC`) Specialist** (`COUNSELOR` / `IHC_SP
 - Complete **Lab 05** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full IHC specifications in [Manual 05: ABC Bank IHC & Case Management](../manuals/05-ihc-and-case-management.md).
 
+## Read your own retained notes in Clinical history
+
+Two [short visual guides](../decks/04-persona-feature-library.md) independently capture **Counselor** and **Coach**. Each fictional account has **Professional** staff access, only its matching verified training qualification, an assigned appointment and explicitly active client care access. A separate prerequisite has already saved, revised, finalized and appended a reasoned correction to the author’s basic note. Those writes are covered by the existing basic-note guides.
+
+1. Open **Clinical history** for your assigned client. Match the client and brand beneath the heading.
+2. In **Client history sections**, select **Session notes**. This moves to the notes section within this client’s record. Find your own author card and check its current version.
+3. Read the original **Version 1** and the retained **Version 4** addendum, including its **Correction reason**. Reload and compare the same author, current version and wording.
+
+The checked read task makes no clinical submission and leaves notes, the appointment and grants unchanged. The earlier wording remains retained. Another professional’s note requires separate approved, time-limited access; the captured accounts read their own note only. Document editing/signing, assessments, disclosure follow-up, institutional charts and consultation completion remain separate tasks. Fictional qualifications and training setup do not establish real professional or legal eligibility.
+
 ---
 
 ← Previous: [Persona Guide 04: Psychologist & Psychometrician](04-psychologist-and-psychometrician.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 06: Specialty Clinicians (Neurologist, RND & CMA)](06-specialty-clinicians-neuro-rnd-cma.md) →

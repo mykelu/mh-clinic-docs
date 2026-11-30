@@ -14651,6 +14651,52 @@
     "exported": true
   },
   {
+    "plan_key": "6bcd950d550e6c743de8",
+    "id": "MHD-DCK-641",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Clinical history and retained own notes",
+    "feature": "Review your own retained session notes in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0641-counselor-review-your-own-retained-session-notes-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2a410a77962c4ee96fae",
+    "id": "MHD-DCK-642",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Clinical history and retained own notes",
+    "feature": "Review your own retained session notes in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0642-coach-review-your-own-retained-session-notes-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -26557,31 +26603,6 @@
     "exported": false
   },
   {
-    "plan_key": "9cb03e081b0ce6b107ab",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "a73b3abbf579ad27945b",
     "id": null,
     "persona": "ihc-professional",
@@ -35537,31 +35558,6 @@
     "area": "Professional and clinical work",
     "feature": "Group session addenda",
     "route": "/professional/clients/[clientId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9edc4bcbe68a9acb8886",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
