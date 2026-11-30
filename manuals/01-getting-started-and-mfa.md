@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Admin Curriculum](../training/03-admin-training-curriculum.md)
 >
-> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 ## 1. Sign-In Paths
 - **Staff & Clinician Sign-In (`/sign-in` & `/staff-password`):**
@@ -95,6 +95,24 @@ Existing company-wide scope and authenticator enrollment stay unchanged. The pub
 ![Connected workspaces screen stating that no destinations are available for the current Clinic access](../assets/screenshots/connected-workspaces-empty.png)
 
 *Synthetic operator-training capture, November 2026. If you expect a connected workspace, ask your Clinic administrator to verify your role and access to that destination. Signing in alone does not grant access.*
+
+## Checked HMO-only password and passkey access
+
+These examples use one existing verified **[health maintenance organization (HMO)](../GLOSSARY.md) scheduler** identity with one assigned contract, no staff role and no clinical qualification. This exact account is not required to enroll an authenticator for **[multi-factor authentication (MFA)](../GLOSSARY.md)**. Its behavior differs from the privileged staff examples above; another account with additional roles can have different requirements.
+
+1. At **HMO coordinator sign-in**, use **Sign in with email and password** privately. Check **Consultation requests** and the intended **HMO program**. Reload and check the same program. Opening `/mfa/setup` with this HMO return destination sends the authenticated account back to that workspace without a **Set up staff MFA** form. This direct-address boundary is not a pictured setup link or authenticator enrollment workflow.
+2. On **Staff passkeys**, use the actually offered **Sign out and verify again** button. It ends the old session and opens **Staff sign-in** with a return to Staff passkeys. Sign in privately with your password and check the returned page and **No passkeys added yet.** after reload. This account is not shown the privileged staff **Verify MFA again** link, and no authenticator code or MFA verification receipt is created.
+3. For registration, enter a recognizable **Passkey label**, select **Add a passkey** and complete your own device prompt. The checked synthetic example uses a virtual training authenticator labeled **Synthetic training laptop**. Check the native added message and saved list entry after reload.
+4. At a later sign-in with the HMO destination, select **Sign in with a passkey**. Check the same assigned program and retention after reload. The native session is recorded as a passkey session; it does not change the contract assignment or add a clinical qualification.
+5. To remove that saved training passkey, check the exact entry, select **Remove** and confirm the native prompt. This ends sessions created with that passkey and returns to sign-in. Sign in with your existing password, check **Staff passkeys** and **No passkeys added yet.**, then reload and check again. Password access and the existing HMO assignment remain.
+
+Device prompts, biometric/chooser screens and the removal confirmation dialog are not pictured. The confirmation is observed and accepted in the synthetic test. Filled passwords, setup secrets, QR codes, backup codes and verification codes are omitted from all public images. These tasks create no consultation request and do not cover onboarding, request/booking/billing work, authenticator enrollment, recovery, invalid credentials or real-device variants.
+
+- [Sign in to an assigned HMO workspace and check the setup boundary](../decks/persona-features/0676-hmo-scheduler-sign-in-to-an-assigned-hmo-workspace-and-check-the-setup-boundary.md)
+- [Verify an HMO passkey-management session by signing in again](../decks/persona-features/0677-hmo-scheduler-verify-an-hmo-passkey-management-session-by-signing-in-again.md)
+- [Add an HMO sign-in passkey](../decks/persona-features/0678-hmo-scheduler-add-an-hmo-sign-in-passkey.md)
+- [Use an HMO passkey to open the assigned program](../decks/persona-features/0679-hmo-scheduler-use-an-hmo-passkey-to-open-the-assigned-program.md)
+- [Remove an HMO passkey and confirm password access remains](../decks/persona-features/0680-hmo-scheduler-remove-an-hmo-passkey-and-confirm-password-access-remains.md)
 
 ---
 

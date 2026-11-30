@@ -16,7 +16,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-04` | Pagsisimula sa MH-Clinic Knowledge Base (Filipino / Taglish Draft — needs native-speaker review) | [`GETTING_STARTED_FIL.md`](GETTING_STARTED_FIL.md) | How-to guide | 2026-11-25 |
-| `MHD-MAN-01` | Manual 01: Getting Started, Authentication & Mandatory MFA | [`manuals/01-getting-started-and-mfa.md`](manuals/01-getting-started-and-mfa.md) | Reference | 2026-11-30 |
+| `MHD-MAN-01` | Manual 01: Getting Started, Authentication & Mandatory MFA | [`manuals/01-getting-started-and-mfa.md`](manuals/01-getting-started-and-mfa.md) | Reference | 2026-12-01 |
 | `MHD-MAN-02` | Manual 02: Scheduling, Waitlist & 7-Step Aventus HMO Operations | [`manuals/02-scheduling-and-hmo-operations.md`](manuals/02-scheduling-and-hmo-operations.md) | Reference | 2026-11-30 |
 | `MHD-MAN-03` | Manual 03: Clinical Workflows, 14-Domain MSE, `eRx` & Certificates | [`manuals/03-clinical-workflows-and-prescribing.md`](manuals/03-clinical-workflows-and-prescribing.md) | Reference | 2026-11-25 |
 | `MHD-MAN-04` | Manual 04: Psychological Assessments (`DSM-5-TR`), `Lifestyle Rx` & Specialty Tracks | [`manuals/04-assessments-and-specialty-tracks.md`](manuals/04-assessments-and-specialty-tracks.md) | Reference | 2026-11-25 |
@@ -42,7 +42,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-PER-13` | Persona Guide 13: Platform Administrator Clinical Review | [`personas/13-platform-administrator-clinical-review.md`](personas/13-platform-administrator-clinical-review.md) | How-to guide | 2026-11-30 |
 | `MHD-PER-14` | Persona Guide 14: Platform Company Administrator Access | [`personas/14-platform-company-administrator-access.md`](personas/14-platform-company-administrator-access.md) | How-to guide | 2026-12-01 |
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
-| `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-11-30 |
+| `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-12-01 |
 | `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-12-01 |
 | `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-12-01 |
 | `MHD-REF-04` | Accessibility Statement and Checklist | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) | Reference | 2026-11-25 |
@@ -731,6 +731,11 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-673` | Revoke a known company administrator grant with a reason — Platform administrator | [`decks/persona-features/0673-platform-administrator-revoke-a-known-company-administrator-grant-with-a-reason.md`](decks/persona-features/0673-platform-administrator-revoke-a-known-company-administrator-grant-with-a-reason.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-674` | Check reactivation unavailable when no eligible account is offered — Platform administrator | [`decks/persona-features/0674-platform-administrator-check-reactivation-unavailable-when-no-eligible-account-is-offered.md`](decks/persona-features/0674-platform-administrator-check-reactivation-unavailable-when-no-eligible-account-is-offered.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-675` | Read a recent company administrator revocation record — Platform administrator | [`decks/persona-features/0675-platform-administrator-read-a-recent-company-administrator-revocation-record.md`](decks/persona-features/0675-platform-administrator-read-a-recent-company-administrator-revocation-record.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-676` | Sign in to an assigned HMO workspace and check the setup boundary — HMO scheduler | [`decks/persona-features/0676-hmo-scheduler-sign-in-to-an-assigned-hmo-workspace-and-check-the-setup-boundary.md`](decks/persona-features/0676-hmo-scheduler-sign-in-to-an-assigned-hmo-workspace-and-check-the-setup-boundary.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-677` | Verify an HMO passkey-management session by signing in again — HMO scheduler | [`decks/persona-features/0677-hmo-scheduler-verify-an-hmo-passkey-management-session-by-signing-in-again.md`](decks/persona-features/0677-hmo-scheduler-verify-an-hmo-passkey-management-session-by-signing-in-again.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-678` | Add an HMO sign-in passkey — HMO scheduler | [`decks/persona-features/0678-hmo-scheduler-add-an-hmo-sign-in-passkey.md`](decks/persona-features/0678-hmo-scheduler-add-an-hmo-sign-in-passkey.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-679` | Use an HMO passkey to open the assigned program — HMO scheduler | [`decks/persona-features/0679-hmo-scheduler-use-an-hmo-passkey-to-open-the-assigned-program.md`](decks/persona-features/0679-hmo-scheduler-use-an-hmo-passkey-to-open-the-assigned-program.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-680` | Remove an HMO passkey and confirm password access remains — HMO scheduler | [`decks/persona-features/0680-hmo-scheduler-remove-an-hmo-passkey-and-confirm-password-access-remains.md`](decks/persona-features/0680-hmo-scheduler-remove-an-hmo-passkey-and-confirm-password-access-remains.md) | Explanation | 2026-12-01 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
 | `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-01 |

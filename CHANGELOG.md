@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: HMO-only password and passkey lifecycle
+
+- Added five HMO scheduler guides with thirty-one reviewed native captures: password destination/setup boundary, the actual offered sign-out/fresh-password check, and separate virtual passkey registration, sign-in and confirmed removal.
+- The exact identity has one assigned contract and no staff role or clinical qualification. Native authenticated-session checks confirm no required authenticator, no enrollment and no fabricated MFA receipt. The setup address returns to its assigned HMO workspace without a setup form. Additional-role accounts can differ.
+- Native registration retains the labeled credential after reload; native passkey sign-in creates a distinct recorded session and opens the same assigned program. Confirmed removal deletes that credential and revokes its passkey session. Native password access and the empty list remain after reload. Contract and grant stay unchanged, and clinical/HMO request writes are zero.
+- Device/biometric/chooser screens and the observed native removal dialog are not pictured. No onboarding, authenticator enrollment, recovery, invalid-credential, booking or billing behavior is inferred.
+- Mapped four raw authentication candidates into three actual HMO tasks; passkey sign-in and removal add two variants. Consolidations preserve 376 source entries across 277 checked tasks. The library has 677 checked decks and 2,270 reviewed captures; the 1,502-path plan retains 825 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive workflow coverage.
+- Updated the authentication manual, role-specific glossary definition, README/FAQ/register and wiki task entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Updated wiki front doors at commit [`7823d01`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/7823d01).
+
 ## 1 December 2026: Company administrator access and unavailable states
 
 - Added four Platform administrator guides and thirty-three reviewed native captures: unavailable initial grant, actual reasoned revocation of a prepared fictional company grant, unavailable reactivation and the native recent revocation-history disclosure.

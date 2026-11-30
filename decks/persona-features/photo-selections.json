@@ -66587,5 +66587,878 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-signin-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f0502b68e657041d2e2795c6f2c0bc7b460f5e99e31967f6d487e1e109510ad",
+    "alt": "HMO coordinator sign-in identifies the empty password-entry page; filled account details are omitted.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 1
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-password-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "Sign in with email and password is the native sign-in action.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 0
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ed67cc0edfdf320aeabe47bce06ed96739c2d46b75df2caad709eb36b7cffbe",
+    "alt": "Consultation requests is the native assigned HMO destination after password sign-in.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 0
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-program-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "802c61216ebdc74f0f63c9bff2dc91ff315d8150a6f357138ec3c89171e41819",
+    "alt": "HMO program shows the one fictional assigned payer and brand.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 2
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-retained-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ed67cc0edfdf320aeabe47bce06ed96739c2d46b75df2caad709eb36b7cffbe",
+    "alt": "The assigned workspace remains after reload.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 0
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-address-returned-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ed67cc0edfdf320aeabe47bce06ed96739c2d46b75df2caad709eb36b7cffbe",
+    "alt": "Opening the setup address returns this exact HMO account to Consultation requests without a setup form.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 3
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-setup-address-returned-program-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/hmo"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "802c61216ebdc74f0f63c9bff2dc91ff315d8150a6f357138ec3c89171e41819",
+    "alt": "The same assigned program remains after the setup-address boundary check.",
+    "guide_features": [
+      "Sign in to an assigned HMO workspace and check the setup boundary"
+    ],
+    "guide_steps": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": 0
+    },
+    "guide_phases": {
+      "Sign in to an assigned HMO workspace and check the setup boundary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-entry-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the starting management page.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 0
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-entry-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "00790fd4e99978563e78cc0d6b50337e451b2074b94aeea55790762dbbd4b745",
+    "alt": "Sign out and verify again is the actual fresh-session check offered to this HMO account.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 1
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-signin-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "The offered sign-out action returns to Staff sign-in; the old session is ended.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 0
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-password-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "The native password action signs in again privately using the offered return destination.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 2
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-result-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Native password sign-in returns to Staff passkeys with a new session.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 3
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-result-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The starting account still has No passkeys added yet; this identity check does not register one.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 0
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-identity-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available after reload of the fresh session.",
+    "guide_features": [
+      "Verify an HMO passkey-management session by signing in again"
+    ],
+    "guide_steps": {
+      "Verify an HMO passkey-management session by signing in again": 0
+    },
+    "guide_phases": {
+      "Verify an HMO passkey-management session by signing in again": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the registration workspace after a fresh sign-in.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 1
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The native starting list has No passkeys added yet.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 0
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-form-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Passkey label and Add a passkey form the native registration controls; the pictured label field is empty.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 2
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "The native success message confirms the passkey was added for staff sign-in.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 0
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "The saved Synthetic training laptop entry confirms the fictional training credential.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 3
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-register-retained-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "The same labeled passkey remains after reload.",
+    "guide_features": [
+      "Add an HMO sign-in passkey"
+    ],
+    "guide_steps": {
+      "Add an HMO sign-in passkey": 0
+    },
+    "guide_phases": {
+      "Add an HMO sign-in passkey": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-signin-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de6a4b0403c8b620ea416daa9ae1e06f42bb08e6b8bbaab802463611d3262ffb",
+    "alt": "Sign in with a passkey is the native action; the virtual device prompt is not pictured.",
+    "guide_features": [
+      "Use an HMO passkey to open the assigned program"
+    ],
+    "guide_steps": {
+      "Use an HMO passkey to open the assigned program": 1
+    },
+    "guide_phases": {
+      "Use an HMO passkey to open the assigned program": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-signin-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ed67cc0edfdf320aeabe47bce06ed96739c2d46b75df2caad709eb36b7cffbe",
+    "alt": "Native passkey authentication reaches Consultation requests.",
+    "guide_features": [
+      "Use an HMO passkey to open the assigned program"
+    ],
+    "guide_steps": {
+      "Use an HMO passkey to open the assigned program": 0
+    },
+    "guide_phases": {
+      "Use an HMO passkey to open the assigned program": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-signin-program-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "802c61216ebdc74f0f63c9bff2dc91ff315d8150a6f357138ec3c89171e41819",
+    "alt": "The same one assigned HMO program is selected after passkey sign-in.",
+    "guide_features": [
+      "Use an HMO passkey to open the assigned program"
+    ],
+    "guide_steps": {
+      "Use an HMO passkey to open the assigned program": 2
+    },
+    "guide_phases": {
+      "Use an HMO passkey to open the assigned program": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-signin-retained-workspace-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/hmo",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ed67cc0edfdf320aeabe47bce06ed96739c2d46b75df2caad709eb36b7cffbe",
+    "alt": "The assigned workspace remains after reload of the recorded passkey session.",
+    "guide_features": [
+      "Use an HMO passkey to open the assigned program"
+    ],
+    "guide_steps": {
+      "Use an HMO passkey to open the assigned program": 3
+    },
+    "guide_phases": {
+      "Use an HMO passkey to open the assigned program": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-list-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Check the exact Synthetic training laptop entry and its Remove button before confirming removal.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 1
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-signin-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Confirmed native removal ends this passkey session and returns to Staff sign-in; the confirmation dialog is not pictured.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 2
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-password-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0c309640846e4734c24696484333904f3ff20e97ff69fda6c922884c53eb22b9",
+    "alt": "The native password sign-in action remains available after passkey removal.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 0
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-result-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Password sign-in restores access to Staff passkeys after removal.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 0
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The native No passkeys added yet status confirms the saved list is empty.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 3
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "The same empty list remains after reload.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 0
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/hmo-auth-lifecycle-remove-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "hmo-scheduler",
+    "shared": false,
+    "capture_persona": "HMO-only scheduler with one fictional assigned contract, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available in the retained password session.",
+    "guide_features": [
+      "Remove an HMO passkey and confirm password access remains"
+    ],
+    "guide_steps": {
+      "Remove an HMO passkey and confirm password access remains": 0
+    },
+    "guide_phases": {
+      "Remove an HMO passkey and confirm password access remains": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

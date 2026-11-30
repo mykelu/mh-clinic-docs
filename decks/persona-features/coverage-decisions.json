@@ -5807,6 +5807,69 @@
         "variant": "review"
       },
       "reason": "The generic company-access page candidate becomes the actual exact-role unavailable-grant task. The native picker offers no eligible account and remains disabled with a reason filled and after reload/company reselection. Separate guides check actual reasoned revocation of a known prepared company grant, unavailable reactivation and the real native revocation-history disclosure. No successful initial grant or reactivation is inferred. Other grants remain unchanged. Account onboarding, recipient sign-in, resolved candidate eligibility and complete-history export remain separate tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6c3c9e13caea006914bc",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/hmo",
+        "feature": "Sign in to an assigned HMO workspace and check the setup boundary",
+        "variant": "review"
+      },
+      "reason": "Generic authentication candidates are mapped to the actual HMO-only account flow: no required authenticator or fabricated MFA receipt, direct setup-address return to the assigned workspace, actual offered sign-out/fresh-password recheck, and native virtual-passkey registration. Separate guides check passkey sign-in and confirmed removal/session revocation. One owned contract grant remains unchanged; clinical and HMO request writes are absent. Device prompts and authenticator enrollment are not pictured."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5cb0f761e42d2a9f1cd3",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Verify an HMO passkey-management session by signing in again",
+        "variant": "action"
+      },
+      "reason": "Generic authentication candidates are mapped to the actual HMO-only account flow: no required authenticator or fabricated MFA receipt, direct setup-address return to the assigned workspace, actual offered sign-out/fresh-password recheck, and native virtual-passkey registration. Separate guides check passkey sign-in and confirmed removal/session revocation. One owned contract grant remains unchanged; clinical and HMO request writes are absent. Device prompts and authenticator enrollment are not pictured."
+    },
+    {
+      "application": "Clinic",
+      "persona": "hmo-scheduler",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4a223e88081ff63be25f",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        },
+        {
+          "plan_key": "e96bfa10258adb45b2b9",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add an HMO sign-in passkey",
+        "variant": "action"
+      },
+      "reason": "Generic authentication candidates are mapped to the actual HMO-only account flow: no required authenticator or fabricated MFA receipt, direct setup-address return to the assigned workspace, actual offered sign-out/fresh-password recheck, and native virtual-passkey registration. Separate guides check passkey sign-in and confirmed removal/session revocation. One owned contract grant remains unchanged; clinical and HMO request writes are absent. Device prompts and authenticator enrollment are not pictured."
     }
   ]
 }

@@ -15456,6 +15456,121 @@
     "exported": true
   },
   {
+    "plan_key": "df852650fb335cbc18d2",
+    "id": "MHD-DCK-676",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO password access and passkey lifecycle",
+    "feature": "Sign in to an assigned HMO workspace and check the setup boundary",
+    "route": "/hmo",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0676-hmo-scheduler-sign-in-to-an-assigned-hmo-workspace-and-check-the-setup-boundary.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a2d61ca5797ee4ebc73f",
+    "id": "MHD-DCK-677",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO password access and passkey lifecycle",
+    "feature": "Verify an HMO passkey-management session by signing in again",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0677-hmo-scheduler-verify-an-hmo-passkey-management-session-by-signing-in-again.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d5eee15b52504cd9e3d1",
+    "id": "MHD-DCK-678",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO password access and passkey lifecycle",
+    "feature": "Add an HMO sign-in passkey",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0678-hmo-scheduler-add-an-hmo-sign-in-passkey.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dbdb91b480c9ea2d3e04",
+    "id": "MHD-DCK-679",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO password access and passkey lifecycle",
+    "feature": "Use an HMO passkey to open the assigned program",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0679-hmo-scheduler-use-an-hmo-passkey-to-open-the-assigned-program.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8bdfe54b558e84337535",
+    "id": "MHD-DCK-680",
+    "persona": "hmo-scheduler",
+    "persona_name": "HMO scheduler",
+    "application": "Clinic",
+    "area": "HMO password access and passkey lifecycle",
+    "feature": "Remove an HMO passkey and confirm password access remains",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0680-hmo-scheduler-remove-an-hmo-passkey-and-confirm-password-access-remains.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -21397,31 +21512,6 @@
     "exported": false
   },
   {
-    "plan_key": "4a223e88081ff63be25f",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ba357a509cd5737fd5b3",
     "id": null,
     "persona": "psychiatrist",
@@ -21615,33 +21705,6 @@
     "id": null,
     "persona": "case-manager",
     "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e96bfa10258adb45b2b9",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Add a passkey — Staff passkeys",
@@ -21865,31 +21928,6 @@
     "exported": false
   },
   {
-    "plan_key": "6c3c9e13caea006914bc",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f9d84ab0fb2a490b65d3",
     "id": null,
     "persona": "psychiatrist",
@@ -22069,31 +22107,6 @@
     "id": null,
     "persona": "case-manager",
     "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5cb0f761e42d2a9f1cd3",
-    "id": null,
-    "persona": "hmo-scheduler",
-    "persona_name": "HMO scheduler",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Verify your identity",

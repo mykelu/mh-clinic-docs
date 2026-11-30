@@ -781,6 +781,10 @@ The [checked reactivation boundary](personas/14-platform-company-administrator-a
 
 No. The [recent revocation-history guide](personas/14-platform-company-administrator-access.md#5-read-the-actual-recent-revocation-event) checks the event’s own account, company, action and reason; this is recent history, not a complete history export. Reload collapses the disclosure, and reopening leaves the inactive grant and recorded revocation unchanged.
 
+## Why does the HMO scheduler use Sign out and verify again instead of an authenticator check?
+
+The [checked HMO-only account](manuals/01-getting-started-and-mfa.md#checked-hmo-only-password-and-passkey-access) has one assigned contract and no privileged staff role. Its actual **Staff passkeys** page offers **Sign out and verify again**: it ends the current session and uses a fresh native password sign-in to return. No authenticator setup form or MFA verification receipt is demonstrated. Accounts with additional roles can differ. Passkey registration, sign-in and removal have separate short guides and a virtual training-device scope.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

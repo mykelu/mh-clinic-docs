@@ -36117,6 +36117,241 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "hmo-auth-lifecycle-setup",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own existing HMO scheduler identity, its one assigned contract and its saved training passkey where stated",
+      "application": "Clinic",
+      "route": "/hmo",
+      "feature": "Sign in to an assigned HMO workspace and check the setup boundary",
+      "area": "HMO password access and passkey lifecycle",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Sign in with the existing HMO account",
+        "Check the assigned HMO program",
+        "Check the authenticator setup boundary"
+      ],
+      "steps": [
+        "Open HMO coordinator sign-in with the intended HMO destination. Enter your own existing account details privately, then select Sign in with email and password. The pictures omit filled credentials. This example starts with an existing verified identity and assigned contract.",
+        "Check Consultation requests and the selected HMO program. The fictional payer and brand identify this account’s one assignment; the picker also has its placeholder. Reload and check the same workspace. No consultation request is created.",
+        "In this checked example, opening /mfa/setup with the HMO return destination sends the authenticated account back to Consultation requests and its assigned program. No Set up staff MFA form is offered. This address check is not a setup link or authenticator enrollment workflow."
+      ],
+      "result": "The native password sign-in reaches the assigned HMO workspace and survives reload. The setup address returns to that workspace without an authenticator setup form. This exact account has no authenticator enrollment or MFA verification receipt. Other account roles may have different requirements.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional health maintenance organization (HMO) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication (MFA). The direct setup-address check is a boundary example. It does not instruct this HMO-only account to enroll an authenticator.",
+      "ui_labels": [
+        "HMO coordinator sign-in",
+        "Staff sign-in",
+        "Sign in with email and password",
+        "Consultation requests",
+        "HMO program",
+        "Staff passkeys",
+        "Sign out and verify again",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Sign in with a passkey",
+        "Remove"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "hmo-auth-lifecycle-identity",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own existing HMO scheduler identity, its one assigned contract and its saved training passkey where stated",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Verify an HMO passkey-management session by signing in again",
+      "area": "HMO password access and passkey lifecycle",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the offered sign-out check",
+        "Sign in again with your own password",
+        "Check the returned Staff passkeys page"
+      ],
+      "steps": [
+        "Open Staff passkeys and select its offered Sign out and verify again button. This account is shown that button rather than Verify MFA again. The checked action ends its current session.",
+        "At Staff sign-in, enter your own email and password privately and select Sign in with email and password. Use the offered return destination. The pictures show only the empty sign-in page and action, never the filled password.",
+        "Check that Staff passkeys opens again and shows No passkeys added yet in this starting example. Reload and check the same page. This is a fresh password session, not an authenticator-code check or a passkey-registration action."
+      ],
+      "result": "The actual offered sign-out action ends the old session. Native password sign-in creates a different session and returns to Staff passkeys; the empty list remains after reload. No authenticator form or MFA verification receipt is created.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional health maintenance organization (HMO) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication (MFA). Use the actual button offered to this account. Other staff accounts can offer a different identity-check flow.",
+      "ui_labels": [
+        "HMO coordinator sign-in",
+        "Staff sign-in",
+        "Sign in with email and password",
+        "Consultation requests",
+        "HMO program",
+        "Staff passkeys",
+        "Sign out and verify again",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Sign in with a passkey",
+        "Remove"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "hmo-auth-lifecycle-register",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own existing HMO scheduler identity, its one assigned contract and its saved training passkey where stated",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add an HMO sign-in passkey",
+      "area": "HMO password access and passkey lifecycle",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the starting passkey list",
+        "Add a labeled training passkey",
+        "Check the saved passkey after reload"
+      ],
+      "steps": [
+        "After a fresh sign-in, open Staff passkeys and check No passkeys added yet. Confirm you are using your own intended account.",
+        "Enter a recognizable Passkey label and select Add a passkey. Complete the device or browser prompt on your own device. This synthetic example uses a virtual training authenticator; its device prompt is not pictured.",
+        "Check Passkey added. You can use it on the staff sign-in page. Check the saved Synthetic training laptop entry, then reload and check that it remains. Registration does not change this account’s assigned contract or create a consultation request."
+      ],
+      "result": "Native registration saves the account’s labeled passkey, and its list entry remains after reload. The virtual authenticator demonstrates the application flow; real hardware prompts, biometrics, device recovery and cross-device choices are not captured.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional health maintenance organization (HMO) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication (MFA). Synthetic training laptop is a fictional label. Device prompts vary and are not pictured; no authenticator-code enrollment is demonstrated.",
+      "ui_labels": [
+        "HMO coordinator sign-in",
+        "Staff sign-in",
+        "Sign in with email and password",
+        "Consultation requests",
+        "HMO program",
+        "Staff passkeys",
+        "Sign out and verify again",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Sign in with a passkey",
+        "Remove"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "hmo-auth-lifecycle-signin",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own existing HMO scheduler identity, its one assigned contract and its saved training passkey where stated",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Use an HMO passkey to open the assigned program",
+      "area": "HMO password access and passkey lifecycle",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose passkey sign-in",
+        "Check the assigned HMO destination",
+        "Reload and check the same workspace"
+      ],
+      "steps": [
+        "At HMO coordinator sign-in with the HMO return destination, select Sign in with a passkey. Complete your device or browser prompt. This example reuses the saved virtual training passkey; no device prompt is pictured.",
+        "Check Consultation requests and the selected HMO program. Confirm the fictional payer and brand match the same assigned contract used before passkey registration.",
+        "Reload and check the same HMO workspace. A successful sign-in does not create a consultation request, change the contract assignment or add a clinical qualification."
+      ],
+      "result": "Native passkey sign-in creates a distinct recorded passkey session for this account and opens the same assigned HMO program. The workspace remains after reload. This exact account has no authenticator enrollment or MFA verification receipt.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional health maintenance organization (HMO) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication (MFA). This example checks one saved virtual passkey and one assigned contract. Real-device selection, biometric screens and failed sign-in variants remain separate tasks.",
+      "ui_labels": [
+        "HMO coordinator sign-in",
+        "Staff sign-in",
+        "Sign in with email and password",
+        "Consultation requests",
+        "HMO program",
+        "Staff passkeys",
+        "Sign out and verify again",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Sign in with a passkey",
+        "Remove"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "hmo-auth-lifecycle-remove",
+      "persona": "hmo-scheduler",
+      "persona_name": "HMO scheduler",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own existing HMO scheduler identity, its one assigned contract and its saved training passkey where stated",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Remove an HMO passkey and confirm password access remains",
+      "area": "HMO password access and passkey lifecycle",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the intended saved passkey",
+        "Confirm removal and the ended passkey session",
+        "Sign in with your password and check the empty list"
+      ],
+      "steps": [
+        "While signed in with the training passkey, open Staff passkeys and check the exact Synthetic training laptop entry. Select its Remove button.",
+        "Confirm the native removal prompt only after checking the intended passkey. This example observes and accepts that prompt but does not picture it. Removal ends sessions created with that passkey and returns this account to Staff sign-in.",
+        "Sign in privately with your existing password and open Staff passkeys. Check No passkeys added yet, reload, and check the empty list again. The password sign-in also retains the same assigned HMO program."
+      ],
+      "result": "The account’s passkey is deleted and the session created with it is revoked. Native password access remains, and the empty passkey list survives reload. The HMO contract and grant remain unchanged; this is passkey removal, not deletion of the account or its assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional health maintenance organization (HMO) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication (MFA). The native confirmation dialog is observed but not pictured. Device-side credential cleanup, recovery and other saved credentials are not demonstrated.",
+      "ui_labels": [
+        "HMO coordinator sign-in",
+        "Staff sign-in",
+        "Sign in with email and password",
+        "Consultation requests",
+        "HMO program",
+        "Staff passkeys",
+        "Sign out and verify again",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Sign in with a passkey",
+        "Remove"
+      ],
+      "glossary_terms": [
+        "HMO",
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Visual Guide](VISUAL_GUIDE.md)
 >
-> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Audience:** All platform personas · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-01` · **Type:** Reference · **Audience:** All platform personas · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Terms used across the manuals, persona guides, training labs, and decks. Route paths match the application on `mh-clinic` `main` (`cf52f970`).
 
@@ -51,7 +51,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **MBC** | Measurement-based care: repeated scored instruments such as PHQ-9 and GAD-7. |
 | **MDT** | Multidisciplinary team coordination, managed as case episodes at `/case-manager/episodes`. |
 | **MedCert** | QR-verified medical or fit-to-work certificate. Public authenticity checks use `/verify/document/[token]`. |
-| **MFA** | Multi-factor authentication. Staff enroll TOTP or passkeys at `/mfa/setup`, `/mfa/passkeys`, and `/mfa/verify`. |
+| **MFA** | Multi-factor authentication. Required account roles use the offered authenticator setup and verification flows. Staff passkeys are managed separately at `/mfa/passkeys`; a passkey alone does not establish that every account has enrolled an authenticator. See [Getting Started](manuals/01-getting-started-and-mfa.md) for checked role-specific flows. |
 | **MSE** | Mental status examination. The 14-domain structured exam lives in `/professional/appointments/[appointmentId]/notes`. |
 | **PDF** | Portable Document Format, used for printable guides and uploaded evidence documents. A file’s format alone does not establish its authenticity. |
 | **PES** | Problem, etiology, and signs and symptoms. The nutrition chart requires this statement plus intervention and monitoring content before enabling its signing control. |
