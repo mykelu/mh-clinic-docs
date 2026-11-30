@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Standalone invitation recipient identity setup
+
+- Added five short guides and fourteen reviewed synthetic captures for missing links, local mismatches, successful account setup, separate sign-in/member-ID reading and known used-link rejection.
+- Fixed narrow-screen gallery filters so the long invitation-recipient persona label stays within the available width. The checked mobile path selects that persona and lists its fourteen captures.
+- The recipient remains without a book role or ownership. Successful identity setup does not automatically sign it in; separate sign-in has no assigned books. Reading the member ID still grants nothing. Synthetic-relay acceptance does not establish real inbox delivery.
+- Consolidated six role-labeled unauthenticated setup candidates into one neutral recipient task, retaining original persona labels for traceability. Four distinct recovery/continuity tasks remain separate. Consolidations cover 272 source entries and 239 tasks; the library has 611 checked decks and 1,865 reviewed captures. The 1,540-path plan retains 929 pending candidates.
+- Wiki front doors updated in commit `a89f3463ba529cf0438bd236c31933dc3cc1a5fa`.
+
 ## 30 November 2026: Standalone Finance administrator Clinic book settings
 
 - Added two exact-grant setting guides and eight reviewed synthetic captures. The standalone Finance administrator, without ownership, enables and disconnects this book’s Clinic access with retained reload states.

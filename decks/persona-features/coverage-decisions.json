@@ -4691,6 +4691,67 @@
         "variant": "action"
       },
       "reason": "Independent native standalone Finance administrator-only/no-ownership setting action, receipt and retained reload state. Original administrator and owner grants remain unchanged; no financial transaction. This sequence does not open or reverify a connected viewer."
+    },
+    {
+      "application": "Accounting",
+      "persona": "invitation-recipient",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ca4a1b809b96f2e20c11",
+          "persona": "book-owner",
+          "persona_name": "Accounting book owner",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        },
+        {
+          "plan_key": "9c0ee7e32714c0ec8080",
+          "persona": "finance-administrator",
+          "persona_name": "Accounting finance administrator",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        },
+        {
+          "plan_key": "82f21af5526b07d8a286",
+          "persona": "bookkeeper",
+          "persona_name": "Accounting bookkeeper",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        },
+        {
+          "plan_key": "576f2c64d58bfdbea2f0",
+          "persona": "finance-approver",
+          "persona_name": "Accounting finance approver",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        },
+        {
+          "plan_key": "5dafd7bdaf534175c2dd",
+          "persona": "auditor",
+          "persona_name": "Accounting auditor",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        },
+        {
+          "plan_key": "8696968802299b6ff285",
+          "persona": "payroll-operator",
+          "persona_name": "Payroll operator",
+          "route": "/accept-invitation",
+          "feature": "Set up your Accounting account",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/accept-invitation",
+        "feature": "Set up a standalone Accounting account from an invitation",
+        "variant": "action"
+      },
+      "reason": "Six role-labeled candidates refer to the same unauthenticated standalone invitation setup before any book role is granted. Native acceptance creates an identity without automatic sign-in; separate native sign-in has zero assigned books and cannot open the inviting book. A neutral unassigned invitation-recipient task therefore represents this shared identity step without asserting ownership or any future finance role. Source persona labels are retained in source_paths for traceability."
     }
   ]
 }

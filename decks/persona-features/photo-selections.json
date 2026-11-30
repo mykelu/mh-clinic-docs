@@ -54948,5 +54948,436 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-missing-entry-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "534b73b90e0cb9c0605b24673ebee4698e6ec7d242ecd695d6932f64b0844a85",
+    "alt": "The native standalone invitation destination is open without a link; no recipient is authenticated.",
+    "guide_features": [
+      "Recover when an Accounting invitation link is missing"
+    ],
+    "guide_steps": {
+      "Recover when an Accounting invitation link is missing": 1
+    },
+    "guide_phases": {
+      "Recover when an Accounting invitation link is missing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-missing-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "528d3f1316f5c6561dd21af2538a634a163b848cd083b6d2fa92c24828938a4b",
+    "alt": "Without an invitation link, the native page says Open the invitation link in your email. The password form is hidden.",
+    "guide_features": [
+      "Recover when an Accounting invitation link is missing"
+    ],
+    "guide_steps": {
+      "Recover when an Accounting invitation link is missing": 2
+    },
+    "guide_phases": {
+      "Recover when an Accounting invitation link is missing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-missing-sign-in-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a19a247445465fc59fa2123fab8265ee0f47c370bf19ccf768f605ae21d3a4bb",
+    "alt": "Go to Accounting sign-in opens the native sign-in page without creating an account or authenticating the recipient.",
+    "guide_features": [
+      "Recover when an Accounting invitation link is missing"
+    ],
+    "guide_steps": {
+      "Recover when an Accounting invitation link is missing": 3
+    },
+    "guide_phases": {
+      "Recover when an Accounting invitation link is missing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-entry-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c18924131674e065755fcc82e7abb41c498a6bc17cfaea2f0ec9dc9a01848fe",
+    "alt": "The native valid fictional invitation offers the two password fields and Set password. No book role is implied.",
+    "guide_features": [
+      "Set up a standalone Accounting account from an invitation",
+      "Correct mismatched invitation passwords before account setup"
+    ],
+    "guide_steps": {
+      "Set up a standalone Accounting account from an invitation": 1,
+      "Correct mismatched invitation passwords before account setup": 1
+    },
+    "guide_phases": {
+      "Set up a standalone Accounting account from an invitation": [
+        "entry"
+      ],
+      "Correct mismatched invitation passwords before account setup": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-mismatch-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fec51eff3157243df4c0ff0adf676665c8e5d656a1146f24fdb56bf174570bb5",
+    "alt": "The recipient prepares different concealed password values to illustrate local mismatch handling.",
+    "guide_features": [
+      "Correct mismatched invitation passwords before account setup"
+    ],
+    "guide_steps": {
+      "Correct mismatched invitation passwords before account setup": 0
+    },
+    "guide_phases": {
+      "Correct mismatched invitation passwords before account setup": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-mismatch-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a60b635c8d6dc91203c212af6f6745a3881ffb212d913b3c6cdf6d890527d9aa",
+    "alt": "The native valid-invitation page reports The passwords must match. No acceptance request was sent.",
+    "guide_features": [
+      "Correct mismatched invitation passwords before account setup"
+    ],
+    "guide_steps": {
+      "Correct mismatched invitation passwords before account setup": 2
+    },
+    "guide_phases": {
+      "Correct mismatched invitation passwords before account setup": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-matching-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fec51eff3157243df4c0ff0adf676665c8e5d656a1146f24fdb56bf174570bb5",
+    "alt": "The recipient corrects the two concealed password values to match. No acceptance request has yet been sent.",
+    "guide_features": [
+      "Set up a standalone Accounting account from an invitation",
+      "Correct mismatched invitation passwords before account setup"
+    ],
+    "guide_steps": {
+      "Set up a standalone Accounting account from an invitation": 2,
+      "Correct mismatched invitation passwords before account setup": 3
+    },
+    "guide_phases": {
+      "Set up a standalone Accounting account from an invitation": [
+        "form"
+      ],
+      "Correct mismatched invitation passwords before account setup": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-account-created-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9b78211904bc0679c06e3cfbd5bf6c4db5fc22185092a3d8deab1e5977732bda",
+    "alt": "After explicit native acceptance, Account created instructs the recipient to sign in and later share its Accounting member ID; the form is hidden.",
+    "guide_features": [
+      "Set up a standalone Accounting account from an invitation",
+      "Sign in after invitation setup and read your Accounting member ID"
+    ],
+    "guide_steps": {
+      "Set up a standalone Accounting account from an invitation": 3,
+      "Sign in after invitation setup and read your Accounting member ID": 0
+    },
+    "guide_phases": {
+      "Set up a standalone Accounting account from an invitation": [
+        "action",
+        "result"
+      ],
+      "Sign in after invitation setup and read your Accounting member ID": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-sign-in-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ecdc6e4816c4270c0b6cf3d58fccba394bddf71d77ac7fc68eb690cb826cae6b",
+    "alt": "The newly created fictional recipient prepares a separate standalone sign-in; the password is concealed.",
+    "guide_features": [
+      "Sign in after invitation setup and read your Accounting member ID"
+    ],
+    "guide_steps": {
+      "Sign in after invitation setup and read your Accounting member ID": 1
+    },
+    "guide_phases": {
+      "Sign in after invitation setup and read your Accounting member ID": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-no-books-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a5befaadd1f169b8e78933f26095cdafd1813fed2cee759075f73f77af243193",
+    "alt": "After successful separate native sign-in, the recipient has no assigned books. Invitation acceptance did not grant access.",
+    "guide_features": [
+      "Sign in after invitation setup and read your Accounting member ID",
+      "Set up a standalone Accounting account from an invitation"
+    ],
+    "guide_steps": {
+      "Sign in after invitation setup and read your Accounting member ID": 2,
+      "Set up a standalone Accounting account from an invitation": 0
+    },
+    "guide_phases": {
+      "Sign in after invitation setup and read your Accounting member ID": [
+        "form"
+      ],
+      "Set up a standalone Accounting account from an invitation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-recipient-member-id-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "78b121858c86a989f2558d6b1a6451728266ab7ad7b1c2a20421373e73ef7ecf",
+    "alt": "The signed-in unassigned recipient reads Show my Accounting member ID. The ID is concealed; this read grants no book role.",
+    "guide_features": [
+      "Sign in after invitation setup and read your Accounting member ID"
+    ],
+    "guide_steps": {
+      "Sign in after invitation setup and read your Accounting member ID": 3
+    },
+    "guide_phases": {
+      "Sign in after invitation setup and read your Accounting member ID": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-used-entry-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c18924131674e065755fcc82e7abb41c498a6bc17cfaea2f0ec9dc9a01848fe",
+    "alt": "The already-used invitation still shows the native setup form before repeated submission; form visibility does not prove usability.",
+    "guide_features": [
+      "Recognize rejection of an already-used Accounting invitation"
+    ],
+    "guide_steps": {
+      "Recognize rejection of an already-used Accounting invitation": 1
+    },
+    "guide_phases": {
+      "Recognize rejection of an already-used Accounting invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-used-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fec51eff3157243df4c0ff0adf676665c8e5d656a1146f24fdb56bf174570bb5",
+    "alt": "The recipient deliberately prepares a repeated acceptance using the already-used invitation; password values are concealed.",
+    "guide_features": [
+      "Recognize rejection of an already-used Accounting invitation"
+    ],
+    "guide_steps": {
+      "Recognize rejection of an already-used Accounting invitation": 2
+    },
+    "guide_phases": {
+      "Recognize rejection of an already-used Accounting invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-invitation-recipient-used-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/accept-invitation",
+    "guide_routes": [
+      "/accept-invitation",
+      "/"
+    ],
+    "persona": "invitation-recipient",
+    "shared": false,
+    "capture_persona": "Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1531baf45163d70992d753f8edc9a4893861ed948cac49418dfef9348442e353",
+    "alt": "The native repeated acceptance returns the generic could-not-accept message. This known sequence used the link once already; the sign-in link remains available.",
+    "guide_features": [
+      "Recognize rejection of an already-used Accounting invitation"
+    ],
+    "guide_steps": {
+      "Recognize rejection of an already-used Accounting invitation": 3
+    },
+    "guide_phases": {
+      "Recognize rejection of an already-used Accounting invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -641,6 +641,22 @@ The owner guide confirms connected access is off, the checked separate Payroll o
 
 The [two Finance administrator setting guides](decks/04-persona-feature-library.md) use an account with Finance administrator only and no ownership. **Allow approved Clinic mappings** and **Disconnect Clinic access** each return the expected state and retain it after reload, without changing original book grants. These setting guides do not open a connected viewer or illustrate Clinic source-side approval; the separate owner disconnect guide contains the checked viewer outcome.
 
+## Does accepting an Accounting invitation assign a book role?
+
+No. The [invitation-recipient guides](decks/04-persona-feature-library.md) create a standalone identity, then require a separate sign-in. The checked recipient has no assigned books and cannot open the inviting book; **Show my Accounting member ID** also grants nothing, so the intended administrator must make a separate explicit role grant.
+
+## What if the Accounting invitation password fields do not match?
+
+The [mismatch guide](decks/04-persona-feature-library.md) shows **The passwords must match.** No acceptance request is sent in that state. Correct the confirmation to match, then review before explicitly submitting **Set password**; matching the inputs alone does not create the account.
+
+## Why can I still see the form when an Accounting invitation was already used?
+
+Form visibility does not establish that the invitation remains usable. The [known used-link guide](decks/04-persona-feature-library.md) shows the generic rejection after a repeated acceptance; it does not illustrate expired or revoked invitations. **Go to Accounting sign-in** is available for the account created earlier.
+
+## What should I do if I opened Accounting account setup without an invitation link?
+
+The [missing-link guide](decks/04-persona-feature-library.md) shows **Open the invitation link in your email.**, with the password form hidden and no acceptance request. **Go to Accounting sign-in** opens the sign-in page without creating an account or signing you in. Real inbox delivery is not established by these synthetic examples.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

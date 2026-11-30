@@ -13938,6 +13938,121 @@
     "exported": true
   },
   {
+    "plan_key": "f4428450953964867214",
+    "id": "MHD-DCK-610",
+    "persona": "invitation-recipient",
+    "persona_name": "Accounting invitation recipient (no book role)",
+    "application": "Accounting",
+    "area": "Standalone invitation recipient account setup",
+    "feature": "Set up a standalone Accounting account from an invitation",
+    "route": "/accept-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0610-invitation-recipient-set-up-a-standalone-accounting-account-from-an-invitation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9248e0ebeda4e24ffdcc",
+    "id": "MHD-DCK-611",
+    "persona": "invitation-recipient",
+    "persona_name": "Accounting invitation recipient (no book role)",
+    "application": "Accounting",
+    "area": "Standalone invitation recipient account setup",
+    "feature": "Recover when an Accounting invitation link is missing",
+    "route": "/accept-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0611-invitation-recipient-recover-when-an-accounting-invitation-link-is-missing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "81748c8445f300f697de",
+    "id": "MHD-DCK-612",
+    "persona": "invitation-recipient",
+    "persona_name": "Accounting invitation recipient (no book role)",
+    "application": "Accounting",
+    "area": "Standalone invitation recipient account setup",
+    "feature": "Correct mismatched invitation passwords before account setup",
+    "route": "/accept-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0612-invitation-recipient-correct-mismatched-invitation-passwords-before-account-setup.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "da688981676fb10403e1",
+    "id": "MHD-DCK-613",
+    "persona": "invitation-recipient",
+    "persona_name": "Accounting invitation recipient (no book role)",
+    "application": "Accounting",
+    "area": "Standalone invitation recipient account setup",
+    "feature": "Sign in after invitation setup and read your Accounting member ID",
+    "route": "/",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0613-invitation-recipient-sign-in-after-invitation-setup-and-read-your-accounting-member-id.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a9879a5b8ebae60f4207",
+    "id": "MHD-DCK-614",
+    "persona": "invitation-recipient",
+    "persona_name": "Accounting invitation recipient (no book role)",
+    "application": "Accounting",
+    "area": "Standalone invitation recipient account setup",
+    "feature": "Recognize rejection of an already-used Accounting invitation",
+    "route": "/accept-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/0614-invitation-recipient-recognize-rejection-of-an-already-used-accounting-invitation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -37770,156 +37885,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ca4a1b809b96f2e20c11",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9c0ee7e32714c0ec8080",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "82f21af5526b07d8a286",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "576f2c64d58bfdbea2f0",
-    "id": null,
-    "persona": "finance-approver",
-    "persona_name": "Accounting finance approver",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5dafd7bdaf534175c2dd",
-    "id": null,
-    "persona": "auditor",
-    "persona_name": "Accounting auditor",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8696968802299b6ff285",
-    "id": null,
-    "persona": "payroll-operator",
-    "persona_name": "Payroll operator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Set up your Accounting account",
-    "route": "/accept-invitation",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

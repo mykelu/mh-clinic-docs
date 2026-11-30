@@ -160,6 +160,11 @@
       "Psychometrician",
       "personas/04-psychologist-and-psychometrician.md",
       "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks"
+    ],
+    "invitation-recipient": [
+      "Accounting invitation recipient (no book role)",
+      "manuals/08-accounting-invoicing-and-payouts.md",
+      "your own fictional standalone invitation and account; no assigned book role"
     ]
   },
   "decks": [
@@ -33313,6 +33318,211 @@
         "Connected Clinic access",
         "Allow approved Clinic mappings",
         "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "invitation-recipient-task-setup",
+      "persona": "invitation-recipient",
+      "persona_name": "Accounting invitation recipient (no book role)",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your own fictional standalone invitation and newly created identity, without any assigned book or ownership",
+      "application": "Accounting",
+      "route": "/accept-invitation",
+      "feature": "Set up a standalone Accounting account from an invitation",
+      "area": "Standalone invitation recipient account setup",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open your own valid fictional invitation",
+        "Choose and confirm the same password",
+        "Set the password and read the account-created instruction"
+      ],
+      "steps": [
+        "Open the valid invitation link prepared for synthetic-invitation-recipient@example.test in this fictional exercise. Set up your Accounting account shows Choose a password and Confirm your password. The example begins at the destination page; a real inbox is not illustrated.",
+        "Enter your own intended password in both fields. The form requires 15–128 characters. This matching preparation has not yet sent an acceptance request; concealed training values cannot be copied from the image.",
+        "Select Set password. Read Account created. Sign in, then share your Accounting member ID with your administrator. The form is hidden after success. Follow the separate sign-in and member-ID guide for the next step."
+      ],
+      "result": "The standalone identity is created successfully. This does not automatically sign the recipient in, grant a book role or provide access to the inviting book. The original book grants remain unchanged. Account setup establishes no ownership or finance permissions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "These synthetic examples use a standalone invitation accepted by a synthetic email relay. Real inbox delivery is not established. The recipient has no assigned book role or ownership. Invitation acceptance creates an identity; a later explicit book-role grant is a separate task. No usable invitation link, token, password or full member ID is published.",
+      "ui_labels": [
+        "Set up your Accounting account",
+        "Choose a password",
+        "Confirm your password",
+        "Set password",
+        "Go to Accounting sign-in",
+        "Email address",
+        "Password",
+        "Sign in",
+        "Show my Accounting member ID"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "invitation-recipient-task-missing",
+      "persona": "invitation-recipient",
+      "persona_name": "Accounting invitation recipient (no book role)",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your own fictional standalone invitation and newly created identity, without any assigned book or ownership",
+      "application": "Accounting",
+      "route": "/accept-invitation",
+      "feature": "Recover when an Accounting invitation link is missing",
+      "area": "Standalone invitation recipient account setup",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the standalone setup destination",
+        "Read why the password form is unavailable",
+        "Return to sign-in or obtain your own intended invitation"
+      ],
+      "steps": [
+        "Open the standalone Set up your Accounting account destination without an invitation link. This example has no invitation token and no signed-in recipient.",
+        "Read Open the invitation link in your email. The password form is hidden, so this page cannot submit invitation acceptance in the checked state. Use only the intended recipient’s valid invitation.",
+        "Go to Accounting sign-in opens the sign-in page. This navigation does not create an account or sign you in. If you are setting up a new account, return through your own valid invitation instead."
+      ],
+      "result": "No acceptance request is sent without a link. Returning to sign-in is a navigation outcome only; account creation, authentication and book-role assignment are separate. The synthetic example does not verify real inbox delivery.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "These synthetic examples use a standalone invitation accepted by a synthetic email relay. Real inbox delivery is not established. The recipient has no assigned book role or ownership. Invitation acceptance creates an identity; a later explicit book-role grant is a separate task. No usable invitation link, token, password or full member ID is published.",
+      "ui_labels": [
+        "Set up your Accounting account",
+        "Choose a password",
+        "Confirm your password",
+        "Set password",
+        "Go to Accounting sign-in",
+        "Email address",
+        "Password",
+        "Sign in",
+        "Show my Accounting member ID"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "invitation-recipient-task-mismatch",
+      "persona": "invitation-recipient",
+      "persona_name": "Accounting invitation recipient (no book role)",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your own fictional standalone invitation and newly created identity, without any assigned book or ownership",
+      "application": "Accounting",
+      "route": "/accept-invitation",
+      "feature": "Correct mismatched invitation passwords before account setup",
+      "area": "Standalone invitation recipient account setup",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start with your valid invitation form",
+        "Read the local password mismatch",
+        "Match the confirmation before submitting again"
+      ],
+      "steps": [
+        "Open your own valid fictional invitation so Choose a password and Confirm your password are available. The password inputs are concealed in the illustration.",
+        "For this training boundary, enter different values and select Set password. Read The passwords must match. This feedback is local: no acceptance request is sent and no account is created by the mismatch.",
+        "Correct Confirm your password to match Choose a password. Matching the fields alone still sends no request. Review the values before selecting Set password; the separate setup guide shows the later explicit successful submission."
+      ],
+      "result": "The mismatch is corrected locally without creating an account or sending acceptance. An explicit successful Set password submission is still needed. These images do not disclose a password and do not establish a book role.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "These synthetic examples use a standalone invitation accepted by a synthetic email relay. Real inbox delivery is not established. The recipient has no assigned book role or ownership. Invitation acceptance creates an identity; a later explicit book-role grant is a separate task. No usable invitation link, token, password or full member ID is published.",
+      "ui_labels": [
+        "Set up your Accounting account",
+        "Choose a password",
+        "Confirm your password",
+        "Set password",
+        "Go to Accounting sign-in",
+        "Email address",
+        "Password",
+        "Sign in",
+        "Show my Accounting member ID"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "invitation-recipient-task-signin",
+      "persona": "invitation-recipient",
+      "persona_name": "Accounting invitation recipient (no book role)",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your own fictional standalone invitation and newly created identity, without any assigned book or ownership",
+      "application": "Accounting",
+      "route": "/",
+      "feature": "Sign in after invitation setup and read your Accounting member ID",
+      "area": "Standalone invitation recipient account setup",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Prepare the separate standalone sign-in",
+        "Confirm that the new account has no assigned books",
+        "Read the member ID to share with the intended administrator"
+      ],
+      "steps": [
+        "After the separate Account created instruction, select Go to Accounting sign-in. Enter synthetic-invitation-recipient@example.test and the password you just set in Email address and Password, then select Sign in. Passwords remain concealed.",
+        "Read No books are assigned to this account. The native sign-in succeeded, but the new recipient still cannot open the inviting book. Do not infer a book role or ownership from having an account.",
+        "Select Show my Accounting member ID. Read the instruction to share that ID with your book administrator. Use your own actual intended ID in an authorized exercise; the illustration conceals it. Reading the ID still leaves this account without assigned books."
+      ],
+      "result": "The new standalone identity signs in and reads its member ID, with zero assigned books. Account setup and member-ID reading grant no role or ownership. A separate authorized administrator must explicitly grant the intended book role. This guide does not create another organization or perform that grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "These synthetic examples use a standalone invitation accepted by a synthetic email relay. Real inbox delivery is not established. The recipient has no assigned book role or ownership. Invitation acceptance creates an identity; a later explicit book-role grant is a separate task. No usable invitation link, token, password or full member ID is published.",
+      "ui_labels": [
+        "Set up your Accounting account",
+        "Choose a password",
+        "Confirm your password",
+        "Set password",
+        "Go to Accounting sign-in",
+        "Email address",
+        "Password",
+        "Sign in",
+        "Show my Accounting member ID"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "invitation-recipient-task-used",
+      "persona": "invitation-recipient",
+      "persona_name": "Accounting invitation recipient (no book role)",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "your own fictional standalone invitation and newly created identity, without any assigned book or ownership",
+      "application": "Accounting",
+      "route": "/accept-invitation",
+      "feature": "Recognize rejection of an already-used Accounting invitation",
+      "area": "Standalone invitation recipient account setup",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the same invitation after its successful acceptance",
+        "Prepare the form without assuming the link is still usable",
+        "Read the rejection and use the existing account’s sign-in path"
+      ],
+      "steps": [
+        "In this known fictional sequence, the same invitation has already created the recipient’s account once. Opening it again still displays the setup form; a visible form does not establish that the invitation remains usable.",
+        "Enter matching Choose a password and Confirm your password values, then select Set password. This deliberately repeated submission illustrates the used-link boundary.",
+        "Read Could not accept this invitation. Ask your Accounting administrator for help. The message itself is generic; the checked sequence identifies this link as already used. Go to Accounting sign-in is available for the account created earlier."
+      ],
+      "result": "The repeated acceptance is rejected and does not sign this new browser session in. This guide illustrates an already-used link, not an expired or revoked-link case. The existing recipient’s book access remains unassigned, and the inviting book’s grants stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "These synthetic examples use a standalone invitation accepted by a synthetic email relay. Real inbox delivery is not established. The recipient has no assigned book role or ownership. Invitation acceptance creates an identity; a later explicit book-role grant is a separate task. No usable invitation link, token, password or full member ID is published.",
+      "ui_labels": [
+        "Set up your Accounting account",
+        "Choose a password",
+        "Confirm your password",
+        "Set password",
+        "Go to Accounting sign-in",
+        "Email address",
+        "Password",
+        "Sign in",
+        "Show my Accounting member ID"
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
