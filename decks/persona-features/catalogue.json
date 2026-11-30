@@ -33849,6 +33849,216 @@
         "Customer relationship management"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-authority-task-timing",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Authority Training book with the exact named grant",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Recognize reviewer-only timing decisions as Bookkeeper",
+      "area": "Statement review and closed-period access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check Bookkeeper access",
+        "Select the existing open statement",
+        "Recognize the timing-review boundary"
+      ],
+      "steps": [
+        "In Synthetic Controls Authority Training, check Bookkeeper only in Your access to this book, without ownership. Open Reconciliation and close for this book.",
+        "In Statement, select the existing Synthetic authority bank statement for the illustrated date. This is an imported open record, not an empty statement list. Check the selected date range before reading the detail.",
+        "Read the zero opening and closing balances and No movements on this statement. This exact Bookkeeper has preparation access but no timing-review control: Record timing decision is not offered. Reload retains the same selected open statement. Ask the authorized reviewer to handle a separate timing decision when one is needed."
+      ],
+      "result": "The selected open zero-movement statement remains unchanged after inspection and reload. Bookkeeper preparation access does not establish reviewer authority. This guide neither records timing evidence nor demonstrates eligibility for a particular outstanding posted movement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional book has a configured bank account and an already imported, open statement with zero movements. This is Bookkeeper only, without ownership. Import is a prerequisite; this guide does not record an outstanding movement or perform reconciliation.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Statement",
+        "Record timing decision",
+        "Chart and journals",
+        "Accounting period",
+        "Closed · posting is locked",
+        "Recovery passphrase",
+        "Download encrypted close pack",
+        "Encrypted close pack ready."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-authority-task-fa-period",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Authority Training book with the exact named grant",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Recognize ledger access needed before period-status changes as Finance administrator",
+      "area": "Statement review and closed-period access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact account grant",
+        "Open the intended controls link and read the response",
+        "Stop and have the task access reviewed"
+      ],
+      "steps": [
+        "In Synthetic Controls Authority Training, check Finance administrator only in Your access to this book, without ownership.",
+        "Open the saved Reconciliation and close link for this book and its configured closed period. Read Accounting record not found or unavailable for this action. The controls workspace does not open, so there is no available period status form in this view.",
+        "Reload and check that the same unavailable response remains. Do not interpret this as a successful period status action. Ask the authorized book administrator to review the access required for the intended task. The original account grant is retained; no period is reopened or changed here."
+      ],
+      "result": "This Finance administrator-only account cannot load the controls workspace for the known closed period. No period-status action is offered or submitted, and the configured period stays closed. Opening a period in Chart and journals is a separate configuration task; it does not prove that this view can close or reopen it.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional book and an ended, closed accounting period are prerequisites prepared separately by an authorized user. This example checks Finance administrator only, without ownership. Another reader separately verifies that the period exists and is closed; the unavailable page must not be interpreted as an empty or missing period. Accounts with additional grants are outside this example.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Statement",
+        "Record timing decision",
+        "Chart and journals",
+        "Accounting period",
+        "Closed · posting is locked",
+        "Recovery passphrase",
+        "Download encrypted close pack",
+        "Encrypted close pack ready."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-authority-task-owner-pack",
+      "persona": "book-owner",
+      "persona_name": "Accounting book owner",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Authority Training book with the exact named grant",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Recognize close-pack access needed as Organization owner",
+      "area": "Statement review and closed-period access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact account grant",
+        "Open the intended controls link and read the response",
+        "Stop and have the task access reviewed"
+      ],
+      "steps": [
+        "In Synthetic Controls Authority Training, check Organization owner only in Your access to this book, without an additional explicit book role.",
+        "Open the saved Reconciliation and close link for this book and its configured closed period. Read Accounting record not found or unavailable for this action. The controls workspace does not open, so there is no available close-pack export form in this view.",
+        "Reload and check that the same unavailable response remains. Do not interpret this as a successful close-pack export action. Ask the authorized book administrator to review the access required for the intended task. The original account grant is retained; no period is reopened or changed here."
+      ],
+      "result": "This Organization owner-only account cannot load the controls workspace for the known closed period. A separately checked export request for this exact record is also refused. No pack download is claimed for this account, and the original grant and period state remain unchanged. Ownership or configuration access alone does not establish export access.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional book and an ended, closed accounting period are prerequisites prepared separately by an authorized user. This example checks Organization owner only, without an additional explicit book role. Another reader separately verifies that the period exists and is closed; the unavailable page must not be interpreted as an empty or missing period. Accounts with additional grants are outside this example.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Statement",
+        "Record timing decision",
+        "Chart and journals",
+        "Accounting period",
+        "Closed · posting is locked",
+        "Recovery passphrase",
+        "Download encrypted close pack",
+        "Encrypted close pack ready."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-authority-task-fa-pack",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Authority Training book with the exact named grant",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Recognize close-pack access needed as Finance administrator",
+      "area": "Statement review and closed-period access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the exact account grant",
+        "Open the intended controls link and read the response",
+        "Stop and have the task access reviewed"
+      ],
+      "steps": [
+        "In Synthetic Controls Authority Training, check Finance administrator only in Your access to this book, without ownership.",
+        "Open the saved Reconciliation and close link for this book and its configured closed period. Read Accounting record not found or unavailable for this action. The controls workspace does not open, so there is no available close-pack export form in this view.",
+        "Reload and check that the same unavailable response remains. Do not interpret this as a successful close-pack export action. Ask the authorized book administrator to review the access required for the intended task. The original account grant is retained; no period is reopened or changed here."
+      ],
+      "result": "This Finance administrator-only account cannot load the controls workspace for the known closed period. A separately checked export request for this exact record is also refused. No pack download is claimed for this account, and the original grant and period state remain unchanged. Ownership or configuration access alone does not establish export access.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional book and an ended, closed accounting period are prerequisites prepared separately by an authorized user. This example checks Finance administrator only, without ownership. Another reader separately verifies that the period exists and is closed; the unavailable page must not be interpreted as an empty or missing period. Accounts with additional grants are outside this example.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Statement",
+        "Record timing decision",
+        "Chart and journals",
+        "Accounting period",
+        "Closed · posting is locked",
+        "Recovery passphrase",
+        "Download encrypted close pack",
+        "Encrypted close pack ready."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "controls-authority-task-auditor-pack",
+      "persona": "auditor",
+      "persona_name": "Accounting auditor",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Controls Authority Training book with the exact named grant",
+      "application": "Accounting",
+      "route": "/controls",
+      "feature": "Download an encrypted close pack as Auditor",
+      "area": "Statement review and closed-period access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Auditor access and the closed period",
+        "Enter the recovery passphrase for the offered pack",
+        "Download and check the native result"
+      ],
+      "steps": [
+        "In Synthetic Controls Authority Training, check Auditor only in Your access to this book, without ownership. Open Reconciliation and close for the intended period. Check the Accounting period selection and Closed · posting is locked. Closing the period was a separate prerequisite.",
+        "Use the offered encrypted close-pack form for this closed period. Enter a Recovery passphrase that meets the form requirements. Keep it separately from the pack because it is needed to open the file. The public image masks the passphrase.",
+        "Select Download encrypted close pack. Check Encrypted close pack ready. and the browser download named accounting-close.crewpack. The passphrase field resets after submission. Reload retains Closed · posting is locked; downloading the pack does not reopen the period."
+      ],
+      "result": "The isolated Auditor downloads accounting-close.crewpack for the expected fictional book and closed period. The captured download is independently checked for its contents and integrity. Close history, periods, posted journals and original grants stay unchanged; a pack-release record is created. This is not a restore/import walkthrough, statutory filing or proof of a live production backup.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional book and a previously closed accounting period with saved close evidence are prerequisites. This is Auditor only, without ownership or configuration authority. This guide downloads the existing period pack; it does not close, reopen or post to the book. Identifiers and recovery passphrases are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Reconciliation and close",
+        "Statement",
+        "Record timing decision",
+        "Chart and journals",
+        "Accounting period",
+        "Closed · posting is locked",
+        "Recovery passphrase",
+        "Download encrypted close pack",
+        "Encrypted close pack ready."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

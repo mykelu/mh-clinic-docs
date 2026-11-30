@@ -14237,6 +14237,121 @@
     "exported": true
   },
   {
+    "plan_key": "50de321be690b9f48ea9",
+    "id": "MHD-DCK-623",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Statement review and closed-period access",
+    "feature": "Recognize reviewer-only timing decisions as Bookkeeper",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0623-bookkeeper-recognize-reviewer-only-timing-decisions-as-bookkeeper.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e000ca8dbcfef706670b",
+    "id": "MHD-DCK-624",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Statement review and closed-period access",
+    "feature": "Recognize ledger access needed before period-status changes as Finance administrator",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0624-finance-administrator-recognize-ledger-access-needed-before-period-status-changes-as-finance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f2d23124eb3df3d95512",
+    "id": "MHD-DCK-625",
+    "persona": "book-owner",
+    "persona_name": "Accounting book owner",
+    "application": "Accounting",
+    "area": "Statement review and closed-period access",
+    "feature": "Recognize close-pack access needed as Organization owner",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0625-book-owner-recognize-close-pack-access-needed-as-organization-owner.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ce9542478702e183bc81",
+    "id": "MHD-DCK-626",
+    "persona": "finance-administrator",
+    "persona_name": "Accounting finance administrator",
+    "application": "Accounting",
+    "area": "Statement review and closed-period access",
+    "feature": "Recognize close-pack access needed as Finance administrator",
+    "route": "/controls",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0626-finance-administrator-recognize-close-pack-access-needed-as-finance-administrator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "106935ea94ec23cd69b9",
+    "id": "MHD-DCK-627",
+    "persona": "auditor",
+    "persona_name": "Accounting auditor",
+    "application": "Accounting",
+    "area": "Statement review and closed-period access",
+    "feature": "Download an encrypted close pack as Auditor",
+    "route": "/controls",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0627-auditor-download-an-encrypted-close-pack-as-auditor.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -38074,114 +38189,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "750d979810cbcfa148f7",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Record timing decision — Reconciliation and close",
-    "route": "/controls",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b333df9fcaf41e3c5b72",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Save period status — Reconciliation and close",
-    "route": "/controls",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e6e230a953d3cd8d5121",
-    "id": null,
-    "persona": "book-owner",
-    "persona_name": "Accounting book owner",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Download encrypted close pack — Reconciliation and close",
-    "route": "/controls",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "204f2f4196ce45c7b898",
-    "id": null,
-    "persona": "finance-administrator",
-    "persona_name": "Accounting finance administrator",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Download encrypted close pack — Reconciliation and close",
-    "route": "/controls",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

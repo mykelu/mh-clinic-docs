@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Statement review and closed-period access
+
+- Added five exact-grant guides and nineteen reviewed native synthetic captures for selected-statement timing boundaries, known-record Owner/Finance administrator unavailable views, and an isolated Auditor’s successful encrypted close-pack download.
+- The Bookkeeper reads a selected open zero-movement statement without a timing control. Owner-only and Finance administrator-only accounts cannot open controls for a separately verified closed period, and their pack requests are refused. No missing-period, timing-entry or Finance administrator status-change success is claimed.
+- Auditor download reports the native ready result and produces the expected encrypted file. Its contents and integrity are checked for the fictional book and period. Journal records, periods, close history and original grants stay unchanged; the successful export records a pack release. Period closing is a separate prerequisite with explicit appropriate access.
+- Mapped four source-derived action labels to their accurately scoped boundaries and added the distinct Auditor success task. Consolidations cover 281 source entries and 248 tasks. The library has 624 checked decks and 1,913 reviewed captures; the 1,544-path plan retains 920 pending candidates.
+- Wiki front doors updated in commit `6d96041a022a402cf3f70c138e3a1361b8d83078`.
+
 ## 30 November 2026: Selected-receivable CRM party references
 
 - Added five exact-role Bookkeeper/Auditor guides and seventeen reviewed native synthetic captures for linking, selection clearing, invalid-reference rejection and read-only unlinked/retained states.

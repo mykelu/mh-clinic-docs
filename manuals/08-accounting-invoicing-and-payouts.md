@@ -382,6 +382,25 @@ Four focused form/feedback close-ups use a separately labeled native replay of t
 
 The **Auditor** separately reads the known selected unlinked receivable with no entry form or **Link CRM party** control. After the Bookkeeper’s separate action, the Auditor reads the retained link and checks it again after reload. These are selected-record reads, not inferences from an empty book. The Auditor sends no write; no direct write-request denial is claimed. Link and read walkthroughs preserve posted financial evidence, document balances and original grants. A party association is separate from invoice issuance, settlement, customer notification and any CRM source workflow.
 
+## Statement review and closed-period access by exact grant
+
+Five [short guides](../decks/04-persona-feature-library.md) use **Synthetic Controls Authority Training**, with the bank account, imported statement and previously closed period prepared as separate prerequisites. Each account is checked in **Your access to this book**. Owner-only examples have no additional explicit role; Bookkeeper, Finance administrator and Auditor examples have only the named role and no ownership. They do not establish the behavior of an account with additional grants.
+
+| Exact account in this example | Checked record and result |
+| :--- | :--- |
+| Bookkeeper only | Selects an existing open, zero-movement bank statement. Preparation access is retained, but **Record timing decision** is not offered. |
+| Organization owner only | Cannot load the controls workspace for a known closed period; its separate close-pack request is refused. |
+| Finance administrator only | Cannot load that known closed period’s controls. No period-status action is offered or submitted; its separate close-pack request is refused. |
+| Auditor only | Reads the closed period and downloads **accounting-close.crewpack** through the offered form. |
+
+The Bookkeeper’s selected statement has zero opening and closing balances and **No movements on this statement.** Reload retains the selected open record. This is a reviewer-authority boundary, not a recorded timing decision or proof that any particular outstanding posted movement is eligible. The supporting full workspace image preserves the observed absence of the timing control.
+
+The Owner and Finance administrator accounts read **Accounting record not found or unavailable for this action.** for a closed period whose existence is separately verified by an authorized reader. Their controls workspace remains unavailable after reload. This must not be described as an empty book, missing period, successful close/reopen or successful export. Opening a period through **Chart and journals** is a separate configuration task. Ask the authorized book administrator to review the access needed for the intended task.
+
+The Auditor checks the **Accounting period** selection and **Closed · posting is locked**, enters a **Recovery passphrase**, and selects **Download encrypted close pack**. The native result is **Encrypted close pack ready.** and a browser download named **accounting-close.crewpack**. The passphrase field resets. Keep the recovery passphrase separately from the file as the form instructs; public images mask it. The captured file’s contents and integrity are independently checked for the expected fictional book and period. This does not illustrate restore/import, a statutory filing or a live production backup.
+
+Reload preserves the closed state. The checked journal records, accounting periods, close history and original grants remain unchanged; the successful export records a pack release. The closed-period prerequisite was prepared separately with explicit appropriate access. No Owner-only closing success, Finance administrator status change or Bookkeeper timing entry is inferred from those prerequisites.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

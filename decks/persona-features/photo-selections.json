@@ -56259,5 +56259,581 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The native account has Bookkeeper only, without ownership in the intended fictional book.",
+    "guide_features": [
+      "Recognize reviewer-only timing decisions as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": 1
+    },
+    "guide_phases": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-selected-statement-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50fc856af565b911ebd8ab69794b2ffdc3147e16acc97b08bcc9e65119fa8397",
+    "alt": "The native Bookkeeper selects an existing open Synthetic authority bank statement rather than an empty placeholder.",
+    "guide_features": [
+      "Recognize reviewer-only timing decisions as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": 2
+    },
+    "guide_phases": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-statement-detail-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "33cf7d1fb4b599a325fd3795e6728171b0d0389b24964a03de4af0b0d074cd89",
+    "alt": "The selected open fictional statement has zero opening and closing balances and no movements; no timing decision is made.",
+    "guide_features": [
+      "Recognize reviewer-only timing decisions as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": 3
+    },
+    "guide_phases": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-statement-workspace-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aa1b97d1ff2b6774876d9555107e1e6a60b6ddccca805aacf8e3b5c5e3e7a20e",
+    "alt": "The exact Bookkeeper reads the selected open statement with no Record timing decision control offered.",
+    "guide_features": [
+      "Recognize reviewer-only timing decisions as Bookkeeper"
+    ],
+    "guide_steps": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": 0
+    },
+    "guide_phases": {
+      "Recognize reviewer-only timing decisions as Bookkeeper": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-finance-admin-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The native account has Finance administrator only, without ownership in the intended fictional book.",
+    "guide_features": [
+      "Recognize ledger access needed before period-status changes as Finance administrator",
+      "Recognize close-pack access needed as Finance administrator"
+    ],
+    "guide_steps": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": 1,
+      "Recognize close-pack access needed as Finance administrator": 1
+    },
+    "guide_phases": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": [
+        "entry"
+      ],
+      "Recognize close-pack access needed as Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-finance-admin-controls-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2dd854399b1272ec55447432a22d18547a9ec2170c7c957e64684b14931053c",
+    "alt": "The native Finance administrator only, without ownership account opens the Reconciliation and close destination, where the controls cannot load.",
+    "guide_features": [
+      "Recognize ledger access needed before period-status changes as Finance administrator",
+      "Recognize close-pack access needed as Finance administrator"
+    ],
+    "guide_steps": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": 0,
+      "Recognize close-pack access needed as Finance administrator": 0
+    },
+    "guide_phases": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": [
+        "detail"
+      ],
+      "Recognize close-pack access needed as Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-finance-admin-controls-unavailable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b45017f6ac2833389744582d8e746e1eda6ca9fa211c6777b8be1e22221b0ff",
+    "alt": "The native Finance administrator only, without ownership view retains its unavailable controls response for a separately verified existing closed period.",
+    "guide_features": [
+      "Recognize ledger access needed before period-status changes as Finance administrator",
+      "Recognize close-pack access needed as Finance administrator"
+    ],
+    "guide_steps": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": 2,
+      "Recognize close-pack access needed as Finance administrator": 2
+    },
+    "guide_phases": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": [
+        "form"
+      ],
+      "Recognize close-pack access needed as Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-finance-admin-unavailable-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b45017f6ac2833389744582d8e746e1eda6ca9fa211c6777b8be1e22221b0ff",
+    "alt": "The native Finance administrator only, without ownership view retains its unavailable controls response for a separately verified existing closed period.",
+    "guide_features": [
+      "Recognize ledger access needed before period-status changes as Finance administrator",
+      "Recognize close-pack access needed as Finance administrator"
+    ],
+    "guide_steps": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": 3,
+      "Recognize close-pack access needed as Finance administrator": 3
+    },
+    "guide_phases": {
+      "Recognize ledger access needed before period-status changes as Finance administrator": [
+        "action",
+        "result"
+      ],
+      "Recognize close-pack access needed as Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-owner-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner only, without an additional explicit book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc95a2a20020b23cf4d8484553372c440d1a09e4825ac042ef0d0c27fbd32da1",
+    "alt": "The native account has Organization owner only, without an additional explicit book role in the intended fictional book.",
+    "guide_features": [
+      "Recognize close-pack access needed as Organization owner"
+    ],
+    "guide_steps": {
+      "Recognize close-pack access needed as Organization owner": 1
+    },
+    "guide_phases": {
+      "Recognize close-pack access needed as Organization owner": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-owner-controls-heading-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner only, without an additional explicit book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b2dd854399b1272ec55447432a22d18547a9ec2170c7c957e64684b14931053c",
+    "alt": "The native Organization owner only, without an additional explicit book role account opens the Reconciliation and close destination, where the controls cannot load.",
+    "guide_features": [
+      "Recognize close-pack access needed as Organization owner"
+    ],
+    "guide_steps": {
+      "Recognize close-pack access needed as Organization owner": 0
+    },
+    "guide_phases": {
+      "Recognize close-pack access needed as Organization owner": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-owner-controls-unavailable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner only, without an additional explicit book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b45017f6ac2833389744582d8e746e1eda6ca9fa211c6777b8be1e22221b0ff",
+    "alt": "The native Organization owner only, without an additional explicit book role view retains its unavailable controls response for a separately verified existing closed period.",
+    "guide_features": [
+      "Recognize close-pack access needed as Organization owner"
+    ],
+    "guide_steps": {
+      "Recognize close-pack access needed as Organization owner": 2
+    },
+    "guide_phases": {
+      "Recognize close-pack access needed as Organization owner": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-owner-unavailable-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "book-owner",
+    "shared": false,
+    "capture_persona": "Organization owner only, without an additional explicit book role; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4b45017f6ac2833389744582d8e746e1eda6ca9fa211c6777b8be1e22221b0ff",
+    "alt": "The native Organization owner only, without an additional explicit book role view retains its unavailable controls response for a separately verified existing closed period.",
+    "guide_features": [
+      "Recognize close-pack access needed as Organization owner"
+    ],
+    "guide_steps": {
+      "Recognize close-pack access needed as Organization owner": 3
+    },
+    "guide_phases": {
+      "Recognize close-pack access needed as Organization owner": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2345a4200e95433b6a95428db6da0b6f9160123e00303a5670405c529b53c24b",
+    "alt": "The native account has Auditor only, without ownership in the intended fictional book.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 1
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-selected-closed-period-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4707503715b06031875d1039bacb280d24e417acaff10cb2a22a4d09cff27b89",
+    "alt": "The exact Auditor selects the configured closed accounting period in the fictional book.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 0
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-closed-state-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "881a5ac72157a69a33166d8578898aab900eb8b3bbc45ecae12e9f0d63575df6",
+    "alt": "The native Auditor view shows Closed · posting is locked, including after the separate download and reload.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 0
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-pack-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "97b7e2d516f20b32cd4de2ded1d8532241c66331e47020de3c6e33aaf7d751c3",
+    "alt": "The exact Auditor is offered the encrypted close-pack form for the closed period; the recovery passphrase is masked.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 0
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-pack-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f9580abbfce41a4168a2a405321a550f3f2619a5af84a1150ebcca27ee143849",
+    "alt": "The exact Auditor is offered the encrypted close-pack form for the closed period; the recovery passphrase is masked.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 2
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-pack-ready-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c77d74a4246c7dda643d138eec209e0d6129013c48c7398b7c8c464c7975f73",
+    "alt": "The native successful encrypted-pack submission reports Encrypted close pack ready.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 3
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-controls-authority-auditor-closed-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/controls",
+    "guide_routes": [
+      "/book",
+      "/controls"
+    ],
+    "persona": "auditor",
+    "shared": false,
+    "capture_persona": "Auditor only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "881a5ac72157a69a33166d8578898aab900eb8b3bbc45ecae12e9f0d63575df6",
+    "alt": "The native Auditor view shows Closed · posting is locked, including after the separate download and reload.",
+    "guide_features": [
+      "Download an encrypted close pack as Auditor"
+    ],
+    "guide_steps": {
+      "Download an encrypted close pack as Auditor": 0
+    },
+    "guide_phases": {
+      "Download an encrypted close pack as Auditor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

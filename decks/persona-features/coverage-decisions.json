@@ -4847,6 +4847,82 @@
         "variant": "review"
       },
       "reason": "The source-derived action label does not establish Auditor write authority. Native exact nonowner Auditor reads a known selected unlinked receivable with no entry form or Link CRM party control and sends no write; the task accurately documents that read-only boundary."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "750d979810cbcfa148f7",
+          "route": "/controls",
+          "feature": "Record timing decision — Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Recognize reviewer-only timing decisions as Bookkeeper",
+        "variant": "review"
+      },
+      "reason": "Native exact nonowner Bookkeeper reads an actually selected open imported statement with preparation permission but no reviewer authority or timing control; this source-derived action is a scoped read-only boundary, not a recorded timing decision."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b333df9fcaf41e3c5b72",
+          "route": "/controls",
+          "feature": "Save period status — Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Recognize ledger access needed before period-status changes as Finance administrator",
+        "variant": "review"
+      },
+      "reason": "Native exact account grant is checked against a known configured closed period, separately verified by an authorized reader. The controls workspace is unavailable with retained reload state; no period-status action is submitted. Owner/Finance administrator close-pack requests are separately refused for the known record. Source action labels do not establish these isolated accounts can perform the action."
+    },
+    {
+      "application": "Accounting",
+      "persona": "book-owner",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e6e230a953d3cd8d5121",
+          "route": "/controls",
+          "feature": "Download encrypted close pack — Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Recognize close-pack access needed as Organization owner",
+        "variant": "review"
+      },
+      "reason": "Native exact account grant is checked against a known configured closed period, separately verified by an authorized reader. The controls workspace is unavailable with retained reload state; no period-status action is submitted. Owner/Finance administrator close-pack requests are separately refused for the known record. Source action labels do not establish these isolated accounts can perform the action."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "204f2f4196ce45c7b898",
+          "route": "/controls",
+          "feature": "Download encrypted close pack — Reconciliation and close",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/controls",
+        "feature": "Recognize close-pack access needed as Finance administrator",
+        "variant": "review"
+      },
+      "reason": "Native exact account grant is checked against a known configured closed period, separately verified by an authorized reader. The controls workspace is unavailable with retained reload state; no period-status action is submitted. Owner/Finance administrator close-pack requests are separately refused for the known record. Source action labels do not establish these isolated accounts can perform the action."
     }
   ]
 }

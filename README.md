@@ -144,6 +144,8 @@ Three exact-role reconciliation-entry guides independently show Bookkeeper, Fina
 
 Five CRM party-reference guides distinguish an exact Bookkeeper’s selected-receivable link, cleared input after changing documents and rejected invalid input from an Auditor’s unlinked and retained-link reads. Synthetic references enter at Accounting; no CRM source launch is illustrated.
 
+Five statement-review and closed-period guides distinguish Bookkeeper preparation from timing-review authority, known-record Owner/Finance administrator access limits, and an isolated Auditor’s successful encrypted close-pack download.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.

@@ -673,6 +673,18 @@ No financial change is shown in the [CRM party-reference guides](decks/04-person
 
 The [selection-change guide](decks/04-persona-feature-library.md) shows that changing **Receivable document** clears the pasted reference before any submission. Recheck the newly selected customer and use the reference appropriate to that document. The separate invalid-reference example retains its rejected input and creates no link.
 
+## Can Bookkeeper preparation access record a timing decision?
+
+The [selected-statement guide](decks/04-persona-feature-library.md) shows an exact Bookkeeper reading an imported open statement with preparation access but no **Record timing decision** control. Its zero movements and balances are explicit; the example does not record timing evidence or prove eligibility for a particular outstanding movement. Ask the authorized reviewer to handle a separate timing decision when needed.
+
+## Does ownership or Finance administrator access guarantee a close-pack download?
+
+No. The [exact-grant closed-period guides](decks/04-persona-feature-library.md) show Owner-only and Finance administrator-only accounts unable to open the controls workspace for a separately verified existing closed period; their pack requests are also refused. An isolated Auditor separately downloads the offered pack with **Encrypted close pack ready.** Other grant combinations are outside these examples.
+
+## Does the unavailable period-status view mean the period is missing?
+
+The [Finance administrator boundary guide](decks/04-persona-feature-library.md) uses a known closed period verified by an authorized reader. Its unavailable controls response is not an empty period list or a successful status change. Check the exact account grant and ask the authorized administrator to review the access required for the task.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
