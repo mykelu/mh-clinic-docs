@@ -165,6 +165,11 @@
       "Accounting invitation recipient (no book role)",
       "manuals/08-accounting-invoicing-and-payouts.md",
       "your own fictional standalone invitation and account; no assigned book role"
+    ],
+    "platform-administrator": [
+      "Platform administrator",
+      "personas/13-platform-administrator-clinical-review.md",
+      "your existing platform administrator account; no additional clinical role is included in this example"
     ]
   },
   "decks": [
@@ -35819,6 +35824,120 @@
         "Previous 25 records",
         "Records 1–25, newest first.",
         "Records 26–27, newest first."
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "platform-note-history-history",
+      "persona": "platform-administrator",
+      "persona_name": "Platform administrator",
+      "manual": "personas/13-platform-administrator-clinical-review.md",
+      "scope": "your existing Platform administrator account; no additional clinical role or qualification is included in this example",
+      "application": "Clinic",
+      "route": "/platform/clients/[clientId]/notes",
+      "feature": "Read a saved plain session-note history with platform access",
+      "area": "Read-only platform session-note history",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended client’s Session-note history",
+        "Read the original training wording and retained correction",
+        "Reload and check the same retained versions"
+      ],
+      "steps": [
+        "Use the intended known client’s Session-note history address. Check the client name, brand and PLATFORM MASTER ADMIN · READ ONLY CLINICAL REVIEW before reading the saved note metadata. This guide starts at the reader address; it does not illustrate a workspace launch link.",
+        "Read the saved author, note state and version headings. Read the fictional Subjective wording in the original plain training note, then the saved addendum and correction reason. The earlier wording remains available. This example does not establish access to other structured or institutional note formats, or provide a clinical interpretation.",
+        "Reload the page. Check the same known client, saved note heading and four retained versions. This reader offers no Save, Finalize or Add correction workflow in the captured account. Reading metadata does not edit a note or assign a clinical role."
+      ],
+      "result": "The intended client’s reader retains the original plain training wording, four saved version headings, addendum and correction reason. The saved note and versions stay unchanged, with native read metadata receipts. Other clinical roles, permissions, structured or institutional note formats and access-request outcomes are separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Platform administrator has its existing platform grant, without an additional clinical role. A separate fictional author prepared the four saved versions before this read-only review. This example reads one plain fictional note and its retained versions. Other note formats and clinical interpretation are separate.",
+      "ui_labels": [
+        "Session-note history",
+        "PLATFORM MASTER ADMIN · READ ONLY CLINICAL REVIEW",
+        "Reload notes",
+        "Notes reloaded.",
+        "Subjective",
+        "Correction reason"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "platform-note-history-refresh",
+      "persona": "platform-administrator",
+      "persona_name": "Platform administrator",
+      "manual": "personas/13-platform-administrator-clinical-review.md",
+      "scope": "your existing Platform administrator account; no additional clinical role or qualification is included in this example",
+      "application": "Clinic",
+      "route": "/platform/clients/[clientId]/notes",
+      "feature": "Reload session-note history without editing saved records",
+      "area": "Read-only platform session-note history",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended client and saved note metadata",
+        "Select Reload notes and check its message",
+        "Compare the retained original and addendum"
+      ],
+      "steps": [
+        "On the intended client’s Session-note history reader, check the read-only label, author, current version and saved state. The example has four versions prepared by a separate fictional author.",
+        "Select Reload notes. Check Notes reloaded. after the native reader finishes loading. The button refreshes the saved view; it does not save a draft or grant clinical access.",
+        "Check the same saved note header, original fictional wording, addendum and correction reason. The underlying note, its four versions and the existing account grant stay unchanged. This refresh does not establish access to another note format."
+      ],
+      "result": "The native Reload notes action shows Notes reloaded. and retains the same plain training note and saved versions. The original fictional wording and correction remain unchanged. Refreshing does not provide a new edit workflow or establish access to other note formats; the read is recorded without changing saved notes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Platform administrator has its existing platform grant, without an additional clinical role. A separate fictional author prepared the four saved versions before this read-only review. Reload notes refreshes the saved view. The example checks its message and retained metadata, without editing or adding access.",
+      "ui_labels": [
+        "Session-note history",
+        "PLATFORM MASTER ADMIN · READ ONLY CLINICAL REVIEW",
+        "Reload notes",
+        "Notes reloaded.",
+        "Subjective",
+        "Correction reason"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "platform-note-history-empty",
+      "persona": "platform-administrator",
+      "persona_name": "Platform administrator",
+      "manual": "personas/13-platform-administrator-clinical-review.md",
+      "scope": "your existing Platform administrator account; no additional clinical role or qualification is included in this example",
+      "application": "Clinic",
+      "route": "/platform/clients/[clientId]/notes",
+      "feature": "Check an empty session-note history for a known client",
+      "area": "Read-only platform session-note history",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the known client’s read-only note history",
+        "Read the native no-notes message",
+        "Reload notes and check the empty state again"
+      ],
+      "steps": [
+        "Open Session-note history for the known fictional client and check its name, brand and read-only label. This client is active and has no session notes prepared in the example.",
+        "Read No session notes are recorded for the named client. Check that no saved note cards are displayed. This is the known client’s empty history, not evidence that a note was deleted or that a different account has access.",
+        "Select Reload notes and check Notes reloaded. Reload the page and check the same no-notes message for the same client. This read-only task creates no note, version or permission."
+      ],
+      "result": "The known active client shows the native no-notes message before and after refreshing and page reload. Native read metadata records zero notes, while the client’s empty history and platform grant remain unchanged. Unavailable-client and missing-access states need separate examples.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Platform administrator has its existing platform grant, without an additional clinical role. This is a known active client with no prepared session notes. An empty history is separate from an unavailable or unauthorized client.",
+      "ui_labels": [
+        "Session-note history",
+        "PLATFORM MASTER ADMIN · READ ONLY CLINICAL REVIEW",
+        "Reload notes",
+        "Notes reloaded.",
+        "Subjective",
+        "Correction reason"
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"

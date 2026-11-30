@@ -5745,6 +5745,49 @@
         "variant": "review"
       },
       "reason": "Generic oversight or client-page candidates become this exact-role read-only task. Matching filters are checked against one known fictional client, including reset/reapplication after reload. Canonical and legacy client addresses independently show the same authorized client and structured identity-history fields; native metadata read receipts and unchanged client/history/grants are checked. Empty search, exact JSON disclosure and next/previous pagination are additional distinct tasks. The fixture’s 26 preparatory revisions are not evidence of an oversight-user editing workflow; other record families/companies/roles and clinical or financial outcomes are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "platform-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2b481171413f70def160",
+          "route": "/platform/clients/[clientId]/notes",
+          "feature": "Session-note history",
+          "variant": "review"
+        },
+        {
+          "plan_key": "a91380a888da97eabcd6",
+          "route": "/platform/clients/[clientId]/notes",
+          "feature": "Save draft — Session-note history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "5c62714c7ac5b506be35",
+          "route": "/platform/clients/[clientId]/notes",
+          "feature": "Save current changes — Session-note history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "561cace9e7053331b5e3",
+          "route": "/platform/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Session-note history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "2f7511137d6fd5aaf700",
+          "route": "/platform/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session-note history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/platform/clients/[clientId]/notes",
+        "feature": "Read a saved plain session-note history with platform access",
+        "variant": "review"
+      },
+      "reason": "Five generic page/write-button candidates become the actual exact-platform-role read-only metadata task. Native original plain training wording, version headings, retained addendum/correction reason and absent write/request controls are checked against four versions prepared by a separate native author. The exact platform-only account receives no clinical staff role or qualification; its grant and saved notes remain unchanged. Native reload and a known empty-client state are additional distinct tasks. This does not establish clinical interpretation, another role/company, structured or institutional note-format access, workspace launch links or editing/access-request workflows."
     }
   ]
 }

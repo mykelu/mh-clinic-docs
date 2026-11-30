@@ -65040,5 +65040,624 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bbe6d14a0224d3790df0653aa81d04aed1182f6413fc1e5b683b231de64c121c",
+    "alt": "Session-note history identifies the known-client reader; this capture starts at its address.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 1
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-eyebrow-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4af7c4a41e912e5d18278c3e16ce85d2fd1e9c48dbb3bd0040e653bebe9db22a",
+    "alt": "The native PLATFORM MASTER ADMIN · READ ONLY CLINICAL REVIEW label identifies the captured reader.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-client-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bda42a55cf30c2a1a02a4086b05e4beee53fd70bd36080d7d4a69eb1fad5cbb3",
+    "alt": "The native client and brand context identifies the intended fictional record.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-note-header-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69def6c8a7ddde28a2db27e71d7909fec13ec63fdab2f7a7073967fd176091b",
+    "alt": "The saved note header shows its fictional author, current state and version.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-original-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6135db344ed8b7f42ff537b9c652f9a660224d2b1a369cffe93e38be18befcc8",
+    "alt": "The original saved version heading is retained in the history.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-original-evidence-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2e244fa83fc8540f24a60b0bdc4d6cf32f3e4703aeb8520278b97d1c8c976883",
+    "alt": "The original plain training note’s native Subjective field contains the retained fictional wording.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 2
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-amended-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "feb1331b65a8b4a329ccdbb7a9ba797e2254d6b937a5ef7319ddeff44c859e53",
+    "alt": "The final saved version heading identifies the retained addendum.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-correction-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "43549fc413891f303a0b910c3486f7da1ab23fb4604cd45db4cf7e9e4aa83d9c",
+    "alt": "The native final version retains the fictional addendum and its correction reason.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 0
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-history-reloaded-header-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69def6c8a7ddde28a2db27e71d7909fec13ec63fdab2f7a7073967fd176091b",
+    "alt": "The same saved note header remains after reloading the known-client reader.",
+    "guide_features": [
+      "Read a saved plain session-note history with platform access"
+    ],
+    "guide_steps": {
+      "Read a saved plain session-note history with platform access": 3
+    },
+    "guide_phases": {
+      "Read a saved plain session-note history with platform access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7fd054fc77d6c431ca4d878f00b7f7a2af499fad89f40aa1e3700e80027f5e99",
+    "alt": "Reload notes is the actual native action for refreshing the saved reader.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 2
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-before-header-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f69def6c8a7ddde28a2db27e71d7909fec13ec63fdab2f7a7073967fd176091b",
+    "alt": "The saved note header identifies the record before selecting Reload notes.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 1
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-notice-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "759b3d790e82761386221726269af900b71430329edd76745af85478a48f1112",
+    "alt": "Notes reloaded. confirms the native view finished refreshing.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 0
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-after-header-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0b2ce19bbec40ecbfa95ce94dfc0602100582b00827a39264aa4ee6ad744cce6",
+    "alt": "The same saved note header remains after selecting Reload notes.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 3
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-retained-original-evidence-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cef13dda7f4029fa72a6963252716747760c4344c59c0c130a6365548e588728",
+    "alt": "The original fictional Subjective wording remains unchanged after refreshing the reader.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 0
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-refresh-retained-addendum-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/1/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "65f77efd09a8946c412a0da8b0d03f373a275c9c30aa9509348a2d798624b148",
+    "alt": "The saved addendum heading and correction reason remain after refreshing, without changing any version.",
+    "guide_features": [
+      "Reload session-note history without editing saved records"
+    ],
+    "guide_steps": {
+      "Reload session-note history without editing saved records": 0
+    },
+    "guide_phases": {
+      "Reload session-note history without editing saved records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bbe6d14a0224d3790df0653aa81d04aed1182f6413fc1e5b683b231de64c121c",
+    "alt": "Session-note history identifies the reader for the known fictional client with no prepared notes.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 0
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-eyebrow-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4af7c4a41e912e5d18278c3e16ce85d2fd1e9c48dbb3bd0040e653bebe9db22a",
+    "alt": "The same read-only platform label identifies the empty-history reader.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 0
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-client-context-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "fad5751b65ab9ef0f33d8c29af6e749311525dba56554b8fbfd5a6dd4f790f20",
+    "alt": "The native client and brand context identifies the intended fictional client with no session notes.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 1
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-message-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "815cfbba288e0b1b476e9aa945eff5ee88815a2975dc5c5e827cbe742fc596eb",
+    "alt": "The native no-notes message names the known fictional client; no saved note cards are displayed.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 2
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-button-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7fd054fc77d6c431ca4d878f00b7f7a2af499fad89f40aa1e3700e80027f5e99",
+    "alt": "Reload notes remains available on the known empty-client reader.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 0
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-notice-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "759b3d790e82761386221726269af900b71430329edd76745af85478a48f1112",
+    "alt": "Notes reloaded. confirms the native empty reader finished refreshing.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 0
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-note-history-empty-retained-message-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/platform/clients/2/notes",
+    "guide_routes": [
+      "/platform/clients/[clientId]/notes"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "815cfbba288e0b1b476e9aa945eff5ee88815a2975dc5c5e827cbe742fc596eb",
+    "alt": "The same known-client no-notes message remains after page reload.",
+    "guide_features": [
+      "Check an empty session-note history for a known client"
+    ],
+    "guide_steps": {
+      "Check an empty session-note history for a known client": 3
+    },
+    "guide_phases": {
+      "Check an empty session-note history for a known client": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Platform note-history reading, refresh and empty states
+
+- Added three separate Platform administrator task guides and twenty-two reviewed native captures: a plain training note with its retained original and addendum, the actual Reload notes action, and a known active client with no session notes.
+- A separate fictional author prepared four saved versions through the native draft/revision/finalization/addendum workflow. The platform-only account has no additional clinical role or qualification; its reader offers no editing or Request access workflow. Native refresh and reload retain the original fictional wording, saved versions, addendum and correction reason without changing stored notes or the platform grant.
+- The known empty history retains its no-notes message after refresh and page reload. Genuine read metadata distinguishes one saved note from zero; these tasks do not demonstrate deleted or unavailable clients, clinical interpretation, structured or institutional note formats or a workspace launch link.
+- Mapped five generic platform note-page/write-button candidates to one exact-role read-only task; native refresh and the known empty history add two distinct variants. Consolidations preserve 371 source entries across 273 checked tasks. The library has 668 checked decks and 2,206 reviewed captures; the 1,498-path plan retains 830 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Added Persona Guide 13 and its README, index, FAQ, register and wiki entry points. All 668 formats are checked on the synthetic training environment; the previous 665 decks preserve their content. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors updated at [`ec72061`](https://github.com/mykelu/mh-clinic-docs/wiki/_history).
+
 ## 30 November 2026: Read-only company oversight client records
 
 - Added five separate oversight record guides and thirty-six reviewed native captures: matching filters, empty-search recovery, structured client identity history, the exact-evidence disclosure and Next/Previous record pages. Brand/Search reset on reload; the record-page offset remains.

@@ -15295,6 +15295,75 @@
     "exported": true
   },
   {
+    "plan_key": "15d15ff40d3ed2000a4a",
+    "id": "MHD-DCK-669",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Read-only platform session-note history",
+    "feature": "Read a saved plain session-note history with platform access",
+    "route": "/platform/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0669-platform-administrator-read-a-saved-plain-session-note-history-with-platform-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "aea0285e1e46a5c0f5b4",
+    "id": "MHD-DCK-670",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Read-only platform session-note history",
+    "feature": "Reload session-note history without editing saved records",
+    "route": "/platform/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0670-platform-administrator-reload-session-note-history-without-editing-saved-records.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ede6123f7c18d4df4dba",
+    "id": "MHD-DCK-671",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Read-only platform session-note history",
+    "feature": "Check an empty session-note history for a known client",
+    "route": "/platform/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0671-platform-administrator-check-an-empty-session-note-history-for-a-known-client.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -22042,139 +22111,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2b481171413f70def160",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Session-note history",
-    "route": "/platform/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a91380a888da97eabcd6",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save draft — Session-note history",
-    "route": "/platform/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5c62714c7ac5b506be35",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save current changes — Session-note history",
-    "route": "/platform/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "561cace9e7053331b5e3",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Review MSE narrative — Session-note history",
-    "route": "/platform/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2f7511137d6fd5aaf700",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Add follow-up to SOAP draft — Session-note history",
-    "route": "/platform/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

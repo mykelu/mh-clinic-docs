@@ -761,6 +761,14 @@ The [Company oversight viewer guide](personas/12-company-oversight-viewer.md) se
 
 Use [Persona Guide 12: Company Oversight Viewer](personas/12-company-oversight-viewer.md) for the captured company-scoped read-only reader. [Persona Guide 10](personas/10-sponsor-and-hr-viewer.md) covers the separate Sponsor and HR aggregate-reporting persona.
 
+## What does the checked platform note reader show?
+
+The [checked platform-only account](personas/13-platform-administrator-clinical-review.md#2-read-the-plain-training-note-and-retained-versions) retains the original plain fictional wording, four saved versions, addendum and correction reason. The reader offers no editing or **Request access** action; this example does not establish access to other structured or institutional note formats.
+
+## Does Reload notes save a change or create a note for an empty client?
+
+No. The [checked refresh and empty-history tasks](personas/13-platform-administrator-clinical-review.md) show **Notes reloaded.** while preserving the saved versions or the known client’s no-notes message. They create no note, version or permission.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
