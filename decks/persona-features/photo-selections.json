@@ -45463,5 +45463,1550 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "53683e3aa1e2ad6b7cb3e515468f5d00380786e5f919b8f9a291ccc7af92f334",
+    "alt": "The native access card identifies only Payroll operator with no ownership.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule",
+      "Recover from invalid contribution schedule JSON",
+      "Compare remittance inputs when no linked payroll evidence matches",
+      "Compare a fictional agency remittance after allocation",
+      "Record fictional agency remittance evidence",
+      "Record fictional combined payroll remittance evidence"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 1,
+      "Recover from invalid contribution schedule JSON": 1,
+      "Compare remittance inputs when no linked payroll evidence matches": 1,
+      "Compare a fictional agency remittance after allocation": 1,
+      "Record fictional agency remittance evidence": 1,
+      "Record fictional combined payroll remittance evidence": 1
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "entry"
+      ],
+      "Recover from invalid contribution schedule JSON": [
+        "entry"
+      ],
+      "Compare remittance inputs when no linked payroll evidence matches": [
+        "entry"
+      ],
+      "Compare a fictional agency remittance after allocation": [
+        "entry"
+      ],
+      "Record fictional agency remittance evidence": [
+        "entry"
+      ],
+      "Record fictional combined payroll remittance evidence": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-operator-cutoff-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6415ef3d76204b5ebcaf4192027c8a23e026a7439ad849ba4d53a4cd6ca96d0e",
+    "alt": "The native Payroll cutoff is explicitly 30 November 2026.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule",
+      "Recover from invalid contribution schedule JSON",
+      "Compare remittance inputs when no linked payroll evidence matches",
+      "Compare a remittance input against linked payroll deductions",
+      "Recognize an unavailable agency difference before deduction allocation",
+      "Allocate a posted run’s fictional deductions by agency",
+      "Compare a fictional agency remittance after allocation",
+      "Record fictional agency remittance evidence",
+      "Record fictional combined payroll remittance evidence",
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 0,
+      "Recover from invalid contribution schedule JSON": 0,
+      "Compare remittance inputs when no linked payroll evidence matches": 0,
+      "Compare a remittance input against linked payroll deductions": 0,
+      "Recognize an unavailable agency difference before deduction allocation": 0,
+      "Allocate a posted run’s fictional deductions by agency": 0,
+      "Compare a fictional agency remittance after allocation": 0,
+      "Record fictional agency remittance evidence": 0,
+      "Record fictional combined payroll remittance evidence": 0,
+      "Correct a recorded remittance amount while retaining history": 0
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "detail"
+      ],
+      "Recover from invalid contribution schedule JSON": [
+        "detail"
+      ],
+      "Compare remittance inputs when no linked payroll evidence matches": [
+        "detail"
+      ],
+      "Compare a remittance input against linked payroll deductions": [
+        "detail"
+      ],
+      "Recognize an unavailable agency difference before deduction allocation": [
+        "detail"
+      ],
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ],
+      "Compare a fictional agency remittance after allocation": [
+        "detail"
+      ],
+      "Record fictional agency remittance evidence": [
+        "detail"
+      ],
+      "Record fictional combined payroll remittance evidence": [
+        "detail"
+      ],
+      "Correct a recorded remittance amount while retaining history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-earnings-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "cba1189cfd18030bcb39e6e3b8d6984c64138ebbb4b744c867a421e4adc1f037",
+    "alt": "The native monthly earnings input contains fictional 5000 minor units.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 0
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-currency-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4dca74f8e703fe1710a6958b5133ad3975f143dca6635f06b4e442085185bbb6",
+    "alt": "The native preview currency is PHP; it formats the entered earnings.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 0
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-schedule-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77598e01497fdf1d592b6c372b00e07cba6819c63c78ed9438d2ed42cb8dd18f",
+    "alt": "The native supplied Schedule JSON contains the explicitly fictional rate, floor and cap.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 2
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b6a745b2eaf683a5f52da3c887adce97d2bfc49593d7c24e81762edeb85d754c",
+    "alt": "The native contribution result contains 250 employee, 250 employer and 500 total minor units.",
+    "guide_features": [
+      "Preview a supplied fictional contribution schedule"
+    ],
+    "guide_steps": {
+      "Preview a supplied fictional contribution schedule": 3
+    },
+    "guide_phases": {
+      "Preview a supplied fictional contribution schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-invalid-input-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a3ef48ac549de0cc22dc9db8d303d01e35e1390d21b8f520d55d92dc37f990b7",
+    "alt": "The native Schedule JSON field contains deliberately invalid synthetic JSON.",
+    "guide_features": [
+      "Recover from invalid contribution schedule JSON"
+    ],
+    "guide_steps": {
+      "Recover from invalid contribution schedule JSON": 1
+    },
+    "guide_phases": {
+      "Recover from invalid contribution schedule JSON": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-invalid-feedback-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2879e821aea4173ee065d0d876cc7a551a1106e71b303d3a9ece8a867ab6e3a1",
+    "alt": "The native parsing feedback reads Enter a valid schedule JSON object; no preview request is sent.",
+    "guide_features": [
+      "Recover from invalid contribution schedule JSON"
+    ],
+    "guide_steps": {
+      "Recover from invalid contribution schedule JSON": 2
+    },
+    "guide_phases": {
+      "Recover from invalid contribution schedule JSON": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-recovered-input-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "77598e01497fdf1d592b6c372b00e07cba6819c63c78ed9438d2ed42cb8dd18f",
+    "alt": "The native corrected JSON restores the same fictional rate schedule.",
+    "guide_features": [
+      "Recover from invalid contribution schedule JSON"
+    ],
+    "guide_steps": {
+      "Recover from invalid contribution schedule JSON": 0
+    },
+    "guide_phases": {
+      "Recover from invalid contribution schedule JSON": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-contribution-recovered-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b6a745b2eaf683a5f52da3c887adce97d2bfc49593d7c24e81762edeb85d754c",
+    "alt": "The successful native recovery returns 250, 250 and 500 minor units without saved payroll changes.",
+    "guide_features": [
+      "Recover from invalid contribution schedule JSON"
+    ],
+    "guide_steps": {
+      "Recover from invalid contribution schedule JSON": 3
+    },
+    "guide_phases": {
+      "Recover from invalid contribution schedule JSON": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1c95771c0668de120ab03ed7dde223fe4cacbe24fda34ae45d3132c66b982d06",
+    "alt": "The native access card identifies only Finance approver with no ownership.",
+    "guide_features": [
+      "Recognize unavailable payroll reconciliation with only Finance approver access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": 1
+    },
+    "guide_phases": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-unavailable-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8230d5b10ce021062ab4d7b0d8d1c69f25d183bb7f9576831ed2ccd53e7981d9",
+    "alt": "The isolated Finance approver sees Accounting record not found or unavailable for this action.",
+    "guide_features": [
+      "Recognize unavailable payroll reconciliation with only Finance approver access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-ledger-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/ledger",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "finance-approver",
+    "shared": false,
+    "capture_persona": "standalone Accounting Finance approver only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b94849e752df95bf178069dd60b5e44fab18a64fbade4fdb169e535e3d8d31fa",
+    "alt": "The isolated Finance approver retains a supported Chart and journals entrance without Payroll access.",
+    "guide_features": [
+      "Recognize unavailable payroll reconciliation with only Finance approver access"
+    ],
+    "guide_steps": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable payroll reconciliation with only Finance approver access": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "93d5ce9f8e699e3ad324852e287e04885b420b09e041ebd7b13af6355780c0ec",
+    "alt": "The native access card identifies both Finance approver and Payroll operator with no ownership.",
+    "guide_features": [
+      "Reconcile saved agency receipts with explicit combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": 1
+    },
+    "guide_phases": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-empty-remittance-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6a4483e54c57318a02aaf7d634d01b92a82d06381e6659d6e10c20e0b39956cb",
+    "alt": "The native empty comparison prepares SYN220, 1 January 2001, PHP and entered remittance 125 minor units.",
+    "guide_features": [
+      "Compare remittance inputs when no linked payroll evidence matches"
+    ],
+    "guide_steps": {
+      "Compare remittance inputs when no linked payroll evidence matches": 0
+    },
+    "guide_phases": {
+      "Compare remittance inputs when no linked payroll evidence matches": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-empty-remittance-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8ab41a2105b8ce41b864c68a9ab1f1ccdd3e9755f67ad3086b25efbdd457086e",
+    "alt": "The native scoped empty comparison shows zero linked runs and posted deductions, entered 125 and difference -125.",
+    "guide_features": [
+      "Compare remittance inputs when no linked payroll evidence matches"
+    ],
+    "guide_steps": {
+      "Compare remittance inputs when no linked payroll evidence matches": 3
+    },
+    "guide_phases": {
+      "Compare remittance inputs when no linked payroll evidence matches": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-linked-deduction-run-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2e4fe68852f10e17173cbd11db42a352e30843173b0021d3f72cb7e2df08858d",
+    "alt": "The native linked run retains gross 1250, deductions 100 and net 1150 minor units.",
+    "guide_features": [
+      "Compare a remittance input against linked payroll deductions",
+      "Recognize an unavailable agency difference before deduction allocation",
+      "Allocate a posted run’s fictional deductions by agency",
+      "Compare a fictional agency remittance after allocation",
+      "Record fictional agency remittance evidence",
+      "Record fictional combined payroll remittance evidence",
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Compare a remittance input against linked payroll deductions": 1,
+      "Recognize an unavailable agency difference before deduction allocation": 1,
+      "Allocate a posted run’s fictional deductions by agency": 0,
+      "Compare a fictional agency remittance after allocation": 0,
+      "Record fictional agency remittance evidence": 0,
+      "Record fictional combined payroll remittance evidence": 0,
+      "Correct a recorded remittance amount while retaining history": 0
+    },
+    "guide_phases": {
+      "Compare a remittance input against linked payroll deductions": [
+        "entry"
+      ],
+      "Recognize an unavailable agency difference before deduction allocation": [
+        "entry"
+      ],
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ],
+      "Compare a fictional agency remittance after allocation": [
+        "detail"
+      ],
+      "Record fictional agency remittance evidence": [
+        "detail"
+      ],
+      "Record fictional combined payroll remittance evidence": [
+        "detail"
+      ],
+      "Correct a recorded remittance amount while retaining history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-remittance-compare-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "84a32bfe81cf1fb347ac5a8bcb6c5c8b8a077e9bbf755d4622e5050a581e10e5",
+    "alt": "The native posted comparison prepares SYN220, the current one-day period, PHP and entered total 90.",
+    "guide_features": [
+      "Compare a remittance input against linked payroll deductions"
+    ],
+    "guide_steps": {
+      "Compare a remittance input against linked payroll deductions": 0
+    },
+    "guide_phases": {
+      "Compare a remittance input against linked payroll deductions": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-remittance-compare-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "64f72309f610fad1861d94049ce737d4683295128da5e193649ac3640a576e8e",
+    "alt": "The native posted comparison shows one linked run, posted deductions 100, entered 90 and difference 10.",
+    "guide_features": [
+      "Compare a remittance input against linked payroll deductions"
+    ],
+    "guide_steps": {
+      "Compare a remittance input against linked payroll deductions": 3
+    },
+    "guide_phases": {
+      "Compare a remittance input against linked payroll deductions": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-unallocated-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "71042b611fde150b38da850ec05b2c9b154bd0560ac0d298212ce4686ad885b0",
+    "alt": "The native SSS comparison is prepared before any agency allocation exists.",
+    "guide_features": [
+      "Recognize an unavailable agency difference before deduction allocation"
+    ],
+    "guide_steps": {
+      "Recognize an unavailable agency difference before deduction allocation": 0
+    },
+    "guide_phases": {
+      "Recognize an unavailable agency difference before deduction allocation": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-unallocated-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e97f9873971fece8cabdc87afcfbd3ca2e3d03595aefb8e3d34a207e320bbc23",
+    "alt": "The native agency comparison reports 100 unallocated minor units and Difference Unavailable.",
+    "guide_features": [
+      "Recognize an unavailable agency difference before deduction allocation"
+    ],
+    "guide_steps": {
+      "Recognize an unavailable agency difference before deduction allocation": 3
+    },
+    "guide_phases": {
+      "Recognize an unavailable agency difference before deduction allocation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-compare-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6af47b04af688c2b45a214853e32b307faa7d8085025ec5d03048aef3a6024b3",
+    "alt": "The native current-period SSS comparison prepares an entered remittance of 35 minor units.",
+    "guide_features": [
+      "Compare a fictional agency remittance after allocation"
+    ],
+    "guide_steps": {
+      "Compare a fictional agency remittance after allocation": 0
+    },
+    "guide_phases": {
+      "Compare a fictional agency remittance after allocation": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-compare-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "41b9debcf4833af112a267d534fba783cb063958f9e057e8cb9a5407b6c64dbf",
+    "alt": "The native allocated SSS comparison shows 40 allocated, 35 entered, zero unallocated and difference 5.",
+    "guide_features": [
+      "Compare a fictional agency remittance after allocation"
+    ],
+    "guide_steps": {
+      "Compare a fictional agency remittance after allocation": 3
+    },
+    "guide_phases": {
+      "Compare a fictional agency remittance after allocation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-record-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b5b46665bdbcd1f1407ac296f8d15278fef7410b44354e0198f3cc6df7b6dd92",
+    "alt": "The native synthetic agency receipt form prepares SYN-AGENCY-01 for SSS and 35 minor units.",
+    "guide_features": [
+      "Record fictional agency remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional agency remittance evidence": 0
+    },
+    "guide_phases": {
+      "Record fictional agency remittance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-record-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1acc2aff613bbf6da86ac1659e92af620523271060161fd9df2b2c2716ac6dff",
+    "alt": "The explicit native synthetic agency-evidence command returns Record saved.",
+    "guide_features": [
+      "Record fictional agency remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional agency remittance evidence": 0
+    },
+    "guide_phases": {
+      "Record fictional agency remittance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-agency-record-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0ce05feee8d8e745d15857760cb5469c30509ae6c764f04c377aef6acd59ac65",
+    "alt": "The native retained agency receipt identifies SYN-AGENCY-01, SSS, posted 40, remitted 35 and difference 5.",
+    "guide_features": [
+      "Record fictional agency remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional agency remittance evidence": 3
+    },
+    "guide_phases": {
+      "Record fictional agency remittance evidence": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-combined-record-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "69714d81f19a1df51a24705b01890c56fc1d9ccd5e3d8d19a06b6f186f402c29",
+    "alt": "The native synthetic combined receipt prepares SYN-COMBINED-01 and 90 minor units against the linked deduction evidence.",
+    "guide_features": [
+      "Record fictional combined payroll remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional combined payroll remittance evidence": 0
+    },
+    "guide_phases": {
+      "Record fictional combined payroll remittance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-combined-record-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1acc2aff613bbf6da86ac1659e92af620523271060161fd9df2b2c2716ac6dff",
+    "alt": "The explicit native combined-evidence command returns Record saved.",
+    "guide_features": [
+      "Record fictional combined payroll remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional combined payroll remittance evidence": 0
+    },
+    "guide_phases": {
+      "Record fictional combined payroll remittance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-combined-record-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "13c73671b61db9fef49ca9038b071f836ecbd9ba6d6ac01a3c8a306004d3d352",
+    "alt": "The native retained Combined receipt shows posted 100, remitted 90 and difference 10.",
+    "guide_features": [
+      "Record fictional combined payroll remittance evidence",
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Record fictional combined payroll remittance evidence": 3,
+      "Correct a recorded remittance amount while retaining history": 1
+    },
+    "guide_phases": {
+      "Record fictional combined payroll remittance evidence": [
+        "action",
+        "result"
+      ],
+      "Correct a recorded remittance amount while retaining history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-correction-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "507c72a4a0b6ec65bb995009727e47d6b96d80d7ccd7fef8f8ed9e43a63f8c53",
+    "alt": "The native correction form selects SYN-COMBINED-01, amount 95 and the synthetic recheck reason.",
+    "guide_features": [
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Correct a recorded remittance amount while retaining history": 2
+    },
+    "guide_phases": {
+      "Correct a recorded remittance amount while retaining history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-correction-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1acc2aff613bbf6da86ac1659e92af620523271060161fd9df2b2c2716ac6dff",
+    "alt": "The explicit native correction command returns Record saved.",
+    "guide_features": [
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Correct a recorded remittance amount while retaining history": 0
+    },
+    "guide_phases": {
+      "Correct a recorded remittance amount while retaining history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-correction-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "98a5b6aa3cdbdd25355ccf945c82a5eecf8c5798de6ec7e96f4d082216f666f8",
+    "alt": "The native retained combined receipt preserves posted 100 and displays corrected remitted 95 and difference 5.",
+    "guide_features": [
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Correct a recorded remittance amount while retaining history": 3
+    },
+    "guide_phases": {
+      "Correct a recorded remittance amount while retaining history": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-correction-original-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e8f31484ddf9fbbe52b136c478b4767f7ec7174b460e750031c039329a9429c9",
+    "alt": "The native Amount history retains Originally recorded: 90 minor units.",
+    "guide_features": [
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Correct a recorded remittance amount while retaining history": 0
+    },
+    "guide_phases": {
+      "Correct a recorded remittance amount while retaining history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-correction-history-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "950080e391a36968122df7d24bbcc0a7faa1758361bcfdef47e5b97af8292798",
+    "alt": "The native correction history retains amount 95 and Synthetic receipt rechecked.",
+    "guide_features": [
+      "Correct a recorded remittance amount while retaining history"
+    ],
+    "guide_steps": {
+      "Correct a recorded remittance amount while retaining history": 0
+    },
+    "guide_phases": {
+      "Correct a recorded remittance amount while retaining history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-run-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d95a45835da1e8e7cee8a624d96c1380022e9680f0091cb0aea4d51cfac0e368",
+    "alt": "The native allocation run field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 1
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-source-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a7135dcac4f3edf574178b8fc2358ccdfaad1492c11e22259e715ddf0313f47",
+    "alt": "The native allocation source field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 0
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-sss-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "00ab70f68cf959020f8afd90b730f163eef61d0331255de0ed3bf24a9856d679",
+    "alt": "The native allocation sss field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 2
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-philhealth-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d39fecb56f0ce1e97859ae899adbb72e88a36d757873d764aae9ccc06648903a",
+    "alt": "The native allocation philhealth field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 0
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-pag-ibig-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "725886a75d75638a0518a716e0a727cfb24815081ace59410783ba734906da97",
+    "alt": "The native allocation pag-ibig field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 0
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-other-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d20b0e2569dba572f646c6a9fb1e5437b100b9bffc590c0e6eb26a9c4d2b38e1",
+    "alt": "The native allocation other field belongs to the fictional 40/30/20/10-minor-unit allocation and its synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 0
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "1acc2aff613bbf6da86ac1659e92af620523271060161fd9df2b2c2716ac6dff",
+    "alt": "The explicit native allocation command returns Record saved.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 0
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-allocation-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d2653f96098a50ad4e6bac7a0cface86454d730dff727716ab593723fe168a6c",
+    "alt": "The native Deduction allocation retains SSS 40, PhilHealth 30, Pag-IBIG 20, Other 10 and the synthetic source.",
+    "guide_features": [
+      "Allocate a posted run’s fictional deductions by agency"
+    ],
+    "guide_steps": {
+      "Allocate a posted run’s fictional deductions by agency": 3
+    },
+    "guide_phases": {
+      "Allocate a posted run’s fictional deductions by agency": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-reconcile-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "84efe57233350c286b9a26dc3136674362188ee1dd923ccd9d317a9b1dcaf2af",
+    "alt": "The native combined-grant reviewer prepares exact-period SSS reconciliation without entering a new remitted total.",
+    "guide_features": [
+      "Reconcile saved agency receipts with explicit combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": 0
+    },
+    "guide_phases": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-reconcile-result-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "14dad97ef84ad4ccd4c38ba9992d3e031704ab80cdb275e8eaf69a5a244acba1",
+    "alt": "The native saved-receipt reconciliation shows allocated 40, recorded 35, one receipt, zero unallocated and difference 5.",
+    "guide_features": [
+      "Reconcile saved agency receipts with explicit combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": 3
+    },
+    "guide_phases": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-empty-remittance-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39b98bc8ed9abd9b6f98a6d577c7b3e10df8b005bdf467f47703003224416f04",
+    "alt": "The native Remitted total in minor units field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Compare remittance inputs when no linked payroll evidence matches"
+    ],
+    "guide_steps": {
+      "Compare remittance inputs when no linked payroll evidence matches": 2
+    },
+    "guide_phases": {
+      "Compare remittance inputs when no linked payroll evidence matches": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-remittance-compare-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "39cbeafe7fcd2d2ded9bceb6e6d5ff2c5075770b9d0a263d8ef7d76df6ac3b5d",
+    "alt": "The native Remitted total in minor units field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Compare a remittance input against linked payroll deductions"
+    ],
+    "guide_steps": {
+      "Compare a remittance input against linked payroll deductions": 2
+    },
+    "guide_phases": {
+      "Compare a remittance input against linked payroll deductions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-agency-unallocated-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "da3c39bd8d8a6b611979db622ac84b309d458e649e572d4b0099f8b13633f26e",
+    "alt": "The native Remitted total in minor units field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Recognize an unavailable agency difference before deduction allocation"
+    ],
+    "guide_steps": {
+      "Recognize an unavailable agency difference before deduction allocation": 2
+    },
+    "guide_phases": {
+      "Recognize an unavailable agency difference before deduction allocation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-agency-compare-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2b51d9fd0610c52f4e94f5cd645a0742a1c8d58847c70345cf0392bd0e6cdc02",
+    "alt": "The native Remitted total in minor units field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Compare a fictional agency remittance after allocation"
+    ],
+    "guide_steps": {
+      "Compare a fictional agency remittance after allocation": 2
+    },
+    "guide_phases": {
+      "Compare a fictional agency remittance after allocation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-agency-record-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "35403b0221287b1082b43e74fe06ce4b00a0376d87ef1892d547880cb9208083",
+    "alt": "The native Receipt reference field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Record fictional agency remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional agency remittance evidence": 2
+    },
+    "guide_phases": {
+      "Record fictional agency remittance evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-combined-record-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-operator",
+    "shared": false,
+    "capture_persona": "standalone Accounting Payroll operator only; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "008c8ae1c9c129382e4aa7759d3b71096b8cfa7499c5053b499ebf174838534e",
+    "alt": "The native Receipt reference field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Record fictional combined payroll remittance evidence"
+    ],
+    "guide_steps": {
+      "Record fictional combined payroll remittance evidence": 2
+    },
+    "guide_phases": {
+      "Record fictional combined payroll remittance evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-payroll-remittance-closeup-reviewer-reconcile-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/payroll",
+    "guide_routes": [
+      "/payroll"
+    ],
+    "persona": "payroll-reviewer",
+    "shared": false,
+    "capture_persona": "combined Finance approver and Payroll operator grants; no ownership; separate focused fictional replay",
+    "phase": "form",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "44c382d614a837ba385660f34e3d3cf500653b8fd9da7121909b210980154dc1",
+    "alt": "The native Agency field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.",
+    "guide_features": [
+      "Reconcile saved agency receipts with explicit combined reviewer grants"
+    ],
+    "guide_steps": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": 2
+    },
+    "guide_phases": {
+      "Reconcile saved agency receipts with explicit combined reviewer grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -529,6 +529,22 @@ The [overlap and replacement guides](decks/04-persona-feature-library.md) distin
 
 The [linking and annual-total guides](decks/04-persona-feature-library.md) show a run linked to matching posted expense and net-pay-liability journal lines. Linking is distinct from a bank movement, wage payment or agency remittance. The sample minor-unit inputs and entered zero deduction are fictional; they do not calculate applicable tax or contributions.
 
+## Does Preview contributions use a live reviewed statutory schedule?
+
+The [supplied-schedule preview and recovery guides](decks/04-persona-feature-library.md) use explicitly fictional JSON: a rate schedule with floor 10000, cap 50000 and 250 basis points for each side. Earnings 5000 minor units produces 250 employee, 250 employer and 500 total minor units using the floor. Invalid JSON is rejected before a preview request; correcting it recovers the preview without saving payroll records. This example does not establish applicable contributions. Confirm legal or regulatory requirements with a lawyer or the DPO.
+
+## Why is the agency remittance difference Unavailable?
+
+The [allocation and comparison guides](decks/04-persona-feature-library.md) distinguish a linked run’s unallocated deductions from a calculated agency difference. The sample linked run has 100 deduction minor units. After a separate 40/30/20/10 allocation, its SSS comparison reads 40 allocated, 35 entered, zero unallocated and difference 5. Those fictional inputs do not calculate statutory obligations or send money.
+
+## Does saving or correcting a remittance receipt move money?
+
+The [receipt and correction guides](decks/04-persona-feature-library.md) record synthetic evidence and retained history. A Combined receipt originally records 90 against 100 posted deduction minor units; correcting its amount to 95 retains the original 90 and a reason, with difference 5. The original linked run and journal remain unchanged. The separately illustrated SSS receipt has a different scope; the two records must not be added together as separate payments. Neither action creates or corrects a bank or agency transaction.
+
+## Can Finance approver alone reconcile saved payroll agency receipts?
+
+The [exact-grant guides](decks/04-persona-feature-library.md) show unavailable Payroll for an isolated Finance approver and a supported ledger entrance. The separate successful receipt-reconciliation guide uses both **Finance approver** and **Payroll operator**, without ownership. It reads one exact-period synthetic SSS receipt without recording another receipt or changing payroll evidence.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

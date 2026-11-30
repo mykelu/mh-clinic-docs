@@ -3893,6 +3893,158 @@
         "variant": "action"
       },
       "reason": "Native exact nonowner grants establish the operator path, explicitly combined reviewer path or unavailable Bookkeeper scope. Separate retained state, overlap, discard/replacement, review, missing-match and cutoff-recovery guides preserve distinct outcomes. Contribution calculations, remittances, statement exports and actual payment remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "92f7b214b79c0cdd1722",
+          "route": "/payroll",
+          "feature": "Preview contributions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Preview a supplied fictional contribution schedule",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "62256dc89c9ee0399c20",
+          "route": "/payroll",
+          "feature": "Compare payroll remittance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Compare a remittance input against linked payroll deductions",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "063ff9a5b0f03ad26b3f",
+          "route": "/payroll",
+          "feature": "Record remittance evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Record fictional combined payroll remittance evidence",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cdd78de8507a5e7edf34",
+          "route": "/payroll",
+          "feature": "Compare agency remittance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Compare a fictional agency remittance after allocation",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-approver",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "16203fa5bbfe379c4b13",
+          "route": "/payroll",
+          "feature": "Reconcile recorded agency receipts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Recognize unavailable payroll reconciliation with only Finance approver access",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b9565a36543533d78c38",
+          "route": "/payroll",
+          "feature": "Record agency remittance evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Record fictional agency remittance evidence",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2de36113fcd479441b91",
+          "route": "/payroll",
+          "feature": "Allocate posted deductions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Allocate a posted run’s fictional deductions by agency",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
+    },
+    {
+      "application": "Accounting",
+      "persona": "payroll-operator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "33fc8169b2d16872d94d",
+          "route": "/payroll",
+          "feature": "Correct remittance amount",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/payroll",
+        "feature": "Correct a recorded remittance amount while retaining history",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants establish supplied preview/recovery, scoped comparisons, retained allocation/receipt/correction or unavailable isolated Finance approver scope. Successful saved-receipt reconciliation explicitly uses the separate combined-grant reviewer. Actual payment, agency submission and reviewed statutory schedules remain separate."
     }
   ]
 }

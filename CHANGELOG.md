@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Contribution previews and remittance evidence
+
+- Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `2e1752ee117035de1af2a2cf75eb621112957b44`.
+- Added twelve short guides and 51 reviewed selected synthetic captures. Supplied-schedule preview/recovery, empty and posted comparisons, unallocated agency differences, retained allocation, agency/combined receipts, correction history and explicit combined-grant reconciliation remain distinct. An isolated Finance approver has a separate unavailable Payroll path.
+- Mapped eight source entries to eight checked tasks. Reviewed consolidations cover 232 source entries and 204 tasks. The library contains 533 checked decks and 1,579 reviewed captures; the 1,500-path plan retains 967 pending candidates. Reviewed statutory schedules, actual payments and agency submission remain separate.
+
+- Seven focused field close-ups use a separately verified fictional replay to improve slide readability. Original full forms remain supporting context and original result images remain unchanged.
+
 ## 30 November 2026: Exact-grant payroll core guides
 
 - Synced the [wiki](https://github.com/mykelu/mh-clinic-docs/wiki) index, FAQ and navigation in wiki commit `6c6038d0f2d8569f696ef1cdcd0de913268d39b3`.
