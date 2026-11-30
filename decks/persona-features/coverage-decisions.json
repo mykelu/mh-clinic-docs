@@ -4923,6 +4923,63 @@
         "variant": "review"
       },
       "reason": "Native exact account grant is checked against a known configured closed period, separately verified by an authorized reader. The controls workspace is unavailable with retained reload state; no period-status action is submitted. Owner/Finance administrator close-pack requests are separately refused for the known record. Source action labels do not establish these isolated accounts can perform the action."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "af193c07e05f70b88aa8",
+          "route": "/statutory",
+          "feature": "Link supplier withholding evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Link single-bill supplier withholding evidence",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants and separate reviewer designation distinguish evidence linking from Payables application. Single and corrected batch links retain reviewed minor-unit groups without changing bill balances. The Bookkeeper single application applies existing cash and withholding allocations; distinct rejected-batch, multi-bill application and already-applied variants are separate checked tasks. No tax filing, remittance or real eligibility is established."
+    },
+    {
+      "application": "Accounting",
+      "persona": "statutory-reviewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1f62770deb274453cf22",
+          "route": "/statutory",
+          "feature": "Link multi-bill withholding evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Link corrected multi-bill supplier withholding evidence",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants and separate reviewer designation distinguish evidence linking from Payables application. Single and corrected batch links retain reviewed minor-unit groups without changing bill balances. The Bookkeeper single application applies existing cash and withholding allocations; distinct rejected-batch, multi-bill application and already-applied variants are separate checked tasks. No tax filing, remittance or real eligibility is established."
+    },
+    {
+      "application": "Accounting",
+      "persona": "bookkeeper",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "32f7a69d54decc7e3970",
+          "route": "/statutory",
+          "feature": "Apply reviewed withholding to Payables",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/statutory",
+        "feature": "Apply reviewed single-bill withholding to Payables",
+        "variant": "action"
+      },
+      "reason": "Native exact nonowner grants and separate reviewer designation distinguish evidence linking from Payables application. Single and corrected batch links retain reviewed minor-unit groups without changing bill balances. The Bookkeeper single application applies existing cash and withholding allocations; distinct rejected-batch, multi-bill application and already-applied variants are separate checked tasks. No tax filing, remittance or real eligibility is established."
     }
   ]
 }

@@ -56835,5 +56835,959 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-reviewer-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": true,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a70f23a3cebdbe094522744298aa2adc1454a4151997392347243882a3cf894f",
+    "alt": "The native account has Finance approver only, without ownership, with a separate statutory-reviewer designation in the intended fictional book; the designation is a separately checked prerequisite.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence",
+      "Recognize a rejected supplier withholding batch with inconsistent totals",
+      "Link corrected multi-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 1,
+      "Recognize a rejected supplier withholding batch with inconsistent totals": 1,
+      "Link corrected multi-bill supplier withholding evidence": 1
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "entry"
+      ],
+      "Recognize a rejected supplier withholding batch with inconsistent totals": [
+        "entry"
+      ],
+      "Link corrected multi-bill supplier withholding evidence": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-bill-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9031535153270780da143f4ea26cdf9208f938f328c18f6066bdc1e7f6441f7a",
+    "alt": "The native single-bill link form contains fictional bill SYN-BILL-A, tax identifier SYN-TAX-A and classification SYN-CLASS; its journal identifier is concealed.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 2
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-journal-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f3a930ccd6b2fcb1754a448efeaa6aa1e0b6c1c6ac015fadeda1cff123113cd0",
+    "alt": "The native Finance approver only, without ownership, with a separate statutory-reviewer designation form is prepared with the intended existing reviewed journal identifier concealed in the public image.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-tax-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "90ae93857ea91e740a0b3193b3cf077990bd99de9674f50b0899d30288a1ef0a",
+    "alt": "The native single-bill link form contains fictional bill SYN-BILL-A, tax identifier SYN-TAX-A and classification SYN-CLASS; its journal identifier is concealed.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-classification-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bbf00d9672c325d2d120d8e6c0195f8c5482b5e3e94f56cd960db0ac9cce8d2e",
+    "alt": "The native single-bill link form contains fictional bill SYN-BILL-A, tax identifier SYN-TAX-A and classification SYN-CLASS; its journal identifier is concealed.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-form-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0cdb6722dab410131cc051a77a1d9190cb99519bc44b4d10412efe2474abd6d0",
+    "alt": "The native single-bill link form contains fictional bill SYN-BILL-A, tax identifier SYN-TAX-A and classification SYN-CLASS; its journal identifier is concealed.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-linked-group-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "842fc54c9c33250c7af917a9715eff45a8c03b58a9ae65c5402533193db43023",
+    "alt": "The linked single-bill group shows SYN-TAX-A, SYN-CLASS, PHP and gross 1000, cash 900 and withheld 100 minor units.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 3
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-link-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "67e7266139311f0d72d5da8d407f5f0df986f2bd5bf9f9032182eb5ae3337871",
+    "alt": "The native supplier-withholding link submission reports Record saved.; the separate group row provides the retained amounts.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-single-linked-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "842fc54c9c33250c7af917a9715eff45a8c03b58a9ae65c5402533193db43023",
+    "alt": "The linked single-bill group shows SYN-TAX-A, SYN-CLASS, PHP and gross 1000, cash 900 and withheld 100 minor units. Reload retains this linked evidence.",
+    "guide_features": [
+      "Link single-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link single-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link single-bill supplier withholding evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-journal-prepared-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7123003e1c43313687745b0ae87dfdfd998905590467605b470ff4b28364f869",
+    "alt": "The native Finance approver only, without ownership, with a separate statutory-reviewer designation form is prepared with the intended existing reviewed journal identifier concealed in the public image.",
+    "guide_features": [
+      "Recognize a rejected supplier withholding batch with inconsistent totals"
+    ],
+    "guide_steps": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": 0
+    },
+    "guide_phases": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-invalid-rows-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f245514dd60ac30ca4788a981e4ba68e42bba58a967ed22f5e55dfa8314b7fa0",
+    "alt": "The deliberately inconsistent first training row contains 1200 gross, 1079 cash and 120 withheld minor units; its cash plus withheld does not equal gross.",
+    "guide_features": [
+      "Recognize a rejected supplier withholding batch with inconsistent totals"
+    ],
+    "guide_steps": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": 2
+    },
+    "guide_phases": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-invalid-rejected-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8f4b472e1c3ea671406ab5db534b8c357f8ff82d117438b157bdb2c574ed54af",
+    "alt": "The inconsistent training batch reports Check the submitted fields, current status, and review requirements.; its entered rows remain.",
+    "guide_features": [
+      "Recognize a rejected supplier withholding batch with inconsistent totals"
+    ],
+    "guide_steps": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": 3
+    },
+    "guide_phases": {
+      "Recognize a rejected supplier withholding batch with inconsistent totals": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-correct-rows-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b03376f6e739362fb63ea0e3222ccb8a02381e6a3f33a6fab1fe826783f450d2",
+    "alt": "The corrected two-row batch uses 1200/1080/120 and 1800/1620/180 minor units with fictional bill, tax and classification references.",
+    "guide_features": [
+      "Link corrected multi-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link corrected multi-bill supplier withholding evidence": 2
+    },
+    "guide_phases": {
+      "Link corrected multi-bill supplier withholding evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-linked-group-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9afcd189feb7c0c14146af49d80148b049fbdc062aa3c69ce7178481d8086482",
+    "alt": "The linked batch group shows SYN-TAX-B, SYN-CLASS, PHP and gross 3000, cash 2700 and withheld 300 minor units.",
+    "guide_features": [
+      "Link corrected multi-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link corrected multi-bill supplier withholding evidence": 3
+    },
+    "guide_phases": {
+      "Link corrected multi-bill supplier withholding evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-link-saved-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "67e7266139311f0d72d5da8d407f5f0df986f2bd5bf9f9032182eb5ae3337871",
+    "alt": "The native supplier-withholding link submission reports Record saved.; the separate group row provides the retained amounts.",
+    "guide_features": [
+      "Link corrected multi-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link corrected multi-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link corrected multi-bill supplier withholding evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-batch-linked-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "statutory-reviewer",
+    "shared": false,
+    "capture_persona": "Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9afcd189feb7c0c14146af49d80148b049fbdc062aa3c69ce7178481d8086482",
+    "alt": "The linked batch group shows SYN-TAX-B, SYN-CLASS, PHP and gross 3000, cash 2700 and withheld 300 minor units. Reload retains this linked evidence.",
+    "guide_features": [
+      "Link corrected multi-bill supplier withholding evidence"
+    ],
+    "guide_steps": {
+      "Link corrected multi-bill supplier withholding evidence": 0
+    },
+    "guide_phases": {
+      "Link corrected multi-bill supplier withholding evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-bookkeeper-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": true,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "f122eb6b45206412532263f03027b7dd52ce88160d42f9bacf68619b02197aa7",
+    "alt": "The native account has Bookkeeper only, without ownership in the intended fictional book.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables",
+      "Apply reviewed multi-bill withholding to Payables",
+      "Recognize already-applied withholding without duplicate allocations"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 1,
+      "Apply reviewed multi-bill withholding to Payables": 1,
+      "Recognize already-applied withholding without duplicate allocations": 1
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "entry"
+      ],
+      "Apply reviewed multi-bill withholding to Payables": [
+        "entry"
+      ],
+      "Recognize already-applied withholding without duplicate allocations": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-single-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4f5c0eb08ca89246ab387c7573198ab258b6d572d391a2c4e95abd6844e2f18a",
+    "alt": "The native Bookkeeper only, without ownership form is prepared with the intended existing reviewed journal identifier concealed in the public image.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 2
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-single-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a4c610ab6469850ec6eef0478350605a43154d082f5d6836504f13d3ec23b0a9",
+    "alt": "The selected fictional bill row has PHP 0.00 open after its reviewed withholding application, including the checked reload.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 3
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-single-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d05a0c22289666e562a374429dd163ac96f844cd64c1d0c2d0ba8e33f58d616f",
+    "alt": "The existing reviewed journal reports Cash and withholding allocations saved. with a Review Payables link.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-single-syn-bill-a-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a4c610ab6469850ec6eef0478350605a43154d082f5d6836504f13d3ec23b0a9",
+    "alt": "The selected fictional bill row has PHP 0.00 open after its reviewed withholding application, including the checked reload.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-single-payables-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "9533a2078d249922be1e76e8a51de75cf10fb69fdb348d74dcf84184bddc2c01",
+    "alt": "After single application, SYN-BILL-A has PHP 0.00 open; SYN-BILL-B and SYN-BILL-C remain open at PHP 12.00 and PHP 18.00.",
+    "guide_features": [
+      "Apply reviewed single-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed single-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed single-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4f5c0eb08ca89246ab387c7573198ab258b6d572d391a2c4e95abd6844e2f18a",
+    "alt": "The native Bookkeeper only, without ownership form is prepared with the intended existing reviewed journal identifier concealed in the public image.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 2
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-payables-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a32e9558fc47e74f6a552fd61ee9a5ee8b29dc825e97b32d8aa1cf77fab320c8",
+    "alt": "The registered three-bill Payables table shows PHP 0.00 open for each illustrated bill after single and batch applications.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 3
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d05a0c22289666e562a374429dd163ac96f844cd64c1d0c2d0ba8e33f58d616f",
+    "alt": "The existing reviewed journal reports Cash and withholding allocations saved. with a Review Payables link.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-syn-bill-b-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2190cf26083a014481af4e5d879f3dca8f24c3d74da798d3c284971d85a2f58f",
+    "alt": "The selected fictional bill row has PHP 0.00 open after its reviewed withholding application, including the checked reload.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-syn-bill-c-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5bcf55bd6e03b102b3411fe45ed83b38e3b9eb6009f35e72f213ba8e3925a6f4",
+    "alt": "The selected fictional bill row has PHP 0.00 open after its reviewed withholding application, including the checked reload.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-apply-batch-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2190cf26083a014481af4e5d879f3dca8f24c3d74da798d3c284971d85a2f58f",
+    "alt": "The selected fictional bill row has PHP 0.00 open after its reviewed withholding application, including the checked reload.",
+    "guide_features": [
+      "Apply reviewed multi-bill withholding to Payables"
+    ],
+    "guide_steps": {
+      "Apply reviewed multi-bill withholding to Payables": 0
+    },
+    "guide_phases": {
+      "Apply reviewed multi-bill withholding to Payables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-repeat-application-form-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4f5c0eb08ca89246ab387c7573198ab258b6d572d391a2c4e95abd6844e2f18a",
+    "alt": "The native Bookkeeper only, without ownership form is prepared with the intended existing reviewed journal identifier concealed in the public image.",
+    "guide_features": [
+      "Recognize already-applied withholding without duplicate allocations"
+    ],
+    "guide_steps": {
+      "Recognize already-applied withholding without duplicate allocations": 2
+    },
+    "guide_phases": {
+      "Recognize already-applied withholding without duplicate allocations": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-repeat-application-noop-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/statutory",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b477eceee3a0f9af8090cd63d3a4e2a8929e6ab6c54f721b94dd5086f4ca2bdf",
+    "alt": "The repeat submission reports This withholding journal is already fully applied. with a Review Payables link.",
+    "guide_features": [
+      "Recognize already-applied withholding without duplicate allocations"
+    ],
+    "guide_steps": {
+      "Recognize already-applied withholding without duplicate allocations": 3
+    },
+    "guide_phases": {
+      "Recognize already-applied withholding without duplicate allocations": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-supplier-withholding-repeat-unchanged-payables-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/subledgers",
+    "guide_routes": [
+      "/book",
+      "/statutory",
+      "/subledgers"
+    ],
+    "persona": "bookkeeper",
+    "shared": false,
+    "capture_persona": "Bookkeeper only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "a32e9558fc47e74f6a552fd61ee9a5ee8b29dc825e97b32d8aa1cf77fab320c8",
+    "alt": "The registered three-bill Payables table shows PHP 0.00 open for each illustrated bill after single and batch applications. The repeat application leaves the balances unchanged.",
+    "guide_features": [
+      "Recognize already-applied withholding without duplicate allocations"
+    ],
+    "guide_steps": {
+      "Recognize already-applied withholding without duplicate allocations": 0
+    },
+    "guide_phases": {
+      "Recognize already-applied withholding without duplicate allocations": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

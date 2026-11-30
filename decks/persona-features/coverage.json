@@ -14352,6 +14352,144 @@
     "exported": true
   },
   {
+    "plan_key": "1de0195a2352439a52d7",
+    "id": "MHD-DCK-628",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Link single-bill supplier withholding evidence",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0628-statutory-reviewer-link-single-bill-supplier-withholding-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bf6d7385ddb0d76befba",
+    "id": "MHD-DCK-629",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Recognize a rejected supplier withholding batch with inconsistent totals",
+    "route": "/statutory",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0629-statutory-reviewer-recognize-a-rejected-supplier-withholding-batch-with-inconsistent-totals.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a3cc34db68b9388e6894",
+    "id": "MHD-DCK-630",
+    "persona": "statutory-reviewer",
+    "persona_name": "Statutory configuration reviewer",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Link corrected multi-bill supplier withholding evidence",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0630-statutory-reviewer-link-corrected-multi-bill-supplier-withholding-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "641b5e53ae869d43e61b",
+    "id": "MHD-DCK-631",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Apply reviewed single-bill withholding to Payables",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0631-bookkeeper-apply-reviewed-single-bill-withholding-to-payables.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b60045b52ac660b890e1",
+    "id": "MHD-DCK-632",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Apply reviewed multi-bill withholding to Payables",
+    "route": "/statutory",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0632-bookkeeper-apply-reviewed-multi-bill-withholding-to-payables.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d556bbc817a68da10a63",
+    "id": "MHD-DCK-633",
+    "persona": "bookkeeper",
+    "persona_name": "Accounting bookkeeper",
+    "application": "Accounting",
+    "area": "Supplier withholding evidence and Payables application",
+    "feature": "Recognize already-applied withholding without duplicate allocations",
+    "route": "/statutory",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0633-bookkeeper-recognize-already-applied-withholding-without-duplicate-allocations.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -38189,87 +38327,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "af193c07e05f70b88aa8",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link supplier withholding evidence",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1f62770deb274453cf22",
-    "id": null,
-    "persona": "statutory-reviewer",
-    "persona_name": "Designated statutory reviewer",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Link multi-bill withholding evidence",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "32f7a69d54decc7e3970",
-    "id": null,
-    "persona": "bookkeeper",
-    "persona_name": "Accounting bookkeeper",
-    "application": "Accounting",
-    "area": "Accounting and finance",
-    "feature": "Apply reviewed withholding to Payables",
-    "route": "/statutory",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

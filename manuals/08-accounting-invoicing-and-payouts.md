@@ -401,6 +401,27 @@ The Auditor checks the **Accounting period** selection and **Closed · posting i
 
 Reload preserves the closed state. The checked journal records, accounting periods, close history and original grants remain unchanged; the successful export records a pack release. The closed-period prerequisite was prepared separately with explicit appropriate access. No Owner-only closing success, Finance administrator status change or Bookkeeper timing entry is inferred from those prerequisites.
 
+## Supplier withholding: evidence links and Payables application
+
+Six [short guides](../decks/04-persona-feature-library.md) use **Synthetic Supplier Withholding Training**. The book, registered bills and posted payment journals are separately prepared prerequisites. The reviewer is a nonowner with **Finance approver** only and an explicit statutory-reviewer designation, independent of the payment journals’ author and poster. The separate Bookkeeper is also a nonowner. The designation and fictional qualification reference do not establish professional or legal eligibility.
+
+| Distinct task | Native check |
+| :--- | :--- |
+| Single-bill evidence link | **Record saved.**; the retained group has 1000 gross, 900 cash and 100 withheld minor units. The bill stays open. |
+| Inconsistent batch rejection | **Check the submitted fields, current status, and review requirements.**; entered rows remain, and no batch evidence group is added. |
+| Corrected multi-bill link | Two checked rows produce a retained group with 3000 gross, 2700 cash and 300 withheld minor units. The bills stay open. |
+| Single-bill application | **Cash and withholding allocations saved.**; two allocations reduce **SYN-BILL-A** to **Open PHP 0.00**, leaving the other bills open. |
+| Multi-bill application | Four allocations reduce **SYN-BILL-B** and **SYN-BILL-C** to **Open PHP 0.00**; all illustrated Payables now agree with the posted ledger. |
+| Already-applied repeat | **This withholding journal is already fully applied.**; zero new allocations, no duplicate and unchanged balances. |
+
+Use **Link supplier withholding evidence** for the single-bill journal. Enter its **Posted withholding journal ID**, **Payable bill reference**, **Supplier tax identifier** and **Withholding classification**. Select the matching date range in **Review posted supplier withholding**, then check **Linked supplier withholding by tax identifier and classification**. Public images conceal private journal identifiers. The illustrated group amounts use minor units: 1000 is PHP 10.00, 900 is PHP 9.00 and 100 is PHP 1.00.
+
+Use **Link multi-bill withholding evidence** for the existing batch journal. **Bill allocations** accepts one tab-separated row per bill: bill reference, tax identifier, classification, gross minor units, cash minor units, withheld minor units. The deliberately invalid first row uses 1200 / 1079 / 120, where 1079 + 120 = 1199, not 1200. The native general feedback does not identify that arithmetic error. No batch group or allocation is saved. A separate fresh submission uses **SYN-BILL-B / SYN-TAX-B / SYN-CLASS / 1200 / 1080 / 120** and **SYN-BILL-C / SYN-TAX-B / SYN-CLASS / 1800 / 1620 / 180**. Each gross equals cash plus withheld; totals are 3000 / 2700 / 300. Reload and run the same review to check the retained evidence.
+
+Linking evidence does not apply it to Payables. Bookkeeper uses **Apply reviewed withholding to Payables**, enters the existing **Reviewed withholding journal ID**, and checks **Withholding settlement applied.** and the receipt. **Review Payables** opens the bill balances; reload retains the zero-open results. No extra **View settlements** expansion is illustrated. The checked single application creates two allocations, and the batch creates four: cash payment and withholding credit for each bill. The repeated fully applied batch creates none. The original posted journals, grants and reviewer designation remain unchanged.
+
+Application is not tax-authority remittance or return filing. The withholding liability remains in the unchanged posted journal. The fictional tax identifiers, classifications and qualification references are training inputs, not legal or professional eligibility evidence. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer. Partial applications and reversals are outside these six examples.
+
 ---
 
 ← Previous: [Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`)](07-helpline-learning-hub-and-ai-coordinator.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Manual 09: CRM, Inquiries, Outreach & Corporate Events](09-crm-inquiries-and-outreach.md) →

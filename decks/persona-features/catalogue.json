@@ -34059,6 +34059,246 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-single-link",
+      "persona": "statutory-reviewer",
+      "persona_name": "Statutory configuration reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Link single-bill supplier withholding evidence",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check reviewer access and the intended book",
+        "Prepare the single-bill evidence",
+        "Link and check the retained evidence"
+      ],
+      "steps": [
+        "Check Finance approver only in Your access to this book, without ownership. Use the separately designated statutory-reviewer account and open Statutory preparation for this book.",
+        "In Link supplier withholding evidence, enter the Posted withholding journal ID for the single-bill payment, Payable bill reference SYN-BILL-A, Supplier tax identifier SYN-TAX-A and Withholding classification SYN-CLASS. Verify these against the source records. This fictional journal has PHP 10.00 gross, PHP 9.00 cash and PHP 1.00 withheld.",
+        "Select Link supplier withholding evidence and check Record saved. In Review posted supplier withholding, select the illustrated date range and submit the review. In Linked supplier withholding by tax identifier and classification, check SYN-TAX-A, SYN-CLASS and PHP with gross 1000, cash 900 and withheld 100 minor units. Reload and review the same range to check retention."
+      ],
+      "result": "The single-bill evidence remains linked after reload. Its displayed amounts are minor units: 1000 is PHP 10.00, 900 is PHP 9.00 and 100 is PHP 1.00. The bill stays open until the separate application task. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Finance approver only and a separately recorded statutory-reviewer designation. The reviewer did not author or post the payment journals. The book, three registered bills and their posted payment journals are prerequisites prepared separately by Bookkeeper. The designation and fictional qualification reference do not establish professional or legal eligibility.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-batch-rejected",
+      "persona": "statutory-reviewer",
+      "persona_name": "Statutory configuration reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Recognize a rejected supplier withholding batch with inconsistent totals",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the designated reviewer and posted batch",
+        "Inspect the deliberately inconsistent training row",
+        "Read the rejection and stop before assuming a save"
+      ],
+      "steps": [
+        "Check Finance approver only in Your access to this book, without ownership, using the separately designated reviewer. Open Statutory preparation and identify the existing multi-bill payment journal.",
+        "In Link multi-bill withholding evidence, use the Posted batch journal ID. Bill allocations contains two tab-separated rows, each with bill reference, tax identifier, classification, gross, cash and withheld minor units. The first illustrated row has 1200 gross, 1079 cash and 120 withheld: its last two amounts total 1199, so it does not tie to 1200. The second row is 1800, 1620 and 180.",
+        "Select Link multi-bill withholding evidence. Read Check the submitted fields, current status, and review requirements. The entered rows remain visible. Review the same posted-withholding date range: no SYN-TAX-B evidence group has been added. This guide stops at rejection; use the separate corrected-batch guide for a fresh valid submission."
+      ],
+      "result": "The inconsistent batch is refused as a whole; no new batch evidence group or Payables allocation is saved. The visible feedback is general and does not name the arithmetic error. The controlled example identifies the mismatch by checking 1079 + 120 = 1199 against gross 1200. Registered bill balances remain unchanged. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Finance approver only and a separately recorded statutory-reviewer designation. The reviewer did not author or post the payment journals. The book, three registered bills and their posted payment journals are prerequisites prepared separately by Bookkeeper. The designation and fictional qualification reference do not establish professional or legal eligibility. This deliberately inconsistent training submission is separate from the corrected-batch guide. Do not copy its incorrect cash amount into real records.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-batch-link",
+      "persona": "statutory-reviewer",
+      "persona_name": "Statutory configuration reviewer",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Link corrected multi-bill supplier withholding evidence",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check reviewer access and start a fresh submission",
+        "Enter two checked allocation rows",
+        "Link the corrected batch and review the retained group"
+      ],
+      "steps": [
+        "Check Finance approver only in Your access to this book, without ownership, with the separate reviewer designation. Open Statutory preparation and reload before preparing the corrected batch.",
+        "In Link multi-bill withholding evidence, enter the existing Posted batch journal ID. In Bill allocations, enter tab-separated bill reference, tax identifier, classification, gross, cash and withheld minor units. Use SYN-BILL-B, SYN-TAX-B, SYN-CLASS, 1200, 1080, 120 on the first row; SYN-BILL-C, SYN-TAX-B, SYN-CLASS, 1800, 1620, 180 on the second. Check each gross equals cash plus withheld. The total is 3000 gross, 2700 cash and 300 withheld.",
+        "Select Link multi-bill withholding evidence and check Record saved. Run Review posted supplier withholding for the illustrated date range. In Linked supplier withholding by tax identifier and classification, check SYN-TAX-B, SYN-CLASS, PHP and 3000 gross, 2700 cash and 300 withheld minor units. Reload and review the same range to check retention."
+      ],
+      "result": "Both bill splits are linked to the posted batch journal, and the grouped evidence remains after reload. Minor-unit totals 3000, 2700 and 300 represent PHP 30.00, PHP 27.00 and PHP 3.00. The two registered bills remain open until the separate Payables application. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Finance approver only and a separately recorded statutory-reviewer designation. The reviewer did not author or post the payment journals. The book, three registered bills and their posted payment journals are prerequisites prepared separately by Bookkeeper. The designation and fictional qualification reference do not establish professional or legal eligibility. The earlier rejected training submission created no batch group. This guide reloads and makes a fresh, corrected submission.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-apply-single",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Apply reviewed single-bill withholding to Payables",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Bookkeeper access and the reviewed evidence",
+        "Prepare application of the existing journal",
+        "Apply and check the resulting Payables balance"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. Open Statutory preparation. Use the existing independently reviewed single-bill journal; linked evidence is a prerequisite, not an action performed in this guide.",
+        "In Apply reviewed withholding to Payables, enter the Reviewed withholding journal ID for SYN-BILL-A. Confirm the reviewed gross amount is PHP 10.00. The public image conceals the private journal identifier.",
+        "Select Apply reviewed withholding to Payables. Check Withholding settlement applied. and Cash and withholding allocations saved. Follow Review Payables and check SYN-BILL-A has Open PHP 0.00. Reload and check the same balances remain. Do not submit a new payment journal."
+      ],
+      "result": "The single registered bill has zero open balance. Its existing payment journal creates two allocations: cash payment and withholding credit. The other two registered bills remain open at PHP 12.00 and PHP 18.00. Reload retains the result; original journal records and account grants stay unchanged. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Bookkeeper only. The registered payable bills, posted withholding payment journals and independently linked supplier evidence are prerequisites. This task applies existing reviewed evidence; it does not create another journal. The single-bill application occurs before the batch application.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-apply-batch",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Apply reviewed multi-bill withholding to Payables",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Bookkeeper access and the reviewed evidence",
+        "Prepare application of the existing journal",
+        "Apply and check the resulting Payables balance"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. Open Statutory preparation. Use the existing independently reviewed batch-bill journal; linked evidence is a prerequisite, not an action performed in this guide.",
+        "In Apply reviewed withholding to Payables, enter the Reviewed withholding journal ID for SYN-BILL-B and SYN-BILL-C. Confirm the reviewed gross amount is PHP 30.00. The public image conceals the private journal identifier.",
+        "Select Apply reviewed withholding to Payables. Check Withholding settlement applied. and Cash and withholding allocations saved. Follow Review Payables and check SYN-BILL-B and SYN-BILL-C each have Open PHP 0.00. Reload and check the same balances remain. Do not submit a new payment journal."
+      ],
+      "result": "Both batch bills have zero open balance. The existing batch journal creates four allocations: cash payment and withholding credit for each bill. All three illustrated bills now have zero open balance, and Payables agrees with the posted ledger. Reload retains the result; original journal records and account grants stay unchanged. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Bookkeeper only. The registered payable bills, posted withholding payment journals and independently linked supplier evidence are prerequisites. This task applies existing reviewed evidence; it does not create another journal. The single bill has already been applied; the two batch bills are still open at the start.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "supplier-withholding-task-repeat",
+      "persona": "bookkeeper",
+      "persona_name": "Accounting bookkeeper",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites",
+      "application": "Accounting",
+      "route": "/statutory",
+      "feature": "Recognize already-applied withholding without duplicate allocations",
+      "area": "Supplier withholding evidence and Payables application",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check Bookkeeper access and the completed batch",
+        "Use the same reviewed journal identifier",
+        "Read the already-applied result and check Payables"
+      ],
+      "steps": [
+        "Check Bookkeeper only in Your access to this book, without ownership. Open Statutory preparation for the same fictional book. Confirm the intended batch was already fully applied in the separate application task.",
+        "In Apply reviewed withholding to Payables, enter the same Reviewed withholding journal ID used for the completed SYN-BILL-B and SYN-BILL-C batch. Do not enter a newly posted payment journal.",
+        "Select Apply reviewed withholding to Payables. Read This withholding journal is already fully applied. Follow Review Payables and check all three illustrated bills still show Open PHP 0.00. This response does not indicate another cash payment or another withholding credit."
+      ],
+      "result": "Repeating the completed batch application creates zero new allocations. No duplicate allocation is recorded, balances remain zero, and original journal records and grants stay unchanged. This example covers a fully applied batch; it does not demonstrate every partial-application or reversal case. Linking does not apply Payables allocations. Applying the reviewed journal does not remit withholding to a tax authority or file a return; the withholding liability remains in the unchanged posted journal. Tax identifiers, classifications and qualification references here are fictional, not evidence of legal eligibility. Confirm legal or regulatory treatment with a lawyer or the Data Protection Officer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Synthetic Supplier Withholding Training, this nonowner has Bookkeeper only. The registered payable bills, posted withholding payment journals and independently linked supplier evidence are prerequisites. This task applies existing reviewed evidence; it does not create another journal. The batch journal has already been fully applied, and all three illustrated bills have zero open balance. This is an already-applied result, not a second payment.",
+      "ui_labels": [
+        "Your access to this book",
+        "Statutory preparation",
+        "Link supplier withholding evidence",
+        "Link multi-bill withholding evidence",
+        "Apply reviewed withholding to Payables",
+        "Review posted supplier withholding",
+        "Record saved.",
+        "Review Payables"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

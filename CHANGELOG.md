@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Supplier withholding links and Payables application
+
+- Added six distinct supplier-withholding guides with thirty-one reviewed native synthetic captures: single link, inconsistent-batch rejection, corrected batch link, single application, batch application and already-applied repeat.
+- Exact nonowner Finance approver with a separate reviewer designation links evidence independently of the payment author/poster. Links retain grouped minor-unit amounts without changing bill balances. The deliberately inconsistent batch is rejected with the actual general feedback and no new group; a fresh corrected submission succeeds.
+- Exact nonowner Bookkeeper applies existing reviewed journals: two single-bill and four batch allocations reduce the intended bills to zero open; the repeated completed batch creates no new allocation or duplicate. Reload, original journals, grants and designation are checked. No tax filing, remittance or legal-eligibility claim is made.
+- Mapped three source entries and added three distinct outcome variants. Consolidations cover 284 source entries and 251 tasks. The library has 630 checked decks and 1,944 reviewed captures; the 1,547-path plan retains 917 pending candidates.
+- Updated the wiki front doors at commit [`888d5e4408b665ecaa181f75d84eb6562cab9836`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/888d5e4408b665ecaa181f75d84eb6562cab9836).
+
 ## 30 November 2026: Statement review and closed-period access
 
 - Added five exact-grant guides and nineteen reviewed native synthetic captures for selected-statement timing boundaries, known-record Owner/Finance administrator unavailable views, and an isolated Auditor’s successful encrypted close-pack download.

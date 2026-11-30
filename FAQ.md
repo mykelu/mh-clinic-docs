@@ -685,6 +685,18 @@ No. The [exact-grant closed-period guides](decks/04-persona-feature-library.md) 
 
 The [Finance administrator boundary guide](decks/04-persona-feature-library.md) uses a known closed period verified by an authorized reader. Its unavailable controls response is not an empty period list or a successful status change. Check the exact account grant and ask the authorized administrator to review the access required for the task.
 
+## Does linking supplier withholding evidence close a payable bill?
+
+No. The [supplier-withholding guides](decks/04-persona-feature-library.md) separate the designated reviewer’s retained evidence link from Bookkeeper’s **Apply reviewed withholding to Payables** task. The application creates cash-payment and withholding-credit allocations from an existing posted journal; it does not post another journal or remit withholding to a tax authority.
+
+## Why was the illustrated multi-bill withholding link refused?
+
+The training batch has 1200 gross, 1079 cash and 120 withheld minor units on its first row, so the amounts do not tie. The native message is general: **Check the submitted fields, current status, and review requirements.** The [separate corrected-batch guide](decks/04-persona-feature-library.md) checks the rows before making a fresh submission.
+
+## What happens if I apply the same fully applied withholding journal again?
+
+The [already-applied guide](decks/04-persona-feature-library.md) shows **This withholding journal is already fully applied.** The repeat creates no new allocation and leaves the illustrated open balances at zero; this does not cover every partial-application or reversal case.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
