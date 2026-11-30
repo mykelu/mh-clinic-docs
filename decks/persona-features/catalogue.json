@@ -34763,6 +34763,194 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-mfa-task-company-administrator-setup",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company administrator account",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Set up staff multi-factor authentication with an authenticator",
+      "area": "Staff authenticator enrollment and inline sign-in verification",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start authenticator setup for the intended account",
+        "Prepare your authenticator privately",
+        "Verify and check your workspace"
+      ],
+      "steps": [
+        "On Set up staff MFA, check the intended account. Enter Current password if you use password sign-in, then select Set up authenticator. The public example leaves private inputs concealed.",
+        "Follow the private QR or Manual setup key instructions in your authenticator app. Save the One-time backup codes privately and offline as instructed. Enter the current Authenticator code. This guide shows the staff web controls; the key, QR, backup codes, entered code and external app screen are not pictured.",
+        "Select Verify and continue. Check that Your workspace opens and Your active roles still shows Company administrator. Reload and check the same workspace remains available. The training account’s authenticator is enabled and its browser session is verified."
+      ],
+      "result": "The staff web flow accepts the training authenticator code, enables the account’s authenticator and returns to Your workspace. Reload retains the verified session and existing role. Enrollment does not add workspace permissions. External authenticator-app screens, QR scanning, backup-code use, passkeys and recovery are separate tasks and are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company administrator already has the intended staff grant. The web flow requests multi-factor authentication (MFA) setup for this account. The example completes native authenticator verification and checks the resulting workspace after reload. Its existing role and company/brand scope stay unchanged.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Your workspace",
+        "Your active roles"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-mfa-task-company-administrator-verify",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company administrator account",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Complete an authenticator challenge during staff password sign-in",
+      "area": "Staff authenticator enrollment and inline sign-in verification",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the inline sign-in challenge",
+        "Choose the authenticator method and enter your code",
+        "Verify the code and check your workspace"
+      ],
+      "steps": [
+        "Use the permitted email and password sign-in method for your already enrolled account. When Verify your sign-in appears, remain on that form. This example uses a fresh browser session for the same intended account. The password step is a prerequisite; it does not complete the second-factor challenge.",
+        "In Verification method, select Authenticator code. Enter the current code from your authenticator app. The example image shows an empty private code field; use your own current code. Backup code and Restart sign-in are separate offered paths that are not exercised here.",
+        "Select Verify code. Check that Your workspace opens and Your active roles still shows Company administrator. Reload and check the workspace remains available. The successful challenge establishes a separately verified session for the same account."
+      ],
+      "result": "The current training authenticator code is accepted through Verify code, and a fresh verified session opens Your workspace. Reload retains access with the same role and scope. This is the inline password sign-in challenge. The separate Verify your identity page, Google sign-in, backup-code use, invalid-code outcomes, restart, passkeys and recovery are not verified by this guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company administrator has already completed multi-factor authentication (MFA) enrollment. A new browser session uses password sign-in and receives the inline Verify your sign-in challenge on the same sign-in page. The account’s existing role and company/brand scope remain unchanged.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Your workspace",
+        "Your active roles"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-mfa-task-coordinator-setup",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing Coordinator account for its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Set up staff multi-factor authentication with an authenticator",
+      "area": "Staff authenticator enrollment and inline sign-in verification",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start authenticator setup for the intended account",
+        "Prepare your authenticator privately",
+        "Verify and check your workspace"
+      ],
+      "steps": [
+        "On Set up staff MFA, check the intended account. Enter Current password if you use password sign-in, then select Set up authenticator. The public example leaves private inputs concealed.",
+        "Follow the private QR or Manual setup key instructions in your authenticator app. Save the One-time backup codes privately and offline as instructed. Enter the current Authenticator code. This guide shows the staff web controls; the key, QR, backup codes, entered code and external app screen are not pictured.",
+        "Select Verify and continue. Check that Your workspace opens and Your active roles still shows Coordinator. Reload and check the same workspace remains available. The training account’s authenticator is enabled and its browser session is verified."
+      ],
+      "result": "The staff web flow accepts the training authenticator code, enables the account’s authenticator and returns to Your workspace. Reload retains the verified session and existing role. Enrollment does not add workspace permissions. External authenticator-app screens, QR scanning, backup-code use, passkeys and recovery are separate tasks and are not verified here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Front desk coordinator already has the intended staff grant. The web flow requests multi-factor authentication (MFA) setup for this account. The example completes native authenticator verification and checks the resulting workspace after reload. Its existing role and company/brand scope stay unchanged.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Your workspace",
+        "Your active roles"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-mfa-task-coordinator-verify",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing Coordinator account for its assigned brand",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Complete an authenticator challenge during staff password sign-in",
+      "area": "Staff authenticator enrollment and inline sign-in verification",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the inline sign-in challenge",
+        "Choose the authenticator method and enter your code",
+        "Verify the code and check your workspace"
+      ],
+      "steps": [
+        "Use the permitted email and password sign-in method for your already enrolled account. When Verify your sign-in appears, remain on that form. This example uses a fresh browser session for the same intended account. The password step is a prerequisite; it does not complete the second-factor challenge.",
+        "In Verification method, select Authenticator code. Enter the current code from your authenticator app. The example image shows an empty private code field; use your own current code. Backup code and Restart sign-in are separate offered paths that are not exercised here.",
+        "Select Verify code. Check that Your workspace opens and Your active roles still shows Coordinator. Reload and check the workspace remains available. The successful challenge establishes a separately verified session for the same account."
+      ],
+      "result": "The current training authenticator code is accepted through Verify code, and a fresh verified session opens Your workspace. Reload retains access with the same role and scope. This is the inline password sign-in challenge. The separate Verify your identity page, Google sign-in, backup-code use, invalid-code outcomes, restart, passkeys and recovery are not verified by this guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Front desk coordinator has already completed multi-factor authentication (MFA) enrollment. A new browser session uses password sign-in and receives the inline Verify your sign-in challenge on the same sign-in page. The account’s existing role and company/brand scope remain unchanged.",
+      "ui_labels": [
+        "Set up staff MFA",
+        "Current password (if you sign in with a password)",
+        "Set up authenticator",
+        "Manual setup key:",
+        "One-time backup codes",
+        "Authenticator code",
+        "Verify and continue",
+        "Verify your sign-in",
+        "Verification method",
+        "Verify code",
+        "Restart sign-in",
+        "Your workspace",
+        "Your active roles"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

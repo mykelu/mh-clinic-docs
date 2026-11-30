@@ -14766,6 +14766,98 @@
     "exported": true
   },
   {
+    "plan_key": "4999f639c826506ef121",
+    "id": "MHD-DCK-646",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff authenticator enrollment and inline sign-in verification",
+    "feature": "Set up staff multi-factor authentication with an authenticator",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0646-company-administrator-set-up-staff-multi-factor-authentication-with-an-authenticator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8c4b756e92d70fd55f65",
+    "id": "MHD-DCK-647",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff authenticator enrollment and inline sign-in verification",
+    "feature": "Complete an authenticator challenge during staff password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0647-company-administrator-complete-an-authenticator-challenge-during-staff-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0e61c08220d6c3788462",
+    "id": "MHD-DCK-648",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff authenticator enrollment and inline sign-in verification",
+    "feature": "Set up staff multi-factor authentication with an authenticator",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0648-coordinator-set-up-staff-multi-factor-authentication-with-an-authenticator.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "307e543a48e294318c8e",
+    "id": "MHD-DCK-649",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff authenticator enrollment and inline sign-in verification",
+    "feature": "Complete an authenticator challenge during staff password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0649-coordinator-complete-an-authenticator-challenge-during-staff-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -21144,56 +21236,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "229e250b6137451cc911",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f3563846487b25b40738",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

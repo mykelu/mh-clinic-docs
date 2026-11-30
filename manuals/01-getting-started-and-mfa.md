@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Admin Curriculum](../training/03-admin-training-curriculum.md)
 >
-> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 ## 1. Sign-In Paths
 - **Staff & Clinician Sign-In (`/sign-in` & `/staff-password`):**
@@ -26,9 +26,24 @@
 
 ## 2. Mandatory Multi-Factor Authentication (MFA)
 Privileged roles (**Company Administrator**, **Branch Administrator**, **Coordinator**, **Parent/Oversight Viewer**, **Platform Master Admin**) require MFA on every active session:
-1. **Setup (`/mfa/setup`):** Enroll an authenticator app (TOTP QR code) and store single-use backup recovery codes offline.
-2. **Passkeys (`/mfa/passkeys`):** Optional WebAuthn/FIDO2 passkey registration for faster hardware-backed sign-in.
-3. **Verification (`/mfa/verify`):** PostgreSQL enforces `clinic.staff_is_mfa_session_verified` inside `clinic.require_actor`; unverified sessions are rejected with `42501`.
+1. **Setup (`/mfa/setup`):** Follow the private authenticator-app setup instructions and keep one-time backup codes privately and offline.
+2. **Passkeys (`/mfa/passkeys`):** Use the offered Staff passkeys page for a separate passkey-registration task.
+3. **Verification:** Use the authenticator or other method offered by the current identity check. Password sign-in can present an inline **Verify your sign-in** form; the separate **Verify your identity** page is at `/mfa/verify`.
+
+### Checked authenticator web flows
+
+Four [short visual guides](../decks/04-persona-feature-library.md) independently capture **Company administrator** and **Coordinator**. Each has only its existing staff role: the administrator’s company scope or the coordinator’s assigned brand scope. No clinical qualification or other role is added. These examples apply when the account’s web flow requests multi-factor authentication (MFA).
+
+| Distinct task for each account | Checked web controls and retained outcome |
+| :--- | :--- |
+| First-time authenticator enrollment | **Set up staff MFA**, **Set up authenticator**, **Authenticator code**, **Verify and continue**; accepted code returns to **Your workspace**, with the existing **Your active roles** list unchanged after reload. |
+| Later password sign-in with an already enrolled account | Inline **Verify your sign-in**, **Verification method: Authenticator code**, **Verify code**; a fresh verified session opens **Your workspace** and remains available after reload. |
+
+For enrollment, check the intended account on **Set up staff MFA**. Enter **Current password** if you use password sign-in, then select **Set up authenticator**. Follow the private QR or **Manual setup key** instructions in your authenticator app, and save the **One-time backup codes** as instructed. Enter the current **Authenticator code** and select **Verify and continue**. Check **Your workspace** and the intended **Your active roles** list, then reload. Enrollment does not add company, brand or clinical permissions.
+
+For a later password sign-in, the second-factor challenge remains on the sign-in page. In **Verify your sign-in**, choose **Authenticator code** under **Verification method**, enter the current private code and select **Verify code**. Check the resulting workspace, existing role and retention after reload. **Backup code** and **Restart sign-in** are separate offered paths; these guides do not exercise them.
+
+The public images show safe controls and instructions only. Setup keys, QR codes, backup-code values, passwords and entered verification codes are not pictured. The training web flow accepts a synthetic authenticator code; no external app/device screen or QR scan is claimed. Backup-code use, passkeys, invalid-code outcomes, recovery, Google sign-in and the separate `/mfa/verify` destination remain separate verification tasks.
 
 ## 3. Session Idle Timeouts & Role Isolation
 

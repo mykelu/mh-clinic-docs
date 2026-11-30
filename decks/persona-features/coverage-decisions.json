@@ -5512,6 +5512,44 @@
         "variant": "review"
       },
       "reason": "Nine source candidates on the same Clinical history page become one scoped availability and chart-routing task. In the captured Professional plus reviewed-specialty booking configuration, without additional general qualification or broad care access, the known client history URL returns the native unavailable page after reload; none of its source form actions is offered or claimed successful. The known confirmed appointment remains in My schedule and its actual offered specialty chart opens for the same client/service, without a clinical submission. All original candidate names and paths remain here. Other qualification/care-grant states and dedicated-chart actions remain separate and unverified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "229e250b6137451cc911",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up staff multi-factor authentication with an authenticator",
+        "variant": "action"
+      },
+      "reason": "The generic setup page entry becomes this exact-role native authenticator-enrollment task, with safe controls-only images, accepted verification, real session receipt and retained workspace after reload. Role/company/brand grants remain unchanged. A fresh password sign-in uses a separate inline challenge on /sign-in and is an additional distinct guide. The raw /mfa/verify page candidate remains pending; QR scanning, external app screens, backup-code use, passkeys, restart and invalid-code variants are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f3563846487b25b40738",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up staff multi-factor authentication with an authenticator",
+        "variant": "action"
+      },
+      "reason": "The generic setup page entry becomes this exact-role native authenticator-enrollment task, with safe controls-only images, accepted verification, real session receipt and retained workspace after reload. Role/company/brand grants remain unchanged. A fresh password sign-in uses a separate inline challenge on /sign-in and is an additional distinct guide. The raw /mfa/verify page candidate remains pending; QR scanning, external app screens, backup-code use, passkeys, restart and invalid-code variants are not inferred."
     }
   ]
 }

@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Authenticator setup and inline sign-in challenge
+
+- Added four separate authenticator guides and twenty-six reviewed safe native captures for Company administrator and Coordinator. First-time enrollment and a later password sign-in challenge are distinct tasks; the latter uses the actual inline Verify your sign-in form on the sign-in page.
+- Accepted native codes establish verified sessions that retain the existing workspace and role after reload. Company/brand scope and grants stay unchanged, with no clinical submission. Public images exclude setup keys, QR codes, backup-code values, passwords and entered verification codes.
+- Mapped only the two raw setup-page entries. The two inline password-challenge tasks are additional variants; separate identity-verification page candidates remain pending. Consolidations preserve 353 source entries across 263 checked tasks. The library has 646 checked decks and 2,060 reviewed captures; the 1,494-path plan retains 848 pending Clinic candidates.
+- Updated Manual 01 with the checked controls and limits, and separated identity verification from workspace permissions. External app/device screens, QR scanning, backup-code use, passkeys, recovery and invalid-code variants are not verified by these examples. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+
+- Updated wiki front doors at commit [`f368940`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/f368940).
+
 ## 30 November 2026: Specialist Clinical history availability
 
 - Added three scoped Clinical history availability/chart-routing guides and twenty-four reviewed native synthetic captures for the three specialists. The known client history URL retains the unavailable page after reload, while the assigned confirmed appointment remains visible and its actual offered dedicated chart opens.

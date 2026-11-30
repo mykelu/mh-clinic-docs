@@ -60451,5 +60451,789 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d46a0bfce4672c082b0fff77745d827f8ab999bb186daca216d56f66713506b7",
+    "alt": "Set up staff MFA identifies the intended fictional account; the displayed email is anonymized.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "003ce46985e79245d278c1d0ae63bd430de425c2a392ac697691ff725e02e32e",
+    "alt": "The native Set up authenticator form shows the optional Current password control with its private value concealed.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 1
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-enrollment-code-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "74ecf569934af18c47681c1510fd585cbd9374b093fe856568e00bedc9160ab0",
+    "alt": "The enrollment form offers Authenticator code and Verify and continue. The private input is empty and concealed; the setup key, QR and backup-code list are outside this capture.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 2
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-backup-instructions-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8b5754d0d5b5645df0794c34767d379349405a02678f60e3f7e5063c0a8df581",
+    "alt": "The native backup-code instruction says to save the one-time codes now; no backup code value is shown.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted authenticator enrollment and remains available after reload.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 3
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50a6e42ffae5452154a9a8ea821e6b652c26ca4c3b8e4b60e720ee707d85486f",
+    "alt": "Your active roles shows Company administrator after successful identity verification; the grant is unchanged.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted authenticator enrollment and remains available after reload.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0465d093cf07c1e4fe4bdb7a380fea3a7df0d4fb43c4dc75fe15e7f51b9130",
+    "alt": "Verify your sign-in identifies the inline second-factor challenge on the staff sign-in page.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-method-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0abf900d33a264f27088fe9315f39bc4b4ccbdd592a26dcf142f6f247f6352f6",
+    "alt": "Verification method selects Authenticator code for the inline password sign-in challenge.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 1
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-code-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0964e77b307aee7af667ffd477c3db150046bf398b74d0fa14639cefe00dd4c6",
+    "alt": "The native Verify your sign-in form shows Authenticator code, Verify code and the separate Restart sign-in control. No entered code is captured.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 2
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted inline authenticator verification and remains available after reload.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 3
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "50a6e42ffae5452154a9a8ea821e6b652c26ca4c3b8e4b60e720ee707d85486f",
+    "alt": "Your active roles shows Company administrator after successful identity verification; the grant is unchanged.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted inline authenticator verification and remains available after reload.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "d46a0bfce4672c082b0fff77745d827f8ab999bb186daca216d56f66713506b7",
+    "alt": "Set up staff MFA identifies the intended fictional account; the displayed email is anonymized.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "003ce46985e79245d278c1d0ae63bd430de425c2a392ac697691ff725e02e32e",
+    "alt": "The native Set up authenticator form shows the optional Current password control with its private value concealed.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 1
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-enrollment-code-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "74ecf569934af18c47681c1510fd585cbd9374b093fe856568e00bedc9160ab0",
+    "alt": "The enrollment form offers Authenticator code and Verify and continue. The private input is empty and concealed; the setup key, QR and backup-code list are outside this capture.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 2
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-backup-instructions-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8b5754d0d5b5645df0794c34767d379349405a02678f60e3f7e5063c0a8df581",
+    "alt": "The native backup-code instruction says to save the one-time codes now; no backup code value is shown.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted authenticator enrollment and remains available after reload.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 3
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5a8bcbb7178d1d3b79af4cc10177b2add6f9c5382fefd966478f4b6fa21f78d",
+    "alt": "Your active roles shows Coordinator after successful identity verification; the grant is unchanged.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted authenticator enrollment and remains available after reload.",
+    "guide_features": [
+      "Set up staff multi-factor authentication with an authenticator"
+    ],
+    "guide_steps": {
+      "Set up staff multi-factor authentication with an authenticator": 0
+    },
+    "guide_phases": {
+      "Set up staff multi-factor authentication with an authenticator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2a0465d093cf07c1e4fe4bdb7a380fea3a7df0d4fb43c4dc75fe15e7f51b9130",
+    "alt": "Verify your sign-in identifies the inline second-factor challenge on the staff sign-in page.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-method-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0abf900d33a264f27088fe9315f39bc4b4ccbdd592a26dcf142f6f247f6352f6",
+    "alt": "Verification method selects Authenticator code for the inline password sign-in challenge.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 1
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-code-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "0964e77b307aee7af667ffd477c3db150046bf398b74d0fa14639cefe00dd4c6",
+    "alt": "The native Verify your sign-in form shows Authenticator code, Verify code and the separate Restart sign-in control. No entered code is captured.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 2
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted inline authenticator verification and remains available after reload.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 3
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-role-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e5a8bcbb7178d1d3b79af4cc10177b2add6f9c5382fefd966478f4b6fa21f78d",
+    "alt": "Your active roles shows Coordinator after successful identity verification; the grant is unchanged.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-verify-retained-workspace-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/mfa/setup",
+      "/sign-in",
+      "/staff"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff6d17450eac09542823f6776e4415c50a99c0ddcced82876a7ec73637d4bc4",
+    "alt": "Your workspace opens after accepted inline authenticator verification and remains available after reload.",
+    "guide_features": [
+      "Complete an authenticator challenge during staff password sign-in"
+    ],
+    "guide_steps": {
+      "Complete an authenticator challenge during staff password sign-in": 0
+    },
+    "guide_phases": {
+      "Complete an authenticator challenge during staff password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

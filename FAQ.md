@@ -721,6 +721,18 @@ The [two own-note reading guides](decks/04-persona-feature-library.md) show a Co
 
 No. The [specialist history-access guides](decks/04-persona-feature-library.md) show an existing client and confirmed appointment. In the captured Professional plus reviewed-specialty booking setup, without additional general clinical qualification or broad client care access, the existing **Clinical history** link opens **PAGE NOT FOUND / This page isn’t available**, including after reload. Its document and note controls are absent. Return to **My schedule**, match the known appointment and select its actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. Other qualification/care-grant combinations and chart editing/signing remain unverified in these examples.
 
+## Is authenticator setup the same as a later sign-in challenge?
+
+No. The [authenticator guides](manuals/01-getting-started-and-mfa.md#checked-authenticator-web-flows) separate first-time enrollment from an already enrolled account’s later password sign-in. Each independently captured Company administrator and Coordinator reaches **Your workspace** after the current authenticator code is accepted; existing role and scope stay unchanged.
+
+## Why does password sign-in ask for a code on the same page?
+
+The checked password flow offers **Verify your sign-in** inline. Select **Authenticator code** in **Verification method**, enter your current private code and select **Verify code**; the [four short guides](decks/04-persona-feature-library.md) keep this distinct from the separate identity-verification page.
+
+## Why are setup keys, QR codes and backup codes absent from the public images?
+
+The [safe web-flow examples](manuals/01-getting-started-and-mfa.md#checked-authenticator-web-flows) show the controls and instructions while concealing authentication values. Follow the private setup instructions on your own account and keep backup codes privately and offline; external app screens, QR scanning and backup-code use are not verified by these examples.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →
