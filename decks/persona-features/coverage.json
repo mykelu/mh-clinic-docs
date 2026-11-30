@@ -15180,6 +15180,121 @@
     "exported": true
   },
   {
+    "plan_key": "9cc1eeec76e5c44a61f8",
+    "id": "MHD-DCK-664",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Read-only company oversight filters and client identity-history records",
+    "feature": "Find a known client with company oversight filters",
+    "route": "/oversight/overview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0664-oversight-viewer-find-a-known-client-with-company-oversight-filters.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e7851f5cc832d14a5eb4",
+    "id": "MHD-DCK-665",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Read-only company oversight filters and client identity-history records",
+    "feature": "Recover from an empty company oversight client search",
+    "route": "/oversight/overview",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0665-oversight-viewer-recover-from-an-empty-company-oversight-client-search.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d8b5ca286489ca1e68e9",
+    "id": "MHD-DCK-666",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Read-only company oversight filters and client identity-history records",
+    "feature": "Read a known client identity-history record in company oversight",
+    "route": "/oversight/clients/[clientId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0666-oversight-viewer-read-a-known-client-identity-history-record-in-company-oversight.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "efe80145efaec9d8e4eb",
+    "id": "MHD-DCK-667",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Read-only company oversight filters and client identity-history records",
+    "feature": "Read exact stored client-history evidence",
+    "route": "/oversight/clients/[clientId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0667-oversight-viewer-read-exact-stored-client-history-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2424eef0d34a735e9fcf",
+    "id": "MHD-DCK-668",
+    "persona": "oversight-viewer",
+    "persona_name": "Company oversight viewer",
+    "application": "Clinic",
+    "area": "Read-only company oversight filters and client identity-history records",
+    "feature": "Move between pages of client-history records",
+    "route": "/oversight/clients/[clientId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0668-oversight-viewer-move-between-pages-of-client-history-records.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -21889,56 +22004,6 @@
     "exported": false
   },
   {
-    "plan_key": "3d88f431c994631e1e72",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Review an authorized oversight client summary",
-    "route": "/oversight/clients/[clientId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c560d86379dcd3680f60",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Cross-brand oversight",
-    "route": "/oversight/overview",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "40443d7ab295128b9f31",
     "id": null,
     "persona": "visitor",
@@ -21947,31 +22012,6 @@
     "area": "Clinic operations",
     "feature": "Choose a brand and care entry",
     "route": "/",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8a0ad8d0988244ab20b0",
-    "id": null,
-    "persona": "oversight-viewer",
-    "persona_name": "Company oversight viewer",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Clientid",
-    "route": "/parent/clients/[clientId]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

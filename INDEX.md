@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Glossary](GLOSSARY.md)
 >
-> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **turnkey report (`R01`–`R30`)**, and **compliance control** to its manual and persona guide.
 
@@ -59,6 +59,11 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/case-manager/episodes` — Longitudinal MDT case management ([Case Manager Guide](personas/07-case-manager-and-safety-responder.md))
 
 - `/staff/inquiries`, `/staff/professional-matching`, `/staff/outreach`, `/staff/corporate-events` — CRM inquiry pipeline, clinician matching, outreach & corporate events ([Manual 09](manuals/09-crm-inquiries-and-outreach.md))
+
+### Company Oversight Routes
+- `/oversight/overview` — Read-only company workspace with **Brand** and **Search** filters ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
+- `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
+- `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
 ### Administration, Accounting, IHC & BI Reporting Routes
 - `/admin/configuration/formulary` & `/admin/configuration/prescription-authority` — 1-click PH Psychiatric Starter Formulary & clinical approval ([Manual 03](manuals/03-clinical-workflows-and-prescribing.md))

@@ -5701,6 +5701,50 @@
         "variant": "action"
       },
       "reason": "Generic page/button candidates become this distinct exact-role native authenticator or virtual training passkey task. The account has only its existing company-wide oversight grant; actual accepted requests, real verified session receipts, retained destinations and unchanged permissions are checked. Its native signed-in destination is Cross-brand oversight with COMPANY OVERSIGHT / READ ONLY. Inline password verification, passkey sign-in and removal are additional variants; the full oversight workspace/client actions, other identity purposes/methods, devices and failure states are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "oversight-viewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c560d86379dcd3680f60",
+          "route": "/oversight/overview",
+          "feature": "Cross-brand oversight",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/oversight/overview",
+        "feature": "Find a known client with company oversight filters",
+        "variant": "review"
+      },
+      "reason": "Generic oversight or client-page candidates become this exact-role read-only task. Matching filters are checked against one known fictional client, including reset/reapplication after reload. Canonical and legacy client addresses independently show the same authorized client and structured identity-history fields; native metadata read receipts and unchanged client/history/grants are checked. Empty search, exact JSON disclosure and next/previous pagination are additional distinct tasks. The fixture’s 26 preparatory revisions are not evidence of an oversight-user editing workflow; other record families/companies/roles and clinical or financial outcomes are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "oversight-viewer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3d88f431c994631e1e72",
+          "route": "/oversight/clients/[clientId]",
+          "feature": "Review an authorized oversight client summary",
+          "variant": "review"
+        },
+        {
+          "plan_key": "8a0ad8d0988244ab20b0",
+          "route": "/parent/clients/[clientId]",
+          "feature": "Clientid",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/oversight/clients/[clientId]",
+        "feature": "Read a known client identity-history record in company oversight",
+        "variant": "review"
+      },
+      "reason": "Generic oversight or client-page candidates become this exact-role read-only task. Matching filters are checked against one known fictional client, including reset/reapplication after reload. Canonical and legacy client addresses independently show the same authorized client and structured identity-history fields; native metadata read receipts and unchanged client/history/grants are checked. Empty search, exact JSON disclosure and next/previous pagination are additional distinct tasks. The fixture’s 26 preparatory revisions are not evidence of an oversight-user editing workflow; other record families/companies/roles and clinical or financial outcomes are not inferred."
     }
   ]
 }

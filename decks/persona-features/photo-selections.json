@@ -63955,5 +63955,1090 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "53e59d47a44dc7f602ad9e2c254c66e5cdc96b24d721798912e63f6325a53df0",
+    "alt": "Cross-brand oversight identifies the read-only company workspace.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 0
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-readonly-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "21903105a42f85f743e03256d62c429d39202aaac638ed4fe5159a81680a5a35",
+    "alt": "The native note identifies read-only company oversight and explains that session notes are excluded from this reader.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 0
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-filter-empty-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "8d13014440235322df2f690a52e313e170e04b302ceeb35d29c708d24a84cfb9",
+    "alt": "Brand selects the intended training brand while Search is empty.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 1
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-filter-filled-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2b9c4f0806c26cc2f75e7bd0621b5e01853cb323a6b3cee2aaca9848e041430c",
+    "alt": "Brand and Search contain the selected brand and exact known fictional client name.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 2
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-totals-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "206f40ab77d6598d67592da40c535b2d688ece9fc82b7d30b407782dc8c6baac",
+    "alt": "The native clients shown count is one for the selected brand and known client name.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 3
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "db187e37136c6d76986286c1d0398a45bf01b2b2d67ac8233a4782d10b8b99dc",
+    "alt": "The actual named client link offers Read client records for the known fictional client.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 0
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-reload-reset-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "bc47c12cbaea33ef4589eefb9b6899ba1c03f94f97f8add01e245500255f0f70",
+    "alt": "Reload resets Brand to All brands and leaves Search empty.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 0
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-matching-reapplied-totals-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "206f40ab77d6598d67592da40c535b2d688ece9fc82b7d30b407782dc8c6baac",
+    "alt": "Reapplying the brand and known client name returns the same one-client result.",
+    "guide_features": [
+      "Find a known client with company oversight filters"
+    ],
+    "guide_steps": {
+      "Find a known client with company oversight filters": 0
+    },
+    "guide_phases": {
+      "Find a known client with company oversight filters": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-empty-filter-filled-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e4c80455f1c90705edf50f2c6b6907c4825862c7ac00ab2c21bd47d4ba3d3963",
+    "alt": "The selected brand and fictional no-match Search show the exact empty-result query.",
+    "guide_features": [
+      "Recover from an empty company oversight client search"
+    ],
+    "guide_steps": {
+      "Recover from an empty company oversight client search": 1
+    },
+    "guide_phases": {
+      "Recover from an empty company oversight client search": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-empty-totals-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "aff15c0f6193ad765c841134fe48beff8aa5fe1646dc41d73ecd406334860781",
+    "alt": "The native client count is zero for the no-match filter.",
+    "guide_features": [
+      "Recover from an empty company oversight client search"
+    ],
+    "guide_steps": {
+      "Recover from an empty company oversight client search": 0
+    },
+    "guide_phases": {
+      "Recover from an empty company oversight client search": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-empty-message-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "b86e63892499941b7dbd5fd934fec4aebc5169b5a40f0a53801ec30a30e73d38",
+    "alt": "No client records match this filter. is the native empty-result message.",
+    "guide_features": [
+      "Recover from an empty company oversight client search"
+    ],
+    "guide_steps": {
+      "Recover from an empty company oversight client search": 2
+    },
+    "guide_phases": {
+      "Recover from an empty company oversight client search": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-empty-recovered-filter-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2b9c4f0806c26cc2f75e7bd0621b5e01853cb323a6b3cee2aaca9848e041430c",
+    "alt": "Search has been replaced with the known fictional client name.",
+    "guide_features": [
+      "Recover from an empty company oversight client search"
+    ],
+    "guide_steps": {
+      "Recover from an empty company oversight client search": 0
+    },
+    "guide_phases": {
+      "Recover from an empty company oversight client search": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-empty-recovered-result-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "db187e37136c6d76986286c1d0398a45bf01b2b2d67ac8233a4782d10b8b99dc",
+    "alt": "The known client’s Read client records link returns after replacing the no-match search.",
+    "guide_features": [
+      "Recover from an empty company oversight client search"
+    ],
+    "guide_steps": {
+      "Recover from an empty company oversight client search": 3
+    },
+    "guide_phases": {
+      "Recover from an empty company oversight client search": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/overview",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "db187e37136c6d76986286c1d0398a45bf01b2b2d67ac8233a4782d10b8b99dc",
+    "alt": "The actual Read client records link identifies the intended fictional client before navigation.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 1
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5bd6b51c3b8a9546319f58a6195f99f6f11c75222d88ece07ca155a2325496cf",
+    "alt": "The native record heading identifies the intended fictional client.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-readonly-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d7634d8e2c1a48206becff3d2b9bdb434d46ea8d8f01946ef4c94fa99b315fa",
+    "alt": "COMPANY OVERSIGHT · READ ONLY identifies the client-record reader scope.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "272c15f0985f588db7a5e41811b554fcc12b0462ea740367c3aae344d40aedbd",
+    "alt": "Records 1–25, newest first. identifies the initial page of the 27 training identity-history records.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-kind-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "12263690a0023d7242acf24df21735397d188e869e65aa70d6c90964146f16d1",
+    "alt": "The native client history heading identifies the kind of evidence being read.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-after-name-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4f0acd95bb332a669d67c6bdcd0bc73cdc5f6608ee80ea6ff9797e48ea3412c4",
+    "alt": "The structured After Full name field shows the current known fictional client name.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 2
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-after-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6783f90d88ef9c785e9e0c316ffe9051b0a74bc10a7685665f9c12196f19959e",
+    "alt": "The structured After Status field shows the fictional client’s active state.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-legacy-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/parent/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5bd6b51c3b8a9546319f58a6195f99f6f11c75222d88ece07ca155a2325496cf",
+    "alt": "The legacy parent client-record address independently opens the same authorized fictional client heading.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-legacy-readonly-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/parent/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "7d7634d8e2c1a48206becff3d2b9bdb434d46ea8d8f01946ef4c94fa99b315fa",
+    "alt": "The same read-only client-record label appears through the legacy address.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 0
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-records-retained-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5bd6b51c3b8a9546319f58a6195f99f6f11c75222d88ece07ca155a2325496cf",
+    "alt": "The canonical client-record heading remains after reload without changing the stored record.",
+    "guide_features": [
+      "Read a known client identity-history record in company oversight"
+    ],
+    "guide_steps": {
+      "Read a known client identity-history record in company oversight": 3
+    },
+    "guide_phases": {
+      "Read a known client identity-history record in company oversight": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-toggle-closed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ef1d3289d0cf6c1e18b29e1c0865daed44d806eb76d5fb04533a085770b957bf",
+    "alt": "The native Exact stored evidence (JSON) disclosure is initially collapsed.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 1
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-toggle-open-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5308ba0823273a4e24a7f0df64d584bc336aa5cce9befd88d12570697d7ac5eb",
+    "alt": "The Exact stored evidence (JSON) disclosure is open after selection.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 0
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-after-fields-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "40d504f6a08d03607ea08b0f787c210131d00cc33868c974680359c64432dcb1",
+    "alt": "Native DOM-range screenshot crop of the opened exact evidence’s After object; the fictional name/status match the structured reader. The whole JSON object is not pictured.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 2
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-toggle-reclosed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "db4915a3cd3b94dffe65195f003c3e37f5b25dc4eacdd2db8d84c0146c3e3cb9",
+    "alt": "The native exact-evidence disclosure can be closed again.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 0
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-reload-collapsed-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ef1d3289d0cf6c1e18b29e1c0865daed44d806eb76d5fb04533a085770b957bf",
+    "alt": "Reload returns the exact-evidence disclosure to its collapsed state.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 0
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-json-reopened-after-fields-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "27ee54cd910dfa9a0cbf92fab57b6f665fdac840465b4534b1119eecf1daabdc",
+    "alt": "After reopening following reload, the native After-object crop contains the same unchanged fictional fields.",
+    "guide_features": [
+      "Read exact stored client-history evidence"
+    ],
+    "guide_steps": {
+      "Read exact stored client-history evidence": 3
+    },
+    "guide_phases": {
+      "Read exact stored client-history evidence": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-first-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "272c15f0985f588db7a5e41811b554fcc12b0462ea740367c3aae344d40aedbd",
+    "alt": "The initial native range is Records 1–25, newest first.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 1
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-next-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6ce6398dabf3e555017ad16e32928cfcc69ba2615b5e090903ac1d67df41ef1e",
+    "alt": "Next 25 records is the actual offered link to the second record page.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 2
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-next-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3514ce73c1f6fc3fbf4e1c570ddc5f7a210d86c2d0093d30417d1422ce9bc2fd",
+    "alt": "The second native range is Records 26–27, newest first.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 0
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-previous-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2e614fd0a3fc1243ae6de4418e9315a48fbc224773de21c3e8b1f2f8b52ea764",
+    "alt": "Previous 25 records is the actual offered link back to the first record page.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 0
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-next-retained-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "3514ce73c1f6fc3fbf4e1c570ddc5f7a210d86c2d0093d30417d1422ce9bc2fd",
+    "alt": "The second page retains Records 26–27 after reload.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 0
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-previous-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "272c15f0985f588db7a5e41811b554fcc12b0462ea740367c3aae344d40aedbd",
+    "alt": "The Previous link returns to Records 1–25, newest first.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 3
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/oversight-records-pagination-previous-retained-range-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/oversight/clients/1",
+    "guide_routes": [
+      "/oversight/overview",
+      "/oversight/clients/[clientId]",
+      "/parent/clients/[clientId]"
+    ],
+    "persona": "oversight-viewer",
+    "shared": false,
+    "capture_persona": "Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "272c15f0985f588db7a5e41811b554fcc12b0462ea740367c3aae344d40aedbd",
+    "alt": "The first record-page range remains after reload.",
+    "guide_features": [
+      "Move between pages of client-history records"
+    ],
+    "guide_steps": {
+      "Move between pages of client-history records": 0
+    },
+    "guide_phases": {
+      "Move between pages of client-history records": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

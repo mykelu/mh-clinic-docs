@@ -164,6 +164,8 @@ Six passkey guides separate registration, sign-in and confirmed removal for Comp
 
 Six Company oversight viewer guides independently check authenticator setup, inline password verification, a separate identity recheck, and virtual training passkey registration, sign-in and removal. Native sign-in returns to **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY**, retaining the existing company-wide grant. These authentication guides do not cover the full oversight workspace or client-record tasks.
 
+Five Company oversight viewer record guides check matching filters, empty-search recovery, structured client identity history, the exact-evidence disclosure and Next/Previous pagination. Brand and Search reset on reload; record-page offsets persist. The captured client has 27 fixture-generated identity-history records, which remain unchanged throughout the read-only tasks.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -200,6 +202,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [08 · HMO Billing & Finance Officer](personas/08-hmo-billing-and-finance-officer.md)
 - [09 · Client, Patient & Guardian](personas/09-client-patient-and-guardian.md)
 - [10 · Corporate Sponsor & HR Viewer](personas/10-sponsor-and-hr-viewer.md)
+- [12 · Company Oversight Viewer](personas/12-company-oversight-viewer.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

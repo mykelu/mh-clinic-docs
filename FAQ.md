@@ -749,6 +749,18 @@ In the [checked removal example](manuals/01-getting-started-and-mfa.md#checked-p
 
 The [Company oversight viewer authentication guides](manuals/01-getting-started-and-mfa.md#checked-company-oversight-viewer-authentication) return to **Cross-brand oversight** with **COMPANY OVERSIGHT / READ ONLY**, retaining the account’s existing company-wide oversight grant. They separately check authenticator setup, inline verification, the Staff passkeys identity recheck and virtual-device passkey tasks; signing in adds no operations or clinical permissions.
 
+## Why did the company oversight filters clear after reload?
+
+In the [checked filter guide](personas/12-company-oversight-viewer.md#2-find-the-intended-client), reload resets **Brand** to **All brands** and clears **Search**. Reapply the intended filters; a zero-result search describes the current view and does not delete a client.
+
+## How do I read a client’s exact evidence and the next record page?
+
+The [Company oversight viewer guide](personas/12-company-oversight-viewer.md) separates structured identity-history fields, the **Exact stored evidence (JSON)** disclosure and **Next/Previous 25 records**. The disclosure collapses on reload; the selected record-page offset remains, while the underlying fictional client/history stay unchanged.
+
+## Which role guide covers company oversight client records?
+
+Use [Persona Guide 12: Company Oversight Viewer](personas/12-company-oversight-viewer.md) for the captured company-scoped read-only reader. [Persona Guide 10](personas/10-sponsor-and-hr-viewer.md) covers the separate Sponsor and HR aggregate-reporting persona.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

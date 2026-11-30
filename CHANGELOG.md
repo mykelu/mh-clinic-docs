@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Read-only company oversight client records
+
+- Added five separate oversight record guides and thirty-six reviewed native captures: matching filters, empty-search recovery, structured client identity history, the exact-evidence disclosure and Next/Previous record pages. Brand/Search reset on reload; the record-page offset remains.
+- The fictional fixture has 27 database-generated identity-history records prepared before viewing. Native reads display 25 and 2 records across the two pages, with genuine metadata read receipts. Client/history values, the exact company-wide oversight grant and qualification state stay unchanged; the viewer sends no write request.
+- Independently checked canonical and legacy client-reader addresses for the same authorized client. Native exact-evidence images crop the After object for readability; they do not picture the whole JSON object. Other record families, companies, roles and clinical/financial outcomes remain separate tasks.
+- Added Persona Guide 12 for Company oversight viewer and its README/index/FAQ/wiki entry points. Corrected MHD-DCK-15’s role-guide link, preserving its sign-in-method steps and original captures. The separate Sponsor/HR persona guide is unchanged.
+- Mapped three raw overview/client/legacy-address candidates to two specific checked tasks; empty search, exact evidence and pagination add three distinct variants. Consolidations preserve 366 source entries across 272 checked tasks. The library has 665 checked decks and 2,184 reviewed captures; the 1,500-path plan retains 835 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+
+- Wiki front doors updated at [`f9edf1f`](https://github.com/mykelu/mh-clinic-docs/wiki/_history).
+
 ## 30 November 2026: Company oversight viewer authentication tasks
 
 - Added six independently captured Company oversight viewer authenticator and virtual training passkey guides, with thirty-eight reviewed native screenshots. The exact account has only its existing company-wide oversight grant, without operations access or clinical qualifications.

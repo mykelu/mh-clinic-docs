@@ -1,8 +1,8 @@
 # Choose a staff sign-in method — Company oversight viewer
 
-> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/10-sponsor-and-hr-viewer.md)
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-15` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-15` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 30 November 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** review
 
@@ -71,9 +71,9 @@ Return to the library for a different persona, action or outcome. Practise only 
 ## Summary & Next Steps
 
 - Confirm the selected scope and recorded outcome.
-- Use the [role guide](../../personas/10-sponsor-and-hr-viewer.md) for context.
+- Use the [role guide](../../personas/12-company-oversight-viewer.md) for context.
 - Return to the [short deck library](../04-persona-feature-library.md) for another path.
 
 ---
 
-← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/10-sponsor-and-hr-viewer.md) →
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/12-company-oversight-viewer.md) →
