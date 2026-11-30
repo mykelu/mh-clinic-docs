@@ -733,6 +733,10 @@ The checked password flow offers **Verify your sign-in** inline. Select **Authen
 
 The [safe web-flow examples](manuals/01-getting-started-and-mfa.md#checked-authenticator-web-flows) show the controls and instructions while concealing authentication values. Follow the private setup instructions on your own account and keep backup codes privately and offline; external app screens, QR scanning and backup-code use are not verified by these examples.
 
+## Does Verify MFA again add a passkey?
+
+No. Two [identity-recheck guides](manuals/01-getting-started-and-mfa.md#checked-identity-recheck-for-staff-passkeys) follow the offered link through **Verify your identity** and back to **Staff passkeys**, where **No passkeys added yet.** remains after reload. They check the Company administrator and Coordinator authenticator path; passkey registration and other identity-check purposes are separate tasks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

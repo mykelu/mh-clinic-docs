@@ -14858,6 +14858,52 @@
     "exported": true
   },
   {
+    "plan_key": "918747c4734b81325072",
+    "id": "MHD-DCK-650",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Staff authenticator identity recheck",
+    "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0650-company-administrator-recheck-your-identity-with-an-authenticator-and-return-to-staff-passke.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "31481f482f052f8b0ff7",
+    "id": "MHD-DCK-651",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Staff authenticator identity recheck",
+    "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0651-coordinator-recheck-your-identity-with-an-authenticator-and-return-to-staff-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -21481,56 +21527,6 @@
     "area": "Sign-in and invitations",
     "feature": "Verify your identity",
     "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "75e4486c0adfcd7d6f72",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "668a647f3d2c380a1cdd",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

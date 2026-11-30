@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Authenticator identity recheck for Staff passkeys
+
+- Added two purpose-specific identity-recheck guides and sixteen reviewed native captures for Company administrator and Coordinator. Each follows the actual Verify MFA again link on Staff passkeys, accepts a current authenticator code on Verify your identity, and returns to Staff passkeys after reload with a verified session.
+- Existing company/brand grants and the empty passkey list stay unchanged. No passkey registration, removal, device prompt or passkey sign-in is claimed; other identity-check purposes, expired-session states, backup-code use and invalid-code outcomes remain separate tasks. Private authentication values are not pictured.
+- Mapped the two generic identity-page candidates to these specific tasks. Consolidations preserve 355 source entries across 265 checked tasks. The library has 648 checked decks and 2,076 reviewed captures; the 1,494-path plan retains 846 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Updated Manual 01 and FAQ with the checked distinction between the inline password challenge, enrollment and this separate purpose-specific identity recheck.
+
+- Updated wiki front doors at commit [`37e62a1`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/37e62a1).
+
 ## 30 November 2026: Authenticator setup and inline sign-in challenge
 
 - Added four separate authenticator guides and twenty-six reviewed safe native captures for Company administrator and Coordinator. First-time enrollment and a later password sign-in challenge are distinct tasks; the latter uses the actual inline Verify your sign-in form on the sign-in page.

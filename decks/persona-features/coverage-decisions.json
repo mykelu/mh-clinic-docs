@@ -5550,6 +5550,44 @@
         "variant": "action"
       },
       "reason": "The generic setup page entry becomes this exact-role native authenticator-enrollment task, with safe controls-only images, accepted verification, real session receipt and retained workspace after reload. Role/company/brand grants remain unchanged. A fresh password sign-in uses a separate inline challenge on /sign-in and is an additional distinct guide. The raw /mfa/verify page candidate remains pending; QR scanning, external app screens, backup-code use, passkeys, restart and invalid-code variants are not inferred."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "75e4486c0adfcd7d6f72",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+        "variant": "action"
+      },
+      "reason": "The generic identity-page entry becomes the exact-role authenticator recheck through the actual Verify MFA again link offered on Staff passkeys, with an accepted native code, real verified session receipt and retained return after reload. Existing staff grants and empty passkey list remain unchanged. This purpose-specific task does not establish other identity-check purposes, expired-session handling, backup-code use, passkey registration or device screens."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "668a647f3d2c380a1cdd",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+        "variant": "action"
+      },
+      "reason": "The generic identity-page entry becomes the exact-role authenticator recheck through the actual Verify MFA again link offered on Staff passkeys, with an accepted native code, real verified session receipt and retained return after reload. Existing staff grants and empty passkey list remain unchanged. This purpose-specific task does not establish other identity-check purposes, expired-session handling, backup-code use, passkey registration or device screens."
     }
   ]
 }

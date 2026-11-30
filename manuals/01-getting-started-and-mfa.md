@@ -43,7 +43,13 @@ For enrollment, check the intended account on **Set up staff MFA**. Enter **Curr
 
 For a later password sign-in, the second-factor challenge remains on the sign-in page. In **Verify your sign-in**, choose **Authenticator code** under **Verification method**, enter the current private code and select **Verify code**. Check the resulting workspace, existing role and retention after reload. **Backup code** and **Restart sign-in** are separate offered paths; these guides do not exercise them.
 
-The public images show safe controls and instructions only. Setup keys, QR codes, backup-code values, passwords and entered verification codes are not pictured. The training web flow accepts a synthetic authenticator code; no external app/device screen or QR scan is claimed. Backup-code use, passkeys, invalid-code outcomes, recovery, Google sign-in and the separate `/mfa/verify` destination remain separate verification tasks.
+The public images show safe controls and instructions only. Setup keys, QR codes, backup-code values, passwords and entered verification codes are not pictured. The training web flow accepts a synthetic authenticator code; no external app/device screen or QR scan is claimed. Backup-code use, passkey registration, invalid-code outcomes, recovery and Google sign-in remain separate verification tasks. The purpose-specific identity recheck below has its own checked return path.
+
+### Checked identity recheck for Staff passkeys
+
+Two additional [short visual guides](../decks/04-persona-feature-library.md) independently check **Company administrator** and **Coordinator** with an existing authenticator and signed-in session. On **Staff passkeys**, select **Verify MFA again**. Check that **Verify your identity** opens; select **Authenticator code** under **Verification method**, enter your current private code and select **Verify and continue**.
+
+Check the return to **Staff passkeys**. In these examples, **No passkeys added yet.** remains, and reload retains the same destination and a verified staff session. Existing company/brand grants remain unchanged. The link uses the passkeys purpose of `/mfa/verify`; other purposes and expired-session states are not inferred. No passkey is created, removed or used to sign in. Backup-code use, invalid-code outcomes and external device/app screens remain separate tasks; no entered code or other authentication value appears in the public images.
 
 ## 3. Session Idle Timeouts & Role Isolation
 

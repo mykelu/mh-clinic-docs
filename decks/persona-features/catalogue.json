@@ -34951,6 +34951,90 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-identity-recheck-company-administrator",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing company-wide Company administrator account",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+      "area": "Staff authenticator identity recheck",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the offered identity recheck",
+        "Choose the authenticator method and enter your current code",
+        "Verify and check the return to Staff passkeys"
+      ],
+      "steps": [
+        "On Staff passkeys for your already signed-in, authenticator-enrolled account, select Verify MFA again. Check that the separate Verify your identity page opens. This example has no passkeys; opening the recheck does not add one.",
+        "In Verification method, select Authenticator code. Enter the current private code from your authenticator. The example shows an empty concealed input; your own private code, setup key, QR and backup-code values are not pictured. Backup code is a separate offered method that is not exercised here.",
+        "Select Verify and continue. Check that Staff passkeys opens again with No passkeys added yet. Reload and check the same page remains available. The web flow accepts the current training authenticator code and retains a verified session; existing grants and the empty passkey list stay unchanged."
+      ],
+      "result": "The offered Verify MFA again link opens Verify your identity and an accepted authenticator code returns to Staff passkeys. Reload retains the destination and verified session with the same staff scope. No passkey is added, removed or used to sign in. Other identity-check purposes, expired-session states, backup-code use, invalid codes, recovery, external device/app screens and passkey registration remain separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Company administrator has already enrolled an authenticator and completed password sign-in. Staff passkeys offers Verify MFA again. This guide follows that actual link through the separate identity-check page and back to Staff passkeys; it does not illustrate the inline password challenge or passkey registration. The existing staff role and company/brand scope remain unchanged.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Verify MFA again",
+        "Verify your identity",
+        "Verification method",
+        "Authenticator code",
+        "Backup code",
+        "Verify and continue",
+        "No passkeys added yet."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "staff-identity-recheck-coordinator",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your existing Coordinator account for its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Recheck your identity with an authenticator and return to Staff passkeys",
+      "area": "Staff authenticator identity recheck",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the offered identity recheck",
+        "Choose the authenticator method and enter your current code",
+        "Verify and check the return to Staff passkeys"
+      ],
+      "steps": [
+        "On Staff passkeys for your already signed-in, authenticator-enrolled account, select Verify MFA again. Check that the separate Verify your identity page opens. This example has no passkeys; opening the recheck does not add one.",
+        "In Verification method, select Authenticator code. Enter the current private code from your authenticator. The example shows an empty concealed input; your own private code, setup key, QR and backup-code values are not pictured. Backup code is a separate offered method that is not exercised here.",
+        "Select Verify and continue. Check that Staff passkeys opens again with No passkeys added yet. Reload and check the same page remains available. The web flow accepts the current training authenticator code and retains a verified session; existing grants and the empty passkey list stay unchanged."
+      ],
+      "result": "The offered Verify MFA again link opens Verify your identity and an accepted authenticator code returns to Staff passkeys. Reload retains the destination and verified session with the same staff scope. No passkey is added, removed or used to sign in. Other identity-check purposes, expired-session states, backup-code use, invalid codes, recovery, external device/app screens and passkey registration remain separate tasks.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This fictional Front desk coordinator has already enrolled an authenticator and completed password sign-in. Staff passkeys offers Verify MFA again. This guide follows that actual link through the separate identity-check page and back to Staff passkeys; it does not illustrate the inline password challenge or passkey registration. The existing staff role and company/brand scope remain unchanged.",
+      "ui_labels": [
+        "Staff passkeys",
+        "Verify MFA again",
+        "Verify your identity",
+        "Verification method",
+        "Authenticator code",
+        "Backup code",
+        "Verify and continue",
+        "No passkeys added yet."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

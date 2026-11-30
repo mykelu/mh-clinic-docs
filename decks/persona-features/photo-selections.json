@@ -61235,5 +61235,471 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-entry-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the starting page for an already signed-in staff account.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-entry-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2c8b56f56b6539afd616af20a8e014ab2142992e6396f760363e2dc4b88044c5",
+    "alt": "The native Verify MFA again link opens the separate identity recheck from Staff passkeys.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 1
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-identity-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4fd06d94875befe868b011308ab501f8e6ca4e0c421231b3947f8710b1c2d1a8",
+    "alt": "Verify your identity identifies the separate authenticator recheck page; the fictional email is anonymized.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-identity-method-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e3c77c808a622cfd2cb48fd4d4a8c621daa4bf411d5f1076e0ec2384eb2932de",
+    "alt": "Verification method selects Authenticator code for this identity recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-identity-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "abc0a624250c0e5cfaab48a959d15f60c7680320fe1da9d3f82502e263b589aa",
+    "alt": "The native identity-check form offers Authenticator code and Verify and continue; its private input is empty and concealed.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 2
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-result-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys opens again after accepted authenticator verification.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 3
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-result-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms this identity recheck did not create a passkey.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-company-administrator-retained-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available after reload with the verified staff session.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-entry-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys identifies the starting page for an already signed-in staff account.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-entry-link-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2c8b56f56b6539afd616af20a8e014ab2142992e6396f760363e2dc4b88044c5",
+    "alt": "The native Verify MFA again link opens the separate identity recheck from Staff passkeys.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 1
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-identity-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "4fd06d94875befe868b011308ab501f8e6ca4e0c421231b3947f8710b1c2d1a8",
+    "alt": "Verify your identity identifies the separate authenticator recheck page; the fictional email is anonymized.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-identity-method-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "e3c77c808a622cfd2cb48fd4d4a8c621daa4bf411d5f1076e0ec2384eb2932de",
+    "alt": "Verification method selects Authenticator code for this identity recheck.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-identity-form-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "abc0a624250c0e5cfaab48a959d15f60c7680320fe1da9d3f82502e263b589aa",
+    "alt": "The native identity-check form offers Authenticator code and Verify and continue; its private input is empty and concealed.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 2
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-result-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys opens again after accepted authenticator verification.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 3
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-result-status-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet confirms this identity recheck did not create a passkey.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-recheck-coordinator-retained-heading-2026-11-30.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys",
+      "/mfa/verify"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys remains available after reload with the verified staff session.",
+    "guide_features": [
+      "Recheck your identity with an authenticator and return to Staff passkeys"
+    ],
+    "guide_steps": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": 0
+    },
+    "guide_phases": {
+      "Recheck your identity with an authenticator and return to Staff passkeys": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
