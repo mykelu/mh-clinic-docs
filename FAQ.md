@@ -937,6 +937,18 @@ The [checked room tasks](personas/29-company-rooms.md) save configuration and ve
 
 The [room guide](personas/29-company-rooms.md) documents the source restriction when assigned active appointments have not ended. The captured example deactivates an unused room; the rejection path and populated historical preservation are not demonstrated.
 
+## Can I remove an asset tag without disabling the equipment item?
+
+The [checked tag-removal task](personas/30-company-equipment.md) clears the current optional tag while keeping the item active. Its current label disappears, reopening shows a blank field and prior configuration history remains.
+
+## Does a fictional asset tag verify real device inventory or a reservation?
+
+The [equipment guides](personas/30-company-equipment.md) use explicit fictional names and tags to demonstrate saved configuration. They do not verify real device ownership, stock availability or actual equipment reservations.
+
+## Can equipment with active appointments be deactivated?
+
+The [equipment guide](personas/30-company-equipment.md) documents the source restriction when an active reservation is linked to an active appointment that has not ended. The captured example deactivates unused equipment; the rejection path and populated booking-history preservation are not demonstrated.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

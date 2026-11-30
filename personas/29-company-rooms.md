@@ -82,6 +82,8 @@ The native page describes conditional room requirements for in-person appointmen
 
 Other locations, reactivation, rejected or conflicting saves and retained uncertain-command recovery require separate checked workflows. Authentication setup values are omitted. These examples do not establish exhaustive Company administrator coverage.
 
+For a separate location configuration area, use [Company Administrator Location Equipment](30-company-equipment.md). Equipment definitions and tags remain separate from rooms and actual appointment reservations.
+
 ## 7. Short task guides
 
 - [Read an empty room catalog for an active physical location](../decks/persona-features/0756-company-administrator-read-an-empty-room-catalog-for-an-active-physical-location.md)
@@ -92,4 +94,4 @@ Other locations, reactivation, rejected or conflicting saves and retained uncert
 
 ---
 
-← Previous: [Company Administrator Brand Locations](28-company-locations.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Brand Locations](28-company-locations.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Location Equipment](30-company-equipment.md) →

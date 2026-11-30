@@ -83553,5 +83553,1207 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d690956a21e5e2d99ba9d6f6cc33e80892fa0fdfc07ba215d4c40a2ad4c96b2",
+    "alt": "Equipment is the Company administrator equipment-configuration entry point.",
+    "guide_features": [
+      "Read an empty equipment catalog at a physical location",
+      "Cancel unsent equipment and asset-tag fields",
+      "Add an active equipment item with a fictional asset tag",
+      "Rename equipment while retaining its fictional asset tag",
+      "Remove an optional asset tag while keeping equipment active",
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Read an empty equipment catalog at a physical location": 0,
+      "Cancel unsent equipment and asset-tag fields": 0,
+      "Add an active equipment item with a fictional asset tag": 0,
+      "Rename equipment while retaining its fictional asset tag": 0,
+      "Remove an optional asset tag while keeping equipment active": 0,
+      "Deactivate unused equipment and retain its saved history": 0
+    },
+    "guide_phases": {
+      "Read an empty equipment catalog at a physical location": [
+        "entry"
+      ],
+      "Cancel unsent equipment and asset-tag fields": [
+        "entry"
+      ],
+      "Add an active equipment item with a fictional asset tag": [
+        "entry"
+      ],
+      "Rename equipment while retaining its fictional asset tag": [
+        "entry"
+      ],
+      "Remove an optional asset tag while keeping equipment active": [
+        "entry"
+      ],
+      "Deactivate unused equipment and retain its saved history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-read-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "02f71ca47b8f4680ff3f7a47aa75ac55d35b7f0cfc26143b727b0fa92176ac49",
+    "alt": "The native equipment note describes optional in-person selection and service-buffer overlap policy.",
+    "guide_features": [
+      "Read an empty equipment catalog at a physical location"
+    ],
+    "guide_steps": {
+      "Read an empty equipment catalog at a physical location": 2
+    },
+    "guide_phases": {
+      "Read an empty equipment catalog at a physical location": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-read-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a9109f4edfcf0ae4f2a77ebedce09d197942173a988ad4271936666bc8044783",
+    "alt": "The fictional brand and preconfigured physical site identify the intended equipment catalog.",
+    "guide_features": [
+      "Read an empty equipment catalog at a physical location"
+    ],
+    "guide_steps": {
+      "Read an empty equipment catalog at a physical location": 1
+    },
+    "guide_phases": {
+      "Read an empty equipment catalog at a physical location": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c06b788dd799d0f2ed25add3318bf8f6e6c9cd3206bd51d447c629f0fc5d072d",
+    "alt": "The selected physical site initially has no equipment items configured.",
+    "guide_features": [
+      "Read an empty equipment catalog at a physical location"
+    ],
+    "guide_steps": {
+      "Read an empty equipment catalog at a physical location": 0
+    },
+    "guide_phases": {
+      "Read an empty equipment catalog at a physical location": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-read-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c06b788dd799d0f2ed25add3318bf8f6e6c9cd3206bd51d447c629f0fc5d072d",
+    "alt": "Reload retains the empty equipment catalog without a save.",
+    "guide_features": [
+      "Read an empty equipment catalog at a physical location"
+    ],
+    "guide_steps": {
+      "Read an empty equipment catalog at a physical location": 3
+    },
+    "guide_phases": {
+      "Read an empty equipment catalog at a physical location": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "43912ffc997985095ce3beae41bb9b980f5438e352ba68335f916c4c1c3bd11d",
+    "alt": "Add equipment item opens an unsent configuration draft.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 0
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8754c70402655a579754357a9f0dbdea1f1601473a6c6f231f959e5c43fc9e4e",
+    "alt": "The native Location selector targets the intended fictional brand and site.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 0
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "440c1ba02e1356a24877bc9e407b769e022e8b4af5129eee3b060a019f3c5401",
+    "alt": "Demo unsent device is a local equipment-name draft.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 1
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-tag-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e814292d184e6ae59b91404fef0d3d1e1d7b1a0f88c10e7ce18fc418d7c082c8",
+    "alt": "DEMO-UNSENT is an unsaved fictional asset-tag label.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 0
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a6be4164d61504d698d571528b84a27e43f7de7e07b4f40f252212b8968fbd5",
+    "alt": "Cancel closes the editor before Save equipment.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 2
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-restored-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fbe33c94f1633c70c79a7088e7e173658b8b38e690a14791fecf633b8787291",
+    "alt": "A fresh editor restores an empty Equipment name.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 3
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-restored-tag-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7008fb3aba4ba727b379a4c6cf416a33550b21c7dd2757aeedbe5cf76226ea9b",
+    "alt": "A fresh editor also restores an empty optional asset tag.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 0
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-draft-restored-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cbe73be54ad920a05d028b3bf2bacdcffc85efed6b766f216f4d5a2b82639b59",
+    "alt": "A fresh equipment draft has Active for booking selected.",
+    "guide_features": [
+      "Cancel unsent equipment and asset-tag fields"
+    ],
+    "guide_steps": {
+      "Cancel unsent equipment and asset-tag fields": 0
+    },
+    "guide_phases": {
+      "Cancel unsent equipment and asset-tag fields": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-location-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8754c70402655a579754357a9f0dbdea1f1601473a6c6f231f959e5c43fc9e4e",
+    "alt": "The selected fictional brand and site identify where the equipment definition will be saved.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 1
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e74d834767ed610e8c0fab832a757881a85b2f3d84aff7a035331933894e7fcc",
+    "alt": "Demo training device is the fictional equipment name.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-tag-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83302a48fbba53fd1f55f13884a5ac11b8620f7fa2718a389e4119d72a5fea33",
+    "alt": "DEMO-001 is an explicit fictional optional asset-tag label.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 2
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cbe73be54ad920a05d028b3bf2bacdcffc85efed6b766f216f4d5a2b82639b59",
+    "alt": "The new equipment draft has Active for booking selected.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a4f1786cd4af6cc2ae8f206ff95e3acb48cddcb33c12e4c4015037f3fab80fd4",
+    "alt": "Save equipment directly submits the new definition.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1663943adc4650f31a207894608a4f3860a529fc38b29c78937cd7a1ee0ec602",
+    "alt": "Equipment added follows native receipt matching for the create.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 3
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9057799ac6cd2b49c2c76b1c7e84c6eac410b59b92d0b6b389825ad756304977",
+    "alt": "Reload retains the fictional equipment name.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-create-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5a1c315f9d3e465c11745096991571ac9766ec9a6b563116f1ebc071e555b9f",
+    "alt": "Reopening retains the equipment name, fictional tag and Active state.",
+    "guide_features": [
+      "Add an active equipment item with a fictional asset tag"
+    ],
+    "guide_steps": {
+      "Add an active equipment item with a fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Add an active equipment item with a fictional asset tag": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-before-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5a1c315f9d3e465c11745096991571ac9766ec9a6b563116f1ebc071e555b9f",
+    "alt": "The saved summary identifies the equipment before its name is changed.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 1
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f058868da8f0e157929391fb7070c6eb53aca4f0a84bc44e9d3aabdba42c5655",
+    "alt": "Demo revised device is the new fictional name in the unsent edit.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 2
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de3ae52fdcd2e990158a6f4f09776a432239a39aac85a3645232bc58aa70533e",
+    "alt": "Save equipment directly submits the name update.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0cea8dcf33ac6adf3c74d993dddf2bc34b940080f845a3399b4a1731bc911cdc",
+    "alt": "Equipment updated follows native receipt matching for the rename.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 3
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "511190e503ecae6dace7beb8f376ae73476a5e00b1ac25a503167de047ec62c9",
+    "alt": "Reload retains the renamed equipment item.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-retained-tag-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "545cfd2f2684a1c9d7453c531e1b88e51b6d5673e9bc67e1c2f49320cce60cc0",
+    "alt": "Reopening after rename retains the original DEMO-001 tag.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-edit-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "37f11b1beae29e7ec853495d5f48eb7d9867534ab7862c90271992eb4dccfb38",
+    "alt": "The saved equipment summary retains the revised name, fictional tag and Active state.",
+    "guide_features": [
+      "Rename equipment while retaining its fictional asset tag"
+    ],
+    "guide_steps": {
+      "Rename equipment while retaining its fictional asset tag": 0
+    },
+    "guide_phases": {
+      "Rename equipment while retaining its fictional asset tag": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "545cfd2f2684a1c9d7453c531e1b88e51b6d5673e9bc67e1c2f49320cce60cc0",
+    "alt": "The existing optional asset tag is DEMO-001 before removal.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 1
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "df9ac2c758a786705a509b040a8df1662de5b3620d4fb64af4db739492b16136",
+    "alt": "The cleared optional tag is an unsaved local change.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 2
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "203f0a1f2c77069e5d381e9e64d5929a03c792598b78db208f66def1790436ca",
+    "alt": "Save equipment directly submits removal of the current tag.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 0
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0cea8dcf33ac6adf3c74d993dddf2bc34b940080f845a3399b4a1731bc911cdc",
+    "alt": "Equipment updated follows native receipt matching for tag removal.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 3
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "511190e503ecae6dace7beb8f376ae73476a5e00b1ac25a503167de047ec62c9",
+    "alt": "The active item remains after reload with no current Asset tag label.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 0
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-reopened-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b7e3dd414623cf0529b8e9437767301cb97b8951e7cb696166496adef4b584ff",
+    "alt": "Reopening retains an empty optional asset-tag field.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 0
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-tag-clear-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "18b4e097e94cf19d591f1bf1089db47dec76b57da50b2871aff31af43ecf5d25",
+    "alt": "The saved summary retains the name and Active state without an optional tag.",
+    "guide_features": [
+      "Remove an optional asset tag while keeping equipment active"
+    ],
+    "guide_steps": {
+      "Remove an optional asset tag while keeping equipment active": 0
+    },
+    "guide_phases": {
+      "Remove an optional asset tag while keeping equipment active": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e6281043f123eaac7dc8b1274c7d45d4c4b8f5a5a3f953caa314c566f131578",
+    "alt": "The equipment starts with Active for booking selected.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 1
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-draft-inactive-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "90e9739f216fbc9ef736616880129837462c4db0948add546a6383437a522ebf",
+    "alt": "Clearing Active for booking is a local change until saved.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 2
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "09417e16a880f15a6d11288589f9f6924873d9585ebea8985b0aca0d20497a3f",
+    "alt": "Save equipment directly submits the inactive state.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 0
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0cea8dcf33ac6adf3c74d993dddf2bc34b940080f845a3399b4a1731bc911cdc",
+    "alt": "Equipment updated follows native receipt matching for deactivation.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 3
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-retained-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "89b45a5835ab8819a8d261cd83d30e4a62053c1f45df84e88110d8ff315db8fc",
+    "alt": "Reload shows the same fictional item as Inactive.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 0
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-saved-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "07d7d8aa1db10ba2bfca1554ff622e7b3f11d2b6dbbfebe2bfdc5941ca151b58",
+    "alt": "Reopening retains the fictional name and Inactive state without a tag.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 0
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-equipment-deactivate-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/equipment",
+    "guide_routes": [
+      "/admin/equipment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0192c2afe6dc263c59d381af9f5c79bc6286d5e34ecd4e2467cf235906e2d776",
+    "alt": "Recent history retains one created and three updated entries for the fictional equipment.",
+    "guide_features": [
+      "Deactivate unused equipment and retain its saved history"
+    ],
+    "guide_steps": {
+      "Deactivate unused equipment and retain its saved history": 0
+    },
+    "guide_phases": {
+      "Deactivate unused equipment and retain its saved history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator equipment definitions
+
+- Added six exact-role Company administrator guides and forty-two reviewed native captures: empty catalog, unsent name/tag discard, tagged creation, rename, separate optional-tag removal and unused-item deactivation.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. The intended brand and physical site are explicitly selected and pictured. Parent-location creation is preconfigured fixture setup.
+- One create and three updates have native receipt-matched notices, matched full stored commands/receipts, fresh directory revisions, full reloads and retained reopened fields. The editor saves directly without a separate review confirmation or reason field. Submission response bodies are not inspected directly by the capture.
+- Renaming retains the fictional tag. Separate tag removal saves an empty current optional value, hides its current label and keeps the item active with history retained. Deactivation then retains the same definition and four history entries. Unsent Cancel/reopen creates no command. Reads record access audits.
+- Parent locations/history, rooms/history, other equipment/history, grants, schedules, clinical snapshots, reservations/history and landing publications stay unchanged. Note/version/appointment and reservation/history tables remain empty, so actual inventory, booking choices, reservations, buffers, overlap, populated historical preservation and active-appointment rejection are not exercised.
+- Mapped one source candidate and added five variants. Consolidations preserve 403 source entries across 304 checked tasks. The library has 763 checked decks and 2,877 reviewed captures; the expanded 1,561-path plan retains 798 pending Clinic candidates. Other sites, untagged creation, reactivation, rejected/conflicting saves and uncertain-result recovery remain separate.
+- Added Persona Guide 30 and linked rooms, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- All 763 deck formats pass; the previous 757 retain content. Six complete browser walkthroughs, all 36 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,877-image gallery are checked. Every distinct new original and every final slide preview are manually reviewed, along with the mobile gallery. Full selected-location controls, input fields and saved summaries show complete values; a few supporting inline name crops are tight. Some prerequisite text remains small and enlarged controls soft; full originals remain available. Shared summary wording/casing, repetitive prerequisites, entry-heading illustrations and older partial UI-label formatting remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`c923521`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/c923521).
+
 ## 1 December 2026: Company administrator room definitions
 
 - Added five exact-role Company administrator guides and thirty-one reviewed native captures: empty room catalog, unsent Cancel/reopen, direct room creation, rename and deactivation retaining saved details/history.

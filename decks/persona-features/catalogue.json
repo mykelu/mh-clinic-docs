@@ -40477,6 +40477,312 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Read an empty equipment catalog at a physical location",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the intended brand and physical location",
+        "Read the equipment note and empty catalog",
+        "Reload and check the same location"
+      ],
+      "steps": [
+        "Open Equipment with your existing verified Company administrator account. Find the intended brand and its active physical location. Other company locations also appear; your administrator authority remains company-wide.",
+        "Read the note that equipment selection is optional for in-person appointments. The fictional site shows No equipment items configured. This reads configuration; it does not reserve a device or test overlapping appointments.",
+        "Reload the page and find the same brand and physical site. Its equipment catalog remains empty without a configuration submission. Reads record scoped access-audit entries."
+      ],
+      "result": "The intended site still has no equipment configured after reload. The native equipment note is illustrated here; the walkthrough and original gallery show the retained empty catalog. No equipment or appointment is saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. The active physical location is preconfigured synthetic setup. Creating it is a separate guide. Optional reservation, service buffers, overlap enforcement and populated historical bookings are not exercised.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Cancel unsent equipment and asset-tag fields",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the intended location and enter fictional draft values",
+        "Cancel before saving the equipment",
+        "Reopen and inspect the fresh draft"
+      ],
+      "steps": [
+        "Select + Add item for the company and explicitly choose the intended Location. Type Demo unsent device under Equipment name and DEMO-UNSENT under Asset tag (optional). These are unsaved fictional values.",
+        "Select Cancel before Save equipment. The dialog closes without an equipment submission or command. This editor has no separate review confirmation or reason field.",
+        "Select + Add item again and select the intended Location. Equipment name and Asset tag (optional) are empty, while Active for booking is selected. The unsent fields are discarded and the saved catalog stays empty."
+      ],
+      "result": "Reopening restores blank equipment-name and optional-tag fields with Active for booking selected. No equipment save or command occurs. The illustration shows the restored empty tag; the walkthrough shows the blank name.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. Cancel is checked before submission. Stopping an active save, rejected drafts, revision conflicts and original-command recovery require separate checked workflows.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-create",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Add an active equipment item with a fictional asset tag",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Add equipment item and choose the intended location",
+        "Enter the fictional device name and optional tag",
+        "Save directly and check retained values"
+      ],
+      "steps": [
+        "Select + Add item for the company. Explicitly choose the intended Location and check its brand and physical site. The location is an existing prerequisite; an equipment save does not create that parent location.",
+        "Enter Demo training device under Equipment name and DEMO-001 under Asset tag (optional). Keep Active for booking selected. The tag is fictional; it does not verify a real device, ownership or reservation.",
+        "Select Save equipment directly and check Equipment added. Reload, find the item at the same location and select Edit. Its name, fictional tag and selected Active for booking checkbox remain."
+      ],
+      "result": "The active equipment definition retains its fictional name and DEMO-001 tag after reload and reopening. Its created history entry is retained. No room, appointment or equipment reservation is created.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. The physical site is preconfigured synthetic setup and all device values are fictional. Untagged creation, duplicate-name/tag rejection and actual inventory or booking use are separate workflows.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-edit",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Rename equipment while retaining its fictional asset tag",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the intended saved equipment item",
+        "Change its fictional name and keep the tag",
+        "Save and reopen the renamed item"
+      ],
+      "steps": [
+        "Find Demo training device at the intended physical location and select Edit. Read the Saved equipment item summary. Location is disabled for an existing item in this editor.",
+        "Change Equipment name to Demo revised device. Leave Asset tag (optional) as DEMO-001 and keep Active for booking selected. This changes the display name at the same site.",
+        "Select Save equipment and check Equipment updated. Reload and reopen Edit for Demo revised device. The new name, original fictional tag and selected active checkbox remain."
+      ],
+      "result": "The same active equipment item retains its revised name and DEMO-001 tag after reload and reopening. Its location is unchanged, with created and updated history retained.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. No real device identity or stock availability is verified. Existing appointments and reservation tables are empty, so historical booking preservation and actual equipment use are not exercised.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-tag-clear",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Remove an optional asset tag while keeping equipment active",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved tagged equipment item",
+        "Clear the optional tag and save directly",
+        "Reload and check the removed current tag"
+      ],
+      "steps": [
+        "Find Demo revised device at the intended physical site and select Edit. Confirm that Asset tag (optional) contains DEMO-001 and Active for booking is selected.",
+        "Clear Asset tag (optional), leaving Equipment name and Active for booking unchanged. Select Save equipment directly and check Equipment updated.",
+        "Reload the page. The item remains active and its current Asset tag label is no longer shown. Reopen Edit: Asset tag (optional) is blank, while its name and selected active checkbox remain."
+      ],
+      "result": "The same active equipment definition has no current optional tag after reload and reopening. Its saved name and location remain, and its configuration history is retained. Removing the tag does not delete the equipment item.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. This checks removing a tag from one active fictional item. It does not erase prior history, remove a reservation, verify a real inventory change or demonstrate conflicting and uncertain saves.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-equipment-deactivate",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/30-company-equipment.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location",
+      "application": "Clinic",
+      "route": "/admin/equipment",
+      "feature": "Deactivate unused equipment and retain its saved history",
+      "area": "Company administration: location equipment definitions",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the intended active equipment item",
+        "Clear Active for booking and save directly",
+        "Reload and inspect inactive state and history"
+      ],
+      "steps": [
+        "Find Demo revised device at the intended physical site. Select Edit and read the Saved equipment item summary. This fictional item has no appointments or equipment reservations.",
+        "Clear Active for booking and select Save equipment. Check Equipment updated. The saved equipment becomes inactive; its definition and active parent location remain.",
+        "Reload and find Demo revised device · Inactive. Reopen Edit to check the saved name, blank optional tag and cleared active checkbox. Close the editor and open Recent history to read one created and three updated entries."
+      ],
+      "result": "The same equipment item remains as Inactive with its name, location and four history entries retained. Its optional tag stays absent. Parent locations, rooms and other equipment remain unchanged; no appointment or reservation is changed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Start with an active physical location and explicitly select the intended brand/site. The parent location is preconfigured synthetic setup here; your administrator grant remains company-wide. These tasks configure fictional equipment definitions, not appointments or reservations. The fixture has no appointments or reservations. Rejection when an active reservation is linked to an appointment that has not ended, actual booking choices, overlap enforcement and populated historical preservation require separate checked workflows.",
+      "ui_labels": [
+        "Equipment",
+        "+ Add item",
+        "Add equipment item",
+        "Edit equipment item",
+        "Equipment name",
+        "Asset tag (optional)",
+        "Asset tag",
+        "Active for booking",
+        "Cancel",
+        "Save equipment",
+        "Equipment added.",
+        "Equipment updated.",
+        "Saved equipment item",
+        "Recent history",
+        "No equipment items configured",
+        "Edit",
+        "Location"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

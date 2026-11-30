@@ -17411,6 +17411,144 @@
     "exported": true
   },
   {
+    "plan_key": "315a22218caf889f3883",
+    "id": "MHD-DCK-761",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Read an empty equipment catalog at a physical location",
+    "route": "/admin/equipment",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0761-company-administrator-read-an-empty-equipment-catalog-at-a-physical-location.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "072eabb5b4e1e3d313ae",
+    "id": "MHD-DCK-762",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Cancel unsent equipment and asset-tag fields",
+    "route": "/admin/equipment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0762-company-administrator-cancel-unsent-equipment-and-asset-tag-fields.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "551ce63c7cbf08e8bae2",
+    "id": "MHD-DCK-763",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Add an active equipment item with a fictional asset tag",
+    "route": "/admin/equipment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0763-company-administrator-add-an-active-equipment-item-with-a-fictional-asset-tag.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b8f77a8373d97ee66266",
+    "id": "MHD-DCK-764",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Rename equipment while retaining its fictional asset tag",
+    "route": "/admin/equipment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0764-company-administrator-rename-equipment-while-retaining-its-fictional-asset-tag.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9f4fe2605d97c75b4a79",
+    "id": "MHD-DCK-765",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Remove an optional asset tag while keeping equipment active",
+    "route": "/admin/equipment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0765-company-administrator-remove-an-optional-asset-tag-while-keeping-equipment-active.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b8c6d05301364ef57853",
+    "id": "MHD-DCK-766",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: location equipment definitions",
+    "feature": "Deactivate unused equipment and retain its saved history",
+    "route": "/admin/equipment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0766-company-administrator-deactivate-unused-equipment-and-retain-its-saved-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -19173,31 +19311,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ab61f879b47bd9c5cd92",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Equipment",
-    "route": "/admin/equipment",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
