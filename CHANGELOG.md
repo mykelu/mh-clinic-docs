@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 30 November 2026: Standalone Finance administrator Clinic book settings
+
+- Added two exact-grant setting guides and eight reviewed synthetic captures. The standalone Finance administrator, without ownership, enables and disconnects this book’s Clinic access with retained reload states.
+- Original administrator and owner grants remain unchanged; no financial transaction is sent. The setting walkthroughs do not independently open a connected viewer or show Clinic source-side approval.
+- Mapped the two separately identified setting candidates to two checked tasks. Consolidations cover 266 source entries and 238 tasks. The library contains 606 checked decks and 1,851 reviewed captures; the 1,541-path plan retains 935 pending candidates.
+- Wiki front doors updated in commit `6851ca6782377d58e92096c19e6e29a24e06dc5d`.
+
 ## 30 November 2026: Clinic destination entry and standalone continuity
 
 - Added fourteen short guides and 41 reviewed synthetic captures for five exact-role connected entries, an owner-only Bookkeeper-mapping mismatch, six missing-handoff returns, and owner opt-in/disconnect.

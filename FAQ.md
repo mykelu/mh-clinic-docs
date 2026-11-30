@@ -637,6 +637,10 @@ The six persona guides show **Open Accounting again from your Clinic workspace.*
 
 The owner guide confirms connected access is off, the checked separate Payroll operator connected session is rejected, and all six original standalone grants remain unchanged. The Payroll image is a different viewer from the owner. Re-enabling behavior and permanent ticket deletion are not established by this sequence.
 
+## Can a standalone Finance administrator change the book’s Clinic connection setting?
+
+The [two Finance administrator setting guides](decks/04-persona-feature-library.md) use an account with Finance administrator only and no ownership. **Allow approved Clinic mappings** and **Disconnect Clinic access** each return the expected state and retain it after reload, without changing original book grants. These setting guides do not open a connected viewer or illustrate Clinic source-side approval; the separate owner disconnect guide contains the checked viewer outcome.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

@@ -4653,6 +4653,44 @@
         "variant": "review"
       },
       "reason": "Exact native destination-entry sequence with independent explicit-role scope checks. Matching mapped member and explicit role open only the selected book without ownership or role management. Clinic source launch, mapping approval and identity challenges are not illustrated."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "24cd86b4ef4acdb0328b",
+          "route": "/book",
+          "feature": "Allow approved Clinic mappings — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Allow approved Clinic mappings as an isolated Finance administrator",
+        "variant": "action"
+      },
+      "reason": "Independent native standalone Finance administrator-only/no-ownership setting action, receipt and retained reload state. Original administrator and owner grants remain unchanged; no financial transaction. This sequence does not open or reverify a connected viewer."
+    },
+    {
+      "application": "Accounting",
+      "persona": "finance-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b0f4cdd06865696fd73f",
+          "route": "/book",
+          "feature": "Disconnect Clinic access — Book home",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/book",
+        "feature": "Disconnect Clinic access as an isolated Finance administrator",
+        "variant": "action"
+      },
+      "reason": "Independent native standalone Finance administrator-only/no-ownership setting action, receipt and retained reload state. Original administrator and owner grants remain unchanged; no financial transaction. This sequence does not open or reverify a connected viewer."
     }
   ]
 }

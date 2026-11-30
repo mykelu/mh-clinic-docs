@@ -326,7 +326,7 @@ To revoke that selected pending invitation, use its **Revoke invitation** button
 
 ## Clinic connected entry and standalone continuity
 
-Fourteen [short guides](../decks/04-persona-feature-library.md) use **Synthetic Clinic Entry Training** to separate book settings, destination handoff and standalone access. The owner enables **Allow approved Clinic mappings** and reads **This book accepts approved Clinic access mappings.** This book setting does not approve a source-side mapping or grant a role. Standalone Finance administrator setting actions remain separately listed as pending candidates; owner captures do not establish those actions for another persona.
+Fourteen [short guides](../decks/04-persona-feature-library.md) use **Synthetic Clinic Entry Training** to separate book settings, destination handoff and standalone access. The owner enables **Allow approved Clinic mappings** and reads **This book accepts approved Clinic access mappings.** This book setting does not approve a source-side mapping or grant a role. Standalone Finance administrator setting actions are illustrated separately below; owner captures do not establish those actions for another persona.
 
 Five destination entry guides independently check Finance administrator, Bookkeeper, Finance approver, Auditor and Payroll operator mappings. The supplied synthetic link briefly shows **Checking your Clinic access…**, then opens the selected book with the matching explicit role and no ownership or role management. The pending screenshot illustrates a request before its response, not normal latency. Finance administrator book configuration remains offered; the other four checked connected roles do not have that configuration access. No settings save or financial operation is demonstrated. A used entry link cannot be replayed in the checked sequence. Each original standalone grant remains unchanged.
 
@@ -337,6 +337,14 @@ Six missing-handoff guides start with each persona’s existing standalone sessi
 The owner disconnect guide checks **Connected access is off. Members can sign in to Accounting directly.** Its supporting image explicitly identifies the separate connected Payroll operator viewer, which sees **Clinic access expired or was revoked.** That viewer’s connected book read is rejected while all six original standalone grants remain unchanged. Re-enabling behavior and permanent ticket deletion are not demonstrated. Opt-in and disconnect are explicit book-setting changes, with no financial transaction sent in the checked sequence.
 
 All these synthetic illustrations begin at Accounting’s destination entry link. The Clinic source-side launcher, mapping approval and identity challenges are not pictured. Similar-looking sanitized role cards do not establish identical session scope; each actor’s scope was checked independently. No usable entry link, ticket, password or full member ID is published.
+
+## Standalone Finance administrator Clinic book settings
+
+Two [short setting guides](../decks/04-persona-feature-library.md) use **Synthetic Clinic Settings Training** and a standalone **Finance administrator** account without ownership. Check that exact grant and the intended book before changing **Connected Clinic access**. The two Finance administrator setting candidates identified above now have their own native action evidence; they do not rely on the owner captures.
+
+For opt-in, read **Connected access is off. Members can sign in to Accounting directly.**, select **Allow approved Clinic mappings**, and check **This book accepts approved Clinic access mappings.** Reload Book home and confirm the enabled state remains. This enables book acceptance without creating a source-side mapping or granting a member role. Connected entry is a separate task.
+
+For disconnect, identify the same book’s enabled state, select **Disconnect Clinic access**, and check the off-state message. Reload and confirm that state remains, then inspect the retained Finance administrator-only access. The original administrator and owner grants remain unchanged, and neither setting action sends a financial transaction. These sequences do not open a connected viewer, show a new viewer revocation outcome, or establish re-enabling behavior. The separate owner disconnect guide contains the checked connected Payroll viewer outcome. Clinic source launch, mapping approval and identity challenges are outside these setting walkthroughs.
 
 ---
 

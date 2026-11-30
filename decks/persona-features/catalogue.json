@@ -33242,6 +33242,80 @@
       ],
       "glossary_terms": [],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-settings-administrator-enable",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Settings Training book with Finance administrator only and no ownership",
+      "application": "Accounting",
+      "route": "/book",
+      "feature": "Allow approved Clinic mappings as an isolated Finance administrator",
+      "area": "Standalone Finance administrator Clinic book settings",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the standalone administrator and intended book",
+        "Read the disconnected Clinic access setting",
+        "Enable explicitly and reload the saved setting"
+      ],
+      "steps": [
+        "Open Synthetic Clinic Settings Training directly in Accounting. Check Finance administrator in Your access to this book, without Organization owner. This account has only its explicit Finance administrator book grant.",
+        "Find Connected Clinic access. Read Connected access is off. Members can sign in to Accounting directly. Confirm that this is the intended fictional book before changing it.",
+        "Choose Allow approved Clinic mappings. Read This book accepts approved Clinic access mappings. Reload Book home and confirm that the same enabled state remains."
+      ],
+      "result": "The standalone Finance administrator enables this book’s acceptance of approved Clinic mappings, and reload retains the setting. This change does not approve a source-side mapping or grant a member role. The original administrator and owner grants remain unchanged, and no financial transaction is sent. Connected entry is a separate guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing standalone Accounting session with Finance administrator only in the intended fictional book. This guide changes the book’s Clinic connection setting. It does not show Clinic source launch, mapping approval, identity challenges or connected viewer entry. Member IDs are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Finance administrator",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "30 November 2026",
+      "key": "clinic-settings-administrator-disconnect",
+      "persona": "finance-administrator",
+      "persona_name": "Accounting finance administrator",
+      "manual": "manuals/08-accounting-invoicing-and-payouts.md",
+      "scope": "the fictional Synthetic Clinic Settings Training book with Finance administrator only and no ownership",
+      "application": "Accounting",
+      "route": "/book",
+      "feature": "Disconnect Clinic access as an isolated Finance administrator",
+      "area": "Standalone Finance administrator Clinic book settings",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Identify the enabled setting in the intended book",
+        "Disconnect and read the off state",
+        "Reload and confirm the setting and standalone access"
+      ],
+      "steps": [
+        "In the same fictional book, check This book accepts approved Clinic access mappings. The existing standalone operator has Finance administrator only and no ownership. Identify Disconnect Clinic access in that panel.",
+        "Choose Disconnect Clinic access. Read Connected access is off. Members can sign in to Accounting directly. This is an explicit book-setting change.",
+        "Reload Book home and confirm the off state remains. Review Your access to this book: the original Finance administrator grant is retained without ownership."
+      ],
+      "result": "The standalone Finance administrator turns off this book’s Clinic connection setting, and reload retains that state. Original administrator and owner grants stay unchanged, with no financial transaction sent. No connected viewer is opened in this sequence, so it does not independently illustrate a viewer’s revocation message. The separate owner disconnect guide shows that checked viewer outcome; re-enabling behavior is not established here.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing standalone Accounting session with Finance administrator only in the intended fictional book. This guide changes the book’s Clinic connection setting. It does not show Clinic source launch, mapping approval, identity challenges or connected viewer entry. Member IDs are concealed.",
+      "ui_labels": [
+        "Your access to this book",
+        "Finance administrator",
+        "Connected Clinic access",
+        "Allow approved Clinic mappings",
+        "Disconnect Clinic access"
+      ],
+      "glossary_terms": [],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "30 November 2026"

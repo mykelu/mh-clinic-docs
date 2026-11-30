@@ -54717,5 +54717,236 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-access-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "The native standalone operator has Finance administrator only without ownership in the fictional book.",
+    "guide_features": [
+      "Allow approved Clinic mappings as an isolated Finance administrator",
+      "Disconnect Clinic access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": 1,
+      "Disconnect Clinic access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": [
+        "entry"
+      ],
+      "Disconnect Clinic access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-connection-off-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "6c43f3abb857438dbeb8f802a4f050a868b87ba4311297834c7b203f8a872263",
+    "alt": "Before the explicit Finance administrator action, the native panel says connected access is off.",
+    "guide_features": [
+      "Allow approved Clinic mappings as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": 2
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-enabled-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f0f628c621bf19afb16e30040614cdc7fd6594d4b3ff122150f328bafef59a4",
+    "alt": "The explicit native Finance administrator action returns the enabled book acceptance state.",
+    "guide_features": [
+      "Allow approved Clinic mappings as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": 3
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-enabled-reloaded-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f0f628c621bf19afb16e30040614cdc7fd6594d4b3ff122150f328bafef59a4",
+    "alt": "A native reload retains this book’s enabled acceptance setting after the Finance administrator action.",
+    "guide_features": [
+      "Allow approved Clinic mappings as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Allow approved Clinic mappings as an isolated Finance administrator": [
+        "detail",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-before-disconnect-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "2f0f628c621bf19afb16e30040614cdc7fd6594d4b3ff122150f328bafef59a4",
+    "alt": "The Finance administrator identifies Disconnect Clinic access in the same enabled fictional book.",
+    "guide_features": [
+      "Disconnect Clinic access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access as an isolated Finance administrator": 1
+    },
+    "guide_phases": {
+      "Disconnect Clinic access as an isolated Finance administrator": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-disconnected-receipt-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efe2118790f1b0d8ad810bfdd1d6549adcb92eb99545d9dc1f49e37c364c094b",
+    "alt": "After the explicit Finance administrator disconnect, the native panel confirms connected access is off.",
+    "guide_features": [
+      "Disconnect Clinic access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access as an isolated Finance administrator": 2
+    },
+    "guide_phases": {
+      "Disconnect Clinic access as an isolated Finance administrator": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-disconnected-reloaded-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "efe2118790f1b0d8ad810bfdd1d6549adcb92eb99545d9dc1f49e37c364c094b",
+    "alt": "A native reload retains the off state after the Finance administrator disconnect.",
+    "guide_features": [
+      "Disconnect Clinic access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access as an isolated Finance administrator": 3
+    },
+    "guide_phases": {
+      "Disconnect Clinic access as an isolated Finance administrator": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/accounting-clinic-settings-administrator-access-retained-2026-11-30.png",
+    "application": "Accounting",
+    "route": "/book",
+    "guide_routes": [
+      "/book"
+    ],
+    "persona": "finance-administrator",
+    "shared": false,
+    "capture_persona": "Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "30 November 2026",
+    "sha256": "213f9980317103b45ac117c2bba88bbc7b1f13dbb5dbcf59dc9a52494654d5e8",
+    "alt": "After both native setting changes, the original Finance administrator grant remains unchanged without ownership.",
+    "guide_features": [
+      "Disconnect Clinic access as an isolated Finance administrator"
+    ],
+    "guide_steps": {
+      "Disconnect Clinic access as an isolated Finance administrator": 0
+    },
+    "guide_phases": {
+      "Disconnect Clinic access as an isolated Finance administrator": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
