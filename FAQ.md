@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 ## About the platform
 
@@ -768,6 +768,18 @@ The [checked platform-only account](personas/13-platform-administrator-clinical-
 ## Does Reload notes save a change or create a note for an empty client?
 
 No. The [checked refresh and empty-history tasks](personas/13-platform-administrator-clinical-review.md) show **Notes reloaded.** while preserving the saved versions or the known client’s no-notes message. They create no note, version or permission.
+
+## Why is Grant access still disabled after I enter a reason?
+
+In the [checked unavailable-grant example](personas/14-platform-company-administrator-access.md#2-recognize-the-unavailable-initial-grant), **Verified staff account** offers no recipient, so a reason alone does not enable **Grant access**. The native message does not by itself establish why the list is empty or prove an onboarding remedy; no successful grant is demonstrated.
+
+## Can I reactivate the revoked account in this captured example?
+
+The [checked reactivation boundary](personas/14-platform-company-administrator-access.md#4-recognize-unavailable-reactivation) still has an empty account picker after the known native revocation. **Grant access** remains disabled, no reactivation request or saved reactivation reason is demonstrated, and the existing grant stays inactive.
+
+## Does the company picker filter recent administrator-access history?
+
+No. The [recent revocation-history guide](personas/14-platform-company-administrator-access.md#5-read-the-actual-recent-revocation-event) checks the event’s own account, company, action and reason; this is recent history, not a complete history export. Reload collapses the disclosure, and reopening leaves the inactive grant and recorded revocation unchanged.
 
 ---
 

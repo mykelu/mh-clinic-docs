@@ -5788,6 +5788,25 @@
         "variant": "review"
       },
       "reason": "Five generic page/write-button candidates become the actual exact-platform-role read-only metadata task. Native original plain training wording, version headings, retained addendum/correction reason and absent write/request controls are checked against four versions prepared by a separate native author. The exact platform-only account receives no clinical staff role or qualification; its grant and saved notes remain unchanged. Native reload and a known empty-client state are additional distinct tasks. This does not establish clinical interpretation, another role/company, structured or institutional note-format access, workspace launch links or editing/access-request workflows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "platform-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fa2d1db3d90f95972965",
+          "route": "/admin/company-admins",
+          "feature": "Company administrator access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/company-admins",
+        "feature": "Check company administrator grant when no eligible account is offered",
+        "variant": "review"
+      },
+      "reason": "The generic company-access page candidate becomes the actual exact-role unavailable-grant task. The native picker offers no eligible account and remains disabled with a reason filled and after reload/company reselection. Separate guides check actual reasoned revocation of a known prepared company grant, unavailable reactivation and the real native revocation-history disclosure. No successful initial grant or reactivation is inferred. Other grants remain unchanged. Account onboarding, recipient sign-in, resolved candidate eligibility and complete-history export remain separate tasks."
     }
   ]
 }

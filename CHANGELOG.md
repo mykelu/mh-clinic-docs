@@ -2,9 +2,20 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 1 December 2026: Company administrator access and unavailable states
+
+- Added four Platform administrator guides and thirty-three reviewed native captures: unavailable initial grant, actual reasoned revocation of a prepared fictional company grant, unavailable reactivation and the native recent revocation-history disclosure.
+- The account picker offers no recipient in the captured flow, so a filled reason does not enable Grant access. No successful initial grant or reactivation, saved reactivation reason, or onboarding remedy is claimed. Reload and company reselection retain the unavailable state.
+- The known starting grant was prepared before capture. Its native revocation requires a reason, shows the company-named revoked notice and leaves that grant inactive after reload. The real revoked event retains its company, reason, actor and time when recent history is reopened. The company picker does not filter that recent-history list.
+- Other staff grants and the platform account’s existing grant remain unchanged. These tasks do not demonstrate recipient onboarding, later recipient sign-in, resolved candidate eligibility, clinical qualification, rejected server requests or complete-history export.
+- Mapped the generic company-access page candidate to the specific checked unavailable-grant task; native revocation, unavailable reactivation and recent revocation-history reading add three variants. Consolidations preserve 372 source entries across 274 checked tasks. The library has 672 checked decks and 2,239 reviewed captures; the 1,501-path plan retains 829 pending Clinic candidates. Zero raw Accounting/CRM candidates does not establish exhaustive state/workflow coverage.
+- Added Persona Guide 14 and updated README/index/FAQ/register/wiki entry points and revision dates in Philippine Time. Corrected the library introduction to keep each capture’s own date, rather than describing all new captures as 29 November. All 672 formats are checked; the previous 668 deck contents remain unchanged. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors updated at [`cda3896`](https://github.com/mykelu/mh-clinic-docs/wiki/_history).
 
 ## 30 November 2026: Platform note-history reading, refresh and empty states
 

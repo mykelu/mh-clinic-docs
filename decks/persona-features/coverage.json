@@ -15364,6 +15364,98 @@
     "exported": true
   },
   {
+    "plan_key": "51620a1c476e6179917e",
+    "id": "MHD-DCK-672",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Company administrator access and unavailable candidate states",
+    "feature": "Check company administrator grant when no eligible account is offered",
+    "route": "/admin/company-admins",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0672-platform-administrator-check-company-administrator-grant-when-no-eligible-account-is-offered.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2c4bc56f49679887fe6d",
+    "id": "MHD-DCK-673",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Company administrator access and unavailable candidate states",
+    "feature": "Revoke a known company administrator grant with a reason",
+    "route": "/admin/company-admins",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0673-platform-administrator-revoke-a-known-company-administrator-grant-with-a-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b512fd30039bc3012463",
+    "id": "MHD-DCK-674",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Company administrator access and unavailable candidate states",
+    "feature": "Check reactivation unavailable when no eligible account is offered",
+    "route": "/admin/company-admins",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0674-platform-administrator-check-reactivation-unavailable-when-no-eligible-account-is-offered.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "07641dcc4054db91c13b",
+    "id": "MHD-DCK-675",
+    "persona": "platform-administrator",
+    "persona_name": "Platform administrator",
+    "application": "Clinic",
+    "area": "Company administrator access and unavailable candidate states",
+    "feature": "Read a recent company administrator revocation record",
+    "route": "/admin/company-admins",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0675-platform-administrator-read-a-recent-company-administrator-revocation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -15998,31 +16090,6 @@
     "area": "Administration and configuration",
     "feature": "Cognitive instrument releases",
     "route": "/admin/cognitive-releases",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fa2d1db3d90f95972965",
-    "id": null,
-    "persona": "platform-administrator",
-    "persona_name": "Platform administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Company administrator access",
-    "route": "/admin/company-admins",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

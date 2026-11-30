@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 >
-> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 This is the master list of documents in this public knowledge base. IDs use the prefix `MHD-` (MH-Clinic Docs): `DCK` decks, `MAN` manuals, `PER` persona guides, `TRN` training, `REF` reference, `HOW` how-to guides, `POL` policy, `HOM` home.
 
@@ -11,7 +11,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-01` | MH-Clinic: Executive Introduction Deck | [`decks/01-executive-introduction-deck.md`](decks/01-executive-introduction-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-02` | MH-Clinic: Engineering & Developer Architecture Deck | [`decks/02-engineering-and-developer-deck.md`](decks/02-engineering-and-developer-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-03` | MH-Clinic: Clinical & Operations User Walkthrough Deck | [`decks/03-clinical-and-operations-user-deck.md`](decks/03-clinical-and-operations-user-deck.md) | Explanation | 2026-11-25 |
-| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-11-30 |
+| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-12-01 |
 | `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-29 |
 | `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
@@ -40,20 +40,21 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-PER-11` | Gabay ng Persona 09: Client, Pasyente at Guardian (Filipino / Taglish Draft — needs native-speaker review) | [`personas/09-client-patient-and-guardian-fil.md`](personas/09-client-patient-and-guardian-fil.md) | How-to guide | 2026-11-25 |
 | `MHD-PER-12` | Persona Guide 12: Company Oversight Viewer | [`personas/12-company-oversight-viewer.md`](personas/12-company-oversight-viewer.md) | How-to guide | 2026-11-30 |
 | `MHD-PER-13` | Persona Guide 13: Platform Administrator Clinical Review | [`personas/13-platform-administrator-clinical-review.md`](personas/13-platform-administrator-clinical-review.md) | How-to guide | 2026-11-30 |
+| `MHD-PER-14` | Persona Guide 14: Platform Company Administrator Access | [`personas/14-platform-company-administrator-access.md`](personas/14-platform-company-administrator-access.md) | How-to guide | 2026-12-01 |
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
 | `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-11-30 |
-| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-11-30 |
-| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-11-30 |
+| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-12-01 |
+| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-12-01 |
 | `MHD-REF-04` | Accessibility Statement and Checklist | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) | Reference | 2026-11-25 |
-| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-11-30 |
-| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-11-30 |
+| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-12-01 |
+| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-12-01 |
 | `MHD-REF-07` | Documentation Standards (for every contributor and AI agent) | [`STANDARDS.md`](STANDARDS.md) | Reference | 2026-11-25 |
 | `MHD-TRN-01` | Training Labs 01: Role-Based Exercises & Hands-On Labs | [`training/01-role-exercises-and-labs.md`](training/01-role-exercises-and-labs.md) | Tutorial | 2026-11-25 |
 | `MHD-TRN-02` | Training Checklist 02: Content & Data Onboarding (Go-Live Readiness) | [`training/02-content-and-data-onboarding-checklist.md`](training/02-content-and-data-onboarding-checklist.md) | How-to guide | 2026-11-25 |
 | `MHD-TRN-03` | Training 03: Company & Branch Administrator Curriculum | [`training/03-admin-training-curriculum.md`](training/03-admin-training-curriculum.md) | Tutorial | 2026-11-25 |
 
-| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-11-30 |
-| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-11-30 |
+| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-12-01 |
+| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-12-01 |
 | `MHD-DCK-04` | Helpline not available in the January 2027 pilot — Prospective client or visitor | [`decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-05` | Choose a staff sign-in method — Company administrator | [`decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md`](decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-06` | Choose a staff sign-in method — Front desk coordinator | [`decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md`](decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
@@ -726,11 +727,15 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-669` | Read a saved plain session-note history with platform access — Platform administrator | [`decks/persona-features/0669-platform-administrator-read-a-saved-plain-session-note-history-with-platform-access.md`](decks/persona-features/0669-platform-administrator-read-a-saved-plain-session-note-history-with-platform-access.md) | Explanation | 2026-11-30 |
 | `MHD-DCK-670` | Reload session-note history without editing saved records — Platform administrator | [`decks/persona-features/0670-platform-administrator-reload-session-note-history-without-editing-saved-records.md`](decks/persona-features/0670-platform-administrator-reload-session-note-history-without-editing-saved-records.md) | Explanation | 2026-11-30 |
 | `MHD-DCK-671` | Check an empty session-note history for a known client — Platform administrator | [`decks/persona-features/0671-platform-administrator-check-an-empty-session-note-history-for-a-known-client.md`](decks/persona-features/0671-platform-administrator-check-an-empty-session-note-history-for-a-known-client.md) | Explanation | 2026-11-30 |
+| `MHD-DCK-672` | Check company administrator grant when no eligible account is offered — Platform administrator | [`decks/persona-features/0672-platform-administrator-check-company-administrator-grant-when-no-eligible-account-is-offered.md`](decks/persona-features/0672-platform-administrator-check-company-administrator-grant-when-no-eligible-account-is-offered.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-673` | Revoke a known company administrator grant with a reason — Platform administrator | [`decks/persona-features/0673-platform-administrator-revoke-a-known-company-administrator-grant-with-a-reason.md`](decks/persona-features/0673-platform-administrator-revoke-a-known-company-administrator-grant-with-a-reason.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-674` | Check reactivation unavailable when no eligible account is offered — Platform administrator | [`decks/persona-features/0674-platform-administrator-check-reactivation-unavailable-when-no-eligible-account-is-offered.md`](decks/persona-features/0674-platform-administrator-check-reactivation-unavailable-when-no-eligible-account-is-offered.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-675` | Read a recent company administrator revocation record — Platform administrator | [`decks/persona-features/0675-platform-administrator-read-a-recent-company-administrator-revocation-record.md`](decks/persona-features/0675-platform-administrator-read-a-recent-company-administrator-revocation-record.md) | Explanation | 2026-12-01 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
-| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-11-30 |
-| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-11-30 |
-| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-11-30 |
+| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-01 |
+| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-12-01 |
+| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-12-01 |
 
 **25 November 2026 visual-availability revision:** `MHD-HOW-01`, `MHD-MAN-07`, `MHD-PER-09` and `MHD-TRN-01` clarify enabled and unavailable helpline views; document IDs and revision dates are unchanged.
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Welcome to the official public documentation, knowledge base, role-based training manuals, and presentation decks for **MH-Clinic** — an enterprise mental health, integrative medicine, and institutional counseling (`IHC`) scheduling, clinical documentation, billing, and BI platform.
 
@@ -168,6 +168,8 @@ Five Company oversight viewer record guides check matching filters, empty-search
 
 Three Platform administrator guides separate a saved plain training note and retained versions, native Reload notes and a known empty client history. The exact platform-only account has no additional clinical role. The original fictional wording and correction remain unchanged; the reader offers no editing or Request access workflow, and other note formats remain separate.
 
+Four Platform administrator guides separate an unavailable initial grant, the actual reasoned revocation of a prepared fictional company grant, unavailable reactivation, and the native recent revocation-history record. The empty account picker prevents a pictured grant or reactivation; other grants stay unchanged. The company picker does not filter recent history.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -206,6 +208,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [10 · Corporate Sponsor & HR Viewer](personas/10-sponsor-and-hr-viewer.md)
 - [12 · Company Oversight Viewer](personas/12-company-oversight-viewer.md)
 - [13 · Platform Administrator Clinical Review](personas/13-platform-administrator-clinical-review.md)
+- [14 · Platform Company Administrator Access](personas/14-platform-company-administrator-access.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

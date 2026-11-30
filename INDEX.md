@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Glossary](GLOSSARY.md)
 >
-> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **turnkey report (`R01`–`R30`)**, and **compliance control** to its manual and persona guide.
 
@@ -64,6 +64,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/overview` — Read-only company workspace with **Brand** and **Search** filters ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
+
+### Platform Company Access Route
+- `/admin/company-admins` — Unavailable grant/reactivation picker, native reasoned revocation of a prepared company grant and recent revocation history ([Platform Company Administrator Access](personas/14-platform-company-administrator-access.md)).
 
 ### Platform Clinical Review Route
 - `/platform/clients/[clientId]/notes` — Read-only plain training note and retained versions, native refresh and known empty history for the captured platform account; other note formats remain separate ([Platform Administrator Clinical Review](personas/13-platform-administrator-clinical-review.md)).

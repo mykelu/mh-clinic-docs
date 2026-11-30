@@ -45,7 +45,7 @@ ${rows}
 
 ## Screenshots
 
-New captures are dated 29 November 2026 and use fictional training records. Contact details are anonymized and setup values are hidden. The guide caption identifies shared interface examples; a shared screenshot does not prove another persona has the same permissions.
+Captures retain the individual dates shown in their captions and use fictional training records. Contact details are anonymized and setup values are hidden. The guide caption identifies shared interface examples; a shared screenshot does not prove another persona has the same permissions.
 
 Only checked captures are used in exported guides. Action guides require screenshots of their own form and result; a screenshot from a different action on the same page cannot fill those gaps. A captured click alone does not prove success.
 

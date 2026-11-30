@@ -65659,5 +65659,933 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e1074f05f4e805cfa35346c12777ccda12caf6b874184359c04ee8c3bb3cdd3d",
+    "alt": "Company administrator access identifies the captured Platform administrator workspace.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-company-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2b434ca6d580e3264014c7226a1d76c63a77a01e97004dac890118650c5a1304",
+    "alt": "Company scope explicitly selects the intended training company.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 1
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70fec32e413dcaecd85cf474bce6a236d5913901d41248343d9ad34e05db3b7c",
+    "alt": "Verified staff account offers only Choose an account in the checked empty picker.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c78a6af7a4c37b4b0755ddf055eff9183ca390f55504426b4d73c08e897e68bd",
+    "alt": "The native No eligible verified accounts are available message explains the offered empty-list state; its suggested sign-in remedy is not verified here.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 2
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-reason-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ada6dcb69546d87dfd318a4058fb2aa41089a667bcfe69ac53a46934698652a4",
+    "alt": "Reason for grant is initially empty while no recipient account is offered.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-disabled-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d978ed2066cd9c580a4b3694fb9ca00a795f91c029d774584e918c3c7a44bf0",
+    "alt": "Grant access is disabled while the candidate picker is empty.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-reason-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "662e7baddf4c8adb94373ceb270eb32efaa9ea1054e9f775b64d0b69c7332097",
+    "alt": "A fictional reason is entered in the form; this is not a saved grant reason.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-disabled-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d978ed2066cd9c580a4b3694fb9ca00a795f91c029d774584e918c3c7a44bf0",
+    "alt": "Grant access remains disabled with the reason filled because no account is offered.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 3
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-retained-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70fec32e413dcaecd85cf474bce6a236d5913901d41248343d9ad34e05db3b7c",
+    "alt": "After reload and company reselection, the account picker still offers no recipient.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-blocked-retained-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c78a6af7a4c37b4b0755ddf055eff9183ca390f55504426b4d73c08e897e68bd",
+    "alt": "The same native unavailable-account message remains after reload.",
+    "guide_features": [
+      "Check company administrator grant when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check company administrator grant when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check company administrator grant when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-before-account-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c45eaf37ac7bcd9a28bd73b4016c46514368c9e7541f9420be76d520590e31f2",
+    "alt": "The exact known fictional account is checked in the selected company’s active administrator list before revocation; this starting grant was prepared before capture.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 1
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-reason-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa890e6b88493bb4692979c53c66f6b68db35e6889983c707539c04ef1864393",
+    "alt": "Reason for revocation is initially empty for this exact account card.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 0
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "003a58582291a3730acba701a46e6157f6ab0e2f7e5b7c394d539c63a7a1526f",
+    "alt": "Revoke access is disabled while its required reason is empty.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 0
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-reason-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7504f9d40c9d06b6a6092d66f59188b26b9e01330de9795841282083a847f86b",
+    "alt": "Reason for revocation contains the fictional training reason for this company grant.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 2
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-enabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f3985b90dfda7893f8e97ddae4cd0e873e8768b75903c738ccf9231d8a3bbc0",
+    "alt": "Revoke access is available after entering the reason for the known account.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 0
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da91df57ede91b18e6d1a970fe19ec1f15b6a14166861cc5c56c761a3e95d436",
+    "alt": "The native revoked notice identifies the explicitly selected company.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 3
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "368d710522ce38ec0219d77fb12b4c3de30f8aaca204bf036a93802f969207f8",
+    "alt": "The grant picker remains empty after revocation; the known account is not offered for a new grant.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 0
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-revoke-retained-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70fec32e413dcaecd85cf474bce6a236d5913901d41248343d9ad34e05db3b7c",
+    "alt": "After reload and company reselection, no eligible account is offered for a new grant.",
+    "guide_features": [
+      "Revoke a known company administrator grant with a reason"
+    ],
+    "guide_steps": {
+      "Revoke a known company administrator grant with a reason": 0
+    },
+    "guide_phases": {
+      "Revoke a known company administrator grant with a reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70fec32e413dcaecd85cf474bce6a236d5913901d41248343d9ad34e05db3b7c",
+    "alt": "Following the actual revocation, the account picker still offers no recipient for reactivation.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 1
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c78a6af7a4c37b4b0755ddf055eff9183ca390f55504426b4d73c08e897e68bd",
+    "alt": "The native unavailable-account message remains after the known grant is revoked.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-reason-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d82751f3c57222e025daff5ed0cdce5ba8ae781de42b74c78124b5be388bff7d",
+    "alt": "A fictional reactivation reason is entered only in the form; it is not submitted or saved.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 2
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d978ed2066cd9c580a4b3694fb9ca00a795f91c029d774584e918c3c7a44bf0",
+    "alt": "Grant access remains disabled with the reason filled and no offered account.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-revoked-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c8f0f2d06d97adc8f3f62f3bed9f80a2a0d07712f2eb66416ef0c9e9710548c3",
+    "alt": "The actual recorded event remains revoked; no reactivated event is demonstrated.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-retained-account-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70fec32e413dcaecd85cf474bce6a236d5913901d41248343d9ad34e05db3b7c",
+    "alt": "After reload and company reselection, no account is offered for reactivation.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-retained-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c78a6af7a4c37b4b0755ddf055eff9183ca390f55504426b4d73c08e897e68bd",
+    "alt": "The native unavailable-account message remains after reload, while the known grant stays inactive.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 3
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-reactivate-retained-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d978ed2066cd9c580a4b3694fb9ca00a795f91c029d774584e918c3c7a44bf0",
+    "alt": "The native grant control remains disabled after reload; no reactivation request is made.",
+    "guide_features": [
+      "Check reactivation unavailable when no eligible account is offered"
+    ],
+    "guide_steps": {
+      "Check reactivation unavailable when no eligible account is offered": 0
+    },
+    "guide_phases": {
+      "Check reactivation unavailable when no eligible account is offered": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-closed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ceb35460e47df9386d2f5be87d90466c7fbc7d7d9855576e30aaa28b5c2c38c2",
+    "alt": "The native recent-access-history disclosure is collapsed before opening.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 1
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba93e92a3f52bb2f52135e4d8fe5bf13a9df35b94b905f4d85d9c5285aeffb6d",
+    "alt": "The recent-access-history disclosure is expanded after selection.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 0
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-revoked-event-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c8f0f2d06d97adc8f3f62f3bed9f80a2a0d07712f2eb66416ef0c9e9710548c3",
+    "alt": "The real native revoked event records the known account, company, fictional actor and saved reason.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 2
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-revocation-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea85b7d334e3f6c8bdb5b830bfff00ad6552dc3f74d28304cad8d2d47df3407b",
+    "alt": "The native revocation reason, actor and time are readable in the known event.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 0
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-reload-collapsed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ceb35460e47df9386d2f5be87d90466c7fbc7d7d9855576e30aaa28b5c2c38c2",
+    "alt": "Reload collapses the native recent-history disclosure in the checked flow.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 0
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-reopened-event-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c8f0f2d06d97adc8f3f62f3bed9f80a2a0d07712f2eb66416ef0c9e9710548c3",
+    "alt": "After reopening following reload, the same revoked event remains unchanged.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 3
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/platform-company-access-history-reopened-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-admins",
+    "guide_routes": [
+      "/admin/company-admins"
+    ],
+    "persona": "platform-administrator",
+    "shared": false,
+    "capture_persona": "Platform administrator in a fictional company-access example, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea85b7d334e3f6c8bdb5b830bfff00ad6552dc3f74d28304cad8d2d47df3407b",
+    "alt": "The saved revocation reason, actor and time remain unchanged after reopening.",
+    "guide_features": [
+      "Read a recent company administrator revocation record"
+    ],
+    "guide_steps": {
+      "Read a recent company administrator revocation record": 0
+    },
+    "guide_phases": {
+      "Read a recent company administrator revocation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
