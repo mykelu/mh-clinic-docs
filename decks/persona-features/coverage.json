@@ -31418,6 +31418,282 @@
     "exported": true
   },
   {
+    "plan_key": "68d544724dd46da5957c",
+    "id": "MHD-DCK-1370",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1370-psychologist-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "faa5c49e7a83a82cca59",
+    "id": "MHD-DCK-1371",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1371-psychologist-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ef549921f2e0c4d5e10d",
+    "id": "MHD-DCK-1372",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1372-psychotherapist-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "55389070e7f876a93072",
+    "id": "MHD-DCK-1373",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1373-psychotherapist-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7662c7089825df1c65ff",
+    "id": "MHD-DCK-1374",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1374-psychiatrist-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "61e54bbeeea03923092b",
+    "id": "MHD-DCK-1375",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1375-psychiatrist-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4d402faed898ce069249",
+    "id": "MHD-DCK-1376",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1376-counselor-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5c20b544c9d6b7edfd39",
+    "id": "MHD-DCK-1377",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1377-counselor-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "75c62f310ab39f61b482",
+    "id": "MHD-DCK-1378",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1378-coach-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e467da6802f00b4a655a",
+    "id": "MHD-DCK-1379",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1379-coach-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fb4ff79f3073005d80db",
+    "id": "MHD-DCK-1380",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Start a new session note draft from the appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1380-ihc-professional-start-a-new-session-note-draft-from-the-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0e6f1eafe727cd6069e8",
+    "id": "MHD-DCK-1381",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save changes to an existing draft in Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1381-ihc-professional-save-changes-to-an-existing-draft-in-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37875,222 +38151,6 @@
     "exported": false
   },
   {
-    "plan_key": "d4151d8dc48c2620f671",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7f455ff0b7f25a4eb4e3",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fa0d2be5d3eaa56566c5",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c5eb7639e302a7e4d95b",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d6d1ee72182c3a2c38a2",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "df9985da75107e5b1590",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "10e801a8d873b935052d",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fb6d3e41e1634bcd88c1",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "07210ee4893412c57075",
     "id": null,
     "persona": "psychiatrist",
@@ -42107,60 +42167,6 @@
     "exported": false
   },
   {
-    "plan_key": "3c3416ed7d7c768c1b28",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b6c439b5d9dad912319e",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "47440a84c0ad58e67f5e",
     "id": null,
     "persona": "psychotherapist",
@@ -42744,60 +42750,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e8dcbfd881f3bf102e5c",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "defb60575e3639576052",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",

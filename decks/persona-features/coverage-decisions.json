@@ -12304,6 +12304,234 @@
         "variant": "action"
       },
       "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f455ff0b7f25a4eb4e3",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "df9985da75107e5b1590",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3c3416ed7d7c768c1b28",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b6c439b5d9dad912319e",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d4151d8dc48c2620f671",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d6d1ee72182c3a2c38a2",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fa0d2be5d3eaa56566c5",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "10e801a8d873b935052d",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e8dcbfd881f3bf102e5c",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "defb60575e3639576052",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c5eb7639e302a7e4d95b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Start a new session note draft from the appointment",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fb6d3e41e1634bcd88c1",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save changes to an existing draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
     }
   ]
 }

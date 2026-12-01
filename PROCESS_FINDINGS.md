@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,366 / 1,855 checked task paths (73.6%)**, 5,931 reviewed images and 489 pending Clinic candidates. Use the [1,366-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,378 / 1,855 checked task paths (74.3%)**, 5,975 reviewed images and 477 pending Clinic candidates. Use the [1,378-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -147,6 +147,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-125](#f-125) | Clinical history offers both an on-page follow-up link and a separate follow-up page | Documented route variation · Clinical Solutions and Documentation | Low |
 | [F-126](#f-126) | The sponsored service selector leaves out the terms needed to check a paid equivalent | Observed · Solutions and Design | Medium |
 | [F-127](#f-127) | A long sponsored service name is clipped in its selected field | Observed · Design | Low |
+| [F-128](#f-128) | Empty Session notes gives no direct link to start a draft | Observed · Clinical Solutions and Design | Medium |
+| [F-129](#f-129) | Draft save controls use different wording in the appointment and Clinical history | Documented route variation · Clinical Solutions and Documentation | Low |
+| [F-130](#f-130) | The first appointment draft capture missed the sticky save button | Corrected capture · Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -370,7 +373,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 489 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 477 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1673,6 +1676,42 @@ Reader or process impact. Similar service names may be difficult to distinguish 
 Suggested next action. Let the selected name wrap or show the complete name beside the control.
 
 [Selected service](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png) · [Eligibility message](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-eligibility-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent).
+
+### F-128
+
+**Empty Session notes gives no direct link to start a draft** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. For six professional roles, Session notes in an empty Clinical history displayed that no notes were recorded and offered no draft creation control. The professional started the draft through Session notes on the scheduled visit, then returned to Clinical history to see it.
+
+Reader or process impact. A professional who starts from Clinical history may need to leave the page and find the intended visit to create the first draft.
+
+Suggested next action. Confirm that new drafts must be attached to a visit. Consider adding a short explanation and a scoped link to My schedule from the empty state.
+
+[Empty session notes](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-empty-2026-12-02.png) · [Appointment entry](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-schedule-note-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts).
+
+### F-129
+
+**Draft save controls use different wording in the appointment and Clinical history** · Documented route variation · Clinical Solutions and Documentation. Suggested priority Low.
+
+Observed. The appointment workspace showed Save current draft for the new note. Clinical history showed Save changes inside Continue draft after the note existed. After reload, the latter action appeared as Version 2: Revised draft and kept the note in draft status for six roles.
+
+Reader or process impact. A person following appointment instructions may look for the same label in Clinical history or miss the Save changes control inside Continue draft.
+
+Suggested next action. Use the visible control label for each location in training. Review whether the controls and outcome text can make the draft status more prominent.
+
+[Appointment save](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-create-draft-2026-12-02.png) · [Clinical history save](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-save-history-2026-12-02.png) · [Revised draft](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-retained-edit-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts).
+
+### F-130
+
+**The first appointment draft capture missed the sticky save button** · Corrected capture · Documentation. Suggested priority Medium.
+
+Observed. Initial captures targeted the appointment’s Save current draft button. The audit confirmed that label, but the resulting images showed adjacent save-status text or a partly cut-off button. The replacement captures show the button in its save-status region.
+
+Reader or process impact. The first images could not illustrate the action reliably.
+
+Suggested next action. Review the screenshot pixels for each sticky control and capture the visible status region when the button alone produces a shifted crop.
+
+[Corrected appointment save image](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-create-draft-2026-12-02.png) · [Related capture finding](#f-120) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -171816,5 +171816,1267 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-shared-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0cf6d5b3e60d57d2e3dd1124f4bdea711a5a0dce81b4d299445e0679dbfee2b5",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "61b879b24035a3e24eb0a4735e361804bd3694ca0faa9b95bfd3454f0d897ac2",
+    "alt": "No session notes are recorded for Synthetic clinical session client a1cffeb8.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9fd971f7b6fd05e261953d4ab3f9e97b97706eac0b552ba8d39620b51379670e",
+    "alt": "No session notes are recorded for Synthetic clinical session client 724fdc74.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b921f5383ce7ca6e6f0c64fa4d1ec079b3d2a2bf4257f4571fb74d09221968b6",
+    "alt": "No session notes are recorded for Synthetic clinical session client 59440b79.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc87af32c2a53f1bc10f92a8b1219013ec7980eb4d8f22e88bb53cd94b8cc7d0",
+    "alt": "No session notes are recorded for Synthetic clinical session client 8a69cb98.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f122f2ac7ec8c9ea595f3f355d95daa7f1fa059579d4028fb2d2caa2d9ddec9d",
+    "alt": "No session notes are recorded for Synthetic clinical session client 8600ce08.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0941ceb84cd150e83cf05d3df5684568084cb1f895cdf366b566faf68d1ee47d",
+    "alt": "No session notes are recorded for Synthetic clinical session client c58bc3f6.",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0d81491871789dc5aa823390d30f6e5d36f8f2040ce89807b48af6be800bab3",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "797066c9e305b774bf951497782d92931f9560c9828808a85b5783b2c3a84f2c",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bf7a243c00c6b8376c680bb0e41d6d57e3315d910965521de5824cc9040cd4a3",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "34fbd263323f553065abea3be99944a5a16bcdbffd192718fcf39a540f3f39f4",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4bb6e2d5b302a2db7ada5b301864e348aa4553666f8ce0c310e22bfb88f5f085",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-schedule-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3268ad99a121864649b36a8bb17a7a7d52012fb656f71e72ac6fceb26cf88ae0",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 2
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-shared-appointment-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0e541ea574dd64fbf55933b28f48cc4f47c58a1fb2bb0b941793bcd8d663417",
+    "alt": "Session notes",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1abbb91cbdeb99a66ff0ed77b91571e68c54f22610537f148eff0a42cbd412fa",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1abbb91cbdeb99a66ff0ed77b91571e68c54f22610537f148eff0a42cbd412fa",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1abbb91cbdeb99a66ff0ed77b91571e68c54f22610537f148eff0a42cbd412fa",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1abbb91cbdeb99a66ff0ed77b91571e68c54f22610537f148eff0a42cbd412fa",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1abbb91cbdeb99a66ff0ed77b91571e68c54f22610537f148eff0a42cbd412fa",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c309e67d90bccd8d6c0b635aa1cbb5c414b317c416d3004609a2ceb94cd646e",
+    "alt": "Appointment save status with the Save current draft button",
+    "guide_features": [
+      "Start a new session note draft from the appointment"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 3
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6f2944383118a58008e2e553f55c635288119c0eb4483af138175f6ad361f253",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6f2944383118a58008e2e553f55c635288119c0eb4483af138175f6ad361f253",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "969d280ad27b7d0d73a1255ed37b4f8a86ea842b291a8cb3f5fc38cd49fdf4aa",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "969d280ad27b7d0d73a1255ed37b4f8a86ea842b291a8cb3f5fc38cd49fdf4aa",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "969d280ad27b7d0d73a1255ed37b4f8a86ea842b291a8cb3f5fc38cd49fdf4aa",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-first-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "77416a39785eb55145b35f192d6ae055d026c29ddfe6edde63429ec2a13b0474",
+    "alt": "Version 1: Draft",
+    "guide_features": [
+      "Start a new session note draft from the appointment",
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Start a new session note draft from the appointment": 0,
+      "Save changes to an existing draft in Clinical history": 1
+    },
+    "guide_phases": {
+      "Start a new session note draft from the appointment": [
+        "result"
+      ],
+      "Save changes to an existing draft in Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "899dcc918a64cef7d5a10691a052803c72b38cf0d040fb0f77209569b5b89077",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "899dcc918a64cef7d5a10691a052803c72b38cf0d040fb0f77209569b5b89077",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "534a5eb6cc0db522bc1d20f3e2ef0b8b44e76bf149e354c919275d3d495b074a",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "534a5eb6cc0db522bc1d20f3e2ef0b8b44e76bf149e354c919275d3d495b074a",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "534a5eb6cc0db522bc1d20f3e2ef0b8b44e76bf149e354c919275d3d495b074a",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-edit-plan-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3feb304eb512a02b7a2b6fb12b25911d6207eefe257da8a3a8e666a2c817063b",
+    "alt": "Plan field containing a fictional draft revision",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 2
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dcad708b1572a5c98c0cfb872c9eceda5952eafffe92aa2e50fded33b6751810",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dcad708b1572a5c98c0cfb872c9eceda5952eafffe92aa2e50fded33b6751810",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f06afc45fb6ff0c2ecec5e9d926ace717593bd9e2bc484063d734cc84d2e00a",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f06afc45fb6ff0c2ecec5e9d926ace717593bd9e2bc484063d734cc84d2e00a",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f06afc45fb6ff0c2ecec5e9d926ace717593bd9e2bc484063d734cc84d2e00a",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-save-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3864b40015768dff660ace26192baca30b1daef748aee85780d70d9426bde564",
+    "alt": "Save changes",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 3
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "acf37c0caf99ad2c712a304ebe98212a9a55a1ffffe4235d47f257a1c60516eb",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychiatrist-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "acf37c0caf99ad2c712a304ebe98212a9a55a1ffffe4235d47f257a1c60516eb",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychotherapist-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28ba0b2633475eb1ceefd6c1158aef622a2ba5b00816b172df0ca865df6cb04a",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28ba0b2633475eb1ceefd6c1158aef622a2ba5b00816b172df0ca865df6cb04a",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28ba0b2633475eb1ceefd6c1158aef622a2ba5b00816b172df0ca865df6cb04a",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-session-note-drafts-visible-ihc-professional-retained-edit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28ba0b2633475eb1ceefd6c1158aef622a2ba5b00816b172df0ca865df6cb04a",
+    "alt": "Version 2: Revised draft",
+    "guide_features": [
+      "Save changes to an existing draft in Clinical history"
+    ],
+    "guide_steps": {
+      "Save changes to an existing draft in Clinical history": 0
+    },
+    "guide_phases": {
+      "Save changes to an existing draft in Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

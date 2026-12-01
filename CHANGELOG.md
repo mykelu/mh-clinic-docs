@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Start and revise session note drafts
+
+- Added 12 guides across six roles for starting drafts in the appointment workspace and editing drafts in Clinical history.
+- Recorded findings for the empty state, the wording of the two save controls and the corrected appointment save capture.
+- Coverage is 1,378 of 1,855 checked paths, with 477 pending.
+
 ## 2 December 2026: Sponsor program and paid equivalent
 
 - Added three guides and 14 captures for program terms, an eligible paid equivalent and the unmatched service state.

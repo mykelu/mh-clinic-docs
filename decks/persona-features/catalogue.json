@@ -67818,6 +67818,498 @@
         "Save paid service mapping",
         "Configure an eligible paid service with the same duration and currency."
       ]
+    },
+    {
+      "key": "history-session-note-draft-1370",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1371",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1372",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1373",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1374",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1375",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1376",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1377",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1378",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1379",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1380",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Start a new session note draft from the appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check Session notes in Clinical history",
+        "Open the appointment’s Session notes",
+        "Save current draft"
+      ],
+      "steps": [
+        "Open the assigned client’s Clinical history and select Session notes. The empty section indicates that no session notes are recorded.",
+        "Return to My schedule and select Session notes for the assigned visit.",
+        "Enter the session note in the appointment workspace, then select Save current draft."
+      ],
+      "result": "After returning to Clinical history, the same visit showed Version 1: Draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned client with a scheduled visit. In the checked empty Clinical history, the Session notes section showed no draft creation button.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
+    },
+    {
+      "key": "history-session-note-draft-1381",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save changes to an existing draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find your existing draft",
+        "Edit the draft in Clinical history",
+        "Save changes"
+      ],
+      "steps": [
+        "Open Session notes and find Version 1: Draft for the intended visit.",
+        "In Continue draft, update the appropriate field. The synthetic example edits Plan.",
+        "Select Save changes in Continue draft, then reload Clinical history to confirm the newer version."
+      ],
+      "result": "Clinical history showed Version 2: Revised draft after reload. The edited plan persisted and the note remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open an assigned client’s Clinical history with an existing draft that you authored.",
+      "ui_labels": [
+        "My schedule",
+        "Assigned clients",
+        "Clinical history",
+        "Session notes",
+        "Subjective",
+        "Save current draft",
+        "Continue draft",
+        "Plan",
+        "Save changes",
+        "Version 1: Draft",
+        "Version 2: Revised draft"
+      ]
     }
   ],
   "revised": "2 December 2026"

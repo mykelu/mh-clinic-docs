@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 489 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 477 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1271,6 +1271,36 @@
       "impact": "Similar service names may be difficult to distinguish after selection.",
       "suggested_next_action": "Let the selected name wrap or show the complete name beside the control.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent"
+    },
+    {
+      "id": "F-128",
+      "category": "Empty Session notes gives no direct link to start a draft",
+      "status": "Observed · Clinical Solutions and Design",
+      "priority": "Medium",
+      "observed": "For six professional roles, Session notes in an empty Clinical history displayed that no notes were recorded and offered no draft creation control. The professional started the draft through Session notes on the scheduled visit, then returned to Clinical history to see it.",
+      "impact": "A professional who starts from Clinical history may need to leave the page and find the intended visit to create the first draft.",
+      "suggested_next_action": "Confirm that new drafts must be attached to a visit. Consider adding a short explanation and a scoped link to My schedule from the empty state.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts"
+    },
+    {
+      "id": "F-129",
+      "category": "Draft save controls use different wording in the appointment and Clinical history",
+      "status": "Documented route variation · Clinical Solutions and Documentation",
+      "priority": "Low",
+      "observed": "The appointment workspace showed Save current draft for the new note. Clinical history showed Save changes inside Continue draft after the note existed. After reload, the latter action appeared as Version 2: Revised draft and kept the note in draft status for six roles.",
+      "impact": "A person following appointment instructions may look for the same label in Clinical history or miss the Save changes control inside Continue draft.",
+      "suggested_next_action": "Use the visible control label for each location in training. Review whether the controls and outcome text can make the draft status more prominent.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts"
+    },
+    {
+      "id": "F-130",
+      "category": "The first appointment draft capture missed the sticky save button",
+      "status": "Corrected capture · Documentation",
+      "priority": "Medium",
+      "observed": "Initial captures targeted the appointment’s Save current draft button. The audit confirmed that label, but the resulting images showed adjacent save-status text or a partly cut-off button. The replacement captures show the button in its save-status region.",
+      "impact": "The first images could not illustrate the action reliably.",
+      "suggested_next_action": "Review the screenshot pixels for each sticky control and capture the visible status region when the button alone produces a shifted crop.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts"
     }
   ]
 }
