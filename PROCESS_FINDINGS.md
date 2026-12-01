@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,095 / 1,771 checked task paths (61.8%)**, 4,745 reviewed images and 676 pending Clinic candidates. Use the [1,095-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,101 / 1,771 checked task paths (62.2%)**, 4,772 reviewed images and 670 pending Clinic candidates. Use the [1,101-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -97,6 +97,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-077](#f-077) | A confirmed Lifestyle medicine visit has no accessible general session note | Observed · Engineering and Solutions | Medium |
 | [F-078](#f-078) | Session notes gives no certificate eligibility hint before service is recorded | Observed · Engineering and Solutions | Low |
 | [F-079](#f-079) | Certificate draft capture assumed the signing confirmation was already open | Resolved in the identified QA capture · Engineering and Documentation | Low |
+| [F-080](#f-080) | The report link appears only after an eligible review | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -128,7 +129,7 @@ Evidence: [recorded guide or source](CHANGELOG.md).
 
 **Secondary text size** — Open · Design/documentation. Suggested priority: Medium.
 
-Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection.
+Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA.
 
 Reader or process impact: Readers may need to zoom to follow a step.
 
@@ -140,7 +141,7 @@ Evidence: [recorded guide or source](personas/51-company-administrator-membershi
 
 **Enlarged controls** — Open · Design/documentation. Suggested priority: Medium.
 
-Observed: Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4.
+Observed: Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4. The close-up Run report buttons in decks 1100, 1102, and 1104 also appear soft in presentation previews.
 
 Reader or process impact: Enlargement can reduce visual clarity without adding context.
 
@@ -320,7 +321,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 676 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 670 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1047,6 +1048,18 @@ Reader or process impact. A screenshot timeout appeared to be a failed save. A r
 Suggested next action. Keep save receipt, reopened revision and issuance-review checks distinct in automation. Use the exact control label in the save guide and verify the signing confirmation in a separate workflow.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign).
+
+### F-080
+
+**The report link appears only after an eligible review** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. In GCP, Psychologist, Psychotherapist, and Psychiatrist saw Reviews and drafts without an Assessment score changes link before the current-care synthetic assignment had a completed review. The link appeared after the eligible review.
+
+Reader or process impact. A reviewer looking for the report may not know which eligibility condition is missing.
+
+Suggested next action. Decide whether the reviews workspace should show a neutral report eligibility hint that preserves client confidentiality.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report).
 
 ## 4. Record findings during every remaining walkthrough
 

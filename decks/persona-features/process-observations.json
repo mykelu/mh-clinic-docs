@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1095 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1101 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15331,6 +15331,90 @@
       "walkthrough_steps": "In Session notes, open Prepare a certificate draft under Consultation certificates. | Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation. | Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1098-psychiatrist-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
+    },
+    {
+      "key": "professional-paired-score-1099",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "checked_expected_result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "walkthrough_steps": "Open Reviews and drafts as the assigned professional. | After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes. | Open Assessment score changes. Check the closed Manila month instruction before choosing a period.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1099-psychologist-find-the-assessment-score-change-report-after-an-eligible-review.md"
+    },
+    {
+      "key": "professional-paired-score-1100",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "checked_expected_result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "walkthrough_steps": "Open Assessment score changes in Reviews and drafts. | Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example. | Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1100-psychologist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md"
+    },
+    {
+      "key": "professional-paired-score-1101",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "checked_expected_result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "walkthrough_steps": "Open Reviews and drafts as the assigned professional. | After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes. | Open Assessment score changes. Check the closed Manila month instruction before choosing a period.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1101-psychotherapist-find-the-assessment-score-change-report-after-an-eligible-review.md"
+    },
+    {
+      "key": "professional-paired-score-1102",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "checked_expected_result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "walkthrough_steps": "Open Assessment score changes in Reviews and drafts. | Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example. | Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1102-psychotherapist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md"
+    },
+    {
+      "key": "professional-paired-score-1103",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "checked_expected_result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "walkthrough_steps": "Open Reviews and drafts as the assigned professional. | After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes. | Open Assessment score changes. Check the closed Manila month instruction before choosing a period.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1103-psychiatrist-find-the-assessment-score-change-report-after-an-eligible-review.md"
+    },
+    {
+      "key": "professional-paired-score-1104",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "checked_expected_result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "walkthrough_steps": "Open Assessment score changes in Reviews and drafts. | Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example. | Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1104-psychiatrist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md"
     }
   ]
 }

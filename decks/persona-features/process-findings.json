@@ -27,7 +27,7 @@
       "category": "Secondary text size",
       "status": "Open · Design/documentation",
       "priority": "Medium",
-      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection.",
+      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA.",
       "impact": "Readers may need to zoom to follow a step.",
       "suggested_next_action": "Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
@@ -37,7 +37,7 @@
       "category": "Enlarged controls",
       "status": "Open · Design/documentation",
       "priority": "Medium",
-      "observed": "Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4.",
+      "observed": "Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4. The close-up Run report buttons in decks 1100, 1102, and 1104 also appear soft in presentation previews.",
       "impact": "Enlargement can reduce visual clarity without adding context.",
       "suggested_next_action": "Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 676 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 670 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -791,6 +791,16 @@
       "impact": "A screenshot timeout appeared to be a failed save. A reader following the earlier control label would also miss the separate review step.",
       "suggested_next_action": "Keep save receipt, reopened revision and issuance-review checks distinct in automation. Use the exact control label in the save guide and verify the signing confirmation in a separate workflow.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign"
+    },
+    {
+      "id": "F-080",
+      "category": "The report link appears only after an eligible review",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "In GCP, Psychologist, Psychotherapist, and Psychiatrist saw Reviews and drafts without an Assessment score changes link before the current-care synthetic assignment had a completed review. The link appeared after the eligible review.",
+      "impact": "A reviewer looking for the report may not know which eligibility condition is missing.",
+      "suggested_next_action": "Decide whether the reviews workspace should show a neutral report eligibility hint that preserves client confidentiality.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report"
     }
   ]
 }

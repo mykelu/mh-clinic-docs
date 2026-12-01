@@ -8675,6 +8675,120 @@
         "variant": "action"
       },
       "reason": "The native GCP scenario verified the assigned author saved and reopened the exact unsigned revision. Signing was a separate action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "45901f33b55c40ec06f4",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Find the assessment score change report after an eligible review",
+        "variant": "review"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "13d8f0fbec7be8aa31a9",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Run a closed-month assessment score report with privacy withholding",
+        "variant": "action"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dff92b592527dd870a66",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Find the assessment score change report after an eligible review",
+        "variant": "review"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "92bd2b3841dce12cee45",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Run a closed-month assessment score report with privacy withholding",
+        "variant": "action"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "72e8a00661efe9fe09a7",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Find the assessment score change report after an eligible review",
+        "variant": "review"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3fe3adaacf554294addd",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Run a closed-month assessment score report with privacy withholding",
+        "variant": "action"
+      },
+      "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
     }
   ]
 }

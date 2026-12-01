@@ -131,6 +131,17 @@ The Lifestyle medicine physician saw the confirmed visit on My schedule without 
 ## 5. QR-Verifiable Certificates (`MedCert` / `Fit-to-Work`) (`WP-27`)
 - Clinicians draft and sign certificates tied to exact `served` encounters; clients download PDFs with a public QR verification token (`/verify/document/[token]`) confirming authenticity without exposing clinical note text.
 
+### Checked assessment score change report
+
+The tested Psychologist, Psychotherapist, and Psychiatrist roles saw Assessment score changes after the current-care synthetic assessment assignment had been reviewed. They opened the report and used the same closed Manila month for Start month and End month. Both instrument rows returned Withheld for privacy. [Report entry](../assets/screenshots/short-guides/professional-paired-score-guides-psychologist-assessment-score-changes-link-2026-12-02.png) · [Privacy-withheld result](../assets/screenshots/short-guides/professional-paired-score-guides-psychologist-privacy-withheld-result-2026-12-02.png).
+
+- Psychologist · [Find the assessment score change report after an eligible review](../decks/persona-features/1099-psychologist-find-the-assessment-score-change-report-after-an-eligible-review.md)
+- Psychologist · [Run a closed-month assessment score report with privacy withholding](../decks/persona-features/1100-psychologist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md)
+- Psychotherapist · [Find the assessment score change report after an eligible review](../decks/persona-features/1101-psychotherapist-find-the-assessment-score-change-report-after-an-eligible-review.md)
+- Psychotherapist · [Run a closed-month assessment score report with privacy withholding](../decks/persona-features/1102-psychotherapist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md)
+- Psychiatrist · [Find the assessment score change report after an eligible review](../decks/persona-features/1103-psychiatrist-find-the-assessment-score-change-report-after-an-eligible-review.md)
+- Psychiatrist · [Run a closed-month assessment score report with privacy withholding](../decks/persona-features/1104-psychiatrist-run-a-closed-month-assessment-score-report-with-privacy-withholding.md)
+
 ### Checked appointment certificate draft
 
 The supervised synthetic Psychotherapist saw Consultation certificates after the assigned visit was recorded as served. The completed form produced a saved revision 1. Reloading and opening that revision recovered the fictional title and text. The draft stayed unsigned and unshared. [Encounter before service was recorded](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png) · [Completed fictional form](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png) · [Reopened revision](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png).
