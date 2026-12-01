@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 763 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 760 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -251,6 +251,46 @@
       "impact": "A still image cannot establish the input variation on its own.",
       "suggested_next_action": "Explain the exact whitespace case in the step text and link the resulting validation image. Consider field-level feedback for whitespace-only entries.",
       "evidence": "personas/41-company-administrator-assessment-rights.md"
+    },
+    {
+      "id": "F-026",
+      "category": "Saved evidence and withheld annual totals",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Field and report records appear as Delivered or Submitted while D8 and D9 stay Withheld for privacy. A workshop designation without attendance evidence leaves D5 withheld.",
+      "impact": "A reader may see the saved card and expect its annual actual to update immediately.",
+      "suggested_next_action": "Keep the individual status and annual total visible as separate checks. Explain which evidence is still required before a total can be shown.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md#11-scope-of-the-evidence"
+    },
+    {
+      "id": "F-027",
+      "category": "Different actions after voiding a workplan record",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "A voided report still offers Restore submission. The voided field intervention card has no edit or restore action. An eligible voided workshop offers Revise.",
+      "impact": "An operator moving between registers may expect each voided record to offer the same recovery path.",
+      "suggested_next_action": "Make the available recovery choices clear before confirming the void and explain what happens to the retained history.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md"
+    },
+    {
+      "id": "F-028",
+      "category": "Report period and Manila submission year",
+      "status": "Observed · Design/documentation",
+      "priority": "Medium",
+      "observed": "A December monthly report and the October-to-December quarterly report both appear under the following year because they were submitted in January Manila time.",
+      "impact": "Someone looking under the period year may miss a saved record and attempt to create it again.",
+      "suggested_next_action": "Show the period and submission year together and consider linking to the matching submission year when it differs from the period.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md#11-scope-of-the-evidence"
+    },
+    {
+      "id": "F-029",
+      "category": "Fixed report slot during correction",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Correct submission locks the original cadence and reporting period while allowing a revised submission time.",
+      "impact": "An operator who selected the wrong period may expect to correct it in place.",
+      "suggested_next_action": "Explain the locked slot in the correction form and verify a supported recovery for an incorrect period, including whether it requires voiding and creating a new record.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md"
     }
   ]
 }

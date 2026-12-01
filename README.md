@@ -325,6 +325,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [50 · Company Administrator Self-Pay Plans](personas/50-company-administrator-self-pay-plans.md)
 - [51 · Company Administrator Membership Draft Reviews](personas/51-company-administrator-membership-draft-reviews.md)
 - [52 · Company Administrator Institutional Workplan](personas/52-company-administrator-institutional-workplan.md)
+- [53 · Company Administrator Institutional Workplan Registers](personas/53-company-administrator-institutional-workplan-registers.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

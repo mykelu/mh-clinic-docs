@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Institutional workplan evidence registers
+
+- Added ten Company administrator guides and 50 reviewed native captures for field intervention recording, correction and void, monthly and quarterly report records, report correction, void and restore, and workshop designation and void. Ten native saves match submitted scope, receipt and stored revision.
+- Mapped three source candidates to verified tasks. The library covers 955 of 1,715 planned paths, with 4,151 reviewed images and 760 pending Clinic candidates.
+- Added process findings on year assignment, annual privacy states, distinct restore actions and the fixed report slot during correction.
+- GCP checked all 955 guides across four formats, 4,151 screenshot hashes, ten new browser flows and the searchable gallery. The earlier 945 guides retain their content. The engineering register has 29 findings and links to 955 deck observations.
+- Reviewed all 60 LibreOffice slide previews. Some persona lines and capture captions were missing, and the opening slide of deck 950 lost the leading letter of its title in the converted preview. Each slide title remains in the editable PowerPoint and extracted PDF text. Dense forms and enlarged controls remain harder to read at slide scale. The gallery links to the originals. See [Export rendering](PROCESS_FINDINGS.md#f-001) and [Enlarged controls](PROCESS_FINDINGS.md#f-004).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/8ec5770f6a31840df797b5cc2c9ec4c46fce5f89).
+
 ## 1 December 2026: Institutional workplan annual targets
 
 - Added six Company administrator guides and 32 reviewed captures for scope and deliverables, saving yearly targets, previewing saved values, refresh decisions, clearing a target and switching year or brand. Two native target saves match the request, receipt and stored revision.

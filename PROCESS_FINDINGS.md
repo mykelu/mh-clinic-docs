@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **945 / 1,708 checked task paths (55.3%)**, 4,101 reviewed images and 763 pending Clinic candidates. Use the [945-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **955 / 1,715 checked task paths (55.7%)**, 4,151 reviewed images and 760 pending Clinic candidates. Use the [955-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -43,6 +43,10 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-023](#f-023) | Assessment confirmation error wording | Observed · Solutions decision requested | Medium |
 | [F-024](#f-024) | Cancellation override clearing and inheritance | Observed · Solutions decision requested | Medium |
 | [F-025](#f-025) | Whitespace-only assessment review evidence | Open capture limitation · Documentation | Low |
+| [F-026](#f-026) | Saved evidence and withheld annual totals | Observed · Solutions decision requested | Medium |
+| [F-027](#f-027) | Different actions after voiding a workplan record | Observed · Solutions decision requested | Medium |
+| [F-028](#f-028) | Report period and Manila submission year | Observed · Design/documentation | Medium |
+| [F-029](#f-029) | Fixed report slot during correction | Observed · Solutions decision requested | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -266,7 +270,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 763 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 760 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -345,6 +349,54 @@ Reader or process impact. A still image cannot establish the input variation on 
 Suggested next action. Explain the exact whitespace case in the step text and link the resulting validation image. Consider field-level feedback for whitespace-only entries.
 
 [Evidence](personas/41-company-administrator-assessment-rights.md).
+
+### F-026
+
+**Saved evidence and withheld annual totals** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. Field and report records appear as Delivered or Submitted while D8 and D9 stay Withheld for privacy. A workshop designation without attendance evidence leaves D5 withheld.
+
+Reader or process impact. A reader may see the saved card and expect its annual actual to update immediately.
+
+Suggested next action. Keep the individual status and annual total visible as separate checks. Explain which evidence is still required before a total can be shown.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md#11-scope-of-the-evidence).
+
+### F-027
+
+**Different actions after voiding a workplan record** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. A voided report still offers Restore submission. The voided field intervention card has no edit or restore action. An eligible voided workshop offers Revise.
+
+Reader or process impact. An operator moving between registers may expect each voided record to offer the same recovery path.
+
+Suggested next action. Make the available recovery choices clear before confirming the void and explain what happens to the retained history.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md).
+
+### F-028
+
+**Report period and Manila submission year** · Observed · Design/documentation. Suggested priority Medium.
+
+Observed. A December monthly report and the October-to-December quarterly report both appear under the following year because they were submitted in January Manila time.
+
+Reader or process impact. Someone looking under the period year may miss a saved record and attempt to create it again.
+
+Suggested next action. Show the period and submission year together and consider linking to the matching submission year when it differs from the period.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md#11-scope-of-the-evidence).
+
+### F-029
+
+**Fixed report slot during correction** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. Correct submission locks the original cadence and reporting period while allowing a revised submission time.
+
+Reader or process impact. An operator who selected the wrong period may expect to correct it in place.
+
+Suggested next action. Explain the locked slot in the correction form and verify a supported recovery for an incorrect period, including whether it requires voiding and creating a new record.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md).
 
 ## 4. Record findings during every remaining walkthrough
 

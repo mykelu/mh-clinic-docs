@@ -118072,5 +118072,1300 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a679e3b4042da2d217441d3ad7c893c3979a0f59b1f27f0b5c7aa1f17e45f0b7",
+    "alt": "Institutional workplan heading at the verified administration destination.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan",
+      "Correct the details of an existing field intervention",
+      "Void an existing field intervention and check the retained card",
+      "Record a submitted monthly report in its Manila submission year",
+      "Correct a recorded report submission time for the same period",
+      "Void a report submission and keep the original reporting slot",
+      "Restore a voided report submission for its original period",
+      "Record a submitted quarterly report for an already closed quarter",
+      "Designate a completed workshop without attendance evidence",
+      "Void a workshop designation and retain the workshop record"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 0,
+      "Correct the details of an existing field intervention": 0,
+      "Void an existing field intervention and check the retained card": 0,
+      "Record a submitted monthly report in its Manila submission year": 0,
+      "Correct a recorded report submission time for the same period": 0,
+      "Void a report submission and keep the original reporting slot": 0,
+      "Restore a voided report submission for its original period": 0,
+      "Record a submitted quarterly report for an already closed quarter": 0,
+      "Designate a completed workshop without attendance evidence": 0,
+      "Void a workshop designation and retain the workshop record": 0
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "entry"
+      ],
+      "Correct the details of an existing field intervention": [
+        "entry"
+      ],
+      "Void an existing field intervention and check the retained card": [
+        "entry"
+      ],
+      "Record a submitted monthly report in its Manila submission year": [
+        "entry"
+      ],
+      "Correct a recorded report submission time for the same period": [
+        "entry"
+      ],
+      "Void a report submission and keep the original reporting slot": [
+        "entry"
+      ],
+      "Restore a voided report submission for its original period": [
+        "entry"
+      ],
+      "Record a submitted quarterly report for an already closed quarter": [
+        "entry"
+      ],
+      "Designate a completed workshop without attendance evidence": [
+        "entry"
+      ],
+      "Void a workshop designation and retain the workshop record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9908cb39d9a9195d10fc9070321e0ac15432d616ec60b6b56f2a430f3d164fbe",
+    "alt": "Field intervention register heading opens the completed intervention walkthrough.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 1
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "051fb901c9c0ba3057e9ae27b86ff47d5e129549216943418fd27e910db90a25",
+    "alt": "Completed intervention editor with Resident mission, Remote and a cross-midnight date range.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 2
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "620cb96be9cf812df5bbbce6974ada0c890eb0994fcfa8addd9611470205856b",
+    "alt": "Checked delivery confirmation for the fictional field intervention.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 3
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1224429eaf602c001bbe30c1f92ce0c33c31edf11e0776241546ad6bcd5d2c8",
+    "alt": "Save delivered intervention button for the confirmed record.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 0
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e35034746f37c6c1e43757c8074beafb0f57f7adfd0c9ee7605c7e346c1c326",
+    "alt": "Delivered resident mission card with remote mode and Manila start and end.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 0
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldrecord-withheld-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "536b8446bda1b72ede1721b296962978d6a9806febb8f01cab6d61e405fd0cda",
+    "alt": "D8 actual displays Withheld for privacy after the field record is saved.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 0
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldcorrect-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed78fa00f9083401d78a40541bb7112aec40eebc81d21ba13f6141728263e51d",
+    "alt": "Correct intervention action on the original delivered card.",
+    "guide_features": [
+      "Correct the details of an existing field intervention"
+    ],
+    "guide_steps": {
+      "Correct the details of an existing field intervention": 1
+    },
+    "guide_phases": {
+      "Correct the details of an existing field intervention": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldcorrect-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d9b8c723dbdc5e239a4f60fa86f5f6bd7fe033d17536a4a7f15584658691c426",
+    "alt": "Correction editor shows Country office, On-site and a revised end time.",
+    "guide_features": [
+      "Correct the details of an existing field intervention"
+    ],
+    "guide_steps": {
+      "Correct the details of an existing field intervention": 2
+    },
+    "guide_phases": {
+      "Correct the details of an existing field intervention": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldcorrect-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "47890f5d2f776598fdb280c227ca010a0fb8909a140ac34714048c87c6603883",
+    "alt": "Checked delivery confirmation for the corrected intervention.",
+    "guide_features": [
+      "Correct the details of an existing field intervention"
+    ],
+    "guide_steps": {
+      "Correct the details of an existing field intervention": 3
+    },
+    "guide_phases": {
+      "Correct the details of an existing field intervention": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldcorrect-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1224429eaf602c001bbe30c1f92ce0c33c31edf11e0776241546ad6bcd5d2c8",
+    "alt": "Save delivered intervention action for the edited details.",
+    "guide_features": [
+      "Correct the details of an existing field intervention"
+    ],
+    "guide_steps": {
+      "Correct the details of an existing field intervention": 0
+    },
+    "guide_phases": {
+      "Correct the details of an existing field intervention": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldcorrect-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c73b837d75c994e984ad8fc0d236a78c04b719df7e2e9a518dacb2a206344ca8",
+    "alt": "Delivered card shows corrected office type, mode and time.",
+    "guide_features": [
+      "Correct the details of an existing field intervention"
+    ],
+    "guide_steps": {
+      "Correct the details of an existing field intervention": 0
+    },
+    "guide_phases": {
+      "Correct the details of an existing field intervention": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldvoid-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ecd42e95ccdabf970e04cecd888ce03f40440c98e43f6cf11023a10fba54de01",
+    "alt": "Void intervention action on the corrected record.",
+    "guide_features": [
+      "Void an existing field intervention and check the retained card"
+    ],
+    "guide_steps": {
+      "Void an existing field intervention and check the retained card": 1
+    },
+    "guide_phases": {
+      "Void an existing field intervention and check the retained card": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldvoid-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "806a26e13429b0d87cc186936a2e76734d00eab9db0500d39d7d7146b77e60ed",
+    "alt": "Void intervention form with Duplicate entry selected.",
+    "guide_features": [
+      "Void an existing field intervention and check the retained card"
+    ],
+    "guide_steps": {
+      "Void an existing field intervention and check the retained card": 2
+    },
+    "guide_phases": {
+      "Void an existing field intervention and check the retained card": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldvoid-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2276f9394ef6874e6908a69b0515a2bc81e66096503c90a46db720d9c08a16a",
+    "alt": "Confirm void action for the field intervention.",
+    "guide_features": [
+      "Void an existing field intervention and check the retained card"
+    ],
+    "guide_steps": {
+      "Void an existing field intervention and check the retained card": 3
+    },
+    "guide_phases": {
+      "Void an existing field intervention and check the retained card": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-fieldvoid-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "59eb8179930bee41054fe1a91eddbfe60a4a708fe42870857ab73dcc22bfc69f",
+    "alt": "Voided field intervention card retains the details and reason.",
+    "guide_features": [
+      "Void an existing field intervention and check the retained card"
+    ],
+    "guide_steps": {
+      "Void an existing field intervention and check the retained card": 0
+    },
+    "guide_phases": {
+      "Void an existing field intervention and check the retained card": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e94016392c58a79e4d0618c99cfbb404377db877d4be97285773eab840ca107d",
+    "alt": "Report submission register heading.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 1
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31152d2f00e2a18902a4325d50cc40c167373991d2e583c23c10f82849fb45c3",
+    "alt": "Monthly reporting period and January Manila submission time entered for the fictional December report.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 2
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58fbb0a898bd9e059d543662a6b7d8e57c31b941d3a7687a03f5123f851e88fc",
+    "alt": "Confirmation that the monthly report was already submitted externally.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 3
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d4ef65603d0785256540a713bce69f5132a43158214263dc73c0fe1ca017c34",
+    "alt": "Save report submission control for the monthly record.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 0
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767a0a0514de526747c78cf60069d0a142df24342cd7160b6e561f277f5bcb87",
+    "alt": "Submitted monthly report card shows December coverage and a January submission date.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 0
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportmonthly-withheld-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "74696002723dd1838f2568a73117b30d9f178e95e0506412bc3e9d063130125e",
+    "alt": "D9 actual displays Withheld for privacy after the monthly report record is saved.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 0
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportcorrect-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "04c2df614ca2d63730c70353ac2de71696de43b10dd4664823d2cbbbfd61ce3f",
+    "alt": "Correct submission action on the existing monthly record.",
+    "guide_features": [
+      "Correct a recorded report submission time for the same period"
+    ],
+    "guide_steps": {
+      "Correct a recorded report submission time for the same period": 1
+    },
+    "guide_phases": {
+      "Correct a recorded report submission time for the same period": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportcorrect-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a8d1368a4db89ce7129986b1454c4f611558640683e28a813a489953c2d2d7f1",
+    "alt": "Correct submission editor shows the fixed monthly period and edited Manila time.",
+    "guide_features": [
+      "Correct a recorded report submission time for the same period"
+    ],
+    "guide_steps": {
+      "Correct a recorded report submission time for the same period": 2
+    },
+    "guide_phases": {
+      "Correct a recorded report submission time for the same period": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportcorrect-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58fbb0a898bd9e059d543662a6b7d8e57c31b941d3a7687a03f5123f851e88fc",
+    "alt": "External submission confirmed for the corrected monthly record.",
+    "guide_features": [
+      "Correct a recorded report submission time for the same period"
+    ],
+    "guide_steps": {
+      "Correct a recorded report submission time for the same period": 3
+    },
+    "guide_phases": {
+      "Correct a recorded report submission time for the same period": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportcorrect-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b433ba232550b05da032a2ecba91a0188b45722b59eaf13a5b9cd01397945def",
+    "alt": "Monthly card remains Submitted and shows the revised submission time.",
+    "guide_features": [
+      "Correct a recorded report submission time for the same period"
+    ],
+    "guide_steps": {
+      "Correct a recorded report submission time for the same period": 0
+    },
+    "guide_phases": {
+      "Correct a recorded report submission time for the same period": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportvoid-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d450999d2ce076a7ce5458a65d300989f7e1d88cb224354ff41cee3835141735",
+    "alt": "Void submission action on the corrected monthly report.",
+    "guide_features": [
+      "Void a report submission and keep the original reporting slot"
+    ],
+    "guide_steps": {
+      "Void a report submission and keep the original reporting slot": 1
+    },
+    "guide_phases": {
+      "Void a report submission and keep the original reporting slot": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportvoid-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9d6f70aee01e0abe221b0b902d8340b9398b233b58d43e46d4e5af502ac9dc64",
+    "alt": "Void submission form with Duplicate entry selected.",
+    "guide_features": [
+      "Void a report submission and keep the original reporting slot"
+    ],
+    "guide_steps": {
+      "Void a report submission and keep the original reporting slot": 2
+    },
+    "guide_phases": {
+      "Void a report submission and keep the original reporting slot": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportvoid-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2276f9394ef6874e6908a69b0515a2bc81e66096503c90a46db720d9c08a16a",
+    "alt": "Confirm void control for the monthly report.",
+    "guide_features": [
+      "Void a report submission and keep the original reporting slot"
+    ],
+    "guide_steps": {
+      "Void a report submission and keep the original reporting slot": 3
+    },
+    "guide_phases": {
+      "Void a report submission and keep the original reporting slot": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportvoid-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0141a4bab91f25d40fa994a38a11aa2cb0b1b7e6e9f6961c20377c167e99d902",
+    "alt": "Voided monthly report card retains the period and offers Restore submission.",
+    "guide_features": [
+      "Void a report submission and keep the original reporting slot"
+    ],
+    "guide_steps": {
+      "Void a report submission and keep the original reporting slot": 0
+    },
+    "guide_phases": {
+      "Void a report submission and keep the original reporting slot": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "290036fbc568d37c7c4fb867259e09757bab6eec078d13d13d45b957e8484f1f",
+    "alt": "Restore submission action on the voided monthly record.",
+    "guide_features": [
+      "Restore a voided report submission for its original period"
+    ],
+    "guide_steps": {
+      "Restore a voided report submission for its original period": 1
+    },
+    "guide_phases": {
+      "Restore a voided report submission for its original period": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a8d1368a4db89ce7129986b1454c4f611558640683e28a813a489953c2d2d7f1",
+    "alt": "Restore editor retains the original monthly period and corrected January submission time.",
+    "guide_features": [
+      "Restore a voided report submission for its original period"
+    ],
+    "guide_steps": {
+      "Restore a voided report submission for its original period": 2
+    },
+    "guide_phases": {
+      "Restore a voided report submission for its original period": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58fbb0a898bd9e059d543662a6b7d8e57c31b941d3a7687a03f5123f851e88fc",
+    "alt": "External submission attested again before restoring the original slot.",
+    "guide_features": [
+      "Restore a voided report submission for its original period"
+    ],
+    "guide_steps": {
+      "Restore a voided report submission for its original period": 3
+    },
+    "guide_phases": {
+      "Restore a voided report submission for its original period": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2d4ef65603d0785256540a713bce69f5132a43158214263dc73c0fe1ca017c34",
+    "alt": "Save report submission control used to restore the record.",
+    "guide_features": [
+      "Restore a voided report submission for its original period"
+    ],
+    "guide_steps": {
+      "Restore a voided report submission for its original period": 0
+    },
+    "guide_phases": {
+      "Restore a voided report submission for its original period": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b433ba232550b05da032a2ecba91a0188b45722b59eaf13a5b9cd01397945def",
+    "alt": "Restored original monthly slot shows Submitted.",
+    "guide_features": [
+      "Restore a voided report submission for its original period"
+    ],
+    "guide_steps": {
+      "Restore a voided report submission for its original period": 0
+    },
+    "guide_phases": {
+      "Restore a voided report submission for its original period": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportquarter-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f9fdb22fc7bdeb96ac06690421eaeba69b99f0b4670ea789d1329e0fbb3564c4",
+    "alt": "Record report submission entry before selecting quarterly cadence.",
+    "guide_features": [
+      "Record a submitted quarterly report for an already closed quarter"
+    ],
+    "guide_steps": {
+      "Record a submitted quarterly report for an already closed quarter": 1
+    },
+    "guide_phases": {
+      "Record a submitted quarterly report for an already closed quarter": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportquarter-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f613e73cb0b1c33d0b4cb9ce46e6ce49d7b7d97f5845e5ed535d9c84b2d1a193",
+    "alt": "Quarterly entry shows October as the opening month and a December 31 period end.",
+    "guide_features": [
+      "Record a submitted quarterly report for an already closed quarter"
+    ],
+    "guide_steps": {
+      "Record a submitted quarterly report for an already closed quarter": 2
+    },
+    "guide_phases": {
+      "Record a submitted quarterly report for an already closed quarter": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportquarter-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "788406ecaf24e193b5774d4775bc6ca81fee34ed06bb9a84e2210b51ed52aec0",
+    "alt": "External submission confirmation for the fictional quarterly report.",
+    "guide_features": [
+      "Record a submitted quarterly report for an already closed quarter"
+    ],
+    "guide_steps": {
+      "Record a submitted quarterly report for an already closed quarter": 3
+    },
+    "guide_phases": {
+      "Record a submitted quarterly report for an already closed quarter": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportquarter-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "19c43cb6e6f62dbb255e9442520afb6ad7d0d83b7fa02c750ea39b309c6ff552",
+    "alt": "Save report submission control for the quarterly record.",
+    "guide_features": [
+      "Record a submitted quarterly report for an already closed quarter"
+    ],
+    "guide_steps": {
+      "Record a submitted quarterly report for an already closed quarter": 0
+    },
+    "guide_phases": {
+      "Record a submitted quarterly report for an already closed quarter": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-reportquarter-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "438efb3b5f0ab3ab2b52e874296135619190606adc462a29b50c9ce7f16046c1",
+    "alt": "Submitted quarterly card shows October to December and the Manila submission time.",
+    "guide_features": [
+      "Record a submitted quarterly report for an already closed quarter"
+    ],
+    "guide_steps": {
+      "Record a submitted quarterly report for an already closed quarter": 0
+    },
+    "guide_phases": {
+      "Record a submitted quarterly report for an already closed quarter": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7494ec081d75499eaf402f028875660918e2ac6d47019b59a40334d995eb1587",
+    "alt": "Completed fictional workshop card shows Not designated and offers Designate.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 1
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45071c598e4667557e87936eeb77cce9983a332906f00654159396e6c6a64091",
+    "alt": "Designation editor shows the fictional reason and the optional empty roster field.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 2
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-attest-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d82095047ce36d3a70e7b74e04d24d39519c7bac3783fe9fff7ae45e0e27e687",
+    "alt": "Delivery date confirmation checked for the completed workshop.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 3
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b26e45fa87b6a6f2f69e95d1807b5f9d3e55136f5e49b9304ff0b07864974bd",
+    "alt": "Save designation control after the delivery confirmation.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 0
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0abd42c56726f33d7621ed87e13e6c1504fb8ea7cb4fe570b34cc7515268c96c",
+    "alt": "Designated workshop card displays Attendance evidence not recorded.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 0
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingdesignate-withheld-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "536b8446bda1b72ede1721b296962978d6a9806febb8f01cab6d61e405fd0cda",
+    "alt": "D5 actual displays Withheld for privacy after the designation is saved.",
+    "guide_features": [
+      "Designate a completed workshop without attendance evidence"
+    ],
+    "guide_steps": {
+      "Designate a completed workshop without attendance evidence": 0
+    },
+    "guide_phases": {
+      "Designate a completed workshop without attendance evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingvoid-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4aa8af8f69d30021daecf04958081f1a526f8990c33154156c049b6662cbcb02",
+    "alt": "Void designation action on the designated workshop.",
+    "guide_features": [
+      "Void a workshop designation and retain the workshop record"
+    ],
+    "guide_steps": {
+      "Void a workshop designation and retain the workshop record": 1
+    },
+    "guide_phases": {
+      "Void a workshop designation and retain the workshop record": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingvoid-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "30862911894ad7b6728391388163ee00ed844cada812a2412bedaa62e22400cf",
+    "alt": "Void designation editor with the fictional duplicate reason and audit history notice.",
+    "guide_features": [
+      "Void a workshop designation and retain the workshop record"
+    ],
+    "guide_steps": {
+      "Void a workshop designation and retain the workshop record": 2
+    },
+    "guide_phases": {
+      "Void a workshop designation and retain the workshop record": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingvoid-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "82ab9736eab58679312567dc459b5f2d23fdb53f66fab63ab0f0a9db15f95b92",
+    "alt": "Confirm void control for the workshop designation.",
+    "guide_features": [
+      "Void a workshop designation and retain the workshop record"
+    ],
+    "guide_steps": {
+      "Void a workshop designation and retain the workshop record": 3
+    },
+    "guide_phases": {
+      "Void a workshop designation and retain the workshop record": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-registers-trainingvoid-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "009bd1a39758cba71a07448b09fb91a879f8fb4983d068b413c283f880aff2a5",
+    "alt": "The completed workshop remains in the register and displays Voided.",
+    "guide_features": [
+      "Void a workshop designation and retain the workshop record"
+    ],
+    "guide_steps": {
+      "Void a workshop designation and retain the workshop record": 0
+    },
+    "guide_phases": {
+      "Void a workshop designation and retain the workshop record": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

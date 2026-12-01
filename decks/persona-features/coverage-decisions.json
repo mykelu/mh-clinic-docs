@@ -7022,6 +7022,63 @@
         "variant": "action"
       },
       "reason": "The workplan route and annual-target save map to native scope inspection and the first saved revision. Saved preview versus local edit, discard decisions, clearing one target and switching brand or year have dedicated guides."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f20b954422378d08c04",
+          "route": "/admin/ihc-workplan",
+          "feature": "Save delivered intervention — Institutional workplan",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan",
+        "feature": "Record a completed field intervention in the workplan",
+        "variant": "action"
+      },
+      "reason": "The three source save controls map to the first saved field intervention, monthly report and workshop designation. Correction, void, restore and quarterly records are documented separately where checked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc3d8dc98941aa2c2286",
+          "route": "/admin/ihc-workplan",
+          "feature": "Save report submission — Institutional workplan",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan",
+        "feature": "Record a submitted monthly report in its Manila submission year",
+        "variant": "action"
+      },
+      "reason": "The three source save controls map to the first saved field intervention, monthly report and workshop designation. Correction, void, restore and quarterly records are documented separately where checked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7c537ce67eacae7dcbc9",
+          "route": "/admin/ihc-workplan",
+          "feature": "Save designation — Institutional workplan",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan",
+        "feature": "Designate a completed workshop without attendance evidence",
+        "variant": "action"
+      },
+      "reason": "The three source save controls map to the first saved field intervention, monthly report and workshop designation. Correction, void, restore and quarterly records are documented separately where checked."
     }
   ]
 }
