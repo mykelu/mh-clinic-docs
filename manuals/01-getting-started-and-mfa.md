@@ -111,6 +111,27 @@ The images cover the web prompts and results. Physical device prompts, recovery,
 | Registered nutritionist-dietitian | [Reverify identity before managing Registered nutritionist-dietitian passkeys](../decks/persona-features/1045-dietitian-reverify-identity-before-managing-registered-nutritionist-dietitian-passkeys.md) |
 | Registered nutritionist-dietitian | [Add a virtual training passkey for Registered nutritionist-dietitian](../decks/persona-features/1046-dietitian-add-a-virtual-training-passkey-for-registered-nutritionist-dietitian.md) |
 
+### Checked Psychologist, Psychotherapist, and Psychiatrist identity paths
+
+Each synthetic account had one verified professional qualification and a brand-scoped grant. The test used accounts without additional duties such as supervision. Each signed in with a password and reached **My schedule**. Opening either generic authenticator link returned to **My schedule** without a verification prompt. An account with a different assignment or a pending check can follow a different path.
+
+Each account saw **Sign out and verify again** on **Staff passkeys**. The capture identifies that control without selecting it. Each independently registered a virtual training passkey and retained its entry after reload. Device prompts, credential removal and later passkey sign-in need separate evidence.
+
+| Persona | Short guide |
+| :--- | :--- |
+| Psychologist | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1047-psychologist-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Psychologist | [Add a staff passkey with a virtual training device](../decks/persona-features/1048-psychologist-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Psychologist | [Check where the generic authenticator setup link leads](../decks/persona-features/1049-psychologist-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Psychologist | [Check where the generic authenticator verification link leads](../decks/persona-features/1050-psychologist-check-where-the-generic-authenticator-verification-link-leads.md) |
+| Psychotherapist | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1051-psychotherapist-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Psychotherapist | [Add a staff passkey with a virtual training device](../decks/persona-features/1052-psychotherapist-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Psychotherapist | [Check where the generic authenticator setup link leads](../decks/persona-features/1053-psychotherapist-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Psychotherapist | [Check where the generic authenticator verification link leads](../decks/persona-features/1054-psychotherapist-check-where-the-generic-authenticator-verification-link-leads.md) |
+| Psychiatrist | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1055-psychiatrist-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Psychiatrist | [Add a staff passkey with a virtual training device](../decks/persona-features/1056-psychiatrist-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Psychiatrist | [Check where the generic authenticator setup link leads](../decks/persona-features/1057-psychiatrist-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Psychiatrist | [Check where the generic authenticator verification link leads](../decks/persona-features/1058-psychiatrist-check-where-the-generic-authenticator-verification-link-leads.md) |
+
 ### Checked Company oversight viewer authentication
 
 Six additional [short visual guides](../decks/04-persona-feature-library.md) independently check a **Company oversight viewer** with only its existing company-wide oversight grant and no operations role or clinical qualification. First-time authenticator setup and the later inline password challenge are distinct tasks. Accepted native codes return to **Cross-brand oversight**, where **COMPANY OVERSIGHT / READ ONLY** remains after reload with a verified session.

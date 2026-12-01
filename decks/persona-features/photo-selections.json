@@ -128551,5 +128551,770 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-manager-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys heading.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 1
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-manager-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet status.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 2
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-manager-refresh-identity-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00790fd4e99978563e78cc0d6b50337e451b2074b94aeea55790762dbbd4b745",
+    "alt": "Sign out and verify again is the offered identity refresh control.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 3
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-add-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Blank Passkey label input and Add a passkey button.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-add-listed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "Named synthetic passkey in the list immediately after registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-add-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Named synthetic passkey remains after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-add-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added confirmation.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-setup-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator setup route.",
+    "guide_features": [
+      "Check where the generic authenticator setup link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator setup link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator setup link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychologist-verify-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator verification route.",
+    "guide_features": [
+      "Check where the generic authenticator verification link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator verification link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator verification link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-manager-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys heading.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 1
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-manager-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet status.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 2
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-manager-refresh-identity-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00790fd4e99978563e78cc0d6b50337e451b2074b94aeea55790762dbbd4b745",
+    "alt": "Sign out and verify again is the offered identity refresh control.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 3
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-add-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Blank Passkey label input and Add a passkey button.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-add-listed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "Named synthetic passkey in the list immediately after registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-add-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Named synthetic passkey remains after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-add-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added confirmation.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-setup-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator setup route.",
+    "guide_features": [
+      "Check where the generic authenticator setup link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator setup link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator setup link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychotherapist-verify-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator verification route.",
+    "guide_features": [
+      "Check where the generic authenticator verification link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator verification link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator verification link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-manager-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys heading.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 1
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-manager-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "No passkeys added yet status.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 2
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-manager-refresh-identity-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00790fd4e99978563e78cc0d6b50337e451b2074b94aeea55790762dbbd4b745",
+    "alt": "Sign out and verify again is the offered identity refresh control.",
+    "guide_features": [
+      "Review staff passkeys and the sign-in-again option"
+    ],
+    "guide_steps": {
+      "Review staff passkeys and the sign-in-again option": 3
+    },
+    "guide_phases": {
+      "Review staff passkeys and the sign-in-again option": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-add-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Blank Passkey label input and Add a passkey button.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 1
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-add-listed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "Named synthetic passkey in the list immediately after registration.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 2
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-add-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Named synthetic passkey remains after reload.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 3
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-add-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added confirmation.",
+    "guide_features": [
+      "Add a staff passkey with a virtual training device"
+    ],
+    "guide_steps": {
+      "Add a staff passkey with a virtual training device": 0
+    },
+    "guide_phases": {
+      "Add a staff passkey with a virtual training device": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator setup route.",
+    "guide_features": [
+      "Check where the generic authenticator setup link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator setup link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator setup link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-psychiatrist-verify-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with assigned brand and verified professional qualification, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule heading after opening the generic authenticator verification route.",
+    "guide_features": [
+      "Check where the generic authenticator verification link leads"
+    ],
+    "guide_steps": {
+      "Check where the generic authenticator verification link leads": 3
+    },
+    "guide_phases": {
+      "Check where the generic authenticator verification link leads": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

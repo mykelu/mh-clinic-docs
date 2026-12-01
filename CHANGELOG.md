@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Psychologist, Psychotherapist, and Psychiatrist identity
+
+- Added twelve guides and 27 independently reviewed role captures. Generic authenticator links returned to the schedule for the tested accounts. Each role registered and retained its own virtual training passkey.
+- Extended the three findings about identity redirects, recheck wording, and different professional policies. Coverage is 1,055 of 1,765 paths, with 710 pending.
+
 ## 2 December 2026: Medical acupuncturist and dietitian identity
 
 - Added ten role-specific identity guides and 44 reviewed screenshots for first setup, later password sign-in, passkey review, identity recheck and virtual passkey registration.

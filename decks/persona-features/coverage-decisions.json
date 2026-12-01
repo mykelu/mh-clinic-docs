@@ -7801,6 +7801,234 @@
         "variant": "action"
       },
       "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8acd937b67c0b7aa8652",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review staff passkeys and the sign-in-again option",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0a11d5df78e8398538d5",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Separate native registration with an explicitly virtual training device and a retained credential."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aca84e35f9fab6734ea4",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Check where the generic authenticator setup link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "36084876cdafaa36e12f",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Check where the generic authenticator verification link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "643a9d83473c7ac57505",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review staff passkeys and the sign-in-again option",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ebe1f76ef0f3e63e59ad",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Separate native registration with an explicitly virtual training device and a retained credential."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8497f68f505f1d022ba7",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Check where the generic authenticator setup link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bbdfcac1710cdd012e9e",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Check where the generic authenticator verification link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7d10e6c87e9647ec86e1",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review staff passkeys and the sign-in-again option",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ba357a509cd5737fd5b3",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Separate native registration with an explicitly virtual training device and a retained credential."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "69be1d6e87ac38024299",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Check where the generic authenticator setup link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9d84ab0fb2a490b65d3",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Check where the generic authenticator verification link leads",
+        "variant": "review"
+      },
+      "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
     }
   ]
 }

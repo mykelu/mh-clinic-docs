@@ -56211,6 +56211,462 @@
         "Synthetic training laptop",
         "My schedule"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1047",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychologist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review staff passkeys and the sign-in-again option",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the account’s passkey page",
+        "Read the current credential status",
+        "Identify the offered sign-in option"
+      ],
+      "steps": [
+        "Open Staff passkeys from an existing signed-in account. Check the page heading before reviewing a device.",
+        "Check the status message. The synthetic account begins with No passkeys added yet.",
+        "Locate Sign out and verify again. This is the account’s sign-in-again option. Continue to the separate registration guide if you want to add a device."
+      ],
+      "result": "Staff passkeys lists the account’s empty credential state and offers Sign out and verify again. The capture reviews that option without pressing it.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychologist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1048",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychologist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the registration controls",
+        "Name and add the passkey",
+        "Check the named credential after reload"
+      ],
+      "steps": [
+        "With a fresh signed-in session, open Staff passkeys and locate Passkey label and Add a passkey.",
+        "Enter a recognizable label and select Add a passkey. Complete your device’s verification. The synthetic run uses the label Synthetic training laptop and a virtual authenticator.",
+        "Check the named credential list. Reload and verify that Synthetic training laptop remains."
+      ],
+      "result": "The app reported Passkey added. You can use it on the staff sign-in page. The named entry remained after reload. This task checked registration. See the separate sign-in guides for supported sign-in variations.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychologist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example. A virtual training device illustrates the web controls and result. Your phone, biometric or security key prompt may look different.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1049",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychologist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Check where the generic authenticator setup link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from your signed-in workspace",
+        "Follow the setup link when available",
+        "Check where the browser lands"
+      ],
+      "steps": [
+        "Use the already signed-in account matching this example. Start from My schedule.",
+        "If you were given a generic staff authenticator setup link, open it in the same browser session.",
+        "Check the destination. This account returned to My schedule, and no enrollment form opened."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. Accounts prompted to enroll through a different policy need their own guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychologist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1050",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychologist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Check where the generic authenticator verification link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the signed-in workspace",
+        "Follow the generic verification link",
+        "Check whether a code prompt appears"
+      ],
+      "steps": [
+        "Keep your existing session in the same browser. Start from My schedule.",
+        "If you were given a generic staff verification link, open it in the same browser session.",
+        "Check the destination for a prompt. This account returned to My schedule, and no code input appeared."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. An authenticator challenge requested during sign-in has a separate flow.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychologist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1051",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychotherapist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review staff passkeys and the sign-in-again option",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the account’s passkey page",
+        "Read the current credential status",
+        "Identify the offered sign-in option"
+      ],
+      "steps": [
+        "Open Staff passkeys from an existing signed-in account. Check the page heading before reviewing a device.",
+        "Check the status message. The synthetic account begins with No passkeys added yet.",
+        "Locate Sign out and verify again. This is the account’s sign-in-again option. Continue to the separate registration guide if you want to add a device."
+      ],
+      "result": "Staff passkeys lists the account’s empty credential state and offers Sign out and verify again. The capture reviews that option without pressing it.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychotherapist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1052",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychotherapist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the registration controls",
+        "Name and add the passkey",
+        "Check the named credential after reload"
+      ],
+      "steps": [
+        "With a fresh signed-in session, open Staff passkeys and locate Passkey label and Add a passkey.",
+        "Enter a recognizable label and select Add a passkey. Complete your device’s verification. The synthetic run uses the label Synthetic training laptop and a virtual authenticator.",
+        "Check the named credential list. Reload and verify that Synthetic training laptop remains."
+      ],
+      "result": "The app reported Passkey added. You can use it on the staff sign-in page. The named entry remained after reload. This task checked registration. See the separate sign-in guides for supported sign-in variations.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychotherapist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example. A virtual training device illustrates the web controls and result. Your phone, biometric or security key prompt may look different.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1053",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychotherapist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Check where the generic authenticator setup link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from your signed-in workspace",
+        "Follow the setup link when available",
+        "Check where the browser lands"
+      ],
+      "steps": [
+        "Use the already signed-in account matching this example. Start from My schedule.",
+        "If you were given a generic staff authenticator setup link, open it in the same browser session.",
+        "Check the destination. This account returned to My schedule, and no enrollment form opened."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. Accounts prompted to enroll through a different policy need their own guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychotherapist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1054",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychotherapist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Check where the generic authenticator verification link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the signed-in workspace",
+        "Follow the generic verification link",
+        "Check whether a code prompt appears"
+      ],
+      "steps": [
+        "Keep your existing session in the same browser. Start from My schedule.",
+        "If you were given a generic staff verification link, open it in the same browser session.",
+        "Check the destination for a prompt. This account returned to My schedule, and no code input appeared."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. An authenticator challenge requested during sign-in has a separate flow.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychotherapist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1055",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychiatrist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review staff passkeys and the sign-in-again option",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the account’s passkey page",
+        "Read the current credential status",
+        "Identify the offered sign-in option"
+      ],
+      "steps": [
+        "Open Staff passkeys from an existing signed-in account. Check the page heading before reviewing a device.",
+        "Check the status message. The synthetic account begins with No passkeys added yet.",
+        "Locate Sign out and verify again. This is the account’s sign-in-again option. Continue to the separate registration guide if you want to add a device."
+      ],
+      "result": "Staff passkeys lists the account’s empty credential state and offers Sign out and verify again. The capture reviews that option without pressing it.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychiatrist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1056",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychiatrist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the registration controls",
+        "Name and add the passkey",
+        "Check the named credential after reload"
+      ],
+      "steps": [
+        "With a fresh signed-in session, open Staff passkeys and locate Passkey label and Add a passkey.",
+        "Enter a recognizable label and select Add a passkey. Complete your device’s verification. The synthetic run uses the label Synthetic training laptop and a virtual authenticator.",
+        "Check the named credential list. Reload and verify that Synthetic training laptop remains."
+      ],
+      "result": "The app reported Passkey added. You can use it on the staff sign-in page. The named entry remained after reload. This task checked registration. See the separate sign-in guides for supported sign-in variations.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychiatrist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example. A virtual training device illustrates the web controls and result. Your phone, biometric or security key prompt may look different.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1057",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychiatrist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Check where the generic authenticator setup link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from your signed-in workspace",
+        "Follow the setup link when available",
+        "Check where the browser lands"
+      ],
+      "steps": [
+        "Use the already signed-in account matching this example. Start from My schedule.",
+        "If you were given a generic staff authenticator setup link, open it in the same browser session.",
+        "Check the destination. This account returned to My schedule, and no enrollment form opened."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. Accounts prompted to enroll through a different policy need their own guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychiatrist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-identity-1058",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your own signed-in Psychiatrist account and its assigned brand",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Check where the generic authenticator verification link leads",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start from the signed-in workspace",
+        "Follow the generic verification link",
+        "Check whether a code prompt appears"
+      ],
+      "steps": [
+        "Keep your existing session in the same browser. Start from My schedule.",
+        "If you were given a generic staff verification link, open it in the same browser session.",
+        "Check the destination for a prompt. This account returned to My schedule, and no code input appeared."
+      ],
+      "result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. An authenticator challenge requested during sign-in has a separate flow.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic, brand-scoped Psychiatrist signed in with a password. The account had a verified professional qualification with no additional duty or pending authenticator requirement in this example.",
+      "ui_labels": [
+        "My schedule",
+        "Staff passkeys",
+        "No passkeys added yet.",
+        "Passkey label",
+        "Add a passkey",
+        "Synthetic training laptop",
+        "Sign out and verify again",
+        "Passkey added. You can use it on the staff sign-in page."
+      ]
     }
   ],
   "revised": "2 December 2026"
