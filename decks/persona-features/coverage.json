@@ -21597,6 +21597,144 @@
     "exported": true
   },
   {
+    "plan_key": "1a52ab00bc5eaf1a7e89",
+    "id": "MHD-DCK-943",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Open an institutional workplan and read its scoped deliverables",
+    "route": "/admin/ihc-workplan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0943-company-administrator-open-an-institutional-workplan-and-read-its-scoped-deliverables.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "18cf0a7e5d81fa8a922f",
+    "id": "MHD-DCK-944",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Save fictional annual workplan targets and verify them after reload",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0944-company-administrator-save-fictional-annual-workplan-targets-and-verify-them-after-reload.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "69deb1c0acbd8faab40e",
+    "id": "MHD-DCK-945",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Preview saved workplan targets while keeping an unsent edit",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0945-company-administrator-preview-saved-workplan-targets-while-keeping-an-unsent-edit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ba699e6ce25275ae081d",
+    "id": "MHD-DCK-946",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Keep or discard unsent workplan targets when refreshing",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0946-company-administrator-keep-or-discard-unsent-workplan-targets-when-refreshing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ddd1546a10eef4850f28",
+    "id": "MHD-DCK-947",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Clear one saved annual target while keeping the other targets",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0947-company-administrator-clear-one-saved-annual-target-while-keeping-the-other-targets.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "02edcf9fc14d43165b85",
+    "id": "MHD-DCK-948",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan targets and preview",
+    "feature": "Switch the institutional workplan year and compare brand scopes",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0948-company-administrator-switch-the-institutional-workplan-year-and-compare-brand-scopes.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -23167,58 +23305,6 @@
     "area": "Reports and oversight",
     "feature": "Load report — R19 F.U.N.@Work outreach & single-rating preview",
     "route": "/admin/ihc-workplan/fun-at-work",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d950b502915d83ad621a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Institutional workplan",
-    "route": "/admin/ihc-workplan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f8333c4a10255064c270",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Save annual targets — Institutional workplan",
-    "route": "/admin/ihc-workplan",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Institutional workplan annual targets
+
+- Added six Company administrator guides and 32 reviewed captures for scope and deliverables, saving yearly targets, previewing saved values, refresh decisions, clearing a target and switching year or brand. Two native target saves match the request, receipt and stored revision.
+- Mapped two source candidates to verified tasks. The library covers 945 of 1,708 planned paths, with 4,101 reviewed images and 763 pending Clinic candidates.
+- Added process findings on saved preview wording, the uncaptured browser confirmation and an earlier assessment confirmation error. The register now tracks 25 findings. The 945 process-note records match their source, and evidence links passed verification.
+- All 945 guides pass four-format checks, and the earlier 939 retain their content. All six new browser flows, 36 converted slide previews and 32 screenshot hashes were checked. The mobile gallery and keyboard image navigation passed. Some converted previews omit persona labels or captions, and some enlarged controls appear soft. The editable text and extracted slide titles remain present. See [Process findings](PROCESS_FINDINGS.md).
+- Updated the wiki in [commit 9e150b1](https://github.com/mykelu/mh-clinic-docs/wiki/_history/9e150b1a734b9f54d2182c18d6ae0f892587fe0e).
+
 ## 1 December 2026: Engineering and solutions process findings register
 
 - Added a continuing process/flow/capture findings register with 20 triaged entries, evidence links, observed behavior, user impact, suggested next actions and status. Design questions and unverified variations are distinct from confirmed documentation defects. Shared rendering root causes remain open despite per-deck workarounds.

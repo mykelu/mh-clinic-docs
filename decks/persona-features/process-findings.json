@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 765 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 763 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -201,6 +201,56 @@
       "impact": "Historic counts or translation status can be mistaken for a current whole-library audit.",
       "suggested_next_action": "Refresh accessibility checks for the completed library and retain human translation review as a distinct task.",
       "evidence": "ACCESSIBILITY.md"
+    },
+    {
+      "id": "F-021",
+      "category": "Saved targets in a draft editor preview",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The native quantitative preview shows the saved D1 target of 37 while the editor holds an unsent value of 41. Closing the preview restores the editor with 41.",
+      "impact": "Someone previewing a changed target may expect their current input to appear in the report.",
+      "suggested_next_action": "Show that the preview uses saved targets. Consider an unsent-edit indicator beside the preview control and keep the editor draft intact on close.",
+      "evidence": "personas/52-company-administrator-institutional-workplan.md"
+    },
+    {
+      "id": "F-022",
+      "category": "Workplan browser confirmation evidence",
+      "status": "Open capture follow-up · Documentation",
+      "priority": "Low",
+      "observed": "Refresh workplan opens a browser confirmation when edits are unsent. Dismiss keeps 41 and accept reloads the saved 37. The captured images show the control and both editor states. The confirmation itself is still unpictured.",
+      "impact": "A reader has to rely on the written prompt to recognize the discard decision.",
+      "suggested_next_action": "Capture the native dialog from the synthetic exercise when the browser can include it in an export. Keep the resulting editor states linked to each choice.",
+      "evidence": "personas/52-company-administrator-institutional-workplan.md"
+    },
+    {
+      "id": "F-023",
+      "category": "Assessment confirmation error wording",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "In the checked retirement attempt, a Company administrator types a mismatched confirmation and sees You are not authorized for this assessment action. The original version remains Active and the company-wide grant remains valid.",
+      "impact": "The user may ask for a role change when correcting the confirmation is the relevant action.",
+      "suggested_next_action": "Review whether an eligible actor can receive a field-specific indication for an invalid confirmation. Keep access-denial messages appropriately scoped.",
+      "evidence": "personas/48-company-administrator-assessment-publication.md"
+    },
+    {
+      "id": "F-024",
+      "category": "Cancellation override clearing and inheritance",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Saving an empty service cancellation rule list retains a versioned service override with manual review. The checked editor has no demonstrated action to return the service to brand inheritance.",
+      "impact": "A reader clearing the last rule may expect brand rules to apply again.",
+      "suggested_next_action": "Clarify the saved empty override and inherited states next to Service scope. Evaluate an explicit restore-inheritance action with its own review and audit trail.",
+      "evidence": "personas/32-company-cancellation-policies.md#7-clear-service-rules-while-retaining-the-saved-override"
+    },
+    {
+      "id": "F-025",
+      "category": "Whitespace-only assessment review evidence",
+      "status": "Open capture limitation · Documentation",
+      "priority": "Low",
+      "observed": "Five spaces in the source/rights reference look blank in the screenshot. The verification evidence records the entered whitespace and the native rejection.",
+      "impact": "A still image cannot establish the input variation on its own.",
+      "suggested_next_action": "Explain the exact whitespace case in the step text and link the resulting validation image. Consider field-level feedback for whitespace-only entries.",
+      "evidence": "personas/41-company-administrator-assessment-rights.md"
     }
   ]
 }

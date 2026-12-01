@@ -117241,5 +117241,836 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a679e3b4042da2d217441d3ad7c893c3979a0f59b1f27f0b5c7aa1f17e45f0b7",
+    "alt": "Institutional workplan heading at the verified administration destination.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables",
+      "Save fictional annual workplan targets and verify them after reload",
+      "Preview saved workplan targets while keeping an unsent edit",
+      "Keep or discard unsent workplan targets when refreshing",
+      "Clear one saved annual target while keeping the other targets",
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 1,
+      "Save fictional annual workplan targets and verify them after reload": 0,
+      "Preview saved workplan targets while keeping an unsent edit": 0,
+      "Keep or discard unsent workplan targets when refreshing": 0,
+      "Clear one saved annual target while keeping the other targets": 0,
+      "Switch the institutional workplan year and compare brand scopes": 0
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "form",
+        "entry"
+      ],
+      "Save fictional annual workplan targets and verify them after reload": [
+        "entry"
+      ],
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "entry"
+      ],
+      "Keep or discard unsent workplan targets when refreshing": [
+        "entry"
+      ],
+      "Clear one saved annual target while keeping the other targets": [
+        "entry"
+      ],
+      "Switch the institutional workplan year and compare brand scopes": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1d5f4bba56b5bfca662a9ce1503af1cadc0d0e808c7d78f209c5d5ea03775413",
+    "alt": "Institutional brand selector set to Demo institutional workplan.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 2
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-year-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cc8071579bc1f32f07e6e84ab32a49b54f8dc8984ab11c49799bb22964e0c25a",
+    "alt": "Workplan year field showing the current Manila year.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 0
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b846e48dfe798481cd23634c5ab9057c6f638ea721c587a1fd67197e2ec41172",
+    "alt": "Workplan heading for the selected training brand and current year.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables",
+      "Keep or discard unsent workplan targets when refreshing"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 0,
+      "Keep or discard unsent workplan targets when refreshing": 1
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "detail"
+      ],
+      "Keep or discard unsent workplan targets when refreshing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-row-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aac4082f3973cd99b78651013fd91cddbe42dfbfccdf786734a27fd706c0bc17",
+    "alt": "D1 individual consultations row showing an empty annual target and a withheld actual.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 3
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-read-privacy-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "536b8446bda1b72ede1721b296962978d6a9806febb8f01cab6d61e405fd0cda",
+    "alt": "Withheld for privacy in the D1 Actual column.",
+    "guide_features": [
+      "Open an institutional workplan and read its scoped deliverables"
+    ],
+    "guide_steps": {
+      "Open an institutional workplan and read its scoped deliverables": 0
+    },
+    "guide_phases": {
+      "Open an institutional workplan and read its scoped deliverables": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-first-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a1820dfdea3937bb08e7546a943367f51067e08697960d15e425b0fc7713472",
+    "alt": "D1 Annual target field with the fictional value 37 before save.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 1
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-last-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7052d6433de4b84ccd027f6ca2789c5205ee5f8854dbc4cbe43e66e44babba93",
+    "alt": "D9 Annual target field with the fictional value 9 before save.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 2
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f3fe2c09db38f5504b677eb174e499bd18a3e8deff7f138496366c1dc566133",
+    "alt": "Save annual targets control used to submit the two fictional values.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 3
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5a1fa22cd35940b29b9ba437d319f4b994bcdd1419cb4626e5070064942bbea",
+    "alt": "Annual targets saved message after the first checked save.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 0
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-reload-first-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a1820dfdea3937bb08e7546a943367f51067e08697960d15e425b0fc7713472",
+    "alt": "D1 target 37 retained after reloading and selecting the original scope.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 0
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-save-reload-last-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c5014e7fbe4632c148402be23bbb5880098d4e757b036ffdd17daa1f05ef89aa",
+    "alt": "D9 target 9 retained after reloading and selecting the original scope.",
+    "guide_features": [
+      "Save fictional annual workplan targets and verify them after reload"
+    ],
+    "guide_steps": {
+      "Save fictional annual workplan targets and verify them after reload": 0
+    },
+    "guide_phases": {
+      "Save fictional annual workplan targets and verify them after reload": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6add0dcc6b2ad793eff6a73fffa4110f29c532b590b35892c7a8273322dbf68e",
+    "alt": "Editor with unsent D1 target 41 before opening the saved report preview.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 1
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea7811453b328dbdbc6d41d81ea1046deb6cbe5e79629a2f8da9d34c7ad6cc9c",
+    "alt": "Preview quantitative workplan button opens the read-only report.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 0
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b0311e8a1df15087dabf39b98c196372fba310c278262045e82a9ebc97932bad",
+    "alt": "R18 Quantitative workplan preview heading for the read-only report.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 2
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f120116d11d364be62a8856a0967d59e21fd02a7efe6d9222abfd17ffb18d5c7",
+    "alt": "D1 row in the preview showing saved target 37 and the withheld actual.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 3
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-close-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "85da431d7614c922ac7025f43f6c6cc6d84d79d9b4899d6f9d628468c6f6c8c4",
+    "alt": "Close preview button in the report dialog.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 0
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-preview-restored-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22c410710d259293b79df1d1df972433bb0e77e4eb6310a9bc5ef95e697a1134",
+    "alt": "D1 input showing 41 after closing the preview.",
+    "guide_features": [
+      "Preview saved workplan targets while keeping an unsent edit"
+    ],
+    "guide_steps": {
+      "Preview saved workplan targets while keeping an unsent edit": 0
+    },
+    "guide_phases": {
+      "Preview saved workplan targets while keeping an unsent edit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-refresh-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e899121ae4b5513cf10855a4738e04cadd10f986ee32398328bb7a4e63fdef0a",
+    "alt": "Refresh workplan button that initiates the unsent-target discard confirmation.",
+    "guide_features": [
+      "Keep or discard unsent workplan targets when refreshing"
+    ],
+    "guide_steps": {
+      "Keep or discard unsent workplan targets when refreshing": 3
+    },
+    "guide_phases": {
+      "Keep or discard unsent workplan targets when refreshing": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-refresh-keep-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "635b27f010e5fa213f517bb8183d53e7df92cad18a5697a46a2156d453ba01a7",
+    "alt": "D1 target 41 retained after dismissing the discard prompt.",
+    "guide_features": [
+      "Keep or discard unsent workplan targets when refreshing"
+    ],
+    "guide_steps": {
+      "Keep or discard unsent workplan targets when refreshing": 2
+    },
+    "guide_phases": {
+      "Keep or discard unsent workplan targets when refreshing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-refresh-discard-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a1820dfdea3937bb08e7546a943367f51067e08697960d15e425b0fc7713472",
+    "alt": "D1 target 37 restored after accepting the discard prompt.",
+    "guide_features": [
+      "Keep or discard unsent workplan targets when refreshing"
+    ],
+    "guide_steps": {
+      "Keep or discard unsent workplan targets when refreshing": 0
+    },
+    "guide_phases": {
+      "Keep or discard unsent workplan targets when refreshing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-clear-hint-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3dd236431ab2214d4f75a861ed4afce33602d0a330049fe4abc8148aae71492d",
+    "alt": "Editor hint explaining that a blank field clears a target.",
+    "guide_features": [
+      "Clear one saved annual target while keeping the other targets"
+    ],
+    "guide_steps": {
+      "Clear one saved annual target while keeping the other targets": 1
+    },
+    "guide_phases": {
+      "Clear one saved annual target while keeping the other targets": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-clear-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e195d2bf8172ef2602267724bd0b0c42c7e9773a736bec19c3576e9a79b45e08",
+    "alt": "D1 annual target field blank before the second save.",
+    "guide_features": [
+      "Clear one saved annual target while keeping the other targets"
+    ],
+    "guide_steps": {
+      "Clear one saved annual target while keeping the other targets": 2
+    },
+    "guide_phases": {
+      "Clear one saved annual target while keeping the other targets": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-clear-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f3fe2c09db38f5504b677eb174e499bd18a3e8deff7f138496366c1dc566133",
+    "alt": "Save annual targets control for submitting the cleared target.",
+    "guide_features": [
+      "Clear one saved annual target while keeping the other targets"
+    ],
+    "guide_steps": {
+      "Clear one saved annual target while keeping the other targets": 0
+    },
+    "guide_phases": {
+      "Clear one saved annual target while keeping the other targets": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-clear-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5a1fa22cd35940b29b9ba437d319f4b994bcdd1419cb4626e5070064942bbea",
+    "alt": "Annual targets saved message after the second checked save.",
+    "guide_features": [
+      "Clear one saved annual target while keeping the other targets"
+    ],
+    "guide_steps": {
+      "Clear one saved annual target while keeping the other targets": 3
+    },
+    "guide_phases": {
+      "Clear one saved annual target while keeping the other targets": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-clear-other-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c5014e7fbe4632c148402be23bbb5880098d4e757b036ffdd17daa1f05ef89aa",
+    "alt": "D9 target 9 remains in the editor after the D1 target is cleared.",
+    "guide_features": [
+      "Clear one saved annual target while keeping the other targets"
+    ],
+    "guide_steps": {
+      "Clear one saved annual target while keeping the other targets": 0
+    },
+    "guide_phases": {
+      "Clear one saved annual target while keeping the other targets": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-input-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31712baba30f2112509a2af8f02a051020921ff711161ba054ed9eb805200aab",
+    "alt": "Following year entered in the Workplan year input.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 1
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "644b72e01e033c568f2d86c8134b200b2a8305fd8fe969a91489974ec74324cf",
+    "alt": "View year control that applies the entered year.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 0
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fd09a1fde94915888dc3d557e295f8eaaa507a8be9658e950befd0f947109edb",
+    "alt": "Demo institutional workplan heading with the later year applied.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 0
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-not-started-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b35849fe220e010485b1a962c3c21c1a120099bae457b23ca5a8f6c92c018b45",
+    "alt": "Not started actual for the selected future year.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 2
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-other-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c4ee7fac327e77ddf4c68fd0b0ac5352283c015bd46979a214ed6635d281aa6",
+    "alt": "Heading showing the second training brand and original year.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 3
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-targets-year-other-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce6cdd1310c56b74db96559e16911a331a729c8a8b4ca8583d95a29495539cb0",
+    "alt": "D9 has no configured target in the second training brand.",
+    "guide_features": [
+      "Switch the institutional workplan year and compare brand scopes"
+    ],
+    "guide_steps": {
+      "Switch the institutional workplan year and compare brand scopes": 0
+    },
+    "guide_phases": {
+      "Switch the institutional workplan year and compare brand scopes": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

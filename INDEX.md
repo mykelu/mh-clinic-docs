@@ -67,6 +67,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Institutional Workplan
+- `/admin/ihc-workplan` — Brand and year, annual targets, saved quantitative preview, refresh and target clearing ([task guide](personas/52-company-administrator-institutional-workplan.md)).
+
 ### Company Administrator Membership Draft Reviews
 - `/admin/configuration/self-pay-plans` — Unsent monthly limited-call, basic, unlimited-term and annual reviews, and return to editing ([Membership Draft Reviews](personas/51-company-administrator-membership-draft-reviews.md)).
 

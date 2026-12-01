@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **939 / 1,704 checked task paths (55.1%)**, 4,069 reviewed images and 765 pending Clinic candidates. Use the [939-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **945 / 1,708 checked task paths (55.3%)**, 4,101 reviewed images and 763 pending Clinic candidates. Use the [945-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -38,6 +38,11 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-018](#f-018) | Placeholder versus stored rules | Observed · Solutions decision requested | Medium |
 | [F-019](#f-019) | Unverified variations and missing options | Open verification backlog · Solutions/engineering | High |
 | [F-020](#f-020) | Accessibility and translation coverage | Open verification limitation · Design/documentation | Medium |
+| [F-021](#f-021) | Saved targets in a draft editor preview | Observed · Solutions decision requested | Medium |
+| [F-022](#f-022) | Workplan browser confirmation evidence | Open capture follow-up · Documentation | Low |
+| [F-023](#f-023) | Assessment confirmation error wording | Observed · Solutions decision requested | Medium |
+| [F-024](#f-024) | Cancellation override clearing and inheritance | Observed · Solutions decision requested | Medium |
+| [F-025](#f-025) | Whitespace-only assessment review evidence | Open capture limitation · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -261,7 +266,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 765 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 763 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -280,6 +285,66 @@ Reader or process impact: Historic counts or translation status can be mistaken 
 Suggested next action: Refresh accessibility checks for the completed library and retain human translation review as a distinct task.
 
 Evidence: [recorded guide or source](ACCESSIBILITY.md).
+
+### F-021
+
+**Saved targets in a draft editor preview** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The native quantitative preview shows the saved D1 target of 37 while the editor holds an unsent value of 41. Closing the preview restores the editor with 41.
+
+Reader or process impact. Someone previewing a changed target may expect their current input to appear in the report.
+
+Suggested next action. Show that the preview uses saved targets. Consider an unsent-edit indicator beside the preview control and keep the editor draft intact on close.
+
+[Evidence](personas/52-company-administrator-institutional-workplan.md).
+
+### F-022
+
+**Workplan browser confirmation evidence** · Open capture follow-up · Documentation. Suggested priority Low.
+
+Observed. Refresh workplan opens a browser confirmation when edits are unsent. Dismiss keeps 41 and accept reloads the saved 37. The captured images show the control and both editor states. The confirmation itself is still unpictured.
+
+Reader or process impact. A reader has to rely on the written prompt to recognize the discard decision.
+
+Suggested next action. Capture the native dialog from the synthetic exercise when the browser can include it in an export. Keep the resulting editor states linked to each choice.
+
+[Evidence](personas/52-company-administrator-institutional-workplan.md).
+
+### F-023
+
+**Assessment confirmation error wording** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. In the checked retirement attempt, a Company administrator types a mismatched confirmation and sees You are not authorized for this assessment action. The original version remains Active and the company-wide grant remains valid.
+
+Reader or process impact. The user may ask for a role change when correcting the confirmation is the relevant action.
+
+Suggested next action. Review whether an eligible actor can receive a field-specific indication for an invalid confirmation. Keep access-denial messages appropriately scoped.
+
+[Evidence](personas/48-company-administrator-assessment-publication.md).
+
+### F-024
+
+**Cancellation override clearing and inheritance** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. Saving an empty service cancellation rule list retains a versioned service override with manual review. The checked editor has no demonstrated action to return the service to brand inheritance.
+
+Reader or process impact. A reader clearing the last rule may expect brand rules to apply again.
+
+Suggested next action. Clarify the saved empty override and inherited states next to Service scope. Evaluate an explicit restore-inheritance action with its own review and audit trail.
+
+[Evidence](personas/32-company-cancellation-policies.md#7-clear-service-rules-while-retaining-the-saved-override).
+
+### F-025
+
+**Whitespace-only assessment review evidence** · Open capture limitation · Documentation. Suggested priority Low.
+
+Observed. Five spaces in the source/rights reference look blank in the screenshot. The verification evidence records the entered whitespace and the native rejection.
+
+Reader or process impact. A still image cannot establish the input variation on its own.
+
+Suggested next action. Explain the exact whitespace case in the step text and link the resulting validation image. Consider field-level feedback for whitespace-only entries.
+
+[Evidence](personas/41-company-administrator-assessment-rights.md).
 
 ## 4. Record findings during every remaining walkthrough
 

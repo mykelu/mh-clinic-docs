@@ -1045,9 +1045,13 @@ In the [checked original practice example](personas/41-company-administrator-ass
 
 The checked [Counselor and Coach examples](personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
+## Which annual targets appear in the institutional workplan preview?
+
+The preview reads the saved targets for the selected brand and year. Close it to return to any unsent edit still in the editor. [Workplan walkthrough](personas/52-company-administrator-institutional-workplan.md).
+
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 939 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 945 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
 
 ## Does Review plan save a membership or grant benefits?
 

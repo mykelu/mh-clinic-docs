@@ -6984,6 +6984,44 @@
         "variant": "action"
       },
       "reason": "The exact self-pay catalog, Review plan and Save late credit policy candidates map to the checked empty-brand inspection, frozen prepaid review and first signed exact-revision late-credit choice. Eleven additional distinct preparation, validation, correction, editing, saved-state, later policy, monthly membership, retirement and reload outcomes remain separate. Native actor-pinned requests and matching receipts, stored command digests and retained revision fields/timestamps are checked with the same current account and recently verified session. Four catalog saves create bundle revisions 1 and 2, one monthly membership revision and bundle retirement revision 3. Two signed policies refer exactly to bundle plan revision 2; earlier plan and policy revisions remain unchanged. Duplicate-service and invalid-phrase client guards send no requests; return to editing retains the local draft. Current readback and full reload match both retained plan states. Other checked business/identity/clinical/financial/resource state remains unchanged; read-access audits and normal session activity are separate. No purchase, payment, credit grant, membership entitlement, appointment reservation, token or real helpline dispatch occurs. Only the demonstrated prepaid and monthly limited-call/learning combinations are checked. Issuer-key Sign and save remains a separate pending source candidate. No other account, replay, conflict, uncertain outcome, long-history/pagination or existing-purchase snapshot behavior is claimed; raw identifiers/authentication are not pictured."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d950b502915d83ad621a",
+          "route": "/admin/ihc-workplan",
+          "feature": "Institutional workplan",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan",
+        "feature": "Open an institutional workplan and read its scoped deliverables",
+        "variant": "review"
+      },
+      "reason": "The workplan route and annual-target save map to native scope inspection and the first saved revision. Saved preview versus local edit, discard decisions, clearing one target and switching brand or year have dedicated guides."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f8333c4a10255064c270",
+          "route": "/admin/ihc-workplan",
+          "feature": "Save annual targets — Institutional workplan",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan",
+        "feature": "Save fictional annual workplan targets and verify them after reload",
+        "variant": "action"
+      },
+      "reason": "The workplan route and annual-target save map to native scope inspection and the first saved revision. Saved preview versus local edit, discard decisions, clearing one target and switching brand or year have dedicated guides."
     }
   ]
 }
