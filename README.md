@@ -327,6 +327,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [52 · Company Administrator Institutional Workplan](personas/52-company-administrator-institutional-workplan.md)
 - [53 · Company Administrator Institutional Workplan Registers](personas/53-company-administrator-institutional-workplan-registers.md)
 - [54 · Company Administrator Institutional Workplan Print](personas/54-company-administrator-institutional-workplan-print.md)
+- [55 · Company Administrator Institutional Roster and Training Evidence](personas/55-company-administrator-institutional-roster-training.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

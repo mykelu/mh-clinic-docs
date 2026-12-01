@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 760 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 757 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -391,6 +391,66 @@
       "impact": "Dense rows take more effort to scan when comparing the current and future years.",
       "suggested_next_action": "Review the printable column widths and row spacing at the intended paper sizes. Preserve all labels and row associations if the layout changes.",
       "evidence": "personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence"
+    },
+    {
+      "id": "F-040",
+      "category": "Roster file field clears after staging",
+      "status": "Observed · Design decision requested",
+      "priority": "Medium",
+      "observed": "After a valid CSV stages six entries, the file field clears the selected filename and the entries-ready message remains.",
+      "impact": "An administrator may think the upload did not take effect or may lose track of which prepared file is under review.",
+      "suggested_next_action": "Consider showing a safe filename or clear staged-file indicator alongside the entry count. Keep private file contents out of the display.",
+      "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-2026-12-01.png"
+    },
+    {
+      "id": "F-041",
+      "category": "CSV-only back label on a workbook preview",
+      "status": "Observed · Design decision requested",
+      "priority": "Low",
+      "observed": "A valid XLSX preview offers Choose another CSV. Selecting it returns to the inputs that accept CSV or XLSX.",
+      "impact": "An administrator may infer that corrections after a workbook preview must use CSV.",
+      "suggested_next_action": "Use a file-neutral label that reflects the accepted formats.",
+      "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-back-control-2026-12-01.png"
+    },
+    {
+      "id": "F-042",
+      "category": "Population default on an unapplied roster",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The selected brand has no applied roster. The editor displays 4,000 in Employee population before any roster is staged.",
+      "impact": "Someone may read the starting value as a confirmed population for that brand.",
+      "suggested_next_action": "Label the value as a starting default and consider requiring a deliberate population review before apply.",
+      "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-open-inputs-2026-12-01.png"
+    },
+    {
+      "id": "F-043",
+      "category": "Previously linked workshop reopens with an empty code field",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "After the checked workshop records attendance evidence, Revise opens with Approved roster codes blank. Closing the editor leaves the saved evidence intact. Saving the blank revision was outside the exercise.",
+      "impact": "A person correcting the reason may assume the previous links will carry forward.",
+      "suggested_next_action": "Clarify what a blank field means for a new revision and verify whether a reason-only correction can preserve links without exposing identifiers.",
+      "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-revise-blank-existing-2026-12-01.png"
+    },
+    {
+      "id": "F-044",
+      "category": "Roster links, reach and workplan deliveries",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The roster preview reports five linked entries. The saved roster’s Employees reached is withheld. The roster-backed workshop subsequently records one training delivery in D5.",
+      "impact": "Readers may expect the linked entry count to match reach or the training delivery count.",
+      "suggested_next_action": "Keep the three measures labeled with what each counts. Link the definition near the summary and explain why a measure can remain withheld.",
+      "evidence": "personas/55-company-administrator-institutional-roster-training.md#8-scope-of-the-evidence"
+    },
+    {
+      "id": "F-045",
+      "category": "Singular staged roster status",
+      "status": "Observed · Design decision requested",
+      "priority": "Low",
+      "observed": "The valid one-entry workbook shows 1 entries ready for preview.",
+      "impact": "The status is understandable but appears grammatically incorrect for a single entry.",
+      "suggested_next_action": "Use singular and plural status text for the staged count.",
+      "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-ready-2026-12-01.png"
     }
   ]
 }

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **957 / 1,717 checked task paths (55.7%)**, 4,163 reviewed images and 760 pending Clinic candidates. Use the [957-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **964 / 1,721 checked task paths (56.0%)**, 4,200 reviewed images and 757 pending Clinic candidates. Use the [964-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -57,6 +57,12 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-037](#f-037) | Printed report retains the preview title | Observed · Solutions decision requested | Medium |
 | [F-038](#f-038) | Browser print destination and paper choices | Open capture limitation · Documentation | Low |
 | [F-039](#f-039) | Wrapped status labels in the A4 workplan printout | Observed · Design decision requested | Low |
+| [F-040](#f-040) | Roster file field clears after staging | Observed · Design decision requested | Medium |
+| [F-041](#f-041) | CSV-only back label on a workbook preview | Observed · Design decision requested | Low |
+| [F-042](#f-042) | Population default on an unapplied roster | Observed · Solutions decision requested | Medium |
+| [F-043](#f-043) | Previously linked workshop reopens with an empty code field | Observed · Solutions decision requested | Medium |
+| [F-044](#f-044) | Roster links, reach and workplan deliveries | Observed · Solutions decision requested | Medium |
+| [F-045](#f-045) | Singular staged roster status | Observed · Design decision requested | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -280,7 +286,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 760 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 757 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -527,6 +533,78 @@ Reader or process impact. Dense rows take more effort to scan when comparing the
 Suggested next action. Review the printable column widths and row spacing at the intended paper sizes. Preserve all labels and row associations if the layout changes.
 
 [Evidence](personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence).
+
+### F-040
+
+**Roster file field clears after staging** · Observed · Design decision requested. Suggested priority Medium.
+
+Observed. After a valid CSV stages six entries, the file field clears the selected filename and the entries-ready message remains.
+
+Reader or process impact. An administrator may think the upload did not take effect or may lose track of which prepared file is under review.
+
+Suggested next action. Consider showing a safe filename or clear staged-file indicator alongside the entry count. Keep private file contents out of the display.
+
+[Evidence](assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-2026-12-01.png).
+
+### F-041
+
+**CSV-only back label on a workbook preview** · Observed · Design decision requested. Suggested priority Low.
+
+Observed. A valid XLSX preview offers Choose another CSV. Selecting it returns to the inputs that accept CSV or XLSX.
+
+Reader or process impact. An administrator may infer that corrections after a workbook preview must use CSV.
+
+Suggested next action. Use a file-neutral label that reflects the accepted formats.
+
+[Evidence](assets/screenshots/short-guides/company-institutional-roster-training-xlsx-back-control-2026-12-01.png).
+
+### F-042
+
+**Population default on an unapplied roster** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The selected brand has no applied roster. The editor displays 4,000 in Employee population before any roster is staged.
+
+Reader or process impact. Someone may read the starting value as a confirmed population for that brand.
+
+Suggested next action. Label the value as a starting default and consider requiring a deliberate population review before apply.
+
+[Evidence](assets/screenshots/short-guides/company-institutional-roster-training-open-inputs-2026-12-01.png).
+
+### F-043
+
+**Previously linked workshop reopens with an empty code field** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. After the checked workshop records attendance evidence, Revise opens with Approved roster codes blank. Closing the editor leaves the saved evidence intact. Saving the blank revision was outside the exercise.
+
+Reader or process impact. A person correcting the reason may assume the previous links will carry forward.
+
+Suggested next action. Clarify what a blank field means for a new revision and verify whether a reason-only correction can preserve links without exposing identifiers.
+
+[Evidence](assets/screenshots/short-guides/company-institutional-roster-training-revise-blank-existing-2026-12-01.png).
+
+### F-044
+
+**Roster links, reach and workplan deliveries** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The roster preview reports five linked entries. The saved roster’s Employees reached is withheld. The roster-backed workshop subsequently records one training delivery in D5.
+
+Reader or process impact. Readers may expect the linked entry count to match reach or the training delivery count.
+
+Suggested next action. Keep the three measures labeled with what each counts. Link the definition near the summary and explain why a measure can remain withheld.
+
+[Evidence](personas/55-company-administrator-institutional-roster-training.md#8-scope-of-the-evidence).
+
+### F-045
+
+**Singular staged roster status** · Observed · Design decision requested. Suggested priority Low.
+
+Observed. The valid one-entry workbook shows 1 entries ready for preview.
+
+Reader or process impact. The status is understandable but appears grammatically incorrect for a single entry.
+
+Suggested next action. Use singular and plural status text for the staged count.
+
+[Evidence](assets/screenshots/short-guides/company-institutional-roster-training-xlsx-ready-2026-12-01.png).
 
 ## 4. Record findings during every remaining walkthrough
 

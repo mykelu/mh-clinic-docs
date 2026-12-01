@@ -67,6 +67,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Institutional Roster and Training Evidence
+- `/admin/ihc-roster` and `/admin/ihc-workplan` — Review synthetic rosters and track roster-backed workshop evidence. [Task guide](personas/55-company-administrator-institutional-roster-training.md).
+
 ### Company Administrator Institutional Workplan Print
 - `/admin/ihc-workplan` — Print current and future workplans from the quantitative preview. [Print task guide](personas/54-company-administrator-institutional-workplan-print.md).
 

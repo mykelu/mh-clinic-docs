@@ -7079,6 +7079,63 @@
         "variant": "action"
       },
       "reason": "The three source save controls map to the first saved field intervention, monthly report and workshop designation. Correction, void, restore and quarterly records are documented separately where checked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0f193a1e7c2d6f946a63",
+          "route": "/admin/ihc-roster",
+          "feature": "Institutional roster",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-roster",
+        "feature": "Check an institutional brand before its first roster is applied",
+        "variant": "action"
+      },
+      "reason": "The exact source control is illustrated in this native initial, review or apply state."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "979f95b280d0b2c3ccb9",
+          "route": "/admin/ihc-roster",
+          "feature": "Preview roster — Institutional roster",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-roster",
+        "feature": "Preview a replacement institutional roster from CSV",
+        "variant": "action"
+      },
+      "reason": "The exact source control is illustrated in this native initial, review or apply state."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ff039c0f7e3102ecdc10",
+          "route": "/admin/ihc-roster",
+          "feature": "Apply reviewed roster — Institutional roster",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-roster",
+        "feature": "Apply a reviewed institutional roster and verify the saved revision",
+        "variant": "action"
+      },
+      "reason": "The exact source control is illustrated in this native initial, review or apply state."
     }
   ]
 }

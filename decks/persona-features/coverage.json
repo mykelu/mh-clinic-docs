@@ -22011,6 +22011,167 @@
     "exported": true
   },
   {
+    "plan_key": "7f97b3fce217f319da74",
+    "id": "MHD-DCK-961",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Check an institutional brand before its first roster is applied",
+    "route": "/admin/ihc-roster",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0961-company-administrator-check-an-institutional-brand-before-its-first-roster-is-applied.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "70a43eeeee7818a41d11",
+    "id": "MHD-DCK-962",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Preview a replacement institutional roster from CSV",
+    "route": "/admin/ihc-roster",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0962-company-administrator-preview-a-replacement-institutional-roster-from-csv.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "65d27fdca9bcb510861d",
+    "id": "MHD-DCK-963",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Apply a reviewed institutional roster and verify the saved revision",
+    "route": "/admin/ihc-roster",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0963-company-administrator-apply-a-reviewed-institutional-roster-and-verify-the-saved-revision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "581664eedfff8b6fbee7",
+    "id": "MHD-DCK-964",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Recover from an invalid institutional roster workbook",
+    "route": "/admin/ihc-roster",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0964-company-administrator-recover-from-an-invalid-institutional-roster-workbook.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b3705ff37b4d6a3afa51",
+    "id": "MHD-DCK-965",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Preview a workbook while retaining an existing institutional roster link",
+    "route": "/admin/ihc-roster",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/0965-company-administrator-preview-a-workbook-while-retaining-an-existing-institutional-roster-li.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6a6cb86ee4f565dfea6e",
+    "id": "MHD-DCK-966",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Revise workshop evidence with roster links and check the annual actual",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0966-company-administrator-revise-workshop-evidence-with-roster-links-and-check-the-annual-actual.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f240de4808200a953816",
+    "id": "MHD-DCK-967",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional roster and training evidence",
+    "feature": "Void roster-backed workshop evidence and check the privacy state",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0967-company-administrator-void-roster-backed-workshop-evidence-and-check-the-privacy-state.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -23398,85 +23559,6 @@
     "area": "Administration and configuration",
     "feature": "Apply exact matches — Institutional calendar import",
     "route": "/admin/ihc-calendar-import",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0f193a1e7c2d6f946a63",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Institutional roster",
-    "route": "/admin/ihc-roster",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "979f95b280d0b2c3ccb9",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview roster — Institutional roster",
-    "route": "/admin/ihc-roster",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ff039c0f7e3102ecdc10",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Apply reviewed roster — Institutional roster",
-    "route": "/admin/ihc-roster",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

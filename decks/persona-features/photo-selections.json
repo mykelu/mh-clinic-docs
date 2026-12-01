@@ -119667,5 +119667,942 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-open-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "369ad37524e7245772ec529d59d389023b87002ca76f6e36469f1e3fcb9247e2",
+    "alt": "Current roster reports that the selected brand has no applied roster.",
+    "guide_features": [
+      "Check an institutional brand before its first roster is applied"
+    ],
+    "guide_steps": {
+      "Check an institutional brand before its first roster is applied": 0
+    },
+    "guide_phases": {
+      "Check an institutional brand before its first roster is applied": [
+        "result",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-csv-still-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "369ad37524e7245772ec529d59d389023b87002ca76f6e36469f1e3fcb9247e2",
+    "alt": "Current roster still reports no applied roster while the CSV is under review.",
+    "guide_features": [
+      "Preview a replacement institutional roster from CSV"
+    ],
+    "guide_steps": {
+      "Preview a replacement institutional roster from CSV": 0
+    },
+    "guide_phases": {
+      "Preview a replacement institutional roster from CSV": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-apply-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "231f3356462bf403f55b7411e9ab5d455c5ba2b692484079345b8c9cd1ca40b8",
+    "alt": "Current roster shows the saved population and entry count, with reach withheld.",
+    "guide_features": [
+      "Apply a reviewed institutional roster and verify the saved revision"
+    ],
+    "guide_steps": {
+      "Apply a reviewed institutional roster and verify the saved revision": 0
+    },
+    "guide_phases": {
+      "Apply a reviewed institutional roster and verify the saved revision": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-invalid-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "231f3356462bf403f55b7411e9ab5d455c5ba2b692484079345b8c9cd1ca40b8",
+    "alt": "The current roster retains the saved population and entry count after validation.",
+    "guide_features": [
+      "Recover from an invalid institutional roster workbook"
+    ],
+    "guide_steps": {
+      "Recover from an invalid institutional roster workbook": 0
+    },
+    "guide_phases": {
+      "Recover from an invalid institutional roster workbook": [
+        "result",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "231f3356462bf403f55b7411e9ab5d455c5ba2b692484079345b8c9cd1ca40b8",
+    "alt": "Current roster still shows six entries after leaving the one-entry workbook preview.",
+    "guide_features": [
+      "Preview a workbook while retaining an existing institutional roster link"
+    ],
+    "guide_steps": {
+      "Preview a workbook while retaining an existing institutional roster link": 0
+    },
+    "guide_phases": {
+      "Preview a workbook while retaining an existing institutional roster link": [
+        "result",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-original-actual-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d56a0b3031db951360ccbbd384f8df0b738fd26c27ff105226dc0a058af32895",
+    "alt": "Workplan D5 shows Withheld for privacy before the roster-backed revision.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-result-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2e0515c826f5e47d1965d1437d857835e8a9e5a99a89d3404782c15ec8d84b8",
+    "alt": "Workshop card shows Voided and remains in the list.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 0
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-open-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cccb50cd771bf304d24eddf6b621094a583ba1df6608b534f6121e80fa8f4f7f",
+    "alt": "Institutional roster heading at the start of the company administrator walkthrough.",
+    "guide_features": [
+      "Check an institutional brand before its first roster is applied"
+    ],
+    "guide_steps": {
+      "Check an institutional brand before its first roster is applied": 1
+    },
+    "guide_phases": {
+      "Check an institutional brand before its first roster is applied": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-open-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "459cd0915af8cf6d235f54777538cb73bfa31bb723cc81fd0efbb2ff7976503d",
+    "alt": "Institutional brand picker with the fictional roster brand selected.",
+    "guide_features": [
+      "Check an institutional brand before its first roster is applied"
+    ],
+    "guide_steps": {
+      "Check an institutional brand before its first roster is applied": 2
+    },
+    "guide_phases": {
+      "Check an institutional brand before its first roster is applied": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-open-inputs-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2dd5ac28b4d0e271738f56a85c12bf216cae44d19987738f03ae17751619e637",
+    "alt": "Roster inputs with the unapplied starting population and CSV or XLSX file control.",
+    "guide_features": [
+      "Check an institutional brand before its first roster is applied"
+    ],
+    "guide_steps": {
+      "Check an institutional brand before its first roster is applied": 3
+    },
+    "guide_phases": {
+      "Check an institutional brand before its first roster is applied": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9b3597b51fcf36b924fa3f426bc862a4259217f476317cc98eb206583731aaee",
+    "alt": "Roster inputs show the chosen population and six entries staged after selecting a CSV.",
+    "guide_features": [
+      "Preview a replacement institutional roster from CSV"
+    ],
+    "guide_steps": {
+      "Preview a replacement institutional roster from CSV": 1
+    },
+    "guide_phases": {
+      "Preview a replacement institutional roster from CSV": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1dcfedafa1a3108bb092dd62e59f461958bd9ef4b91b5848f42bf21352cb841e",
+    "alt": "Status says six entries are ready for preview.",
+    "guide_features": [
+      "Preview a replacement institutional roster from CSV"
+    ],
+    "guide_steps": {
+      "Preview a replacement institutional roster from CSV": 2
+    },
+    "guide_phases": {
+      "Preview a replacement institutional roster from CSV": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-csv-preview-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "48f62728cc58e889e54b3f7733b2764e176802e3530751ab9b49d1fc7733064f",
+    "alt": "Enabled Preview roster button after the CSV is staged.",
+    "guide_features": [
+      "Preview a replacement institutional roster from CSV"
+    ],
+    "guide_steps": {
+      "Preview a replacement institutional roster from CSV": 3
+    },
+    "guide_phases": {
+      "Preview a replacement institutional roster from CSV": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-csv-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05093855dbd74e84f633b04b21d1c915204c21799cb37d9566182bd700db269b",
+    "alt": "Roster preview shows the population, six entries, five linked entries and the affected brand.",
+    "guide_features": [
+      "Preview a replacement institutional roster from CSV",
+      "Apply a reviewed institutional roster and verify the saved revision"
+    ],
+    "guide_steps": {
+      "Preview a replacement institutional roster from CSV": 0,
+      "Apply a reviewed institutional roster and verify the saved revision": 1
+    },
+    "guide_phases": {
+      "Preview a replacement institutional roster from CSV": [
+        "result"
+      ],
+      "Apply a reviewed institutional roster and verify the saved revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-apply-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0453f27cfaafb27e6bb8aaf59db25e4532175d23f198556ad85f2647aa9a7e3d",
+    "alt": "Apply reviewed roster button for the checked CSV preview.",
+    "guide_features": [
+      "Apply a reviewed institutional roster and verify the saved revision"
+    ],
+    "guide_steps": {
+      "Apply a reviewed institutional roster and verify the saved revision": 2
+    },
+    "guide_phases": {
+      "Apply a reviewed institutional roster and verify the saved revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-apply-success-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c76a1a5a3c761c75ae71ebdbbce61413ff9817b7958a74741367c2958453340",
+    "alt": "Institutional roster applied confirmation after the reviewed save.",
+    "guide_features": [
+      "Apply a reviewed institutional roster and verify the saved revision"
+    ],
+    "guide_steps": {
+      "Apply a reviewed institutional roster and verify the saved revision": 3
+    },
+    "guide_phases": {
+      "Apply a reviewed institutional roster and verify the saved revision": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-apply-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "231f3356462bf403f55b7411e9ab5d455c5ba2b692484079345b8c9cd1ca40b8",
+    "alt": "Reloaded current roster retains population 25 and six entries.",
+    "guide_features": [
+      "Apply a reviewed institutional roster and verify the saved revision"
+    ],
+    "guide_steps": {
+      "Apply a reviewed institutional roster and verify the saved revision": 0
+    },
+    "guide_phases": {
+      "Apply a reviewed institutional roster and verify the saved revision": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-invalid-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "313d43c9e68a49aa7c433c024ba5283e4efe1ec0bac32d4fbe6b83c06e652f1e",
+    "alt": "Roster inputs before the invalid workbook choice.",
+    "guide_features": [
+      "Recover from an invalid institutional roster workbook"
+    ],
+    "guide_steps": {
+      "Recover from an invalid institutional roster workbook": 1
+    },
+    "guide_phases": {
+      "Recover from an invalid institutional roster workbook": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-invalid-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6a183f3001b6b2b2b6df99be78f2ce4f6a8ea41f3c3bfb4e6c2a41653a180624",
+    "alt": "Workbook validation asks for one visible worksheet, text headers and values only.",
+    "guide_features": [
+      "Recover from an invalid institutional roster workbook"
+    ],
+    "guide_steps": {
+      "Recover from an invalid institutional roster workbook": 2
+    },
+    "guide_phases": {
+      "Recover from an invalid institutional roster workbook": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-invalid-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "305da4e7edb3978f2696011f2e2dc83a31e17c8ad3a5cf7429e9d71d1ec248be",
+    "alt": "Preview roster stays disabled after the workbook fails validation.",
+    "guide_features": [
+      "Recover from an invalid institutional roster workbook"
+    ],
+    "guide_steps": {
+      "Recover from an invalid institutional roster workbook": 3
+    },
+    "guide_phases": {
+      "Recover from an invalid institutional roster workbook": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-ready-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "89a585274ce24b5c1908b5e5f021950030ccfc1772aa160a705cfaae209cb728",
+    "alt": "Roster inputs stage one entry from the valid workbook.",
+    "guide_features": [
+      "Preview a workbook while retaining an existing institutional roster link"
+    ],
+    "guide_steps": {
+      "Preview a workbook while retaining an existing institutional roster link": 1
+    },
+    "guide_phases": {
+      "Preview a workbook while retaining an existing institutional roster link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f369fd06d3ffab4bfa4428d6e58689b4e3dbef9ecd62dc6748e39f31cc45ebb5",
+    "alt": "Workbook preview shows one entry and one retained clinic link.",
+    "guide_features": [
+      "Preview a workbook while retaining an existing institutional roster link"
+    ],
+    "guide_steps": {
+      "Preview a workbook while retaining an existing institutional roster link": 2
+    },
+    "guide_phases": {
+      "Preview a workbook while retaining an existing institutional roster link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-back-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-roster",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1d1ef6aea8a0f431fc508f270fd9710ca82d31197a6ffd02ce0e5044a51edb5f",
+    "alt": "Choose another CSV button shown from the XLSX preview.",
+    "guide_features": [
+      "Preview a workbook while retaining an existing institutional roster link"
+    ],
+    "guide_steps": {
+      "Preview a workbook while retaining an existing institutional roster link": 3
+    },
+    "guide_phases": {
+      "Preview a workbook while retaining an existing institutional roster link": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "634b1c013f47c6db5cff82568bb7cffaf2a505eaaf5534a4421a697152fd6995",
+    "alt": "Completed fictional workshop is designated and shows attendance evidence is absent.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 1
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "786ce3daf805108020b32e70ad6ff7fc3992813eb29161687855400a817f03e7",
+    "alt": "Revise button for the existing designation.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f8efe745a771b1c2142d77fc04ed1cd702d4e907a4f0b8c61a4d6226a917823",
+    "alt": "Revision form shows the reason and blank roster codes field before entry.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 2
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fd55c8d06fe43f25309a7663283f285ca85ca923110205cebf77772b9ccce014",
+    "alt": "Delivery confirmation checked before the roster-backed designation is saved.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 3
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "512ee0823a5e1b6f64522622ea6325f0026beb6eda0293449c1901f0f6271df8",
+    "alt": "Save designation control for the revised workshop evidence.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-recorded-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "26b304406cca3709ab2758343d09736bce63b7966d23ffd35815b1b6ef1d2e93",
+    "alt": "Workshop remains Designated and shows Attendance evidence recorded.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-released-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3af56bd0be3564486fb797495dd4a412972dcce55dedf519e8fed383de98c5c7",
+    "alt": "Workplan D5 shows one training delivery after the roster-backed save.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3af56bd0be3564486fb797495dd4a412972dcce55dedf519e8fed383de98c5c7",
+    "alt": "Workplan D5 retains one training delivery after reload.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-revise-blank-existing-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "33c6a58524a5a681810c328eda380d167a8d6a39dd5ded8318f11047eca32f16",
+    "alt": "Reopening the saved revision still shows a blank roster codes field.",
+    "guide_features": [
+      "Revise workshop evidence with roster links and check the annual actual"
+    ],
+    "guide_steps": {
+      "Revise workshop evidence with roster links and check the annual actual": 0
+    },
+    "guide_phases": {
+      "Revise workshop evidence with roster links and check the annual actual": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4aa8af8f69d30021daecf04958081f1a526f8990c33154156c049b6662cbcb02",
+    "alt": "Void designation control on the roster-backed workshop.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 1
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d4191fa7d509889189762222681a8ad792d997027360f12585891e600cb2eb32",
+    "alt": "Void review shows the reason and says the earlier designation remains in audit history.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 2
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "82ab9736eab58679312567dc459b5f2d23fdb53f66fab63ab0f0a9db15f95b92",
+    "alt": "Confirm void button after the reason is entered.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 3
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-withheld-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d56a0b3031db951360ccbbd384f8df0b738fd26c27ff105226dc0a058af32895",
+    "alt": "Workplan D5 shows Withheld for privacy after voiding the only reportable delivery.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 0
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-institutional-roster-training-void-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2e0515c826f5e47d1965d1437d857835e8a9e5a99a89d3404782c15ec8d84b8",
+    "alt": "Reloaded workshop remains Voided in the same brand and year.",
+    "guide_features": [
+      "Void roster-backed workshop evidence and check the privacy state"
+    ],
+    "guide_steps": {
+      "Void roster-backed workshop evidence and check the privacy state": 0
+    },
+    "guide_phases": {
+      "Void roster-backed workshop evidence and check the privacy state": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

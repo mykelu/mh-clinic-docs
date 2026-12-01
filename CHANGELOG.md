@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Institutional roster and training evidence
+
+- Added seven task guides and 37 reviewed captures covering the empty roster, CSV preview and apply, malformed and valid workbook review, and revising and voiding roster-backed workshop evidence.
+- Mapped three source candidates. The library covers 964 of 1,721 planned paths, with 4,200 reviewed captures and 757 pending Clinic candidates.
+- Checked two roster previews, one roster apply and three workshop saves on GCP. The valid workbook preview retained one existing link without replacing the roster. D5 reported one workshop after the roster-backed revision and returned to **Withheld for privacy** after the void. The saved roster and earlier workshop evidence remain available.
+- Added six process findings for engineering and solutions, bringing the register to 45 entries. GCP checked all 964 guides across four formats, 957 earlier guides for stable content, the seven new browser guides, the searchable gallery and the 964 linked process observations.
+- Reviewed all 42 LibreOffice slide previews. Some labels, captions and cover images were omitted in the first raster previews. A second renderer showed the covers for decks 962 and 964. The workbook cover in deck 965 remains missing from both raster previews and embedded in the converted PDF. GCP checked the editable titles and image relationships. Microsoft PowerPoint visual verification remains pending. See [Repeated-image preview](PROCESS_FINDINGS.md#f-002).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/573a1b2b14c9685f84f7608ed123d5ff50d10c0f).
+
 ## 1 December 2026: Institutional workplan print
 
 - Added current-year and future-year print guides and 12 reviewed captures. Verified two synthetic browser-generated A4 PDFs against their exact workplan scopes and saved target states.
