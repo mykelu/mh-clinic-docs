@@ -242,6 +242,8 @@ Eight Company administrator guides cover original assessment publication and ret
 
 Twelve Company administrator guides cover brand-program draft guards, in-app verification, frozen review, unsent editing/discard, two acknowledged publications and retained history. The examples distinguish defaults and local drafts from published versions; existing-request behavior and booking admission remain separate.
 
+Fourteen Company administrator guides distinguish unsent self-pay drafts, duplicate-service correction, frozen review, saved bundle revisions, signed exact-revision late-credit policies, one monthly membership and retained retirement. Catalog terms remain separate from purchases, payments, client credits and issued helpline access.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -316,6 +318,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [47 · Psychologist Patient-Result Release](personas/47-psychologist-patient-result-release.md)
 - [48 · Company Administrator Assessment Publication](personas/48-company-administrator-assessment-publication.md)
 - [49 · Company Administrator Brand Programs](personas/49-company-administrator-brand-programs.md)
+- [50 · Company Administrator Self-Pay Plans](personas/50-company-administrator-self-pay-plans.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

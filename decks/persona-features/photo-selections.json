@@ -114281,5 +114281,2170 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83795cbbbbb44c4bb89a6bd10b4fe6b19ce4f387d6d88a8e3eaa8a358d11b42c",
+    "alt": "Self-pay plans identifies the Company administrator’s native catalog workspace.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand",
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity",
+      "Correct a repeated eligible service before reviewing a prepaid bundle",
+      "Remove a duplicate prepaid service row while retaining the original draft",
+      "Review frozen prepaid bundle terms before confirming a save",
+      "Return from a self-pay plan review to the retained unsent editor",
+      "Confirm and save a brand’s first reviewed prepaid bundle",
+      "Save a later prepaid bundle revision with a changed name and price",
+      "Correct an invalid late-credit confirmation without saving a policy",
+      "Record a signed late-client credit policy for an exact bundle revision",
+      "Record a later signed restore-credit choice for the same bundle revision",
+      "Save a monthly membership with a limited helpline term and learning access",
+      "Retire a reviewed prepaid bundle while retaining its commercial history",
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 0,
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 0,
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0,
+      "Remove a duplicate prepaid service row while retaining the original draft": 0,
+      "Review frozen prepaid bundle terms before confirming a save": 0,
+      "Return from a self-pay plan review to the retained unsent editor": 0,
+      "Confirm and save a brand’s first reviewed prepaid bundle": 0,
+      "Save a later prepaid bundle revision with a changed name and price": 0,
+      "Correct an invalid late-credit confirmation without saving a policy": 0,
+      "Record a signed late-client credit policy for an exact bundle revision": 0,
+      "Record a later signed restore-credit choice for the same bundle revision": 0,
+      "Save a monthly membership with a limited helpline term and learning access": 0,
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 0,
+      "Reload the self-pay catalog and distinguish retired and active plans": 0
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "entry"
+      ],
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "entry"
+      ],
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "entry"
+      ],
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "entry"
+      ],
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "entry"
+      ],
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "entry"
+      ],
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "entry"
+      ],
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "entry"
+      ],
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "entry"
+      ],
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "entry"
+      ],
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "entry"
+      ],
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "entry"
+      ],
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "entry"
+      ],
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "63fbb35f033185fd2ed33a69daf4a057c019182d99bc628f1974c2c892cdb05b",
+    "alt": "Current plans identifies the selected fictional brand’s catalog list.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 1
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e4bb5786ac3c2d2e3aa7176ec8f5a25514d4ee136aae843f6a54d9fd5b9f34b0",
+    "alt": "No plans configured for this brand is the native empty state before any plan is saved.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 0
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-create-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ec3ee20a559aa9cd451d5d5ded4dc4e77da5301596d79c622e0d8713c24077f4",
+    "alt": "Create a plan identifies the unsent editor for the intended fictional brand.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 2
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-type-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "77090cfb83eafeb9c16c67309d6e848b32ebc92a837f65b1168c2a5b253b97bc",
+    "alt": "Prepaid care bundle is the initial editor Plan type, not a saved catalog entry.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 3
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-read-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5c955079af1ae9538ac4659803fba04a8f004e6386769572072551d3a49e6838",
+    "alt": "Plan code is blank in the initial new-plan editor.",
+    "guide_features": [
+      "Inspect an empty self-pay plan catalog for the intended brand"
+    ],
+    "guide_steps": {
+      "Inspect an empty self-pay plan catalog for the intended brand": 0
+    },
+    "guide_phases": {
+      "Inspect an empty self-pay plan catalog for the intended brand": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2678d1c9531dc8de42b9e727f3d5087ed66891b3ba1639eb03b1ee63575f6420",
+    "alt": "The fictional plan code demo-care-bundle identifies this unsent bundle draft.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 1
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b4b1a42fca2ea2245ac45300db3a8b876ebfd1ff6d8e12f620e748dce149a124",
+    "alt": "Demo care bundle is the fictional name entered before review.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 0
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52f34a2815173a7238f4554b367dbbffd7e088930eed627248782c8ac02a4eab",
+    "alt": "The fictional 3000.50 PHP price is entered as a training value before any save or payment.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 2
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-service-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52fdc20ccea8d701a24ec44b905efd9312ff334afc935395eabe43bed3aa0904",
+    "alt": "Demo consultation is the eligible active PHP full-payment service selected for this draft.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 3
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-credits-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21f97247c6dc386b47fc74a02d840f9955304ce70932110c64ad6be982f9ea30",
+    "alt": "Two credits are entered for the one eligible service; no usable client credits are issued.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 0
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-prepare-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "98710a13fe06dff3d0a7142b38ecf66ad9c0960d0825a328941f1507dc13b967",
+    "alt": "The unsent bundle draft expires after 30 days.",
+    "guide_features": [
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity"
+    ],
+    "guide_steps": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": 0
+    },
+    "guide_phases": {
+      "Prepare an unsent prepaid bundle with an eligible service and credit quantity": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-service-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ff6a7362f6a3fdbdd8732b42980f695024deabbd70bf5d1ae0570848b2379970",
+    "alt": "Demo consultation is deliberately selected again in Eligible service 2 for the duplicate-service exercise.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 1
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-quantity-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "42cf3fbdfb6599d8bc00a7981baf40dbd06d246de238c05e46308a23a32bbc9f",
+    "alt": "One credit is entered on the repeated service row while the original has two.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 2
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "673cea8744dde3e0cea526adf97e1d9a41ddb129bedee96509cd7ec17c3353cb",
+    "alt": "Review plan requests local validation of the duplicate-service draft.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 3
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0857c0db17eeb7627f754bae88712455de5cfb92d4766e25c955dbcece0c6e8b",
+    "alt": "Choose each service only once is the native validation message; no save request is sent.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-remove-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73a6cb1276a78c27e794631aff18149f566d568d9569a55344cef490c69cedcf",
+    "alt": "Remove service 2 offers a correction to the unsent duplicate row.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-duplicate-original-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b4a190f27a30fa9388fe8edd98620ad9990a377cb92fd8622b22ffff9f9e6816",
+    "alt": "The original Demo consultation service row remains while the duplicate is corrected.",
+    "guide_features": [
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
+    ],
+    "guide_steps": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73a6cb1276a78c27e794631aff18149f566d568d9569a55344cef490c69cedcf",
+    "alt": "Remove service 2 removes the local duplicate row without deleting any saved plan or credit.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 1
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-service-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "27980bfcefa48df12c966dcab63038d566a5fc19959ae94debc3e14130f8ac00",
+    "alt": "Demo consultation remains as the single eligible service after removing the duplicate.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 2
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-credits-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "76a7e6b785189c2cf4214b300eef5c20a5f54bd3d1225d371e2aff65b1d94aa5",
+    "alt": "The original two-credit quantity remains after removing the second row.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 3
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e8f8fd9b7bba5930d446c199e3d3a5529582414e4c30707cb3c49839ba839f1d",
+    "alt": "Demo bundle review remains in the corrected local draft.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 0
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be22c4f5ea99603276dd5328df305fe5d16bf194d57cb0a336060d6e5ce5af73",
+    "alt": "Review plan is available for a fresh review of the corrected draft.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 0
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-remove-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8bf4a2b6660b2aa0c40923b5d521d255be7e52e5ff207fb940eba378dec96793",
+    "alt": "Demo care bundle remains in the corrected unsent editor.",
+    "guide_features": [
+      "Remove a duplicate prepaid service row while retaining the original draft"
+    ],
+    "guide_steps": {
+      "Remove a duplicate prepaid service row while retaining the original draft": 0
+    },
+    "guide_phases": {
+      "Remove a duplicate prepaid service row while retaining the original draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c27220102dca0a74997e584a55372177a6963814bb012d25663129a25fe2fc3a",
+    "alt": "Review plan terms identifies the frozen native prepaid review before confirmation.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 1
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e2dd49d4a0e9f60fc5804ce6b2e4b463ee84b795cbf783208ea4629d53c3950",
+    "alt": "The reviewed fictional name and demo-care-bundle code identify the intended plan.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 0
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9541092d1353af6ec9f8a0036360972c3d4164e91be3e0f916b750044d8b2bc1",
+    "alt": "The frozen review shows the fictional PHP 3000.50 price.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 0
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-service-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "96696866f408b21d976f6cfcbfef7d9bd51a02d4e6f18cbdee1235f97376a441",
+    "alt": "The frozen review lists Demo consultation with two prepaid credits.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 2
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ab0705e7a1266e33cbc2710eebf3e690e8dc62e765238f0be6744afdea0131f",
+    "alt": "Expires after 30 days confirms the reviewed bundle expiry.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 3
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-review-confirm-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a91969a482548bfc4eb24ae9efb06462e0de32fe4df775c4f770c67c5678fbf7",
+    "alt": "Confirm save is a separate decision from preparing the plan review.",
+    "guide_features": [
+      "Review frozen prepaid bundle terms before confirming a save"
+    ],
+    "guide_steps": {
+      "Review frozen prepaid bundle terms before confirming a save": 0
+    },
+    "guide_phases": {
+      "Review frozen prepaid bundle terms before confirming a save": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "661d881b8195b517f1af50b96c946c48e7fc830abc835aac21064c9fe44fc373",
+    "alt": "Return to editing closes the frozen review without submitting a save.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 1
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b4b1a42fca2ea2245ac45300db3a8b876ebfd1ff6d8e12f620e748dce149a124",
+    "alt": "The editable draft retains Demo care bundle after returning from review.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 2
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52f34a2815173a7238f4554b367dbbffd7e088930eed627248782c8ac02a4eab",
+    "alt": "The fictional price remains 3000.50 after returning to the unsent editor.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 0
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-credits-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21f97247c6dc386b47fc74a02d840f9955304ce70932110c64ad6be982f9ea30",
+    "alt": "Two service credits remain in the draft after returning from review.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 0
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "797657fba3aa5951aa26bbeb63ad8543b91cd5b9a21a9d9ee6f65900a65850c6",
+    "alt": "Demo bundle review remains as the local review reference after returning to editing.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 3
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-return-review-required-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "673cea8744dde3e0cea526adf97e1d9a41ddb129bedee96509cd7ec17c3353cb",
+    "alt": "Review plan is required again before a later confirmation can save the draft.",
+    "guide_features": [
+      "Return from a self-pay plan review to the retained unsent editor"
+    ],
+    "guide_steps": {
+      "Return from a self-pay plan review to the retained unsent editor": 0
+    },
+    "guide_phases": {
+      "Return from a self-pay plan review to the retained unsent editor": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c27220102dca0a74997e584a55372177a6963814bb012d25663129a25fe2fc3a",
+    "alt": "Review plan terms identifies the fresh review for the first intended bundle save.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 1
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a91969a482548bfc4eb24ae9efb06462e0de32fe4df775c4f770c67c5678fbf7",
+    "alt": "Confirm save submits the exact reviewed bundle terms for this fictional brand.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 2
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "009cacaf8576f1d5e6ff661228a500da81ec17e6aa46021a20e5e2522291179d",
+    "alt": "Reviewed plan saved is native feedback after the matching first bundle receipt.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "971c10be0239103fa80e85220939b2553da893afb787ecd9c6a0fe8889a2d040",
+    "alt": "Demo care bundle appears as a saved catalog card.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e11afb7351897c4b5a413e22795791736713351591c78af8b7b24e04c18f61d5",
+    "alt": "Active revision 1 identifies the first saved bundle version.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 3
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-save-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3ab2ff19b4b531fa65111aece6a80791bac941561900f6aceb03883fec07de53",
+    "alt": "The saved bundle card shows the fictional PHP price and two prepaid credits, not funded client credits.",
+    "guide_features": [
+      "Confirm and save a brand’s first reviewed prepaid bundle"
+    ],
+    "guide_steps": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": 0
+    },
+    "guide_phases": {
+      "Confirm and save a brand’s first reviewed prepaid bundle": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "308d9901008456a94f28947cf01112187c93ef072042fca7095bbdc8dad7c5d5",
+    "alt": "Demo care bundle revised replaces the name in the current bundle editor.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 1
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8fe9c3b60b91e489e1665c267e6e26950fe09368507c65a5ba39a847f7c54700",
+    "alt": "Fictional price 3500.50 is entered for the later bundle revision.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 2
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fefe6c5595c643284b97b69edc435e107313c4dfc9d3e79924a7e683291e06ca",
+    "alt": "Demo bundle revision identifies the fictional reason for the catalog change.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 0
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-reviewed-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "08eea4af93b69145c87cc0656bc05a176b0b47f2d33efe41a72d8eb62c237587",
+    "alt": "The later frozen review displays the changed fictional PHP price before confirmation.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 3
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-revision-two-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11af88a7069863b6fb74816cd65e0dae469ab8bb7391b8b471495bdfaf52bc86",
+    "alt": "Active revision 2 identifies the later saved bundle terms.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 0
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-edit-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d3e6ff1742016ed13e2d6d306f4197a207c11a264105ebd4b27c38a76f6fb23d",
+    "alt": "The later bundle card retains two prepaid credits with the changed fictional price.",
+    "guide_features": [
+      "Save a later prepaid bundle revision with a changed name and price"
+    ],
+    "guide_steps": {
+      "Save a later prepaid bundle revision with a changed name and price": 0
+    },
+    "guide_phases": {
+      "Save a later prepaid bundle revision with a changed name and price": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2b8c14eb4bb187c456e1fcbedb005fe4157faef17c5c68e644db2096c5654f6e",
+    "alt": "Late credit policy is the exact-plan-revision policy section, separate from catalog terms.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 0
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-default-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c06994c1bdb0ebd703b27d70514239e9756cfbfe73c0f6ddf05a2a087f99689",
+    "alt": "Current policy Restore credit is the initial policy-revision-zero display before any signed choice.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 1
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-phrase-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60468a21945f235b5aaad23b2ec9c54e4bee848e182b39c8a6a88ed74cd349a1",
+    "alt": "WRONG is deliberately entered instead of the exact required policy confirmation.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 2
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "403473bb86f8864327c031c35f732a2a9431ef5b7b7c9eba9eaf80da519d2eb6",
+    "alt": "Save late credit policy attempts the native editor’s confirmation validation.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 3
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5b8666e71ba35006ba7645d3e9e95fd499d0f0b782ad4e0ed5b8259af1cb1f3",
+    "alt": "Check the policy fields and confirmation is the native client-side guard; no policy request is sent.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 0
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-policyguard-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1192968471f6f8b8a53cceeb59f9969164ed0fe87f28b357693aec35f63e64f",
+    "alt": "Forfeit late client cancellations remains an unsent selection after the invalid confirmation.",
+    "guide_features": [
+      "Correct an invalid late-credit confirmation without saving a policy"
+    ],
+    "guide_steps": {
+      "Correct an invalid late-credit confirmation without saving a policy": 0
+    },
+    "guide_phases": {
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1192968471f6f8b8a53cceeb59f9969164ed0fe87f28b357693aec35f63e64f",
+    "alt": "Forfeit late client cancellations is selected for a signed policy on exact bundle plan revision 2.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 1
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6deb2ed73ef42a4070544bc94a480e28c61ca65af1c7177c6cd746704f9f1899",
+    "alt": "Demo late policy is the fictional review reference for the first signed policy.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78731898569a8a76640c34cb20137f1e0e93e8ac5ecfe4e55a10a4e4f13e31db",
+    "alt": "Synthetic plan learner matches the signed-in fictional account name for this signature exercise.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 2
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "26eb7e916381e3df9890b89dd14cc6ca06c4767c70e130dde4ba611b3da6d740",
+    "alt": "APPROVE LATE CREDIT POLICY is entered exactly for the reviewed fictional policy choice.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 3
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c56e09eb1f3f2a0bd12a17220d293412597c8c8bbde9ca312d8aeeca58891f4",
+    "alt": "Late credit policy saved is native feedback after the matching first policy receipt.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-forfeit-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c362c7834d188c7459fd0612e37a8de4d702900ab23ccf1bbefa7a5cab3a8597",
+    "alt": "Current policy Forfeit late client cancellations reflects signed policy revision 1 for bundle revision 2.",
+    "guide_features": [
+      "Record a signed late-client credit policy for an exact bundle revision"
+    ],
+    "guide_steps": {
+      "Record a signed late-client credit policy for an exact bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a signed late-client credit policy for an exact bundle revision": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6e7338630a9fe1a1f08290da7d7fe150d7226f1c2b02834e760612cf2f05023c",
+    "alt": "Restore credit is selected as the later signed policy choice for the same exact bundle revision.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 1
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4cf42fd7e615d299154367ebf69fb9831d98e6406409f57594d12138b4d43aad",
+    "alt": "Demo restore policy is a new fictional review reference for the later policy choice.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 2
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-name-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78731898569a8a76640c34cb20137f1e0e93e8ac5ecfe4e55a10a4e4f13e31db",
+    "alt": "The same synthetic account name is entered for the later policy signature.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "26eb7e916381e3df9890b89dd14cc6ca06c4767c70e130dde4ba611b3da6d740",
+    "alt": "The exact APPROVE LATE CREDIT POLICY phrase is entered for the later restore choice.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 3
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c56e09eb1f3f2a0bd12a17220d293412597c8c8bbde9ca312d8aeeca58891f4",
+    "alt": "Late credit policy saved is native feedback after the matching later policy receipt.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-restore-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50d58f31ceec55da85a0b7cc28ce4522f94542b0befe25dc5955dbb25f5267b2",
+    "alt": "Current policy Restore credit reflects signed policy revision 2 while revision 1 remains retained.",
+    "guide_features": [
+      "Record a later signed restore-credit choice for the same bundle revision"
+    ],
+    "guide_steps": {
+      "Record a later signed restore-credit choice for the same bundle revision": 0
+    },
+    "guide_phases": {
+      "Record a later signed restore-credit choice for the same bundle revision": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-type-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bbd3adb729fe89173af5bb7b08da6705b0c1e52649748052c1c81de42bc10d3e",
+    "alt": "Recurring membership selects the separate catalog plan type for the new fictional monthly example.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 1
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-cadence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "424400574b93b1bd530c1c986e8ef68c07b094a079bb7d7b93eaab3c0b0e255a",
+    "alt": "Monthly is selected as the fictional recurring membership cadence.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 0
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-calls-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad2903027151c2e94de30390226f412c180afa2f63e455197f411a71b5dc2c7e",
+    "alt": "Two monthly helpline calls are entered for the limited-call catalog term, not issued access.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 2
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c27220102dca0a74997e584a55372177a6963814bb012d25663129a25fe2fc3a",
+    "alt": "Review plan terms identifies the native recurring-membership review before its save.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 0
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-terms-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe24caa07238c0c5a2ae24046b54c5c783db1d2d12f6ae353e4653bbf710a166",
+    "alt": "The reviewed monthly membership shows 12.5 percent discount and two monthly check-ins.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 3
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-member-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7c7a892c3dd5ceb4986c34d3fa76f6984f83fdafbfe257253c57750d79f4694d",
+    "alt": "The saved fictional membership card shows PHP 500.25 and monthly cadence without a funded period.",
+    "guide_features": [
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Save a monthly membership with a limited helpline term and learning access": 0
+    },
+    "guide_phases": {
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b8ec47d11763a2a5059e721aa44551ff35372fe61ad8d3dc6303c74e46c6ebc6",
+    "alt": "Demo bundle retirement is the fictional reason entered for retiring the current bundle.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 1
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-review-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6bccdee75deace4d3c7033d973c04cf8f2b51ddabf8a7a9caaaafb978bc9651c",
+    "alt": "Review retirement opens the separate native retirement review.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 2
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae034a252fb6bacec29b4655286ecdcf4073f2786cd8d408a07f9655f4d5cb42",
+    "alt": "Review retirement identifies the intended catalog retirement decision before confirmation.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 0
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "48b6f632bcbad021fe6762ca0fd7e38e5574fc5cb84824815f6d76d10b12cedf",
+    "alt": "Confirm retirement submits the reviewed retirement for the exact current bundle.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 3
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a5af8d8390cf4f0d9b95030881a899c82376c87a2e39aafe3dbfa8f12cc6aac7",
+    "alt": "Plan retired is native feedback after the matching retirement receipt.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 0
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retire-state-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fd8a539ac151efd761fa4945476ea1f3cd945df473b620f0b7958b50fb2149ae",
+    "alt": "Retired revision 3 identifies the retained bundle’s later catalog state.",
+    "guide_features": [
+      "Retire a reviewed prepaid bundle while retaining its commercial history"
+    ],
+    "guide_steps": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": 0
+    },
+    "guide_phases": {
+      "Retire a reviewed prepaid bundle while retaining its commercial history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-bundle-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8210b5d35eba6f8cd9a36f97d759f19a5b0d7478af014a6ba5675b4c88723727",
+    "alt": "After browser reload Demo care bundle revised remains in the intended brand catalog.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 1
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-retired-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "19f3cae1e2a6480c1577a65aebc699dfaaf7f00ec96083eca9cc5e312ee9f135",
+    "alt": "After reload the bundle remains Retired revision 3 without a new save.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 2
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-bundle-terms-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bfd63ee9a0b8e9c0083e1017f336ae10932e3d96258dea26ba8a75da542f5cd1",
+    "alt": "The reloaded retired bundle keeps its latest fictional price and two-credit catalog terms.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 0
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-member-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "115522ab107d17f5897d9c47e0f2b92ce9db24437d35609ed77d3739f3ae5f9a",
+    "alt": "The separate Demo monthly membership remains in the reloaded catalog.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 0
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-member-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d10504f40d6472e12402a3390420d8a0c4ea231ac2d2d0b73b790063fd49a3ce",
+    "alt": "The reloaded monthly membership remains Active revision 1.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 3
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-self-pay-plans-retained-member-terms-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "362d4f2676a0b62ad40d3d9942e1854976e1497759056f21b5694f01e74dcb74",
+    "alt": "The active membership’s reloaded card retains its fictional PHP 500.25 price and monthly cadence.",
+    "guide_features": [
+      "Reload the self-pay catalog and distinguish retired and active plans"
+    ],
+    "guide_steps": {
+      "Reload the self-pay catalog and distinguish retired and active plans": 0
+    },
+    "guide_phases": {
+      "Reload the self-pay catalog and distinguish retired and active plans": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

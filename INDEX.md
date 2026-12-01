@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Self-Pay Plans
+- `/admin/configuration/self-pay-plans` — Empty catalog, prepaid draft/review, saved revisions, exact-revision late-credit choices, monthly membership and retirement ([Company Administrator Self-Pay Plans](personas/50-company-administrator-self-pay-plans.md)).
+
 ### Company Administrator Brand Programs
 - `/admin/brand-programs` — Draft validation, verification reload, frozen review, acknowledged publication and retained version history ([Company Administrator Brand Programs](personas/49-company-administrator-brand-programs.md)).
 
