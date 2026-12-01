@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Professional consultation queue review
+
+- Added five role-specific guides and 35 synthetic captures of ended and upcoming consultations. The review leaves both encounter records unchanged.
+- Added a finding about the appointment selector clipping timestamps in long labels. Coverage is 1,073 of 1,766 paths, with 693 pending.
+
 ## 2 December 2026: Neurologist, Lifestyle medicine, and Institutional counselor identity
 
 - Added 13 short guides and 41 reviewed images for native sign-in, passkey review and registration, and the tested authenticator paths.

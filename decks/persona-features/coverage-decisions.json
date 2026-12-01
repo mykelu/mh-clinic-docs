@@ -8257,6 +8257,101 @@
         "variant": "action"
       },
       "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5c164fa51fb003565076",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0f0e265282e825a60f6d",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "507d2c73bc2db028456a",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ea3e6c58cc12e178ba26",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bba8d624760a718a102f",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
     }
   ]
 }

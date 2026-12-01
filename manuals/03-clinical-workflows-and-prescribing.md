@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Psychiatrist Guide](../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-MAN-03` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-03` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ![Clinical Documentation, Safety Planning, RA 6675 Prescribing, and Specialty Tracks Overview](../assets/visuals/clinical-safety-and-coding.svg)
 
@@ -23,6 +23,18 @@
 ![Professional attestation queue listing a synthetic consultation ready to review and attest](../assets/screenshots/consultations-to-attest.png)
 
 *Synthetic clinician-training capture, November 2026. Attest completion only after the consultation actually took place.*
+
+### Checked consultation queue review
+
+Each synthetic account had two assigned visits in its own brand. The ended appointment appeared first, showed **Current outcome: not recorded**, and offered **Attest consultation served**. The upcoming appointment did not offer an available attestation. Reopening the queue returned to the ended visit without changing either encounter.
+
+Check the selected visit details for the full date and time. Long client and service labels can clip the timestamp in the **Appointment** selector. These examples show review using synthetic appointments and a demo service label.
+
+- [Coach](../decks/persona-features/1072-coach-review-ended-and-upcoming-consultations-before-attestation.md)
+- [Counselor](../decks/persona-features/1073-counselor-review-ended-and-upcoming-consultations-before-attestation.md)
+- [Psychologist](../decks/persona-features/1074-psychologist-review-ended-and-upcoming-consultations-before-attestation.md)
+- [Psychotherapist](../decks/persona-features/1075-psychotherapist-review-ended-and-upcoming-consultations-before-attestation.md)
+- [Psychiatrist](../decks/persona-features/1076-psychiatrist-review-ended-and-upcoming-consultations-before-attestation.md)
 
 ### Reviewing a note draft conflict
 
