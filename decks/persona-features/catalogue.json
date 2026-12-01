@@ -61110,6 +61110,509 @@
         "Run report",
         "Withheld for privacy"
       ]
+    },
+    {
+      "key": "company-admin-configuration-review-booking-channels",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/service-channel-policies",
+      "feature": "Review booking channels when the selected brand has no active services",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Service and booking channels",
+        "Select the company and brand",
+        "Read the service status"
+      ],
+      "steps": [
+        "In Clinical catalog & care pathways, choose Service and booking channels.",
+        "Open Company and brand and select the intended scope. The initial view shows Select company and brand.",
+        "The tested brand showed No active services are available for this brand. Select the brand again after a full browser reload."
+      ],
+      "result": "The selected synthetic brand showed no active services. Full browser reload cleared the selection. The same status returned after selecting the same brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company administrator workspace. Choose the brand whose services you administer.",
+      "ui_labels": [
+        "Service and booking channels"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-brand-wizard",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Review the starting template in the brand launch wizard",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Brand launch wizard",
+        "Check the company scope",
+        "Locate the template controls"
+      ],
+      "steps": [
+        "In Organization & brands, choose Brand launch wizard.",
+        "Read the Company selector before inspecting launch configuration.",
+        "Read Template and find Brand archetype. Reload the page to confirm the same starting view."
+      ],
+      "result": "The training company opened the Template step, which remained available after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator role. The demonstrated scope starts at Template before any brand publication.",
+      "ui_labels": [
+        "Brand launch wizard"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-learning-hub",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/learning-hub",
+      "feature": "Review an empty Learning Hub published library",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Learning hub",
+        "Find the publisher section",
+        "Check the published library"
+      ],
+      "steps": [
+        "In Organization & brands, choose Learning hub. The destination is Psychoeducation & Self-Reading Hub Publisher.",
+        "Locate Publish Guide / Homework Pack and read the publisher’s scope.",
+        "Look for the published library message for the selected brand. Reload to check the same scope."
+      ],
+      "result": "The training brand displayed that no articles had been published yet. The exercise covered viewing the library.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account for the authorized brand. Publisher content calls for completed clinical review.",
+      "ui_labels": [
+        "Learning hub",
+        "Psychoeducation & Self-Reading Hub Publisher"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-intake-forms",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/intake-forms",
+      "feature": "Review the separate intake and consent document controls",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Intake and consent documents",
+        "Check the brand workspace",
+        "Read the consent tab label"
+      ],
+      "steps": [
+        "In Clinical catalog & care pathways, choose Intake and consent documents.",
+        "Read the Brand workspace selector and the separate document guidance.",
+        "Find Consent form. The tested tab showed Not created before and after reloading the workspace."
+      ],
+      "result": "The workspace kept Intake form and Consent form as distinct document choices. The observed consent status was Not created.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access to the authorized brand. Intake answers and consent decisions have independent document versions.",
+      "ui_labels": [
+        "Intake and consent documents"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-formulary",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/formulary",
+      "feature": "Review the administrator’s formulary preparation workspace",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Prescription formulary",
+        "Confirm Brand catalog",
+        "Review the entry selector"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Prescription formulary. This administrator page is Prepare formulary entries.",
+        "Check which Brand catalog is selected before interpreting entries.",
+        "Look at Prepared entry and its Create a new entry starting option. Reload to confirm the same starting view."
+      ],
+      "result": "The administrator’s preparation workspace and new entry choice were visible before and after reload. This walkthrough covers the initial workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company administrator workspace to prepare local product and classification evidence for psychiatrist review.",
+      "ui_labels": [
+        "Prescription formulary",
+        "Prepare formulary entries"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-prescription-authority",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/prescription-authority",
+      "feature": "Review the ordinary prescription issuance policy section",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Prescription authority",
+        "Check Authority brand",
+        "Locate Ordinary issuance policy"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Prescription authority.",
+        "Read the selected Authority brand before reviewing rules.",
+        "Find the Ordinary issuance policy section. Read the authority scope and reload the workspace."
+      ],
+      "result": "Ordinary issuance policy remained visible for the checked brand after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access to an authorized brand. The workspace records brand-specific authorization.",
+      "ui_labels": [
+        "Prescription authority"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-neuro-diagnostics",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/neuro-diagnostics",
+      "feature": "Review the neurological diagnostic order set entry screen",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Diagnostic order sets",
+        "Locate the Brand selector",
+        "Locate Open order set"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Diagnostic order sets. The destination is Neurological diagnostic order sets.",
+        "The entry view starts with Select a brand. Identify the intended brand before opening its order set.",
+        "Find Open order set as the next control. Reload to verify the same entry screen."
+      ],
+      "result": "The native entry form showed the Brand selector and Open order set. This check ended at the selection screen.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access. Order sets apply to eligible clinicians within the selected brand.",
+      "ui_labels": [
+        "Diagnostic order sets",
+        "Neurological diagnostic order sets"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-prepaid-delivery",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/prepaid-delivery",
+      "feature": "Review an empty prepaid Accounting delivery history",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Prepaid Accounting delivery",
+        "Select the delivery brand",
+        "Check delivery history"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Prepaid Accounting delivery.",
+        "Select the intended scope in Brand for Accounting delivery.",
+        "Read the page for the selected brand. After reloading, select the same brand and check again."
+      ],
+      "result": "The selected scope showed No prepaid Accounting events on this page. when first loaded and after reselecting the brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account for the authorized billing brand. This history tracks bundle and fee delivery events.",
+      "ui_labels": [
+        "Prepaid Accounting delivery"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-statutory-sales-register",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/statutory-sales/register",
+      "feature": "Review the statutory sales register filter screen",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Statutory sales register",
+        "Locate the Branch selector",
+        "Locate Review invoices"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Statutory sales register.",
+        "Find Choose a branch. The invoice date range and optional statutory benefit are separate filters.",
+        "Find Review invoices. This walkthrough ends at the filter screen before a query."
+      ],
+      "result": "The register continued to show the branch selector and Review invoices control after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access. The register uses a branch and invoice date range to review recorded amounts and reversals.",
+      "ui_labels": [
+        "Statutory sales register"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-subscription",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/subscription",
+      "feature": "Review monthly usage and access configuration",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Subscription and capacity",
+        "Locate Monthly usage",
+        "Read the access configuration status"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Subscription and capacity.",
+        "Find Monthly usage in your company’s section. Values are scoped to that company.",
+        "Review the status statement above Monthly usage. Confirm it again after reload."
+      ],
+      "result": "The tested company showed This company is using its existing access configuration. and displayed the Monthly usage section.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access for the company whose usage and capacity you need to review.",
+      "ui_labels": [
+        "Subscription and capacity"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-no-show-grace",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/encounter-policies",
+      "feature": "Review the no-show grace settings and policy history",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Attendance policies",
+        "Check Policy brand",
+        "Locate Policy history"
+      ],
+      "steps": [
+        "In Policy control center & audit, choose Attendance policies. The destination is No-show grace settings.",
+        "Identify the brand whose policy you intend to review. The page explains that the default is 15 minutes from scheduled start.",
+        "Read the page’s versioning guidance and locate Policy history. Reload to check the same section."
+      ],
+      "result": "The verified workspace showed Policy history for the selected scope. The exercise reviewed the current page.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access. The instructions describe the release default and manual recording.",
+      "ui_labels": [
+        "Attendance policies",
+        "No-show grace settings"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-compliance-exports",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/compliance-exports",
+      "feature": "Review compliance exports when no patient requests are listed",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Compliance exports",
+        "Locate Tenant trust packs",
+        "Check Patient record requests"
+      ],
+      "steps": [
+        "In Policy control center & audit, choose Compliance exports.",
+        "Read Tenant trust packs. This section describes consent publication history and wording fingerprints.",
+        "Read the patient requests section and confirm the empty state after reloading."
+      ],
+      "result": "The tested workspace showed No patient requests are available for this branch. before and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access to the scoped compliance workspace. The synthetic training case has no patient requests in the displayed branch.",
+      "ui_labels": [
+        "Compliance exports"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-roles-access",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/user-access",
+      "feature": "Review the administration roles and access guide",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Roles and access guide",
+        "Read the separate grant guidance",
+        "Confirm the client and staff distinction"
+      ],
+      "steps": [
+        "In Workforce & readiness, choose Roles and access guide. The destination is Roles and access.",
+        "Find Keep grants separate and scoped. Review the guidance before choosing a role-specific grant screen.",
+        "The page explains that a client claim never grants staff access. Reload to check the guidance remains visible."
+      ],
+      "result": "The native guide kept separate role grant boundaries and client-claim guidance visible before and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company administrator workspace to identify the person’s relationship to the clinic before selecting a grant workflow.",
+      "ui_labels": [
+        "Roles and access guide",
+        "Roles and access"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-notification-senders",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/notification-senders",
+      "feature": "Review the Google Workspace sender status",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Notification sender",
+        "Locate Google Workspace sender",
+        "Refresh the sender status"
+      ],
+      "steps": [
+        "In Policy control center & audit, choose Notification sender.",
+        "Find Google Workspace sender. Read the sender’s current availability information.",
+        "Select Refresh status and read the message for the current company scope."
+      ],
+      "result": "The synthetic QA workspace showed the same message before and after Refresh status. Sender setup is unavailable. Ask the technical operator to check the private service configuration.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account. The workspace describes the approved company email sender connection.",
+      "ui_labels": [
+        "Notification sender"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-headache-instruments",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/headache-instruments",
+      "feature": "Review the administrator headache score capture preparation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Headache score capture",
+        "Select the brand",
+        "Read the Instrument selector"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Headache score capture. The destination is Prepare headache score capture.",
+        "Choose the intended Brand and wait for the scoped workspace to load.",
+        "Find Instrument and its initial choice. Reload and select the same brand again."
+      ],
+      "result": "Instrument showed Choose an instrument after selecting the test brand and after selecting it again following reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator authority for an authorized brand. A credentialed neurologist has the separate instrument review path.",
+      "ui_labels": [
+        "Headache score capture",
+        "Prepare headache score capture"
+      ]
+    },
+    {
+      "key": "company-admin-configuration-review-nutrition-medication-rules",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/nutrition-medication-rules",
+      "feature": "Review the administrator nutrition medication rule preparation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Nutrition medication rules",
+        "Select the brand",
+        "Read the Rule selector"
+      ],
+      "steps": [
+        "In Configuration and permissions, choose Nutrition medication rules. The destination is Prepare nutrition medication rules.",
+        "Choose an authorized Brand to load the rules for that scope.",
+        "Find the Rule options and the initial selection. Reload and select the same brand again."
+      ],
+      "result": "Rule showed Create a new rule after selecting the test brand and after selecting it again following reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator scope for the brand. Preparing a rule initiates a separate credentialed review workflow.",
+      "ui_labels": [
+        "Nutrition medication rules",
+        "Prepare nutrition medication rules"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Company administrator configuration entry points
+
+- Added 16 guides and 102 native synthetic screenshots for verified Company administrator entry and review states.
+- Coverage is 1,200 of 1,785 checked paths, with 585 pending.
+
 ## 2 December 2026: Company administrator workspaces
 
 - Added 13 company administrator guides and 77 reviewed synthetic images covering operational workspaces, timer scope and consultation follow-up reporting.

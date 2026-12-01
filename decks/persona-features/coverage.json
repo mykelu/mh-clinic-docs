@@ -27232,29 +27232,372 @@
     "exported": true
   },
   {
-    "plan_key": "a08eda6a2bc59a8dae1a",
-    "id": null,
+    "plan_key": "33be3df39fe7104d51f1",
+    "id": "MHD-DCK-1188",
     "persona": "company-administrator",
     "persona_name": "Company administrator",
     "application": "Clinic",
     "area": "Administration and configuration",
-    "feature": "Brand launch wizard",
-    "route": "/admin/brands/new-wizard",
+    "feature": "Review booking channels when the selected brand has no active services",
+    "route": "/admin/service-channel-policies",
     "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1188-company-administrator-review-booking-channels-when-the-selected-brand-has-no-active-services.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "2b0a666c29d758f0ffad",
+    "id": "MHD-DCK-1189",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the starting template in the brand launch wizard",
+    "route": "/admin/brands/new-wizard",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1189-company-administrator-review-the-starting-template-in-the-brand-launch-wizard.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "67be3dec34ffd4c8018b",
+    "id": "MHD-DCK-1190",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review an empty Learning Hub published library",
+    "route": "/admin/learning-hub",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1190-company-administrator-review-an-empty-learning-hub-published-library.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a1c130ea75cd21d802b2",
+    "id": "MHD-DCK-1191",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the separate intake and consent document controls",
+    "route": "/admin/intake-forms",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1191-company-administrator-review-the-separate-intake-and-consent-document-controls.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a6ecf994205b97a9e1fd",
+    "id": "MHD-DCK-1192",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the administrator’s formulary preparation workspace",
+    "route": "/admin/configuration/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1192-company-administrator-review-the-administrator-s-formulary-preparation-workspace.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a07042a7dff181890a87",
+    "id": "MHD-DCK-1193",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the ordinary prescription issuance policy section",
+    "route": "/admin/configuration/prescription-authority",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1193-company-administrator-review-the-ordinary-prescription-issuance-policy-section.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2ab52a0dd94c9b9fddb3",
+    "id": "MHD-DCK-1194",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the neurological diagnostic order set entry screen",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1194-company-administrator-review-the-neurological-diagnostic-order-set-entry-screen.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "423d53458f2133f537dc",
+    "id": "MHD-DCK-1195",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review an empty prepaid Accounting delivery history",
+    "route": "/admin/configuration/prepaid-delivery",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1195-company-administrator-review-an-empty-prepaid-accounting-delivery-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dbd8ae7afe9ab090d197",
+    "id": "MHD-DCK-1196",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the statutory sales register filter screen",
+    "route": "/admin/configuration/statutory-sales/register",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1196-company-administrator-review-the-statutory-sales-register-filter-screen.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "760ee5b660c36376f401",
+    "id": "MHD-DCK-1197",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review monthly usage and access configuration",
+    "route": "/admin/configuration/subscription",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1197-company-administrator-review-monthly-usage-and-access-configuration.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5a4e7df526a03aa20f4b",
+    "id": "MHD-DCK-1198",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the no-show grace settings and policy history",
+    "route": "/admin/encounter-policies",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1198-company-administrator-review-the-no-show-grace-settings-and-policy-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1cccb50445c50ffcb0c7",
+    "id": "MHD-DCK-1199",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review compliance exports when no patient requests are listed",
+    "route": "/admin/compliance-exports",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1199-company-administrator-review-compliance-exports-when-no-patient-requests-are-listed.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b1e2bf8b1eba9fafc294",
+    "id": "MHD-DCK-1200",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the administration roles and access guide",
+    "route": "/admin/user-access",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1200-company-administrator-review-the-administration-roles-and-access-guide.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "54e6e46074772b93e2c0",
+    "id": "MHD-DCK-1201",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the Google Workspace sender status",
+    "route": "/admin/notification-senders",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1201-company-administrator-review-the-google-workspace-sender-status.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a49e81021e581936931f",
+    "id": "MHD-DCK-1202",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the administrator headache score capture preparation",
+    "route": "/admin/configuration/headache-instruments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1202-company-administrator-review-the-administrator-headache-score-capture-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6923cd1483a6df4ef24e",
+    "id": "MHD-DCK-1203",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the administrator nutrition medication rule preparation",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1203-company-administrator-review-the-administrator-nutrition-medication-rule-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "4970190dc75a89c0846b",
@@ -27292,31 +27635,6 @@
     "area": "Administration and configuration",
     "feature": "Review company oversight grants",
     "route": "/admin/company-oversight",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "83e68a9e7aba7077e1b8",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Compliance exports",
-    "route": "/admin/compliance-exports",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -27413,31 +27731,6 @@
     "exported": false
   },
   {
-    "plan_key": "acd8add4f9a33d161514",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review formulary entries",
-    "route": "/admin/configuration/formulary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6166841a17512e3048e8",
     "id": null,
     "persona": "company-administrator",
@@ -27480,31 +27773,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b2b19d7d7bbff924f441",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review headache score capture",
-    "route": "/admin/configuration/headache-instruments",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -27571,31 +27839,6 @@
     "exported": false
   },
   {
-    "plan_key": "7569d7771f18c6716d40",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Neurological diagnostic order sets",
-    "route": "/admin/configuration/neuro-diagnostics",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "bd45dfa02fd70ebcc6d8",
     "id": null,
     "persona": "company-administrator",
@@ -27638,31 +27881,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "abf08882066f8bdecd7b",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review nutrition medication rules",
-    "route": "/admin/configuration/nutrition-medication-rules",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -27808,31 +28026,6 @@
     "exported": false
   },
   {
-    "plan_key": "a4131f654a7d04402dd5",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Prepaid Accounting delivery",
-    "route": "/admin/configuration/prepaid-delivery",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "82b089cbbd8c0b83fd24",
     "id": null,
     "persona": "company-administrator",
@@ -27848,31 +28041,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "81997f2e3bfc372db4dc",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Prescription authority",
-    "route": "/admin/configuration/prescription-authority",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -28018,31 +28186,6 @@
     "exported": false
   },
   {
-    "plan_key": "106232dec28b7dd709c5",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Statutory sales register",
-    "route": "/admin/configuration/statutory-sales/register",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "191c132eaf6a501489c4",
     "id": null,
     "persona": "company-administrator",
@@ -28058,31 +28201,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9f0a8c6a174c8172481c",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Subscription and capacity",
-    "route": "/admin/configuration/subscription",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -28164,31 +28282,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "419e492d5bc7153e58ab",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "No-show grace settings",
-    "route": "/admin/encounter-policies",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -28750,31 +28843,6 @@
     "exported": false
   },
   {
-    "plan_key": "47452b0c37a44a3dbc0e",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Intake and consent documents",
-    "route": "/admin/intake-forms",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "5f253b1a9b583e3a11c3",
     "id": null,
     "persona": "company-administrator",
@@ -28835,31 +28903,6 @@
     "area": "Administration and configuration",
     "feature": "Explore our brands",
     "route": "/admin/landing-pages/preview/[pageId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a9c45ac81059d191664f",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Psychoeducation & Self-Reading Hub Publisher",
-    "route": "/admin/learning-hub",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -28944,31 +28987,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fc6e0e1d0507b345f8ec",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Notification sender",
-    "route": "/admin/notification-senders",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -29399,31 +29417,6 @@
     "exported": false
   },
   {
-    "plan_key": "eded085ba1bd15350147",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Service and booking channels",
-    "route": "/admin/service-channel-policies",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c1f680d962079de56b7a",
     "id": null,
     "persona": "company-administrator",
@@ -29615,31 +29608,6 @@
     "area": "Administration and configuration",
     "feature": "Sandbox training",
     "route": "/admin/training",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3d68bfc261501c0994de",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Roles and access",
-    "route": "/admin/user-access",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

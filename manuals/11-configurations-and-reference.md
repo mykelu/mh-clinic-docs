@@ -36,6 +36,35 @@ The consultation follow-up report uses first-consultation months in Manila time.
 
 Four tested menu labels use shorter or different wording than their destination titles. [HMO service mapping menu](../assets/screenshots/short-guides/company-admin-operational-review-service-mapping-menu-2026-12-02.png) · [Contract service mapping heading](../assets/screenshots/short-guides/company-admin-operational-review-service-mapping-heading-2026-12-02.png) · [Risk response configuration menu](../assets/screenshots/short-guides/company-admin-operational-review-risk-policy-menu-2026-12-02.png) · [Assessment response policy and team heading](../assets/screenshots/short-guides/company-admin-operational-review-risk-policy-heading-2026-12-02.png).
 
+### Checked company administrator configuration front doors
+
+These GCP walkthroughs follow the administration links with a synthetic company-scoped administrator. Each guide identifies the tested entry, required selection or visible result. The checked paths had zero business writes.
+
+- [Review booking channels when the selected brand has no active services](../decks/persona-features/1188-company-administrator-review-booking-channels-when-the-selected-brand-has-no-active-services.md)
+- [Review the starting template in the brand launch wizard](../decks/persona-features/1189-company-administrator-review-the-starting-template-in-the-brand-launch-wizard.md)
+- [Review an empty Learning Hub published library](../decks/persona-features/1190-company-administrator-review-an-empty-learning-hub-published-library.md)
+- [Review the separate intake and consent document controls](../decks/persona-features/1191-company-administrator-review-the-separate-intake-and-consent-document-controls.md)
+- [Review the administrator’s formulary preparation workspace](../decks/persona-features/1192-company-administrator-review-the-administrator-s-formulary-preparation-workspace.md)
+- [Review the ordinary prescription issuance policy section](../decks/persona-features/1193-company-administrator-review-the-ordinary-prescription-issuance-policy-section.md)
+- [Review the neurological diagnostic order set entry screen](../decks/persona-features/1194-company-administrator-review-the-neurological-diagnostic-order-set-entry-screen.md)
+- [Review an empty prepaid Accounting delivery history](../decks/persona-features/1195-company-administrator-review-an-empty-prepaid-accounting-delivery-history.md)
+- [Review the statutory sales register filter screen](../decks/persona-features/1196-company-administrator-review-the-statutory-sales-register-filter-screen.md)
+- [Review monthly usage and access configuration](../decks/persona-features/1197-company-administrator-review-monthly-usage-and-access-configuration.md)
+- [Review the no-show grace settings and policy history](../decks/persona-features/1198-company-administrator-review-the-no-show-grace-settings-and-policy-history.md)
+- [Review compliance exports when no patient requests are listed](../decks/persona-features/1199-company-administrator-review-compliance-exports-when-no-patient-requests-are-listed.md)
+- [Review the administration roles and access guide](../decks/persona-features/1200-company-administrator-review-the-administration-roles-and-access-guide.md)
+- [Review the Google Workspace sender status](../decks/persona-features/1201-company-administrator-review-the-google-workspace-sender-status.md)
+- [Review the administrator headache score capture preparation](../decks/persona-features/1202-company-administrator-review-the-administrator-headache-score-capture-preparation.md)
+- [Review the administrator nutrition medication rule preparation](../decks/persona-features/1203-company-administrator-review-the-administrator-nutrition-medication-rule-preparation.md)
+
+In Service and booking channels, choose the brand before checking the service area. The selected scope reset after a full reload. [Initial selector](../assets/screenshots/short-guides/company-admin-booking-channels-review-booking-channels-brand-before-selection-2026-12-02.png) · [Authorized brand selected](../assets/screenshots/short-guides/company-admin-booking-channels-review-booking-channels-brand-selected-2026-12-02.png) · [Empty result after reselection](../assets/screenshots/short-guides/company-admin-booking-channels-review-booking-channels-reloaded-2026-12-02.png).
+
+The administrator prepares the formulary, neurological instrument and nutrition medication rule evidence. Credentialed review is a separate stage. [Formulary preparation](../assets/screenshots/short-guides/company-admin-configuration-review-formulary-heading-2026-12-02.png) · [Headache preparation](../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-heading-2026-12-02.png) · [Nutrition rules preparation](../assets/screenshots/short-guides/company-admin-configuration-review-retake-nutrition-medication-rules-heading-2026-12-02.png).
+
+In the checked statutory sales register entry state, the branch prompt is visible and Review invoices is inactive before scope selection. [Branch selector](../assets/screenshots/short-guides/company-admin-configuration-review-statutory-sales-register-control-2026-12-02.png) · [Initial review control](../assets/screenshots/short-guides/company-admin-configuration-review-statutory-sales-register-result-2026-12-02.png).
+
+The isolated GCP Notification sender workspace displayed its unavailable message after Refresh status. [Refresh status](../assets/screenshots/short-guides/company-admin-notification-sender-review-notification-senders-refresh-2026-12-02.png) · [Sender status after refresh](../assets/screenshots/short-guides/company-admin-notification-sender-review-notification-senders-reloaded-2026-12-02.png).
+
 ### 1.1 Policy & Governance Configurations
 | Sub-Module | Route | Purpose |
 | :--- | :--- | :--- |

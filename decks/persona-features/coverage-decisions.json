@@ -10100,6 +10100,310 @@
         "variant": "action"
       },
       "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "eded085ba1bd15350147",
+          "route": "/admin/service-channel-policies",
+          "feature": "Service and booking channels",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/service-channel-policies",
+        "feature": "Review booking channels when the selected brand has no active services",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a08eda6a2bc59a8dae1a",
+          "route": "/admin/brands/new-wizard",
+          "feature": "Brand launch wizard",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/brands/new-wizard",
+        "feature": "Review the starting template in the brand launch wizard",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a9c45ac81059d191664f",
+          "route": "/admin/learning-hub",
+          "feature": "Psychoeducation & Self-Reading Hub Publisher",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/learning-hub",
+        "feature": "Review an empty Learning Hub published library",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "47452b0c37a44a3dbc0e",
+          "route": "/admin/intake-forms",
+          "feature": "Intake and consent documents",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/intake-forms",
+        "feature": "Review the separate intake and consent document controls",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "acd8add4f9a33d161514",
+          "route": "/admin/configuration/formulary",
+          "feature": "Review formulary entries",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/formulary",
+        "feature": "Review the administrator’s formulary preparation workspace",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "81997f2e3bfc372db4dc",
+          "route": "/admin/configuration/prescription-authority",
+          "feature": "Prescription authority",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/prescription-authority",
+        "feature": "Review the ordinary prescription issuance policy section",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7569d7771f18c6716d40",
+          "route": "/admin/configuration/neuro-diagnostics",
+          "feature": "Neurological diagnostic order sets",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/neuro-diagnostics",
+        "feature": "Review the neurological diagnostic order set entry screen",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a4131f654a7d04402dd5",
+          "route": "/admin/configuration/prepaid-delivery",
+          "feature": "Prepaid Accounting delivery",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/prepaid-delivery",
+        "feature": "Review an empty prepaid Accounting delivery history",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "106232dec28b7dd709c5",
+          "route": "/admin/configuration/statutory-sales/register",
+          "feature": "Statutory sales register",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/statutory-sales/register",
+        "feature": "Review the statutory sales register filter screen",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9f0a8c6a174c8172481c",
+          "route": "/admin/configuration/subscription",
+          "feature": "Subscription and capacity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/subscription",
+        "feature": "Review monthly usage and access configuration",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "419e492d5bc7153e58ab",
+          "route": "/admin/encounter-policies",
+          "feature": "No-show grace settings",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/encounter-policies",
+        "feature": "Review the no-show grace settings and policy history",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "83e68a9e7aba7077e1b8",
+          "route": "/admin/compliance-exports",
+          "feature": "Compliance exports",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/compliance-exports",
+        "feature": "Review compliance exports when no patient requests are listed",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3d68bfc261501c0994de",
+          "route": "/admin/user-access",
+          "feature": "Roles and access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/user-access",
+        "feature": "Review the administration roles and access guide",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fc6e0e1d0507b345f8ec",
+          "route": "/admin/notification-senders",
+          "feature": "Notification sender",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/notification-senders",
+        "feature": "Review the Google Workspace sender status",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b2b19d7d7bbff924f441",
+          "route": "/admin/configuration/headache-instruments",
+          "feature": "Review headache score capture",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/headache-instruments",
+        "feature": "Review the administrator headache score capture preparation",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "abf08882066f8bdecd7b",
+          "route": "/admin/configuration/nutrition-medication-rules",
+          "feature": "Review nutrition medication rules",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/nutrition-medication-rules",
+        "feature": "Review the administrator nutrition medication rule preparation",
+        "variant": "review"
+      },
+      "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
     }
   ]
 }

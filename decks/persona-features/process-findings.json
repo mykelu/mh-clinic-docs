@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 601 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 585 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -911,6 +911,46 @@
       "impact": "Staff looking for records retention can open a follow-up analytics report and mistake the workflow for an archival control.",
       "suggested_next_action": "Review related orientation material for the same wording. Use the report’s 30-day return definition and locate records retention separately in approved governance material.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths"
+    },
+    {
+      "id": "F-092",
+      "category": "Booking channel review loses its selected brand on a full reload",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "The tested administrator selected a company and brand and saw the empty service result. A full browser reload returned to Select company and brand. Choosing the same scope again reopened the same empty result.",
+      "impact": "After a refresh, the administrator needs to repeat the scope selection before deciding whether the brand has available services.",
+      "suggested_next_action": "Consider retaining the validated company and brand in the URL or restoring the last permitted read scope. Keep scope visible and revalidate access before loading it.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
+    },
+    {
+      "id": "F-093",
+      "category": "Three administrator configuration paths need explicit preparation wording",
+      "status": "Documentation corrected · Documentation",
+      "priority": "Low",
+      "observed": "The guide plan used review wording for formulary entries, headache score capture and nutrition medication rules. The native Company administrator headings say Prepare. Their scope text identifies a separate credentialed review.",
+      "impact": "Training that simply says review can blur who prepares evidence and who signs off an item.",
+      "suggested_next_action": "Keep preparation and credentialed clinical review distinct in the guide index and release training. Check cross-role handovers for the same wording.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
+    },
+    {
+      "id": "F-094",
+      "category": "The statutory register starts with Review invoices inactive until a branch is selected",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "The native register showed Choose a branch and an inactive Review invoices button in the tested entry state. The page says the register is scoped by branch and date range.",
+      "impact": "A first-time administrator may miss the requirement if they scroll directly to the disabled control.",
+      "suggested_next_action": "Include Choose a branch beside the inactive action or add an inline message that explains the branch requirement.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
+    },
+    {
+      "id": "F-095",
+      "category": "The isolated QA sender service is unavailable",
+      "status": "QA limitation · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "The Company administrator opened Notification sender and saw Sender setup is unavailable. Ask the technical operator to check the private service configuration. Refresh status returned HTTP 503 with the same message.",
+      "impact": "The unavailable state is documented. The capture session could not demonstrate a configured mailbox, connection or reconnection.",
+      "suggested_next_action": "Provide a dedicated QA sender configuration and an authorized synthetic mailbox. Exercise the connection, reauthorization and disconnect states in that environment.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
     }
   ]
 }
