@@ -36,6 +36,8 @@ Check the selected visit details for the full date and time. Long client and ser
 - [Psychotherapist](../decks/persona-features/1075-psychotherapist-review-ended-and-upcoming-consultations-before-attestation.md)
 - [Psychiatrist](../decks/persona-features/1076-psychiatrist-review-ended-and-upcoming-consultations-before-attestation.md)
 
+- [Institutional counselor](../decks/persona-features/1077-ihc-professional-review-ended-and-upcoming-consultations-before-attestation.md)
+
 ### Reviewing a note draft conflict
 
 ![Current appointment note showing a draft conflict and a disabled Save current changes button](../assets/screenshots/soap-draft-conflict.png)

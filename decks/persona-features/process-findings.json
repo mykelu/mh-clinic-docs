@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 693 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 692 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -687,7 +687,7 @@
       "category": "Long appointment labels hide the visit time in the selector",
       "status": "Observed · Design and Solutions",
       "priority": "Medium",
-      "observed": "At a 900-pixel desktop viewport, the Appointment selector clipped the timestamp when the synthetic client and service labels were long. The selected visit details still showed the complete date and time.",
+      "observed": "At a 900-pixel desktop viewport, the Appointment selector clipped the timestamp when the synthetic client and service labels were long. The selected visit details still showed the complete date and time. The Institutional counselor run also reproduced the clipping with a consultation-review service label.",
       "impact": "A user looking at the selector alone could mistake one visit for another before attestation.",
       "suggested_next_action": "Keep the appointment date and time visible in long labels or beside the selector. Verify keyboard and narrow-screen behavior. The guide points users to the full timestamp in the selected visit details.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review"

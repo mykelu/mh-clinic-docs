@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1073 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1074 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15023,6 +15023,20 @@
       "walkthrough_steps": "Open Consultations to attest. Visits whose scheduled time has ended and still need attestation appear first. | Use the Appointment selector. Confirm the full date and time in the selected visit details. The ended example shows Booking: confirmed and Current outcome: not recorded. Attest consultation served is available. | Select the upcoming appointment to compare. It is unavailable for attestation. Return to the ended appointment and reload to check the default selection.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1076-psychiatrist-review-ended-and-upcoming-consultations-before-attestation.md"
+    },
+    {
+      "key": "encounter-queue-1077",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review ended and upcoming consultations before attestation",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic Institutional counselor has an ended and an upcoming appointment in the assigned brand. The screenshots show a demo service label. This guide covers queue review.",
+      "checked_expected_result": "The ended consultation appeared first and remained the default after reload. Reviewing the queue left both visit records and the recorded outcomes unchanged.",
+      "walkthrough_steps": "Open Consultations to attest. Visits whose scheduled time has ended and still need attestation appear first. | Use the Appointment selector. Confirm the full date and time in the selected visit details. The ended example shows Booking: confirmed and Current outcome: not recorded. Attest consultation served is available. | Select the upcoming appointment to compare. It is unavailable for attestation. Return to the ended appointment and reload to check the default selection.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1077-ihc-professional-review-ended-and-upcoming-consultations-before-attestation.md"
     }
   ]
 }

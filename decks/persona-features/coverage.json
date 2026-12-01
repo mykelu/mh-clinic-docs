@@ -24679,6 +24679,29 @@
     "exported": true
   },
   {
+    "plan_key": "89b4c6771967b825386b",
+    "id": "MHD-DCK-1077",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review ended and upcoming consultations before attestation",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1077-ihc-professional-review-ended-and-upcoming-consultations-before-attestation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -34435,31 +34458,6 @@
     "area": "Professional and clinical work",
     "feature": "Client clinical history",
     "route": "/professional/clients",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ac26e3317f9b3a34349d",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Consultations to attest",
-    "route": "/professional/encounters",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

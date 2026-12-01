@@ -8352,6 +8352,25 @@
         "variant": "review"
       },
       "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ac26e3317f9b3a34349d",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review ended and upcoming consultations before attestation",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
     }
   ]
 }

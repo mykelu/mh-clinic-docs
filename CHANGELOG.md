@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Consultation queue by professional scope
+
+- Added 1 role-specific queue guides and 7 synthetic captures. The separate institutional run reproduced the timestamp clipping.
+- Coverage is 1,074 of 1,766 paths, with 692 pending.
+
 ## 2 December 2026: Professional consultation queue review
 
 - Added five role-specific guides and 35 synthetic captures of ended and upcoming consultations. The review leaves both encounter records unchanged.

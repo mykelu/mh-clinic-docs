@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,073 / 1,766 checked task paths (60.8%)**, 4,594 reviewed images and 693 pending Clinic candidates. Use the [1,073-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,074 / 1,766 checked task paths (60.8%)**, 4,601 reviewed images and 692 pending Clinic candidates. Use the [1,074-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -310,7 +310,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 693 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 692 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -910,7 +910,7 @@ Suggested next action. Keep supplementary verification captures outside the walk
 
 **Long appointment labels hide the visit time in the selector** · Observed · Design and Solutions. Suggested priority Medium.
 
-Observed. At a 900-pixel desktop viewport, the Appointment selector clipped the timestamp when the synthetic client and service labels were long. The selected visit details still showed the complete date and time.
+Observed. At a 900-pixel desktop viewport, the Appointment selector clipped the timestamp when the synthetic client and service labels were long. The selected visit details still showed the complete date and time. The Institutional counselor run also reproduced the clipping with a consultation-review service label.
 
 Reader or process impact. A user looking at the selector alone could mistake one visit for another before attestation.
 

@@ -57375,6 +57375,41 @@
         "Current outcome: not recorded",
         "Attest consultation served"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1077",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review ended and upcoming consultations before attestation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consultation queue",
+        "Check the ended consultation",
+        "Compare the upcoming consultation"
+      ],
+      "steps": [
+        "Open Consultations to attest. Visits whose scheduled time has ended and still need attestation appear first.",
+        "Use the Appointment selector. Confirm the full date and time in the selected visit details. The ended example shows Booking: confirmed and Current outcome: not recorded. Attest consultation served is available.",
+        "Select the upcoming appointment to compare. It is unavailable for attestation. Return to the ended appointment and reload to check the default selection."
+      ],
+      "result": "The ended consultation appeared first and remained the default after reload. Reviewing the queue left both visit records and the recorded outcomes unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic Institutional counselor has an ended and an upcoming appointment in the assigned brand. The screenshots show a demo service label. This guide covers queue review.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Appointment",
+        "Booking: confirmed",
+        "Current outcome: not recorded",
+        "Attest consultation served"
+      ]
     }
   ],
   "revised": "2 December 2026"

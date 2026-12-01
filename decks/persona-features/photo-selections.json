@@ -131441,5 +131441,201 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "594e2127e9ceffbf00c687a05de423a19d561faf6e2f8b2594b4f0cc02a94e2c",
+    "alt": "Consultations to attest heading.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 0
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-order-explained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "934271291e8ff25f6b00d615d9b44e69161f756f375ec37bcf0f5edc27c44087",
+    "alt": "The queue explains that ended visits awaiting attestation appear first.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 1
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-default-ended-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5edea87687adbb50d02ff8881bf09fce55fadd48563090335d1fd910590f330",
+    "alt": "The Appointment selector starts on the ended synthetic visit.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 0
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-not-recorded-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ed04b4668a1962f0b468f7816fabb1cd12390df40fb06daf76835c9512da5d7f",
+    "alt": "The ended appointment details display the full date and time and Current outcome: not recorded.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 2
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-attest-offered-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7636924a1213fe13edfc8138c9a8a68df785319140ae7e1836745f7d0149e142",
+    "alt": "Attest consultation served is available for the ended synthetic visit.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 0
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-review-future-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9a4fe20722b7a1a8041734ffee3b441d92b573c447ebaed8c9ef37eb23f416ec",
+    "alt": "The Appointment selector after choosing the upcoming synthetic visit.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 3
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-encounter-review-ihc-professional-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5edea87687adbb50d02ff8881bf09fce55fadd48563090335d1fd910590f330",
+    "alt": "The ended appointment is selected again after reloading the consultation queue.",
+    "guide_features": [
+      "Review ended and upcoming consultations before attestation"
+    ],
+    "guide_steps": {
+      "Review ended and upcoming consultations before attestation": 0
+    },
+    "guide_phases": {
+      "Review ended and upcoming consultations before attestation": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
