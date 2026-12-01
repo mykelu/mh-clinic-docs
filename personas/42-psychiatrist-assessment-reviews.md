@@ -169,6 +169,8 @@ Other templates, staff/identities, resources/policies, clinical/financial and cl
 
 The original Psychiatrist **Reviews and drafts** source candidate maps only to exact-draft inspection here. The inventory’s generic **Record approval** label omits the dynamic type; its candidate maps to the checked clinical-use task, with scoring and the two safety choices documented separately. Patient-response observations, comparable progress, GAD-7 result release/revocation, other personas, eligibility/authorization boundaries, conflicts, repeat submissions, service errors, rights, activation and retirement remain separate tasks. The existing [assigned-assessment observations guide](../decks/persona-features/0061-psychotherapist-save-observations-on-an-assigned-assessment.md) illustrates a different role and task.
 
+The separate [Psychologist Assessment Draft Reviews](43-psychologist-assessment-reviews.md) guide checks these original practice tasks with a distinct account and verified Psychologist qualification. A shared interface alone does not establish another role’s actual access.
+
 ## 12. Short task guides
 
 - [Inspect an exact original assessment draft for professional review](../decks/persona-features/0857-psychiatrist-inspect-an-exact-original-assessment-draft-for-professional-review.md)

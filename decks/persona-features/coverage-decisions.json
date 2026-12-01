@@ -6706,6 +6706,44 @@
         "variant": "action"
       },
       "reason": "The exact Psychiatrist source candidate maps to this checked original draft-review task. The inventory extractor removes the dynamic type expression from Record {type} approval; its generic Record approval candidate is represented by the clinical-use task, with scoring and both safety outcomes documented as separate checked tasks. The broad Reviews and drafts entry maps only to draft inspection, not to patient-response review, progress, result release or revocation. One same-brand professional grant, a fictional verified Psychiatrist qualification, a distinct author and three original nonclinical practice v1 drafts are operator prerequisites. Six native attempts include confirmation and whitespace rejections plus four retained records: clinical, scoring, safety false and safety true on a separate draft. Stored actor/brand/version/type/evidence/choice and fresh current-account reads match after reload. Only the separate safety draft risk flag changes; all three stay inactive/unpublished/unretired without rights records. Private approver lines are checked without being pictured; notices are immediate feedback. No full command ledger, separate dialog, submission-response inspection, real clinical validity, real instrument rights, risk response workflow, patient result release or activation is claimed. Other staff/identity/template/clinical/financial/policy/resource and client-assessment snapshots remain unchanged; normal session activity is classified separately. Other personas and the patient-result revocation candidate remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a11e20555c024498db2b",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Inspect an exact original assessment draft for professional review",
+        "variant": "review"
+      },
+      "reason": "The exact Psychologist source candidate maps to this checked original draft-review task. The inventory extractor removes the dynamic type expression from Record {type} approval; its generic Record approval candidate is represented by the clinical-use task, with scoring and both safety outcomes documented as separate checked tasks. The broad Reviews and drafts entry maps only to draft inspection, not to patient-response review, progress, result release or revocation. One same-brand professional grant, a fictional verified Psychologist qualification, a distinct author and three original nonclinical practice v1 drafts are operator prerequisites. Six native attempts include confirmation and whitespace rejections plus four retained records: clinical, scoring, safety false and safety true on a separate draft. Stored actor/brand/version/type/evidence/choice and fresh current-account reads match after reload. Only the separate safety draft risk flag changes; all three stay inactive/unpublished/unretired without rights records. Private approver lines are checked without being pictured; notices are immediate feedback. No full command ledger, separate dialog, submission-response inspection, real clinical validity, real instrument rights, risk response workflow, patient result release or activation is claimed. Other staff/identity/template/clinical/financial/policy/resource and client-assessment snapshots remain unchanged; normal session activity is classified separately. Other personas and the patient-result revocation candidate remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bec93e0374c1b29ce56c",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Record clinical-use review for an original practice draft",
+        "variant": "action"
+      },
+      "reason": "The exact Psychologist source candidate maps to this checked original draft-review task. The inventory extractor removes the dynamic type expression from Record {type} approval; its generic Record approval candidate is represented by the clinical-use task, with scoring and both safety outcomes documented as separate checked tasks. The broad Reviews and drafts entry maps only to draft inspection, not to patient-response review, progress, result release or revocation. One same-brand professional grant, a fictional verified Psychologist qualification, a distinct author and three original nonclinical practice v1 drafts are operator prerequisites. Six native attempts include confirmation and whitespace rejections plus four retained records: clinical, scoring, safety false and safety true on a separate draft. Stored actor/brand/version/type/evidence/choice and fresh current-account reads match after reload. Only the separate safety draft risk flag changes; all three stay inactive/unpublished/unretired without rights records. Private approver lines are checked without being pictured; notices are immediate feedback. No full command ledger, separate dialog, submission-response inspection, real clinical validity, real instrument rights, risk response workflow, patient result release or activation is claimed. Other staff/identity/template/clinical/financial/policy/resource and client-assessment snapshots remain unchanged; normal session activity is classified separately. Other personas and the patient-result revocation candidate remain separate."
     }
   ]
 }
