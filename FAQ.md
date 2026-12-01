@@ -1045,6 +1045,10 @@ In the [checked original practice example](personas/41-company-administrator-ass
 
 The checked [Counselor and Coach examples](personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
+## Does revoking a patient-result release delete an existing download?
+
+The checked [Psychologist revocation examples](personas/47-psychologist-patient-result-release.md) remove the fixture result from eligibility for future approved exports while retaining the original release history. The exercise creates no patient download and does not demonstrate deleting any existing file; export authorization and delivery are separate workflows.
+
 ## Does recording an assessment draft review release a patient result?
 
 The checked Psychiatrist, Psychologist, Psychotherapist and [Psychometrician practice tasks](personas/45-psychometrician-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result review/release/revocation and administrator rights/activation remain separate workflows.

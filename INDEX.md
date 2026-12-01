@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Psychologist Patient-Result Release
+- `/professional/assessments` — Feedback-attested release, local selection safeguards, cancellation and retained revocation ([Psychologist Patient-Result Release](personas/47-psychologist-patient-result-release.md)). Patient download authorization and delivery remain separate.
+
 ### Counselor and Coach Assessment Workspace Checks
 - `/professional/assessments` — Empty draft, progress and assigned-response sections with absent recording controls ([Counselor and Coach Assessment Workspace Checks](personas/46-counselor-coach-assessment-workspaces.md)).
 

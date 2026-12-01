@@ -110305,5 +110305,991 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36cd4d7b355a8d618a5bba94ee596fad7ad5ea075d94342ff14e470f2ff5dd57",
+    "alt": "GAD-7 result for patient portability identifies the result-release panel, separate from original draft review.",
+    "guide_features": [
+      "Inspect the patient-portability result release form",
+      "Select a feedback visit without attesting or releasing",
+      "Change feedback visit and recheck the cleared attestation",
+      "Discard an unsent result release by reloading",
+      "Release the reviewed synthetic result after feedback attestation",
+      "View the current retained patient-result release",
+      "Cancel a patient-result revocation without changing the release",
+      "Confirm revocation of the current patient-result release",
+      "Read a retained revoked patient-result release after reload"
+    ],
+    "guide_steps": {
+      "Inspect the patient-portability result release form": 1,
+      "Select a feedback visit without attesting or releasing": 0,
+      "Change feedback visit and recheck the cleared attestation": 0,
+      "Discard an unsent result release by reloading": 0,
+      "Release the reviewed synthetic result after feedback attestation": 0,
+      "View the current retained patient-result release": 0,
+      "Cancel a patient-result revocation without changing the release": 0,
+      "Confirm revocation of the current patient-result release": 0,
+      "Read a retained revoked patient-result release after reload": 0
+    },
+    "guide_phases": {
+      "Inspect the patient-portability result release form": [
+        "form",
+        "entry"
+      ],
+      "Select a feedback visit without attesting or releasing": [
+        "entry"
+      ],
+      "Change feedback visit and recheck the cleared attestation": [
+        "entry"
+      ],
+      "Discard an unsent result release by reloading": [
+        "entry"
+      ],
+      "Release the reviewed synthetic result after feedback attestation": [
+        "entry"
+      ],
+      "View the current retained patient-result release": [
+        "entry"
+      ],
+      "Cancel a patient-result revocation without changing the release": [
+        "entry"
+      ],
+      "Confirm revocation of the current patient-result release": [
+        "entry"
+      ],
+      "Read a retained revoked patient-result release after reload": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-read-intro-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c5a3f2381eb27ee7d2db41b2018a4032802dfc3fd447f2dc5bdbb7e6b2191afc",
+    "alt": "The native panel describes release of the reviewed score for an approved patient portability export; no export is generated in this exercise.",
+    "guide_features": [
+      "Inspect the patient-portability result release form"
+    ],
+    "guide_steps": {
+      "Inspect the patient-portability result release form": 2
+    },
+    "guide_phases": {
+      "Inspect the patient-portability result release form": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-read-empty-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7152931b0dd42046860873f629dd35b8462af28dec4812e7a626a2d0177f2054",
+    "alt": "Served feedback visit starts at Choose the separate feedback visit, with no visit selected.",
+    "guide_features": [
+      "Inspect the patient-portability result release form",
+      "Select a feedback visit without attesting or releasing"
+    ],
+    "guide_steps": {
+      "Inspect the patient-portability result release form": 3,
+      "Select a feedback visit without attesting or releasing": 1
+    },
+    "guide_phases": {
+      "Inspect the patient-portability result release form": [
+        "action"
+      ],
+      "Select a feedback visit without attesting or releasing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-read-disabled-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21e7091a2ea49475a31f6989cd2e8fb8001fa5c242623fdabcea3baf030c34a2",
+    "alt": "The feedback-discussion attestation is unchecked and disabled before choosing a separate served visit.",
+    "guide_features": [
+      "Inspect the patient-portability result release form"
+    ],
+    "guide_steps": {
+      "Inspect the patient-portability result release form": 0
+    },
+    "guide_phases": {
+      "Inspect the patient-portability result release form": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-read-disabled-release-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31e1df6d3da42deda4a802155913c973b32cdf90a5226de318e5069604124fb7",
+    "alt": "Release GAD-7 result is disabled before the required visit selection and attestation.",
+    "guide_features": [
+      "Inspect the patient-portability result release form"
+    ],
+    "guide_steps": {
+      "Inspect the patient-portability result release form": 0
+    },
+    "guide_phases": {
+      "Inspect the patient-portability result release form": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-select-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fc8c1fb5b5a9d4405564d3daaaf3957e8aabd6daadb2b3a4f4cf7762bc43336",
+    "alt": "The intended separately served fixture feedback visit is selected; dates and times are native clinic labels, with private event values not pictured.",
+    "guide_features": [
+      "Select a feedback visit without attesting or releasing"
+    ],
+    "guide_steps": {
+      "Select a feedback visit without attesting or releasing": 2
+    },
+    "guide_phases": {
+      "Select a feedback visit without attesting or releasing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-select-unchecked-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05ee2eacdb71d168b1e8be737f742b5807e5d6ca01793c4c3ee13a451c23f3b3",
+    "alt": "Selecting the feedback visit enables the attestation but leaves it unchecked.",
+    "guide_features": [
+      "Select a feedback visit without attesting or releasing"
+    ],
+    "guide_steps": {
+      "Select a feedback visit without attesting or releasing": 3
+    },
+    "guide_phases": {
+      "Select a feedback visit without attesting or releasing": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-select-disabled-release-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31e1df6d3da42deda4a802155913c973b32cdf90a5226de318e5069604124fb7",
+    "alt": "Release GAD-7 result remains disabled while the available feedback attestation is unchecked.",
+    "guide_features": [
+      "Select a feedback visit without attesting or releasing"
+    ],
+    "guide_steps": {
+      "Select a feedback visit without attesting or releasing": 0
+    },
+    "guide_phases": {
+      "Select a feedback visit without attesting or releasing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-change-first-attested-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e1d1d3212d9b255372d013a51c644296f19f29b583a3c72b1d1625531198355",
+    "alt": "The fictional exercise has an attestation prepared for the first selected feedback visit, still unsent.",
+    "guide_features": [
+      "Change feedback visit and recheck the cleared attestation"
+    ],
+    "guide_steps": {
+      "Change feedback visit and recheck the cleared attestation": 1
+    },
+    "guide_phases": {
+      "Change feedback visit and recheck the cleared attestation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-change-first-enabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab5d12a9690affd465915dada3b61d745b72a11c3aae8deac66063dd17a559d",
+    "alt": "Release GAD-7 result becomes enabled after the first prepared selection and attestation, before any submission.",
+    "guide_features": [
+      "Change feedback visit and recheck the cleared attestation"
+    ],
+    "guide_steps": {
+      "Change feedback visit and recheck the cleared attestation": 0
+    },
+    "guide_phases": {
+      "Change feedback visit and recheck the cleared attestation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-change-second-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fbb60e7635b8768194b8a2255f0c00dce5216a1b0872f0c020b579930904a7a1",
+    "alt": "A different eligible separately served fixture feedback visit is selected.",
+    "guide_features": [
+      "Change feedback visit and recheck the cleared attestation"
+    ],
+    "guide_steps": {
+      "Change feedback visit and recheck the cleared attestation": 2
+    },
+    "guide_phases": {
+      "Change feedback visit and recheck the cleared attestation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-change-cleared-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6194fde7d4681c34aaea0cd9f06099517c478e8b5920a847a3e85af031d377d",
+    "alt": "Changing the selected feedback visit clears the earlier attestation.",
+    "guide_features": [
+      "Change feedback visit and recheck the cleared attestation"
+    ],
+    "guide_steps": {
+      "Change feedback visit and recheck the cleared attestation": 3
+    },
+    "guide_phases": {
+      "Change feedback visit and recheck the cleared attestation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-change-disabled-release-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31e1df6d3da42deda4a802155913c973b32cdf90a5226de318e5069604124fb7",
+    "alt": "Release GAD-7 result is disabled again after changing the visit without re-attesting.",
+    "guide_features": [
+      "Change feedback visit and recheck the cleared attestation"
+    ],
+    "guide_steps": {
+      "Change feedback visit and recheck the cleared attestation": 0
+    },
+    "guide_phases": {
+      "Change feedback visit and recheck the cleared attestation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fc8c1fb5b5a9d4405564d3daaaf3957e8aabd6daadb2b3a4f4cf7762bc43336",
+    "alt": "The intended feedback visit is selected for an unsent fictional release exercise.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-attested-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e1d1d3212d9b255372d013a51c644296f19f29b583a3c72b1d1625531198355",
+    "alt": "The prepared fictional feedback attestation is checked but remains unsent.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-enabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab5d12a9690affd465915dada3b61d745b72a11c3aae8deac66063dd17a559d",
+    "alt": "The release button is enabled but is not selected before the unsent reload.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-cleared-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7152931b0dd42046860873f629dd35b8462af28dec4812e7a626a2d0177f2054",
+    "alt": "After browser reload Served feedback visit returns to Choose the separate feedback visit without a release event.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-cleared-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21e7091a2ea49475a31f6989cd2e8fb8001fa5c242623fdabcea3baf030c34a2",
+    "alt": "After unsent reload the attestation is cleared and disabled again.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-unsent-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "31e1df6d3da42deda4a802155913c973b32cdf90a5226de318e5069604124fb7",
+    "alt": "Release GAD-7 result is disabled after the unsent choice and attestation are cleared by reload.",
+    "guide_features": [
+      "Discard an unsent result release by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent result release by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent result release by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-release-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6fc8c1fb5b5a9d4405564d3daaaf3957e8aabd6daadb2b3a4f4cf7762bc43336",
+    "alt": "The intended prepared separate served feedback visit is selected before recording the synthetic result release.",
+    "guide_features": [
+      "Release the reviewed synthetic result after feedback attestation"
+    ],
+    "guide_steps": {
+      "Release the reviewed synthetic result after feedback attestation": 1
+    },
+    "guide_phases": {
+      "Release the reviewed synthetic result after feedback attestation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-release-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e1d1d3212d9b255372d013a51c644296f19f29b583a3c72b1d1625531198355",
+    "alt": "The native feedback attestation is checked for the selected fictional visit; the exercise does not demonstrate a real discussion.",
+    "guide_features": [
+      "Release the reviewed synthetic result after feedback attestation"
+    ],
+    "guide_steps": {
+      "Release the reviewed synthetic result after feedback attestation": 2
+    },
+    "guide_phases": {
+      "Release the reviewed synthetic result after feedback attestation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-release-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dab5d12a9690affd465915dada3b61d745b72a11c3aae8deac66063dd17a559d",
+    "alt": "Release GAD-7 result directly records the checked synthetic release, with the exact command and receipt verified independently.",
+    "guide_features": [
+      "Release the reviewed synthetic result after feedback attestation"
+    ],
+    "guide_steps": {
+      "Release the reviewed synthetic result after feedback attestation": 3
+    },
+    "guide_phases": {
+      "Release the reviewed synthetic result after feedback attestation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-release-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "55a0e0bdf0c59bfe522a190848aafdd954769f84cb526e7ba526c16f9f35fc26",
+    "alt": "GAD-7 result released is immediate native feedback; a stored revision-1 event and fresh current-account reads independently confirm retention.",
+    "guide_features": [
+      "Release the reviewed synthetic result after feedback attestation",
+      "View the current retained patient-result release"
+    ],
+    "guide_steps": {
+      "Release the reviewed synthetic result after feedback attestation": 0,
+      "View the current retained patient-result release": 1
+    },
+    "guide_phases": {
+      "Release the reviewed synthetic result after feedback attestation": [
+        "result"
+      ],
+      "View the current retained patient-result release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-current-view-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4320f03c051953f24f361e0bb59a3f02df94a67397f8a15d3b7789adb078715d",
+    "alt": "View current release loads the retained release information without recording a new event.",
+    "guide_features": [
+      "View the current retained patient-result release"
+    ],
+    "guide_steps": {
+      "View the current retained patient-result release": 2
+    },
+    "guide_phases": {
+      "View the current retained patient-result release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-current-released-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe164244fa04fb30d54f3d45427316d275005db072cc99f3fb09f275ca9370d9",
+    "alt": "The reviewed GAD-7 result was released for patient portability is the current retained native status, not a patient download.",
+    "guide_features": [
+      "View the current retained patient-result release"
+    ],
+    "guide_steps": {
+      "View the current retained patient-result release": 3
+    },
+    "guide_phases": {
+      "View the current retained patient-result release": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-current-revoke-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f58f16516b19732a17b844d6c221804feafb52c22c1cc5ff00a69353f2dba8b",
+    "alt": "Revoke GAD-7 release is offered for the checked current reviewer after loading the released state.",
+    "guide_features": [
+      "View the current retained patient-result release"
+    ],
+    "guide_steps": {
+      "View the current retained patient-result release": 0
+    },
+    "guide_phases": {
+      "View the current retained patient-result release": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-cancel-review-text-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73da7f6501f112cac88b8d8c1504660e0929d06a39bccf45287eeb4cba4f1d22",
+    "alt": "The inline revocation review states that revocation removes the score from future exports; opening it does not itself revoke.",
+    "guide_features": [
+      "Cancel a patient-result revocation without changing the release"
+    ],
+    "guide_steps": {
+      "Cancel a patient-result revocation without changing the release": 1
+    },
+    "guide_phases": {
+      "Cancel a patient-result revocation without changing the release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-cancel-confirm-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a144b96dd96d07b7200281865bc8ebad7b76cb57b3de0f73eed64cf81b1d32d",
+    "alt": "Confirm revocation is the separate recording control and is not selected on the cancellation path.",
+    "guide_features": [
+      "Cancel a patient-result revocation without changing the release"
+    ],
+    "guide_steps": {
+      "Cancel a patient-result revocation without changing the release": 2
+    },
+    "guide_phases": {
+      "Cancel a patient-result revocation without changing the release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-cancel-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f904a78c1f309ec98d240be778e45cab08c85a06f5c3207032c9eef322f8719b",
+    "alt": "Cancel returns from the inline revocation review without adding an event.",
+    "guide_features": [
+      "Cancel a patient-result revocation without changing the release"
+    ],
+    "guide_steps": {
+      "Cancel a patient-result revocation without changing the release": 3
+    },
+    "guide_phases": {
+      "Cancel a patient-result revocation without changing the release": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-cancel-retained-release-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe164244fa04fb30d54f3d45427316d275005db072cc99f3fb09f275ca9370d9",
+    "alt": "After Cancel the native released status remains, matching fresh reads and the unchanged original release event.",
+    "guide_features": [
+      "Cancel a patient-result revocation without changing the release"
+    ],
+    "guide_steps": {
+      "Cancel a patient-result revocation without changing the release": 0
+    },
+    "guide_phases": {
+      "Cancel a patient-result revocation without changing the release": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-cancel-revoke-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f58f16516b19732a17b844d6c221804feafb52c22c1cc5ff00a69353f2dba8b",
+    "alt": "After cancelling revocation Revoke GAD-7 release is offered again; no revocation event was recorded.",
+    "guide_features": [
+      "Cancel a patient-result revocation without changing the release",
+      "Confirm revocation of the current patient-result release"
+    ],
+    "guide_steps": {
+      "Cancel a patient-result revocation without changing the release": 0,
+      "Confirm revocation of the current patient-result release": 1
+    },
+    "guide_phases": {
+      "Cancel a patient-result revocation without changing the release": [
+        "result"
+      ],
+      "Confirm revocation of the current patient-result release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-revoke-review-text-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73da7f6501f112cac88b8d8c1504660e0929d06a39bccf45287eeb4cba4f1d22",
+    "alt": "The inline review explains the effect on future exports before the checked confirmation is submitted.",
+    "guide_features": [
+      "Confirm revocation of the current patient-result release"
+    ],
+    "guide_steps": {
+      "Confirm revocation of the current patient-result release": 2
+    },
+    "guide_phases": {
+      "Confirm revocation of the current patient-result release": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-revoke-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a144b96dd96d07b7200281865bc8ebad7b76cb57b3de0f73eed64cf81b1d32d",
+    "alt": "Confirm revocation records the checked revision-2 revocation for the same release.",
+    "guide_features": [
+      "Confirm revocation of the current patient-result release"
+    ],
+    "guide_steps": {
+      "Confirm revocation of the current patient-result release": 3
+    },
+    "guide_phases": {
+      "Confirm revocation of the current patient-result release": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-revoke-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bdbaf26ac45d674ba80c756bac4e4fd29d25318aac641f1302ae01768e130436",
+    "alt": "GAD-7 release revoked is immediate native feedback; the exact revocation receipt and event are checked independently.",
+    "guide_features": [
+      "Confirm revocation of the current patient-result release",
+      "Read a retained revoked patient-result release after reload"
+    ],
+    "guide_steps": {
+      "Confirm revocation of the current patient-result release": 0,
+      "Read a retained revoked patient-result release after reload": 1
+    },
+    "guide_phases": {
+      "Confirm revocation of the current patient-result release": [
+        "result"
+      ],
+      "Read a retained revoked patient-result release after reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-retained-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36cd4d7b355a8d618a5bba94ee596fad7ad5ea075d94342ff14e470f2ff5dd57",
+    "alt": "After full reload the same GAD-7 result for patient portability panel is identified for the reviewed fixture result.",
+    "guide_features": [
+      "Read a retained revoked patient-result release after reload"
+    ],
+    "guide_steps": {
+      "Read a retained revoked patient-result release after reload": 2
+    },
+    "guide_phases": {
+      "Read a retained revoked patient-result release after reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-retained-revoked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fbf804419cd5025701642d2e626bb6ea559acf4b9bac98f6db8f9b1de8edf169",
+    "alt": "After full reload The GAD-7 result release was revoked remains visible, matching fresh exact-account reads.",
+    "guide_features": [
+      "Read a retained revoked patient-result release after reload"
+    ],
+    "guide_steps": {
+      "Read a retained revoked patient-result release after reload": 3
+    },
+    "guide_phases": {
+      "Read a retained revoked patient-result release after reload": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychologist-result-release-retained-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "87fe6cba2085fa2180a959d10c1bc13df34ada4805585b6cfa5ab68047379c6a",
+    "alt": "The retained revoked panel has its heading and status without new release or revocation controls; both historical events remain and the internal eligible projection is empty.",
+    "guide_features": [
+      "Read a retained revoked patient-result release after reload"
+    ],
+    "guide_steps": {
+      "Read a retained revoked patient-result release after reload": 0
+    },
+    "guide_phases": {
+      "Read a retained revoked patient-result release after reload": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

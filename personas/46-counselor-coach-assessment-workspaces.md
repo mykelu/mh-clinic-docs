@@ -47,6 +47,8 @@ No assessment or clinical submission, forced request or server rejection occurs.
 
 These examples do not establish a permanent restriction for every Counselor or Coach, behavior with additional qualifications, populated assigned responses, real instrument rights, clinical scoring validity, patient-result release/revocation or other personas. Patient results and original-draft review are separate tasks.
 
+The separate [Psychologist Patient-Result Release](47-psychologist-patient-result-release.md) guide checks a populated, assigned reviewed-result panel with current Psychologist scope. It does not establish release access for these Counselor or Coach accounts.
+
 ## 6. Short task guides
 
 - [Counselor: Check an empty assessment review workspace](../decks/persona-features/0893-counselor-check-an-empty-assessment-review-workspace.md)

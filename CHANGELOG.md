@@ -6,6 +6,21 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Psychologist patient-result release and revocation
+
+- Added nine tasks and 37 reviewed native captures for initial visit/attestation safeguards, selection change, unsent reload, explicit release, current-state reads, cancelled and confirmed revocation, and retained revoked status.
+- The exact assigned reviewer has one same-brand professional grant, verified Psychologist qualification, matching specialization, valid credential scope and current care. The fictional client/adult attestation, reviewed compatibility result, operator template/approval fixtures and three served visits are setup. Original practice items and numeric fixture score 7 do not establish real clinical validity, instrument rights or actual feedback discussion/documentation.
+- Two native commands return 201 with exact matching sent fields, returned receipts and retained events. Release revision 1 retains review/source/feedback evidence and score; revocation revision 2 preserves the same release history. Current-account reads and full reload agree. Initial restrictions, changed selection, unsent reload, current-state reads and cancellation add no events.
+- The internal eligible-result projection changes from empty to one fixture result and back to empty. No authorized patient request, export decision, generated download, existing-file deletion, full stored command document, replay, retry, conflict, service error or other persona is claimed.
+- All other checked staff/identity/template/review/source-visit/resource/policy and clinical/financial/client-assessment snapshots remain unchanged; read-access audits and normal session activity are classified separately. Raw IDs, answers, clinical notes and authentication material are not pictured.
+- One exact Psychologist Confirm revocation source candidate maps to the confirmation task; eight newly identified paths remain distinct. The expanded 1,672-path plan has 900 checked decks, 3,839 reviewed captures and 772 pending Clinic candidates; consolidations preserve 429 source entries across 328 checked tasks. Other personas and patient export delivery remain separate.
+- All 900 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 891 retain content. Nine complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 54 LibreOffice slide previews and the mobile gallery are reviewed individually. All 21 distinct native pixel groups are reviewed, with hashes/privacy sidecars checked for all 37 originals. The 3,839-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- LibreOffice previews omit or clip some leading letters in summary headings and two other text lines; the underlying editable PowerPoint text is intact. This rendering issue remains open for the final format review; Microsoft PowerPoint visual rendering has not been verified.
+- Known shared-format limits remain: small secondary prerequisites, soft enlarged close-ups, tight long headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Full-size originals and the persona guide’s fixture/evidence limits remain available. No central renderer correction is claimed.
+- Added Persona Guide 47, preceding-guide links, glossary first-use support, README/index/register/FAQ and wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Companion wiki entry points are published at commit `469ade9` (reviewed four-page update).
+
 ## 1 December 2026: Counselor and Coach empty assessment workspaces
 
 - Added two separate persona tasks and sixteen reviewed native captures for empty draft, comparable-progress and submitted-response sections, absent draft recording controls and matching full reload.

@@ -32,6 +32,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Entitlement gate** | Helpline access control at `/helpline`. A corporate passcode or blinded member token opens an `ANON-xxxx` session. Unentitled visitors see the national crisis deflection card only. |
 | **eRx** | Electronic prescription under RA 6675 (Generics Act), prepared from the professional appointment note or `/staff/prescription-drafts`. |
 | **FDA** | Food and Drug Administration. The formulary preparation uses a product-reference field; a fictional training reference does not verify a real regulatory record or product classification. |
+| **GAD-7** | Generalized Anxiety Disorder 7-item questionnaire. The patient-portability training guides use an original-item synthetic compatibility fixture; its visible panel label and numeric fixture score do not establish real clinical validity. |
 | **GL** | General ledger. Accounting subledger comparisons show posted control balances alongside recorded receivable/payable evidence at the selected cutoff. Agreement does not establish completeness of real-world records. |
 | **IHC** | In-house counseling (institutional, typically non-billable). Counselors use `/professional/ihc`; coordinators use `/staff/ihc`. |
 
