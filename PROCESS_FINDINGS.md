@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,033 / 1,763 checked task paths (58.6%)**, 4,447 reviewed images and 730 pending Clinic candidates. Use the [1,033-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,043 / 1,765 checked task paths (59.1%)**, 4,491 reviewed images and 722 pending Clinic candidates. Use the [1,043-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -84,6 +84,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-064](#f-064) | Case manager sees a Coordinator badge after verification | Observed · Solutions and design | Medium |
 | [F-065](#f-065) | Passkey registration confirmation does not explain Case manager verification | Open verification gap · Engineering and Solutions | Medium |
 | [F-066](#f-066) | Generated summary can read awkwardly for action titles | Observed · Engineering and documentation | Low |
+| [F-067](#f-067) | Authenticator requirements differ between professional accounts | Observed · Solutions and documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -307,7 +308,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 730 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 722 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -878,6 +879,18 @@ Reader or process impact. The summary is harder to read even when the task instr
 Suggested next action. During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.
 
 [Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here).
+
+### F-067
+
+**Authenticator requirements differ between professional accounts** · Observed · Solutions and documentation. Suggested priority Medium.
+
+Observed. The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies.
+
+Reader or process impact. People who land in the same workspace can need different sign-in instructions. A single professional onboarding checklist could send some readers down an unnecessary setup path or skip an authenticator step.
+
+Suggested next action. Make the account-specific setup expectation visible in onboarding. Keep the instructions for each verified specialty and staff assignment tied to its actual prompts.
+
+[Evidence](manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -92,6 +92,25 @@ The synthetic account had a Coordinator role for one brand and an active Case ma
 - [Reverify identity before managing Case manager passkeys](../decks/persona-features/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.md).
 - [Add a Case manager passkey with a virtual training device](../decks/persona-features/1036-case-manager-add-a-case-manager-passkey-with-a-virtual-training-device.md).
 
+### Checked Medical acupuncturist and dietitian identity paths
+
+Each synthetic professional had a single verified specialty and a brand-scoped grant. Both accounts required first-time authenticator setup and a later password sign-in challenge before opening **My schedule**. On **Staff passkeys**, **Verify MFA again** prompted for a current authenticator code and returned to the passkey list. Each account registered a separate virtual training passkey and retained it after reload.
+
+The images cover the web prompts and results. Physical device prompts, recovery, later passkey sign-in, and clinical chart entry from that session were outside this check.
+
+| Persona | Short guide |
+| :--- | :--- |
+| Medical acupuncturist | [Set up an authenticator for Medical acupuncturist](../decks/persona-features/1037-acupuncturist-set-up-an-authenticator-for-medical-acupuncturist.md) |
+| Medical acupuncturist | [Verify a later Medical acupuncturist password sign-in](../decks/persona-features/1038-acupuncturist-verify-a-later-medical-acupuncturist-password-sign-in.md) |
+| Medical acupuncturist | [Review Staff passkeys for Medical acupuncturist](../decks/persona-features/1039-acupuncturist-review-staff-passkeys-for-medical-acupuncturist.md) |
+| Medical acupuncturist | [Reverify identity before managing Medical acupuncturist passkeys](../decks/persona-features/1040-acupuncturist-reverify-identity-before-managing-medical-acupuncturist-passkeys.md) |
+| Medical acupuncturist | [Add a virtual training passkey for Medical acupuncturist](../decks/persona-features/1041-acupuncturist-add-a-virtual-training-passkey-for-medical-acupuncturist.md) |
+| Registered nutritionist-dietitian | [Set up an authenticator for Registered nutritionist-dietitian](../decks/persona-features/1042-dietitian-set-up-an-authenticator-for-registered-nutritionist-dietitian.md) |
+| Registered nutritionist-dietitian | [Verify a later Registered nutritionist-dietitian password sign-in](../decks/persona-features/1043-dietitian-verify-a-later-registered-nutritionist-dietitian-password-sign-in.md) |
+| Registered nutritionist-dietitian | [Review Staff passkeys for Registered nutritionist-dietitian](../decks/persona-features/1044-dietitian-review-staff-passkeys-for-registered-nutritionist-dietitian.md) |
+| Registered nutritionist-dietitian | [Reverify identity before managing Registered nutritionist-dietitian passkeys](../decks/persona-features/1045-dietitian-reverify-identity-before-managing-registered-nutritionist-dietitian-passkeys.md) |
+| Registered nutritionist-dietitian | [Add a virtual training passkey for Registered nutritionist-dietitian](../decks/persona-features/1046-dietitian-add-a-virtual-training-passkey-for-registered-nutritionist-dietitian.md) |
+
 ### Checked Company oversight viewer authentication
 
 Six additional [short visual guides](../decks/04-persona-feature-library.md) independently check a **Company oversight viewer** with only its existing company-wide oversight grant and no operations role or clinical qualification. First-time authenticator setup and the later inline password challenge are distinct tasks. Accepted native codes return to **Cross-brand oversight**, where **COMPANY OVERSIGHT / READ ONLY** remains after reload with a verified session.

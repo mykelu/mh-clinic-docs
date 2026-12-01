@@ -127317,5 +127317,1239 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-setup-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d46a0bfce4672c082b0fff77745d827f8ab999bb186daca216d56f66713506b7",
+    "alt": "Set up staff MFA heading and initial instructions.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 1
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-setup-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "003ce46985e79245d278c1d0ae63bd430de425c2a392ac697691ff725e02e32e",
+    "alt": "Set up authenticator and the masked current password field.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 2
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-enrollment-code-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "74ecf569934af18c47681c1510fd585cbd9374b093fe856568e00bedc9160ab0",
+    "alt": "Masked authenticator code field and Verify and continue control.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 3
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-setup-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after verified enrollment.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-setup-retained-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after reloading the verified session.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-backup-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b5754d0d5b5645df0794c34767d379349405a02678f60e3f7e5063c0a8df581",
+    "alt": "Reminder to save the one-use backup codes. The codes are outside the capture.",
+    "guide_features": [
+      "Set up an authenticator for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Medical acupuncturist": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Medical acupuncturist": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2a0465d093cf07c1e4fe4bdb7a380fea3a7df0d4fb43c4dc75fe15e7f51b9130",
+    "alt": "Inline Verify your sign-in prompt after password sign-in.",
+    "guide_features": [
+      "Verify a later Medical acupuncturist password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Medical acupuncturist password sign-in": 1
+    },
+    "guide_phases": {
+      "Verify a later Medical acupuncturist password sign-in": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-method-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0abf900d33a264f27088fe9315f39bc4b4ccbdd592a26dcf142f6f247f6352f6",
+    "alt": "Authenticator code selected as the verification method.",
+    "guide_features": [
+      "Verify a later Medical acupuncturist password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Medical acupuncturist password sign-in": 2
+    },
+    "guide_phases": {
+      "Verify a later Medical acupuncturist password sign-in": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-code-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0964e77b307aee7af667ffd477c3db150046bf398b74d0fa14639cefe00dd4c6",
+    "alt": "Masked code input and Verify code control.",
+    "guide_features": [
+      "Verify a later Medical acupuncturist password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Medical acupuncturist password sign-in": 3
+    },
+    "guide_phases": {
+      "Verify a later Medical acupuncturist password sign-in": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after the accepted code.",
+    "guide_features": [
+      "Verify a later Medical acupuncturist password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Medical acupuncturist password sign-in": 0
+    },
+    "guide_phases": {
+      "Verify a later Medical acupuncturist password sign-in": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-retained-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after reloading the new verified session.",
+    "guide_features": [
+      "Verify a later Medical acupuncturist password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Medical acupuncturist password sign-in": 0
+    },
+    "guide_phases": {
+      "Verify a later Medical acupuncturist password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys heading.",
+    "guide_features": [
+      "Review Staff passkeys for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Medical acupuncturist": 1
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Medical acupuncturist": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "Empty passkey status for the assigned account.",
+    "guide_features": [
+      "Review Staff passkeys for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Medical acupuncturist": 2
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Medical acupuncturist": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-verify-again-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2c8b56f56b6539afd616af20a8e014ab2142992e6396f760363e2dc4b88044c5",
+    "alt": "Verify MFA again link on Staff passkeys.",
+    "guide_features": [
+      "Review Staff passkeys for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Medical acupuncturist": 3
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Medical acupuncturist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d44f26b5c0976f805e69592996fe04a09ac033fc991abbbfef4c5db30f2e86d",
+    "alt": "Verify your identity on the page opened from Staff passkeys.",
+    "guide_features": [
+      "Reverify identity before managing Medical acupuncturist passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Medical acupuncturist passkeys": 1
+    },
+    "guide_phases": {
+      "Reverify identity before managing Medical acupuncturist passkeys": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-method-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f388370d7ec89612f98daf2b7a2b12a64bbeb37791fbe3db8eeafd88a18830a",
+    "alt": "Verification method selector on the identity recheck.",
+    "guide_features": [
+      "Reverify identity before managing Medical acupuncturist passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Medical acupuncturist passkeys": 2
+    },
+    "guide_phases": {
+      "Reverify identity before managing Medical acupuncturist passkeys": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-code-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "abc0a624250c0e5cfaab48a959d15f60c7680320fe1da9d3f82502e263b589aa",
+    "alt": "Masked authenticator code input and Verify and continue control.",
+    "guide_features": [
+      "Reverify identity before managing Medical acupuncturist passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Medical acupuncturist passkeys": 3
+    },
+    "guide_phases": {
+      "Reverify identity before managing Medical acupuncturist passkeys": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys after the accepted identity recheck.",
+    "guide_features": [
+      "Reverify identity before managing Medical acupuncturist passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Medical acupuncturist passkeys": 0
+    },
+    "guide_phases": {
+      "Reverify identity before managing Medical acupuncturist passkeys": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-add-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Blank Passkey label input and Add a passkey button.",
+    "guide_features": [
+      "Add a virtual training passkey for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Medical acupuncturist": 1
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Medical acupuncturist": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-added-list-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "Named training passkey in the list after registration.",
+    "guide_features": [
+      "Add a virtual training passkey for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Medical acupuncturist": 2
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Medical acupuncturist": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-retained-list-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Named training passkey remains after reload.",
+    "guide_features": [
+      "Add a virtual training passkey for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Medical acupuncturist": 3
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Medical acupuncturist": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-acupuncturist-passkeys-add-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added confirmation and general staff sign-in notice.",
+    "guide_features": [
+      "Add a virtual training passkey for Medical acupuncturist"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Medical acupuncturist": 0
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Medical acupuncturist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-setup-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d46a0bfce4672c082b0fff77745d827f8ab999bb186daca216d56f66713506b7",
+    "alt": "Set up staff MFA heading and initial instructions.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 1
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-setup-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "003ce46985e79245d278c1d0ae63bd430de425c2a392ac697691ff725e02e32e",
+    "alt": "Set up authenticator and the masked current password field.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 2
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-enrollment-code-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "74ecf569934af18c47681c1510fd585cbd9374b093fe856568e00bedc9160ab0",
+    "alt": "Masked authenticator code field and Verify and continue control.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 3
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-setup-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after verified enrollment.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-setup-retained-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after reloading the verified session.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-backup-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/setup",
+    "guide_routes": [
+      "/mfa/setup"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b5754d0d5b5645df0794c34767d379349405a02678f60e3f7e5063c0a8df581",
+    "alt": "Reminder to save the one-use backup codes. The codes are outside the capture.",
+    "guide_features": [
+      "Set up an authenticator for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Set up an authenticator for Registered nutritionist-dietitian": 0
+    },
+    "guide_phases": {
+      "Set up an authenticator for Registered nutritionist-dietitian": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2a0465d093cf07c1e4fe4bdb7a380fea3a7df0d4fb43c4dc75fe15e7f51b9130",
+    "alt": "Inline Verify your sign-in prompt after password sign-in.",
+    "guide_features": [
+      "Verify a later Registered nutritionist-dietitian password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": 1
+    },
+    "guide_phases": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-method-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0abf900d33a264f27088fe9315f39bc4b4ccbdd592a26dcf142f6f247f6352f6",
+    "alt": "Authenticator code selected as the verification method.",
+    "guide_features": [
+      "Verify a later Registered nutritionist-dietitian password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": 2
+    },
+    "guide_phases": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-code-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0964e77b307aee7af667ffd477c3db150046bf398b74d0fa14639cefe00dd4c6",
+    "alt": "Masked code input and Verify code control.",
+    "guide_features": [
+      "Verify a later Registered nutritionist-dietitian password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": 3
+    },
+    "guide_phases": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after the accepted code.",
+    "guide_features": [
+      "Verify a later Registered nutritionist-dietitian password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": 0
+    },
+    "guide_phases": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-retained-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/sign-in"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule after reloading the new verified session.",
+    "guide_features": [
+      "Verify a later Registered nutritionist-dietitian password sign-in"
+    ],
+    "guide_steps": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": 0
+    },
+    "guide_phases": {
+      "Verify a later Registered nutritionist-dietitian password sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys heading.",
+    "guide_features": [
+      "Review Staff passkeys for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": 1
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac48e93440cee6147abcedc28af52a9c2b252061a0807bfef7ba82f9f77ec48e",
+    "alt": "Empty passkey status for the assigned account.",
+    "guide_features": [
+      "Review Staff passkeys for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": 2
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-verify-again-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2c8b56f56b6539afd616af20a8e014ab2142992e6396f760363e2dc4b88044c5",
+    "alt": "Verify MFA again link on Staff passkeys.",
+    "guide_features": [
+      "Review Staff passkeys for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": 3
+    },
+    "guide_phases": {
+      "Review Staff passkeys for Registered nutritionist-dietitian": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-purpose-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d44f26b5c0976f805e69592996fe04a09ac033fc991abbbfef4c5db30f2e86d",
+    "alt": "Verify your identity on the page opened from Staff passkeys.",
+    "guide_features": [
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": 1
+    },
+    "guide_phases": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-purpose-method-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f388370d7ec89612f98daf2b7a2b12a64bbeb37791fbe3db8eeafd88a18830a",
+    "alt": "Verification method selector on the identity recheck.",
+    "guide_features": [
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": 2
+    },
+    "guide_phases": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-purpose-code-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/verify",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "abc0a624250c0e5cfaab48a959d15f60c7680320fe1da9d3f82502e263b589aa",
+    "alt": "Masked authenticator code input and Verify and continue control.",
+    "guide_features": [
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": 3
+    },
+    "guide_phases": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-verify-purpose-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/verify"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5af56700b31bb00c078b58cfbacb102647d4eacd63df132f26aad8d93c450081",
+    "alt": "Staff passkeys after the accepted identity recheck.",
+    "guide_features": [
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys"
+    ],
+    "guide_steps": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": 0
+    },
+    "guide_phases": {
+      "Reverify identity before managing Registered nutritionist-dietitian passkeys": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-add-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5b3725ab1bce4ed651d34c5788e87b01ca62dc7388c8fca7be7ddf0480c142e",
+    "alt": "Blank Passkey label input and Add a passkey button.",
+    "guide_features": [
+      "Add a virtual training passkey for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": 1
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-added-list-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "518da58cd703b8f1abcbe0111dc1a625594ed732e1896a616ad9aa9a3574410b",
+    "alt": "Named training passkey in the list after registration.",
+    "guide_features": [
+      "Add a virtual training passkey for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": 2
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-retained-list-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e556a9a8779c5618ce1bc12b5bd0d23bb308d43f042c50f605037b747605770b",
+    "alt": "Named training passkey remains after reload.",
+    "guide_features": [
+      "Add a virtual training passkey for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": 3
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-identity-dietitian-passkeys-add-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/mfa/passkeys",
+    "guide_routes": [
+      "/mfa/passkeys"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae2a41c1d1388f8e5fa742ee4f51747b73b959ed6a2ef6ed4816564a1fa62a73",
+    "alt": "Passkey added confirmation and general staff sign-in notice.",
+    "guide_features": [
+      "Add a virtual training passkey for Registered nutritionist-dietitian"
+    ],
+    "guide_steps": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": 0
+    },
+    "guide_phases": {
+      "Add a virtual training passkey for Registered nutritionist-dietitian": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

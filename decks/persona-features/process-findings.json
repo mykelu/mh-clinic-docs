@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 730 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 722 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -661,6 +661,16 @@
       "impact": "The summary is harder to read even when the task instructions are clear.",
       "suggested_next_action": "During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.",
       "evidence": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here"
+    },
+    {
+      "id": "F-067",
+      "category": "Authenticator requirements differ between professional accounts",
+      "status": "Observed · Solutions and documentation",
+      "priority": "Medium",
+      "observed": "The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies.",
+      "impact": "People who land in the same workspace can need different sign-in instructions. A single professional onboarding checklist could send some readers down an unnecessary setup path or skip an authenticator step.",
+      "suggested_next_action": "Make the account-specific setup expectation visible in onboarding. Keep the instructions for each verified specialty and staff assignment tied to its actual prompts.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths"
     }
   ]
 }

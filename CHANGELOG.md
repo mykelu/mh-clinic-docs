@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Medical acupuncturist and dietitian identity
+
+- Added ten role-specific identity guides and 44 reviewed screenshots for first setup, later password sign-in, passkey review, identity recheck and virtual passkey registration.
+- Recorded why onboarding instructions need to account for professional identity policy. Coverage is 1,043 of 1,765 paths, with 722 pending.
+
 ## 2 December 2026: Case manager identity and passkeys
 
 - Added five guides and 25 reviewed images for the native Case manager setup, password challenge, passkey review, verification recheck and virtual registration.

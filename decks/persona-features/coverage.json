@@ -23759,6 +23759,236 @@
     "exported": true
   },
   {
+    "plan_key": "2396e5274f871656c358",
+    "id": "MHD-DCK-1037",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Set up an authenticator for Medical acupuncturist",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1037-acupuncturist-set-up-an-authenticator-for-medical-acupuncturist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "64e9feb6b564d5b31f09",
+    "id": "MHD-DCK-1038",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Verify a later Medical acupuncturist password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1038-acupuncturist-verify-a-later-medical-acupuncturist-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f5587b9c7b457371521d",
+    "id": "MHD-DCK-1039",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review Staff passkeys for Medical acupuncturist",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1039-acupuncturist-review-staff-passkeys-for-medical-acupuncturist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d195e0c0e48f356d4cd7",
+    "id": "MHD-DCK-1040",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Reverify identity before managing Medical acupuncturist passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1040-acupuncturist-reverify-identity-before-managing-medical-acupuncturist-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "86a2f0f0491c69a2315a",
+    "id": "MHD-DCK-1041",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a virtual training passkey for Medical acupuncturist",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1041-acupuncturist-add-a-virtual-training-passkey-for-medical-acupuncturist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e775840cfe2132a8838c",
+    "id": "MHD-DCK-1042",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Set up an authenticator for Registered nutritionist-dietitian",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1042-dietitian-set-up-an-authenticator-for-registered-nutritionist-dietitian.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c178bae8db6110696d18",
+    "id": "MHD-DCK-1043",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Verify a later Registered nutritionist-dietitian password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1043-dietitian-verify-a-later-registered-nutritionist-dietitian-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7ff2271bb8570fd0ce7c",
+    "id": "MHD-DCK-1044",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review Staff passkeys for Registered nutritionist-dietitian",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1044-dietitian-review-staff-passkeys-for-registered-nutritionist-dietitian.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0723913373d003ca418f",
+    "id": "MHD-DCK-1045",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Reverify identity before managing Registered nutritionist-dietitian passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1045-dietitian-reverify-identity-before-managing-registered-nutritionist-dietitian-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "407480b0a3c6330af19e",
+    "id": "MHD-DCK-1046",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a virtual training passkey for Registered nutritionist-dietitian",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1046-dietitian-add-a-virtual-training-passkey-for-registered-nutritionist-dietitian.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -28109,56 +28339,6 @@
     "exported": false
   },
   {
-    "plan_key": "9b958323690d0378902d",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0b6bb4f83d2c9bf0cd59",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ba357a509cd5737fd5b3",
     "id": null,
     "persona": "psychiatrist",
@@ -28244,60 +28424,6 @@
     "id": null,
     "persona": "neurologist",
     "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4f454984ca6ca4e90e44",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2c0a16b4b8233ca715f5",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Add a passkey — Staff passkeys",
@@ -28421,56 +28547,6 @@
     "exported": false
   },
   {
-    "plan_key": "750a63b88fcf3d3b523b",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "706dd6319fec97c13919",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f9d84ab0fb2a490b65d3",
     "id": null,
     "persona": "psychiatrist",
@@ -28550,56 +28626,6 @@
     "id": null,
     "persona": "neurologist",
     "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7764b27be60ad73d3a07",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "18bfa099e12959eacfa5",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Verify your identity",

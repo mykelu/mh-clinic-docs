@@ -7649,6 +7649,158 @@
         "variant": "action"
       },
       "reason": "The exact Case manager account verified the native policy and workflow. The separate inline password-sign-in challenge has a distinct entry and outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "706dd6319fec97c13919",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up an authenticator for Medical acupuncturist",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0b6bb4f83d2c9bf0cd59",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review Staff passkeys for Medical acupuncturist",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "18bfa099e12959eacfa5",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Reverify identity before managing Medical acupuncturist passkeys",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2c0a16b4b8233ca715f5",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a virtual training passkey for Medical acupuncturist",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "750a63b88fcf3d3b523b",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up an authenticator for Registered nutritionist-dietitian",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9b958323690d0378902d",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review Staff passkeys for Registered nutritionist-dietitian",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7764b27be60ad73d3a07",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Reverify identity before managing Registered nutritionist-dietitian passkeys",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4f454984ca6ca4e90e44",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a virtual training passkey for Registered nutritionist-dietitian",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
     }
   ]
 }
