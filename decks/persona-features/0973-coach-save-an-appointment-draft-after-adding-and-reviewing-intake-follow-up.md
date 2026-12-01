@@ -18,7 +18,7 @@
 
 Use this short guide as coach.
 
-Sign in with a Coach account and use an assigned appointment. The exercise verified the save confirmation. Checking the stored content after a full reload is still pending.
+Sign in with a Coach account and use an assigned appointment. The illustrated exercise verified the save confirmation. A separate new exercise checked the full browser reload.
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/coach-intake-followup-appointment-heading-2026-12-01.png)
 

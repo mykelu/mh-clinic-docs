@@ -123,4 +123,4 @@ The browser exercise used native sign-in with an assigned synthetic account. The
 
 ---
 
-← Previous: [Psychotherapist Intake Follow-up in Session Notes](58-psychotherapist-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Psychotherapist Intake Follow-up in Session Notes](58-psychotherapist-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Psychiatrist Intake Follow-up in Session Notes](60-psychiatrist-intake-followup.md) →

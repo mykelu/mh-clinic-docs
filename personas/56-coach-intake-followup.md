@@ -76,7 +76,7 @@ Use this only for text still in the composer. Review the SOAP section if you alr
 
 Look for **Saved.** The confirmed example also received a successful save response. On return, check the saved draft before editing again.
 
-The exercise verified the save confirmation. Checking the stored content after a full reload is still pending.
+The illustrated exercise verified the save confirmation. Follow the reopen exercise for a separate check after a full browser reload.
 
 ## 7. Find where to add intake follow-up from Clinical history
 
@@ -90,15 +90,25 @@ The exercise verified the save confirmation. Checking the stored content after a
 
 Start with an assigned client and a matching appointment. Use the appointment workspace for drafting.
 
-## 8. Scope of the evidence
+## 8. Reopen an appointment and check the saved intake follow-up
+
+1. After saving, stay in the assigned appointment. Check for **Saved.**
+
+2. Reload the appointment page in the browser when you have no unsaved changes. Wait for **Session notes**.
+
+3. Find **Version 1: Draft** and review the follow-up in the section where you entered it.
+
+The reopened appointment showed saved draft version 1 and no local changes. The stored wording matched the version before reload. The screenshots show the app. The browser reload control is outside the captured area.
+
+## 9. Scope of the evidence
 
 The Coach checked each of the four source choices in isolated synthetic appointments. Client and third-party reports go to Subjective. Observations go to Objective. Interpretations go to Assessment. The source and question reference are recorded in the draft after insertion. The checked follow-up kept the prior SOAP wording. It did not copy the original intake answer.
 
-The checked clear action stayed in the browser. The interpretation exercise received one successful save response followed by a successful note-list request and the on-screen **Saved.** confirmation. The stored wording after a full reload remains unchecked. The insertion message refers to **Save draft** or **Save changes**. The save bar used **Save current draft** in this exercise. The capture omits private intake answers and note contents.
+The checked clear action stayed in the browser. The interpretation exercise received one successful save response followed by a successful note-list request and the on-screen **Saved.** confirmation. A later uninterrupted exercise inserted all four sources, saved once, and confirmed identical stored wording and version after a full reload. The insertion message refers to **Save draft** or **Save changes**. The save bar used **Save current draft** in this exercise. The capture omits private intake answers and note contents.
 
-Earlier GCP capture runs stalled while opening or using the note editor. In one interpretation exercise, the app confirmed the save and a full page reload then stayed in a loading state. At a wider viewport, some early close-up images also showed the sticky save bar over the intended control. Those images were replaced. The completed guide uses results checked across separate disposable runs. The cause of those stalls and their impact on ordinary usage remain open. Finalization, amendments, updating a previously saved draft, reliable full-page reload and interrupted saves and other professional roles remain separate checks.
+Earlier GCP capture runs stalled while opening or using the note editor. In one interpretation exercise, the app confirmed the save and a full page reload then stayed in a loading state. At a wider viewport, some early close-up images also showed the sticky save bar over the intended control. Those images were replaced. A later GCP run completed the full workflow. The cause and frequency of the earlier stalls remain open. Finalization, amendments, updates to previously saved drafts and recovery after an interrupted save remain separate checks.
 
-## 9. Short task guides
+## 10. Short task guides
 
 - [Add a client report from intake follow-up to Subjective](../decks/persona-features/0968-coach-add-a-client-report-from-intake-follow-up-to-subjective.md)
 - [Add a third-party report from intake follow-up to Subjective](../decks/persona-features/0969-coach-add-a-third-party-report-from-intake-follow-up-to-subjective.md)
@@ -107,6 +117,8 @@ Earlier GCP capture runs stalled while opening or using the note editor. In one 
 - [Clear an uninserted intake follow-up and keep the current draft](../decks/persona-features/0972-coach-clear-an-uninserted-intake-follow-up-and-keep-the-current-draft.md)
 - [Save an appointment draft after adding and reviewing intake follow-up](../decks/persona-features/0973-coach-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up.md)
 - [Find where to add intake follow-up from Clinical history](../decks/persona-features/0974-coach-find-where-to-add-intake-follow-up-from-clinical-history.md)
+
+- [Reopen an appointment and check the saved intake follow-up](../decks/persona-features/0999-coach-reopen-an-appointment-and-check-the-saved-intake-follow-up.md)
 
 ---
 

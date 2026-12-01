@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **995 / 1,744 checked task paths (57.1%)**, 4,318 reviewed images and 749 pending Clinic candidates. Use the [995-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,004 / 1,751 checked task paths (57.3%)**, 4,350 reviewed images and 747 pending Clinic candidates. Use the [1,004-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -116,7 +116,7 @@ Evidence: [recorded guide or source](personas/51-company-administrator-membershi
 
 **Enlarged controls** — Open · Design/documentation. Suggested priority: Medium.
 
-Observed: Some enlarged native buttons and cropped controls appear soft.
+Observed: Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4.
 
 Reader or process impact: Enlargement can reduce visual clarity without adding context.
 
@@ -140,7 +140,7 @@ Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-
 
 **Summary illustration meaning** — Open · Solutions/documentation. Suggested priority: Medium.
 
-Observed: Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state.
+Observed: Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state. The Coach and Psychiatrist reopen guides show the verified saved state on the result slide. Their summary slides repeat the earlier Saved. message or the Session notes heading.
 
 Reader or process impact: Readers may mistake illustrative context for evidence of a completed action.
 
@@ -296,7 +296,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 749 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 747 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -620,7 +620,7 @@ Suggested next action. Use singular and plural status text for the staged count.
 
 **Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
 
-Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer.
+Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment.
 
 Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
 
@@ -632,7 +632,7 @@ Suggested next action. Keep the inventory route-specific. Consider clearer instr
 
 **Inserting follow-up leaves the appointment draft unsaved** · Observed · Design decision requested. Suggested priority Medium.
 
-Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion.
+Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately.
 
 Reader or process impact. A Coach can complete the insertion and leave before storing the draft.
 
@@ -682,11 +682,11 @@ Suggested next action. Capture opening and cancelling the desktop picker with a 
 
 Observed. Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.
 
-Reader or process impact. The Coach sequence still lacks one uninterrupted browser check. The Counselor sequence completed in one run with temporary browser storage held in memory.
+Reader or process impact. A later uninterrupted Coach run exercised all four sources, a single save and a full reload. The capture stalls still need a reproducibility check in ordinary browser use.
 
 Suggested next action. Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.
 
-[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+[Evidence](personas/56-coach-intake-followup.md#9-scope-of-the-evidence).
 
 ### F-052
 
@@ -698,19 +698,19 @@ Reader or process impact. An obscured image can point readers to the save status
 
 Suggested next action. Check focused source and clear controls at the affected viewport and browser zoom levels. Verify that the sticky bar leaves each focused control visible.
 
-[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+[Evidence](personas/56-coach-intake-followup.md#9-scope-of-the-evidence).
 
 ### F-053
 
 **Full page reload stalls after a confirmed synthetic save** · Open QA investigation · Engineering. Suggested priority Medium.
 
-Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open. The verified Psychotherapist and Psychologist drafts also retained the same wording and version after full reload.
+Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. A later Coach exercise reopened version 1 after a full browser reload and verified the stored wording matched the version before reload. The Psychiatrist, Counselor, Psychotherapist and Psychologist exercises also retained the stored wording and version. The earlier stalled attempt remains evidence for investigating the cause and frequency of delays.
 
 Reader or process impact. The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.
 
-Suggested next action. Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.
+Suggested next action. Check reloads after a confirmed save with synthetic data under delayed reads. Verify how the UI reports a delayed read and how users can check saved state before repeating a write.
 
-[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+[Evidence](personas/56-coach-intake-followup.md#9-scope-of-the-evidence).
 
 ### F-054
 

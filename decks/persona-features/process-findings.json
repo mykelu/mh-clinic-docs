@@ -37,7 +37,7 @@
       "category": "Enlarged controls",
       "status": "Open · Design/documentation",
       "priority": "Medium",
-      "observed": "Some enlarged native buttons and cropped controls appear soft.",
+      "observed": "Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4.",
       "impact": "Enlargement can reduce visual clarity without adding context.",
       "suggested_next_action": "Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
@@ -57,7 +57,7 @@
       "category": "Summary illustration meaning",
       "status": "Open · Solutions/documentation",
       "priority": "Medium",
-      "observed": "Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state.",
+      "observed": "Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state. The Coach and Psychiatrist reopen guides show the verified saved state on the result slide. Their summary slides repeat the earlier Saved. message or the Session notes heading.",
       "impact": "Readers may mistake illustrative context for evidence of a completed action.",
       "suggested_next_action": "Label illustrations consistently and use actual checked results when available. Do not infer a saved outcome from a reused entry image.",
       "evidence": "CHANGELOG.md"
@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 749 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 747 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -457,7 +457,7 @@
       "category": "Intake follow-up inventory lists an action under Clinical history",
       "status": "Observed · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer.",
+      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment.",
       "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
       "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
       "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
@@ -467,7 +467,7 @@
       "category": "Inserting follow-up leaves the appointment draft unsaved",
       "status": "Observed · Design decision requested",
       "priority": "Medium",
-      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion.",
+      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately.",
       "impact": "A Coach can complete the insertion and leave before storing the draft.",
       "suggested_next_action": "Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.",
       "evidence": "assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png"
@@ -508,9 +508,9 @@
       "status": "Open QA investigation · Engineering",
       "priority": "Medium",
       "observed": "Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.",
-      "impact": "The Coach sequence still lacks one uninterrupted browser check. The Counselor sequence completed in one run with temporary browser storage held in memory.",
+      "impact": "A later uninterrupted Coach run exercised all four sources, a single save and a full reload. The capture stalls still need a reproducibility check in ordinary browser use.",
       "suggested_next_action": "Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.",
-      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+      "evidence": "personas/56-coach-intake-followup.md#9-scope-of-the-evidence"
     },
     {
       "id": "F-052",
@@ -520,17 +520,17 @@
       "observed": "In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content.",
       "impact": "An obscured image can point readers to the save status instead of the control they need. Ordinary scroll and keyboard behavior at the same size remain unchecked.",
       "suggested_next_action": "Check focused source and clear controls at the affected viewport and browser zoom levels. Verify that the sticky bar leaves each focused control visible.",
-      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+      "evidence": "personas/56-coach-intake-followup.md#9-scope-of-the-evidence"
     },
     {
       "id": "F-053",
       "category": "Full page reload stalls after a confirmed synthetic save",
       "status": "Open QA investigation · Engineering",
       "priority": "Medium",
-      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open. The verified Psychotherapist and Psychologist drafts also retained the same wording and version after full reload.",
+      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. A later Coach exercise reopened version 1 after a full browser reload and verified the stored wording matched the version before reload. The Psychiatrist, Counselor, Psychotherapist and Psychologist exercises also retained the stored wording and version. The earlier stalled attempt remains evidence for investigating the cause and frequency of delays.",
       "impact": "The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.",
-      "suggested_next_action": "Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.",
-      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+      "suggested_next_action": "Check reloads after a confirmed save with synthetic data under delayed reads. Verify how the UI reports a delayed read and how users can check saved state before repeating a write.",
+      "evidence": "personas/56-coach-intake-followup.md#9-scope-of-the-evidence"
     },
     {
       "id": "F-054",

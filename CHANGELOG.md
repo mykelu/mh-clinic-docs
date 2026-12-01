@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Coach and Psychiatrist intake follow-up
+
+- Added eight Psychiatrist guides, a Coach reopen guide and 32 reviewed captures. GCP checked the saved wording and version after reloading for both synthetic roles.
+- Mapped two source entries. The library covers 1,004 of 1,751 planned paths, with 4,350 reviewed captures and 747 pending Clinic candidates.
+- Separate reads confirmed that each role's draft kept all four sourced entries and the earlier SOAP wording. Both roles found read-only intake in **Clinical history**, with the editor in the assigned appointment. The 55-entry findings register keeps the earlier Coach reload stall open for investigation. See [Full page reload stalls after a confirmed synthetic save](PROCESS_FINDINGS.md#f-053).
+- GCP checked 1,004 guides in four formats, stable content for 994 earlier guides, all 4,350 image hashes, ten new or revised browser guides and the mobile screenshot gallery.
+- Reviewed all 60 slide previews. Each image was visible and embedded in the editable PowerPoint, printable PDF and converted PDF. The enlarged **Session notes** link in deck 1006 is soft. Both reopen summaries repeat an earlier screen, with the verified status on each result slide. Visual checking in Microsoft PowerPoint remains open. See [Enlarged controls](PROCESS_FINDINGS.md#f-004) and [Summary illustration meaning](PROCESS_FINDINGS.md#f-006).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/2b60af9c04bb4d3a5ed443fe08e7281bbed3806e).
+
 ## 1 December 2026: Psychotherapist and Psychologist intake follow-up
 
 - Added 16 task guides and 58 reviewed captures for two assigned synthetic roles. The walkthroughs cover four sources, clearing, saving, reopening and the Clinical history route.
