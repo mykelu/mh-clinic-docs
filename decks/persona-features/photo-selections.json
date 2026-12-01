@@ -139814,5 +139814,1685 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychotherapist-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-psychiatrist-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-counselor-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-empty-guides-coach-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-ihc-professional-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-acupuncturist-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-dietitian-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-neurologist-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-note-access-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e667585014c04968496d295dbdb853e8276577b3244e96b9c967404052d4dfda",
+    "alt": "Note access requests appears in the professional navigation.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 1
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The native role opened My schedule before accessing the queue.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-note-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1de4736fc885bc0395cf38f6291a7ed952f348bc232eb4abd9068e735a3d5cd1",
+    "alt": "Note access requests is open for the tested role.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-read-only-expiring-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed759858756cd6bc768569a3dac637236c8034f37e9589b72656fcd545c3a76",
+    "alt": "The page explains permitted reviewers, read-only access, and expiry.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 2
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-no-pending-requests-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "No pending requests are available in the tested account’s scope.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 3
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-note-access-specialty-guides-lifestyle-medicine-physician-empty-queue-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician in an empty synthetic note access queue, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6849540e0700fcec999d24d0d02011b6d6f26b9420177d77d5449227c8333225",
+    "alt": "Reload preserves the No pending requests message.",
+    "guide_features": [
+      "Check an empty note access request queue"
+    ],
+    "guide_steps": {
+      "Check an empty note access request queue": 0
+    },
+    "guide_phases": {
+      "Check an empty note access request queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

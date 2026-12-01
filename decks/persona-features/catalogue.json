@@ -59142,6 +59142,336 @@
         "Sign group chart",
         "My schedule"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1128",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1129",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1130",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1131",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1132",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1133",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1134",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1135",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1136",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-note-access-empty-1137",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Check an empty note access request queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Note access requests",
+        "Read the reviewer and expiry rules",
+        "Check for pending requests"
+      ],
+      "steps": [
+        "In the professional workspace menu, choose Note access requests.",
+        "Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires.",
+        "Check the queue for requests available to your account. If it is empty, reload once to confirm the message."
+      ],
+      "result": "The queue displayed No pending requests are available to you. The same message returned after reload, with neither approval nor denial controls displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. This synthetic account has no pending note access requests in its current scope.",
+      "ui_labels": [
+        "Note access requests",
+        "My schedule",
+        "No pending requests are available to you."
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -162,6 +162,21 @@ Four specialty training roles opened Reviews and drafts for their assigned visit
 - Neurologist · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
 - Lifestyle medicine physician · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md)
 
+### Checked empty note access requests
+
+The 10 tested professional roles opened Note access requests. The page identifies the note author and designated clinical approver as the permitted reviewers. Approved access is read-only and expires. The empty queue remained empty after reload. Approval and denial of an actual request require separate verification. [Reviewer and expiry rules](../assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-read-only-expiring-scope-2026-12-02.png) · [Empty queue](../assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-empty-queue-reloaded-2026-12-02.png).
+
+- Psychologist · [Check an empty note access request queue](../decks/persona-features/1128-psychologist-check-an-empty-note-access-request-queue.md)
+- Psychotherapist · [Check an empty note access request queue](../decks/persona-features/1129-psychotherapist-check-an-empty-note-access-request-queue.md)
+- Psychiatrist · [Check an empty note access request queue](../decks/persona-features/1130-psychiatrist-check-an-empty-note-access-request-queue.md)
+- Counselor · [Check an empty note access request queue](../decks/persona-features/1131-counselor-check-an-empty-note-access-request-queue.md)
+- Coach · [Check an empty note access request queue](../decks/persona-features/1132-coach-check-an-empty-note-access-request-queue.md)
+- Institutional counselor · [Check an empty note access request queue](../decks/persona-features/1133-ihc-professional-check-an-empty-note-access-request-queue.md)
+- Medical acupuncturist · [Check an empty note access request queue](../decks/persona-features/1134-acupuncturist-check-an-empty-note-access-request-queue.md)
+- Registered nutritionist-dietitian · [Check an empty note access request queue](../decks/persona-features/1135-dietitian-check-an-empty-note-access-request-queue.md)
+- Neurologist · [Check an empty note access request queue](../decks/persona-features/1136-neurologist-check-an-empty-note-access-request-queue.md)
+- Lifestyle medicine physician · [Check an empty note access request queue](../decks/persona-features/1137-lifestyle-medicine-physician-check-an-empty-note-access-request-queue.md)
+
 ### Checked couples session chart and addenda
 
 The supervised synthetic Psychotherapist rehearsed a couples visit with two attending participants. The chart opened after both participants were within the authorized care scope. Signing required a recorded served outcome. After signing, each individual chart showed its own addendum. [Unavailable chart](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-no-secondary-care-2026-12-02.png) · [Served prerequisite](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-before-served-signing-prerequisite-2026-12-02.png) · [Signed revision](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-group-narrative-2026-12-02.png).

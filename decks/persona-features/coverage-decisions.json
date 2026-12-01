@@ -9093,6 +9093,196 @@
         "variant": "review"
       },
       "reason": "The native exact professional walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a711426542ec0186bc7f",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4a1fe6b2724b57bac18b",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d6ec7959e69f8fb195a2",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0f8a77a5f51fc3fb01cb",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1cb67e6d9ec7bb272362",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "81c40db8567dc7254e42",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "349be7f3ba060a96981f",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6a2a7eef59888fcd350c",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a5fd5a9cc717532af25e",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "be43b48f0b583c9aaa27",
+          "route": "/professional/note-access",
+          "feature": "Note access requests",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/note-access",
+        "feature": "Check an empty note access request queue",
+        "variant": "review"
+      },
+      "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
     }
   ]
 }

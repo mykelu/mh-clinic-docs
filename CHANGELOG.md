@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Note access request queue
+
+- Added 10 role-specific guides and 60 reviewed synthetic screenshots of the empty request queue, its reviewer and expiry rules, and the reload outcome.
+- Coverage is 1,134 of 1,778 checked paths, with 644 pending.
+
 ## 2 December 2026: Couples chart signing readiness
 
 - Added nine role-specific guides and 51 reviewed synthetic screenshots. The shown roles could open the chart after current-care confirmation. Their unverified signing sessions saved no revision.
