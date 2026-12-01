@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Lifestyle consultation access comparison
+
+- Added a separate Lifestyle medicine physician guide and eight reviewed synthetic captures. The same upcoming visit appeared in My schedule but did not appear in the consultation queue. Direct links for both tested visits showed the access verification message.
+- Added the schedule comparison as a distinct task. Coverage is 1,082 of 1,768 paths, with 686 pending.
+
 ## 2 December 2026: Sponsored no-show and concern category
 
 - Added three guides and 15 reviewed synthetic captures. The same sponsored no-show shows the staff benefit decision and the assigned Psychotherapist concern category as separate work.

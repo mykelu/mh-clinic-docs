@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1081 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1082 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15135,6 +15135,20 @@
       "walkthrough_steps": "Open the staff encounter and confirm the visit. Enter the required operational reason and select Record no-show. | In Sponsored benefit review, choose Unexcused · count the visit for this approved fictional example. Enter the required reason. | Select Save benefit decision. Check the confirmation and reload to verify it is retained.",
       "persona_guide": "manuals/02-scheduling-and-hmo-operations.md",
       "deck": "decks/persona-features/1084-company-administrator-record-an-unexcused-sponsored-no-show-decision.md"
+    },
+    {
+      "key": "encounter-queue-1085",
+      "persona": "Lifestyle medicine physician",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Compare the schedule and consultation lookup",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic Lifestyle medicine physician has two confirmed visits in one brand. The upcoming visit appears on My schedule. The encounter queue shows zero scoped appointments.",
+      "checked_expected_result": "The upcoming visit appeared in My schedule. The consultation queue listed zero appointments. Direct links for both confirmed visits showed an access verification message.",
+      "walkthrough_steps": "In My schedule, find the upcoming visit under Appointments. Confirm its name, time and booking status. | Open Consultations to attest and read the scoped appointment count. This synthetic queue shows 0 of 0. | When you have the direct encounter link for your visit, open it in the same signed-in session. Review the status shown.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1085-lifestyle-medicine-physician-compare-the-schedule-and-consultation-lookup.md"
     }
   ]
 }

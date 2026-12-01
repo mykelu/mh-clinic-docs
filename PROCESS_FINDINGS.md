@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,081 / 1,767 checked task paths (61.2%)**, 4,649 reviewed images and 686 pending Clinic candidates. Use the [1,081-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,082 / 1,768 checked task paths (61.2%)**, 4,657 reviewed images and 686 pending Clinic candidates. Use the [1,082-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -91,6 +91,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-071](#f-071) | Lifestyle medicine queue omits two assigned synthetic visits | Observed · Engineering and Solutions | Medium |
 | [F-072](#f-072) | Professional task inventory lists a staff benefit action | Observed · Engineering and Documentation | Medium |
 | [F-073](#f-073) | A presenting concern can be saved after a sponsored no-show | Observed · Solutions decision requested | Medium |
+| [F-074](#f-074) | Direct encounter links offer generic sign-in guidance for a scoped visit | Observed · Engineering and Design | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -938,7 +939,7 @@ Suggested next action. Show a reason next to disabled attestation and connect it
 
 **Lifestyle medicine queue omits two assigned synthetic visits** · Observed · Engineering and Solutions. Suggested priority Medium.
 
-Observed. The Lifestyle medicine physician queue showed zero scoped appointments before and after reload. The disposable fixture separately verified two confirmed appointments assigned in the same brand and within the window, one ended and one upcoming.
+Observed. The Lifestyle medicine physician queue showed zero scoped appointments before and after reload. The disposable fixture separately verified two confirmed appointments assigned in the same brand and within the window, one ended and one upcoming. A fresh native replay showed the upcoming visit in My schedule while the queue remained empty. Direct links for both visits showed the access verification message.
 
 Reader or process impact. In this case the physician could not locate either assigned appointment for encounter review. The empty-state copy did not explain the difference between assigned visits and queue scope.
 
@@ -969,6 +970,18 @@ Reader or process impact. A reader may infer that a saved category describes an 
 Suggested next action. Clarify whether the field records a pre-visit concern, how the no-show state affects aggregate counts, and what should be shown to the professional. Verify the intended treatment of unclassified and changed values.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions).
+
+### F-074
+
+**Direct encounter links offer generic sign-in guidance for a scoped visit** · Observed · Engineering and Design. Suggested priority Medium.
+
+Observed. In the fresh Lifestyle medicine replay, the same active professional session showed an upcoming confirmed visit in My schedule. Opening its direct encounter link or the ended visit link displayed the same instruction to sign in again or contact the clinic administrator.
+
+Reader or process impact. The physician has no visible explanation for why a visit appears on the schedule but cannot be reviewed through the encounter link.
+
+Suggested next action. Clarify the allowed recovery action for a signed-in professional. Distinguish an expired session from an unavailable encounter when the UI can do so without exposing records.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup).
 
 ## 4. Record findings during every remaining walkthrough
 

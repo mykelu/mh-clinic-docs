@@ -57653,6 +57653,41 @@
         "Reason",
         "Save benefit decision"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1085",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Compare the schedule and consultation lookup",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the upcoming appointment in My schedule",
+        "Compare the consultation queue",
+        "Read the direct-link result"
+      ],
+      "steps": [
+        "In My schedule, find the upcoming visit under Appointments. Confirm its name, time and booking status.",
+        "Open Consultations to attest and read the scoped appointment count. This synthetic queue shows 0 of 0.",
+        "When you have the direct encounter link for your visit, open it in the same signed-in session. Review the status shown."
+      ],
+      "result": "The upcoming visit appeared in My schedule. The consultation queue listed zero appointments. Direct links for both confirmed visits showed an access verification message.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic Lifestyle medicine physician has two confirmed visits in one brand. The upcoming visit appears on My schedule. The encounter queue shows zero scoped appointments.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "Consultations to attest",
+        "Showing 0 of 0 scoped appointments",
+        "Current encounter access could not be verified."
+      ]
     }
   ],
   "revised": "2 December 2026"

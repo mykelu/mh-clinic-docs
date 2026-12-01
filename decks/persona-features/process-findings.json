@@ -707,7 +707,7 @@
       "category": "Lifestyle medicine queue omits two assigned synthetic visits",
       "status": "Observed · Engineering and Solutions",
       "priority": "Medium",
-      "observed": "The Lifestyle medicine physician queue showed zero scoped appointments before and after reload. The disposable fixture separately verified two confirmed appointments assigned in the same brand and within the window, one ended and one upcoming.",
+      "observed": "The Lifestyle medicine physician queue showed zero scoped appointments before and after reload. The disposable fixture separately verified two confirmed appointments assigned in the same brand and within the window, one ended and one upcoming. A fresh native replay showed the upcoming visit in My schedule while the queue remained empty. Direct links for both visits showed the access verification message.",
       "impact": "In this case the physician could not locate either assigned appointment for encounter review. The empty-state copy did not explain the difference between assigned visits and queue scope.",
       "suggested_next_action": "Confirm whether reviewed Lifestyle medicine appointments belong in this queue. Compare schedule, queue and direct lookup rules for the same brand and role. If the scope is intentional, explain where to review those visits.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states"
@@ -731,6 +731,16 @@
       "impact": "A reader may infer that a saved category describes an attended consultation. The form describes aggregate sponsor reporting and does not explain how a no-show category is used.",
       "suggested_next_action": "Clarify whether the field records a pre-visit concern, how the no-show state affects aggregate counts, and what should be shown to the professional. Verify the intended treatment of unclassified and changed values.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions"
+    },
+    {
+      "id": "F-074",
+      "category": "Direct encounter links offer generic sign-in guidance for a scoped visit",
+      "status": "Observed · Engineering and Design",
+      "priority": "Medium",
+      "observed": "In the fresh Lifestyle medicine replay, the same active professional session showed an upcoming confirmed visit in My schedule. Opening its direct encounter link or the ended visit link displayed the same instruction to sign in again or contact the clinic administrator.",
+      "impact": "The physician has no visible explanation for why a visit appears on the schedule but cannot be reviewed through the encounter link.",
+      "suggested_next_action": "Clarify the allowed recovery action for a signed-in professional. Distinguish an expired session from an unavailable encounter when the UI can do so without exposing records.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup"
     }
   ]
 }

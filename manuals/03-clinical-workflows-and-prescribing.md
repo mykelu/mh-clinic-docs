@@ -52,6 +52,14 @@ The Lifestyle medicine physician example showed **0 of 0 scoped appointments** b
 
 [Process findings](../PROCESS_FINDINGS.md#f-070).
 
+### Checked Lifestyle schedule and encounter lookup
+
+A new synthetic replay showed the upcoming confirmed visit under **My schedule**. **Consultations to attest** still showed zero scoped appointments. Direct encounter links for the ended and upcoming visits both returned the generic access verification message in the same signed-in session. [Upcoming visit](../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-schedule-upcoming-confirmed-2026-12-02.png) · [Queue count](../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-queue-count-2026-12-02.png) · [Direct-link result](../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-upcoming-unavailable-2026-12-02.png).
+
+- [Compare the schedule and consultation lookup](../decks/persona-features/1085-lifestyle-medicine-physician-compare-the-schedule-and-consultation-lookup.md)
+
+[Queue scope finding](../PROCESS_FINDINGS.md#f-071) · [Access message finding](../PROCESS_FINDINGS.md#f-074).
+
 ### Checked sponsored encounter actions
 
 On the same synthetic sponsored visit, the authorized staff operator recorded the no-show and counted one visit with the unexcused decision. The assigned Psychotherapist saw **Current outcome: no show** and could save the broad concern category. **Save benefit decision** appeared in the staff workspace. [Professional outcome](../assets/screenshots/short-guides/sponsor-encounter-boundary-professional-no-show-2026-12-02.png) · [Category confirmation](../assets/screenshots/short-guides/sponsor-encounter-boundary-professional-concern-saved-2026-12-02.png) · [Staff decision control](../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-save-2026-12-02.png).

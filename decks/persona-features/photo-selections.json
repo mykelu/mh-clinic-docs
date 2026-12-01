@@ -132996,5 +132996,229 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-queue-count-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d6ec35fa4345ed4c71a4dc031d2068dc3ddf93675f6083a46deaade2fe67879",
+    "alt": "The consultation queue shows zero scoped appointments.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 2
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddd24472bc4be635522ca03b8cb0b7f7f21d895c2db4534ef56e208b43b5edb1",
+    "alt": "My schedule workspace heading.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 0
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-schedule-upcoming-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "485b7c620e9f15c09e9a096b5107f55866e804fbdce3c506b64ff70aaeafa7a3",
+    "alt": "The synthetic upcoming visit appears as confirmed under Appointments.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 1
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-schedule-completion-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ccfc1b9aed8017a3c4a1e06d3578e65fa44f926f77d200d7c32ef84c29f43aeb",
+    "alt": "My schedule has no recent consultations waiting for attestation in this case.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 0
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a6e1916cfc68425b48efa57dd1ba7d06e46c9bfc54fc190948a3f1682df7558d",
+    "alt": "Appointment ID field in the consultation queue.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 0
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff5ca646a9fcb0a9849eda89a8b403053ce45e4db0d78d775305fc1cb60c6a0b",
+    "alt": "Open appointment is disabled while the Appointment ID field is blank.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 0
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-ended-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a341fe97a84a2ad5ddb1fccbb51009e1a3c38b86b1aed9f1305861d7f5c0e5c5",
+    "alt": "The ended visit link shows an encounter access verification message.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 3
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-upcoming-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a341fe97a84a2ad5ddb1fccbb51009e1a3c38b86b1aed9f1305861d7f5c0e5c5",
+    "alt": "The upcoming visit link shows the same access verification message.",
+    "guide_features": [
+      "Compare the schedule and consultation lookup"
+    ],
+    "guide_steps": {
+      "Compare the schedule and consultation lookup": 0
+    },
+    "guide_phases": {
+      "Compare the schedule and consultation lookup": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
