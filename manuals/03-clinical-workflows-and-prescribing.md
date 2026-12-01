@@ -131,6 +131,15 @@ The Lifestyle medicine physician saw the confirmed visit on My schedule without 
 ## 5. QR-Verifiable Certificates (`MedCert` / `Fit-to-Work`) (`WP-27`)
 - Clinicians draft and sign certificates tied to exact `served` encounters; clients download PDFs with a public QR verification token (`/verify/document/[token]`) confirming authenticity without exposing clinical note text.
 
+### Checked appointment certificate draft
+
+The supervised synthetic Psychotherapist saw Consultation certificates after the assigned visit was recorded as served. The completed form produced a saved revision 1. Reloading and opening that revision recovered the fictional title and text. The draft stayed unsigned and unshared. [Encounter before service was recorded](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png) · [Completed fictional form](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png) · [Reopened revision](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png).
+
+- [Check when appointment certificate drafting becomes available](../decks/persona-features/1093-psychotherapist-check-when-appointment-certificate-drafting-becomes-available.md)
+- [Save and reopen an unsigned appointment certificate draft](../decks/persona-features/1094-psychotherapist-save-and-reopen-an-unsigned-appointment-certificate-draft.md)
+
+[Process finding](../PROCESS_FINDINGS.md#f-078).
+
 ### Checking a saved certificate draft
 
 ![Document workspace showing a synthetic consultation certificate saved as Draft, revision 1](../assets/screenshots/certificate-draft-saved.png)

@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1089 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1091 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15247,6 +15247,34 @@
       "walkthrough_steps": "Open My schedule and locate Appointments. | Confirm the selected Lifestyle medicine visit. In this example the confirmed row does not include a Session notes link. | If you have the appointment notes link, open it in the same signed-in session. This example shows This page isn’t available.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1092-lifestyle-medicine-physician-check-session-note-access-for-a-confirmed-lifestyle-medicine-vi.md"
+    },
+    {
+      "key": "appointment-certificate-1093",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This example follows one assigned synthetic visit before and after its service outcome is recorded.",
+      "checked_expected_result": "The certificate panel appeared after the service outcome changed to served. This walkthrough ends at the panel.",
+      "walkthrough_steps": "Open Session notes for the appointment. Look for Consultation certificates. | Open the same visit in Consultations to attest. The confirmed visit initially has no recorded outcome. | After the clinician records the visit as served, return to Session notes and look for Consultation certificates.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1093-psychotherapist-check-when-appointment-certificate-drafting-becomes-available.md"
+    },
+    {
+      "key": "appointment-certificate-1094",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The synthetic consultation is recorded as served. This author works under a supervisor co-sign requirement.",
+      "checked_expected_result": "The saved title and fictional text reopened at revision 1 after reload. The guide ends at the unsigned draft.",
+      "walkthrough_steps": "In Session notes, open Prepare a certificate draft under Consultation certificates. | Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation. | Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1094-psychotherapist-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
     }
   ]
 }

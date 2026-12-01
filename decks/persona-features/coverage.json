@@ -25047,6 +25047,52 @@
     "exported": true
   },
   {
+    "plan_key": "480f44ee28000f794f70",
+    "id": "MHD-DCK-1093",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check when appointment certificate drafting becomes available",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1093-psychotherapist-check-when-appointment-certificate-drafting-becomes-available.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1a3691ab673e376ab72d",
+    "id": "MHD-DCK-1094",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save and reopen an unsigned appointment certificate draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1094-psychotherapist-save-and-reopen-an-unsigned-appointment-certificate-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -39513,33 +39559,6 @@
     "area": "Professional and clinical work",
     "feature": "Sign group chart — Group session chart",
     "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "33dfd5aa393d30508dbd",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

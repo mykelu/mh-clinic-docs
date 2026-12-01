@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 679 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 678 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -771,6 +771,16 @@
       "impact": "The clinician can see the appointment and still have no guidance on the intended route for a session note.",
       "suggested_next_action": "Confirm the supported documentation route for reviewed Lifestyle medicine visits. If general Session notes is outside the scope, explain the available alternative in the appointment workspace and fix the candidate inventory.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts"
+    },
+    {
+      "id": "F-078",
+      "category": "Session notes gives no certificate eligibility hint before service is recorded",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Low",
+      "observed": "In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served.",
+      "impact": "The clinician may look for the drafting form without knowing which encounter status to check.",
+      "suggested_next_action": "Consider showing the eligibility reason and a link to the encounter outcome in Session notes before certificate drafting becomes available.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft"
     }
   ]
 }

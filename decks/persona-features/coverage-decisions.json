@@ -8618,6 +8618,25 @@
         "variant": "review"
       },
       "reason": "Native GCP exact-role lookup verified the guided review state. The confirmed visit appeared in My schedule. The notes link opened an unavailable page. This case did not reach guided MSE or a note editor."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "33dfd5aa393d30508dbd",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned appointment certificate draft",
+        "variant": "action"
+      },
+      "reason": "The native GCP scenario verified the assigned supervised author saved and reopened the exact unsigned revision."
     }
   ]
 }

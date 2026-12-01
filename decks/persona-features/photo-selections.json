@@ -134536,5 +134536,369 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-notes-before-completion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b05988590c4cbcc8443961a23ac383e30442406c388e7e102c23db59cca8001b",
+    "alt": "Session notes before a service outcome was recorded.",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 1
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3c0250c9db77b368f421751ac27e9babe53ad759ad4d002f99cbf2c5dda533be",
+    "alt": "The confirmed encounter has no recorded service outcome.",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 2
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1914a1aed8fa8d15653f521e47f4e5be1ecea4bd133cbeb7f6e856e27bb662bb",
+    "alt": "The same synthetic encounter shows the served outcome.",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 3
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "304183e082f6147214e45a5e81c86d1a7b743aa55a690b1f26d68a4daf721802",
+    "alt": "Consultation certificates appears in Session notes after service is recorded.",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 0
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-prepare-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fab38bbf4f9dd95f99e0c133e257f71d7d15978cee54ddda76526547f6a7e7e3",
+    "alt": "Prepare a certificate draft opens the form for a served visit.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-selected-certificate-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f63e77e531b12d29eada26561dee3f3bb067446f90f7616b9544fd9ed7758ea5",
+    "alt": "Certificate of consultation is selected for the fictional draft.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f83e344294c8b3f34d9fcba52237ba67d4098745a1a7d67b8d1ac6c7687cc048",
+    "alt": "The form contains a fictional title and text before saving.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-save-certificate-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8dc3003eeeed1c580a691c495956b92974ae03f0be4458074b8ae272585325d7",
+    "alt": "Save certificate draft records the draft.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-draft-listed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3da7ab6e30ff5109d8fcb1eb90f6b68814e2a694544a072d3055ac700add65d7",
+    "alt": "The saved draft is listed at revision 1.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ec2300019c47a37584f486c0d6b718339dc67248b0ec16a66dcd654f4d3a9201",
+    "alt": "The editor confirms the draft was saved and points to its revision.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-draft-listed-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "68130c114265b20281fb4ef9466210cb2eedc421ab500535d6f5e60d0053d26c",
+    "alt": "Revision 1 is still listed after reload.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9da3b17e81961cc98e20a5ee5526a757d57e1a4c4d80c045da077f0218509610",
+    "alt": "The exact saved title opens at revision 1.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-fictional-content-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff41d40c96c0e1dc43e82a7e1604edc617f05c0becb51f1a7f4706b5ebfb4c3e",
+    "alt": "The reopened revision displays the fictional certificate text.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

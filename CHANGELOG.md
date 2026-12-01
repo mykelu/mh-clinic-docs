@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Appointment certificate draft
+
+- Added two Psychotherapist guides and thirteen reviewed synthetic captures covering certificate availability and reopening saved revision 1. The draft stayed unsigned and unshared.
+- Coverage is 1,091 of 1,769 checked paths, with 678 pending.
+
 ## 2 December 2026: Institutional and Lifestyle MSE contexts
 
 - Added two role-specific guides and nine reviewed synthetic captures. The Institutional counselor saw an MSE brand preview. The Lifestyle medicine physician saw an unavailable general notes page for the confirmed visit.

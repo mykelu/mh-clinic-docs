@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,089 / 1,768 checked task paths (61.6%)**, 4,704 reviewed images and 679 pending Clinic candidates. Use the [1,089-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,091 / 1,769 checked task paths (61.7%)**, 4,717 reviewed images and 678 pending Clinic candidates. Use the [1,091-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -95,6 +95,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-075](#f-075) | MSE panel summary gives the same setup hint for a practice restriction | Observed · Solutions and Design | Medium |
 | [F-076](#f-076) | MSE validation identifies the domain and leaves the missing field implicit | Observed · Design and Documentation | Low |
 | [F-077](#f-077) | A confirmed Lifestyle medicine visit has no accessible general session note | Observed · Engineering and Solutions | Medium |
+| [F-078](#f-078) | Session notes gives no certificate eligibility hint before service is recorded | Observed · Engineering and Solutions | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -318,7 +319,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 679 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 678 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1021,6 +1022,18 @@ Reader or process impact. The clinician can see the appointment and still have n
 Suggested next action. Confirm the supported documentation route for reviewed Lifestyle medicine visits. If general Session notes is outside the scope, explain the available alternative in the appointment workspace and fix the candidate inventory.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts).
+
+### F-078
+
+**Session notes gives no certificate eligibility hint before service is recorded** · Observed · Engineering and Solutions. Suggested priority Low.
+
+Observed. In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served.
+
+Reader or process impact. The clinician may look for the drafting form without knowing which encounter status to check.
+
+Suggested next action. Consider showing the eligibility reason and a link to the encounter outcome in Session notes before certificate drafting becomes available.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft).
 
 ## 4. Record findings during every remaining walkthrough
 
