@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 503 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1221,6 +1221,16 @@
       "impact": "The combined message can send an administrator back to fields that were already valid.",
       "suggested_next_action": "Place a specific confirmation message beside Type PUBLISH to publish. Keep title, reason and question feedback beside their own controls.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication"
+    },
+    {
+      "id": "F-123",
+      "category": "Full intake can publish with a single name question",
+      "status": "Observed · Clinical Solutions and Design",
+      "priority": "Medium",
+      "observed": "The synthetic Full intake initially showed Select at least one intake question before publishing. Selecting only Name you would like us to use allowed the same version to publish and it remained visible after reopening.",
+      "impact": "The Full intake label may suggest particular required sections even when the published form contains a single question.",
+      "suggested_next_action": "Confirm whether the named Full intake type should require a minimum set of questions or show the selected question count at publication.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery"
     }
   ]
 }

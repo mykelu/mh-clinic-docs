@@ -66364,6 +66364,293 @@
         "Published version · Synthetic short HMO intake",
         "Check the title and reason. Type PUBLISH to publish the version."
       ]
+    },
+    {
+      "key": "intake-type-publication-1334",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Full intake",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Full intake",
+        "Complete the draft",
+        "Save draft"
+      ],
+      "steps": [
+        "Open Manage intake variants and choose Full intake.",
+        "Enter the title, select the question and provide the reason for the draft.",
+        "Select Save draft and check the confirmation."
+      ],
+      "result": "The editor showed Intake variant draft saved. The checked Full intake draft retained its title and selected question after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1335",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Full intake",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved draft",
+        "Confirm the publication",
+        "Publish the selected intake"
+      ],
+      "steps": [
+        "In Manage intake variants, select Full intake and review the saved draft.",
+        "Provide the reason and type PUBLISH in Type PUBLISH to publish.",
+        "Select Publish intake version. Reopen the editor and check Published version."
+      ],
+      "result": "The tested Full intake version appeared as Published version and was still visible after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1336",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Returning client check-in",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Returning client check-in",
+        "Complete the draft",
+        "Save draft"
+      ],
+      "steps": [
+        "Open Manage intake variants and choose Returning client check-in.",
+        "Enter the title, select the question and provide the reason for the draft.",
+        "Select Save draft and check the confirmation."
+      ],
+      "result": "The editor showed Intake variant draft saved. The checked Returning client check-in draft retained its title and selected question after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1337",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Returning client check-in",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved draft",
+        "Confirm the publication",
+        "Publish the selected intake"
+      ],
+      "steps": [
+        "In Manage intake variants, select Returning client check-in and review the saved draft.",
+        "Provide the reason and type PUBLISH in Type PUBLISH to publish.",
+        "Select Publish intake version. Reopen the editor and check Published version."
+      ],
+      "result": "The tested Returning client check-in version appeared as Published version and was still visible after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1338",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Teen intake",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Teen intake",
+        "Complete the draft",
+        "Save draft"
+      ],
+      "steps": [
+        "Open Manage intake variants and choose Teen intake.",
+        "Enter the title, select the question and provide the reason for the draft.",
+        "Select Save draft and check the confirmation."
+      ],
+      "result": "The editor showed Intake variant draft saved. The checked Teen intake draft retained its title and selected question after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1339",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Teen intake",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved draft",
+        "Confirm the publication",
+        "Publish the selected intake"
+      ],
+      "steps": [
+        "In Manage intake variants, select Teen intake and review the saved draft.",
+        "Provide the reason and type PUBLISH in Type PUBLISH to publish.",
+        "Select Publish intake version. Reopen the editor and check Published version."
+      ],
+      "result": "The tested Teen intake version appeared as Published version and was still visible after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
+    },
+    {
+      "key": "intake-type-publication-1340",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Select a question before publishing an intake version",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Read the missing question message",
+        "Select a question",
+        "Publish and reopen the version"
+      ],
+      "steps": [
+        "For the tested Full intake, publishing with no question selected showed Select at least one intake question before publishing.",
+        "Choose at least one question required for the intended intake.",
+        "Review the reason and PUBLISH confirmation. Choose Publish intake version and check Published version."
+      ],
+      "result": "The empty question selection blocked publication. After the name question was selected, the synthetic Full intake was published and visible after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Name you would like us to use",
+        "Select at least one intake question before publishing.",
+        "Full intake",
+        "Returning client check-in",
+        "Teen intake"
+      ]
     }
   ],
   "revised": "2 December 2026"

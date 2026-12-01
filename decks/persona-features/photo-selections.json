@@ -169558,5 +169558,520 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-variant-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67d1b2147a05c21ac6674fe0542232d48154a4fcf25675319994cd155ba749ff",
+    "alt": "Full intake",
+    "guide_features": [
+      "Save a draft for Full intake",
+      "Publish Full intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Full intake": 1,
+      "Publish Full intake": 1
+    },
+    "guide_phases": {
+      "Save a draft for Full intake": [
+        "entry"
+      ],
+      "Publish Full intake": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-draft-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bb9fca6faddbf618f87b5301c242f1daa8c0b194095a71e892da477d82d8f6a8",
+    "alt": "Title field for a synthetic Full intake draft",
+    "guide_features": [
+      "Save a draft for Full intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Full intake": 2
+    },
+    "guide_phases": {
+      "Save a draft for Full intake": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c3235434c37a237dbb9fce61cda156158b020e9ab097391a641114ae64a9fc88",
+    "alt": "Published version · Synthetic full intake",
+    "guide_features": [
+      "Publish Full intake"
+    ],
+    "guide_steps": {
+      "Publish Full intake": 0
+    },
+    "guide_phases": {
+      "Publish Full intake": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-retained-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a448d96f1bd75437268401f1c8de278d1fb72aa5172f0c598359772e34915049",
+    "alt": "Published version · Synthetic full intake",
+    "guide_features": [
+      "Publish Full intake",
+      "Select a question before publishing an intake version"
+    ],
+    "guide_steps": {
+      "Publish Full intake": 0,
+      "Select a question before publishing an intake version": 0
+    },
+    "guide_phases": {
+      "Publish Full intake": [
+        "result"
+      ],
+      "Select a question before publishing an intake version": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-returning-variant-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72972446098b45443ed3964abb6930dbe28d119c1f2bd42986a64d84da3bf9e1",
+    "alt": "Returning client check-in",
+    "guide_features": [
+      "Save a draft for Returning client check-in",
+      "Publish Returning client check-in"
+    ],
+    "guide_steps": {
+      "Save a draft for Returning client check-in": 1,
+      "Publish Returning client check-in": 1
+    },
+    "guide_phases": {
+      "Save a draft for Returning client check-in": [
+        "entry"
+      ],
+      "Publish Returning client check-in": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-returning-draft-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df5eb8b6066b1327460110a5e5ca5458212c90947884f44ceb45464c3ba2e11a",
+    "alt": "Title field for a synthetic Returning client check-in draft",
+    "guide_features": [
+      "Save a draft for Returning client check-in"
+    ],
+    "guide_steps": {
+      "Save a draft for Returning client check-in": 2
+    },
+    "guide_phases": {
+      "Save a draft for Returning client check-in": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-returning-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5b988b93b3d0e2617447d3075df5eb04b15025ebbb43a252e6b447fa4d3cc24f",
+    "alt": "Published version · Synthetic returning intake",
+    "guide_features": [
+      "Publish Returning client check-in"
+    ],
+    "guide_steps": {
+      "Publish Returning client check-in": 0
+    },
+    "guide_phases": {
+      "Publish Returning client check-in": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-returning-retained-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d6e8e3e5faf2051c15f2b4830e847c5bd8bfe85ca923b2d3e3f16d79360581d1",
+    "alt": "Published version · Synthetic returning intake",
+    "guide_features": [
+      "Publish Returning client check-in"
+    ],
+    "guide_steps": {
+      "Publish Returning client check-in": 0
+    },
+    "guide_phases": {
+      "Publish Returning client check-in": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-teen-variant-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9a368f0e621050f946df6cd4d40a6aa1b46648b9a0a89ad9331ee6303021f7d3",
+    "alt": "Teen intake",
+    "guide_features": [
+      "Save a draft for Teen intake",
+      "Publish Teen intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Teen intake": 1,
+      "Publish Teen intake": 1
+    },
+    "guide_phases": {
+      "Save a draft for Teen intake": [
+        "entry"
+      ],
+      "Publish Teen intake": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-teen-draft-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "37071b50f1e6f254ac20db652cc407c5f831b23d8d00df6d79dd58bc7781a5a9",
+    "alt": "Title field for a synthetic Teen intake draft",
+    "guide_features": [
+      "Save a draft for Teen intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Teen intake": 2
+    },
+    "guide_phases": {
+      "Save a draft for Teen intake": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-teen-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2ffca8f69649ab48c663e0be2894a8db4e4d8213f905911ba0637635e81c32eb",
+    "alt": "Published version · Synthetic teen intake",
+    "guide_features": [
+      "Publish Teen intake"
+    ],
+    "guide_steps": {
+      "Publish Teen intake": 0
+    },
+    "guide_phases": {
+      "Publish Teen intake": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-teen-retained-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eaef3d35cb5ae8f607f989e787c0df2e13d0a9e913eff7a9f90461ddb74b2209",
+    "alt": "Published version · Synthetic teen intake",
+    "guide_features": [
+      "Publish Teen intake"
+    ],
+    "guide_steps": {
+      "Publish Teen intake": 0
+    },
+    "guide_phases": {
+      "Publish Teen intake": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-save-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e577be103757242e2483e4378aaf5ca537ceb19dcbfdd14f25c963746cc1a76",
+    "alt": "Save draft",
+    "guide_features": [
+      "Save a draft for Full intake",
+      "Save a draft for Returning client check-in",
+      "Save a draft for Teen intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Full intake": 3,
+      "Save a draft for Returning client check-in": 3,
+      "Save a draft for Teen intake": 3
+    },
+    "guide_phases": {
+      "Save a draft for Full intake": [
+        "action"
+      ],
+      "Save a draft for Returning client check-in": [
+        "action"
+      ],
+      "Save a draft for Teen intake": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-draft-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9fd4cb64011cc659ecaf779ca23507f7e3b75960e070f2a4c912c9e3c135f37",
+    "alt": "Intake variant draft saved.",
+    "guide_features": [
+      "Save a draft for Full intake",
+      "Save a draft for Returning client check-in",
+      "Save a draft for Teen intake"
+    ],
+    "guide_steps": {
+      "Save a draft for Full intake": 0,
+      "Save a draft for Returning client check-in": 0,
+      "Save a draft for Teen intake": 0
+    },
+    "guide_phases": {
+      "Save a draft for Full intake": [
+        "result"
+      ],
+      "Save a draft for Returning client check-in": [
+        "result"
+      ],
+      "Save a draft for Teen intake": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-typed-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30bff4c4976e07533132f84739375e025386fb95d5edc35d0ca5ea02f6f0dc6b",
+    "alt": "Type PUBLISH to publish field containing PUBLISH",
+    "guide_features": [
+      "Publish Full intake",
+      "Publish Returning client check-in",
+      "Publish Teen intake"
+    ],
+    "guide_steps": {
+      "Publish Full intake": 2,
+      "Publish Returning client check-in": 2,
+      "Publish Teen intake": 2
+    },
+    "guide_phases": {
+      "Publish Full intake": [
+        "form"
+      ],
+      "Publish Returning client check-in": [
+        "form"
+      ],
+      "Publish Teen intake": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-publish-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c84b41411e7bd5608bd9ec2de7a362715ab6b3a3dc706c183fa2c3de33700b9f",
+    "alt": "Publish intake version",
+    "guide_features": [
+      "Publish Full intake",
+      "Publish Returning client check-in",
+      "Publish Teen intake",
+      "Select a question before publishing an intake version"
+    ],
+    "guide_steps": {
+      "Publish Full intake": 3,
+      "Publish Returning client check-in": 3,
+      "Publish Teen intake": 3,
+      "Select a question before publishing an intake version": 3
+    },
+    "guide_phases": {
+      "Publish Full intake": [
+        "action"
+      ],
+      "Publish Returning client check-in": [
+        "action"
+      ],
+      "Publish Teen intake": [
+        "action"
+      ],
+      "Select a question before publishing an intake version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-empty-questions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67732996530dd6cb0a31e8b030cf7ccd9f2c8a9cebbc15e1e498416d87f73e34",
+    "alt": "Select at least one intake question before publishing.",
+    "guide_features": [
+      "Select a question before publishing an intake version"
+    ],
+    "guide_steps": {
+      "Select a question before publishing an intake version": 1
+    },
+    "guide_phases": {
+      "Select a question before publishing an intake version": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-corrected-question-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e57153b50e9b6ab286320521607955aa3fb43ae41c2a42622d60ef03139f4696",
+    "alt": "Name you would like us to use",
+    "guide_features": [
+      "Select a question before publishing an intake version"
+    ],
+    "guide_steps": {
+      "Select a question before publishing an intake version": 2
+    },
+    "guide_phases": {
+      "Select a question before publishing an intake version": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

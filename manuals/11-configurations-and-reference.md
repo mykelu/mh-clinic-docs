@@ -130,7 +130,17 @@ The tested Company administrator saved and reloaded the Short HMO intake draft, 
 - [Publish a Short HMO intake version](../decks/persona-features/1332-company-administrator-publish-a-short-hmo-intake-version.md)
 - [Correct missing confirmation before publishing Short HMO intake](../decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md)
 
-Full intake, Returning client check-in and Teen intake are tracked separately for draft and publication. Publishing with no question selected remains a pending recovery walkthrough.
+### Checked other intake types and question recovery
+
+The Company administrator saved and reopened drafts for Full intake, Returning client check-in and Teen intake. Each published version was visible after reopening. Full intake blocked publication with no selected questions and published after the name question was selected.
+
+- [Save a draft for Full intake](../decks/persona-features/1334-company-administrator-save-a-draft-for-full-intake.md)
+- [Publish Full intake](../decks/persona-features/1335-company-administrator-publish-full-intake.md)
+- [Save a draft for Returning client check-in](../decks/persona-features/1336-company-administrator-save-a-draft-for-returning-client-check-in.md)
+- [Publish Returning client check-in](../decks/persona-features/1337-company-administrator-publish-returning-client-check-in.md)
+- [Save a draft for Teen intake](../decks/persona-features/1338-company-administrator-save-a-draft-for-teen-intake.md)
+- [Publish Teen intake](../decks/persona-features/1339-company-administrator-publish-teen-intake.md)
+- [Select a question before publishing an intake version](../decks/persona-features/1340-company-administrator-select-a-question-before-publishing-an-intake-version.md)
 
 ## 2. 6-Layer Policy Resolution Hierarchy
 

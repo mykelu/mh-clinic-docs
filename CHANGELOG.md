@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Other intake types and question recovery
+
+- Added seven guides and 18 reviewed captures for the three remaining intake types and missing-question recovery.
+- Coverage is 1,337 of 1,840 checked paths, with 503 pending.
+
 ## 2 December 2026: Participation validation screenshot
 
 - Added the full browser validation message to six recovery guides and clarified the Short HMO confirmation step.

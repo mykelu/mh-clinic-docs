@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,330 / 1,840 checked task paths (72.3%)**, 5,851 reviewed images and 510 pending Clinic candidates. Use the [1,330-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,337 / 1,840 checked task paths (72.7%)**, 5,869 reviewed images and 503 pending Clinic candidates. Use the [1,337-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -142,6 +142,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-120](#f-120) | One capture showed a participation row in place of the save confirmation | Excluded from the checked decks · Documentation | Low |
 | [F-121](#f-121) | Care pathways has different review steps for rules and intake versions | Observed · Solutions and Design | Medium |
 | [F-122](#f-122) | Missing intake publication confirmation also calls out the title and reason | Observed · Solutions and Design | Low |
+| [F-123](#f-123) | Full intake can publish with a single name question | Observed · Clinical Solutions and Design | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -365,7 +366,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 503 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1608,6 +1609,18 @@ Reader or process impact. The combined message can send an administrator back to
 Suggested next action. Place a specific confirmation message beside Type PUBLISH to publish. Keep title, reason and question feedback beside their own controls.
 
 [Confirmation reminder](assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-missing-message-2026-12-02.png) · [Corrected confirmation](assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-typed-confirmation-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication).
+
+### F-123
+
+**Full intake can publish with a single name question** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. The synthetic Full intake initially showed Select at least one intake question before publishing. Selecting only Name you would like us to use allowed the same version to publish and it remained visible after reopening.
+
+Reader or process impact. The Full intake label may suggest particular required sections even when the published form contains a single question.
+
+Suggested next action. Confirm whether the named Full intake type should require a minimum set of questions or show the selected question count at publication.
+
+[No-question message](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-empty-questions-2026-12-02.png) · [Selected name question](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-corrected-question-2026-12-02.png) · [Retained Full intake version](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-retained-published-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1330 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1337 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -18621,6 +18621,104 @@
       "walkthrough_steps": "Read the reminder about the title, reason and publication confirmation. Verify the title and reason, then check whether the confirmation is blank. | Type PUBLISH in Type PUBLISH to publish. | Select Publish intake version and verify the published version.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md"
+    },
+    {
+      "key": "intake-type-publication-1334",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Full intake",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The editor showed Intake variant draft saved. The checked Full intake draft retained its title and selected question after reopening.",
+      "walkthrough_steps": "Open Manage intake variants and choose Full intake. | Enter the title, select the question and provide the reason for the draft. | Select Save draft and check the confirmation.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1334-company-administrator-save-a-draft-for-full-intake.md"
+    },
+    {
+      "key": "intake-type-publication-1335",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Full intake",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The tested Full intake version appeared as Published version and was still visible after reopening.",
+      "walkthrough_steps": "In Manage intake variants, select Full intake and review the saved draft. | Provide the reason and type PUBLISH in Type PUBLISH to publish. | Select Publish intake version. Reopen the editor and check Published version.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1335-company-administrator-publish-full-intake.md"
+    },
+    {
+      "key": "intake-type-publication-1336",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Returning client check-in",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The editor showed Intake variant draft saved. The checked Returning client check-in draft retained its title and selected question after reopening.",
+      "walkthrough_steps": "Open Manage intake variants and choose Returning client check-in. | Enter the title, select the question and provide the reason for the draft. | Select Save draft and check the confirmation.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1336-company-administrator-save-a-draft-for-returning-client-check-in.md"
+    },
+    {
+      "key": "intake-type-publication-1337",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Returning client check-in",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The tested Returning client check-in version appeared as Published version and was still visible after reopening.",
+      "walkthrough_steps": "In Manage intake variants, select Returning client check-in and review the saved draft. | Provide the reason and type PUBLISH in Type PUBLISH to publish. | Select Publish intake version. Reopen the editor and check Published version.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1337-company-administrator-publish-returning-client-check-in.md"
+    },
+    {
+      "key": "intake-type-publication-1338",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a draft for Teen intake",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The editor showed Intake variant draft saved. The checked Teen intake draft retained its title and selected question after reopening.",
+      "walkthrough_steps": "Open Manage intake variants and choose Teen intake. | Enter the title, select the question and provide the reason for the draft. | Select Save draft and check the confirmation.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1338-company-administrator-save-a-draft-for-teen-intake.md"
+    },
+    {
+      "key": "intake-type-publication-1339",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish Teen intake",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The tested Teen intake version appeared as Published version and was still visible after reopening.",
+      "walkthrough_steps": "In Manage intake variants, select Teen intake and review the saved draft. | Provide the reason and type PUBLISH in Type PUBLISH to publish. | Select Publish intake version. Reopen the editor and check Published version.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1339-company-administrator-publish-teen-intake.md"
+    },
+    {
+      "key": "intake-type-publication-1340",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Select a question before publishing an intake version",
+      "variant": "action",
+      "observation_type": "Verified company configuration variation",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use a synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The empty question selection blocked publication. After the name question was selected, the synthetic Full intake was published and visible after reopening.",
+      "walkthrough_steps": "For the tested Full intake, publishing with no question selected showed Select at least one intake question before publishing. | Choose at least one question required for the intended intake. | Review the reason and PUBLISH confirmation. Choose Publish intake version and check Published version.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1340-company-administrator-select-a-question-before-publishing-an-intake-version.md"
     }
   ]
 }
