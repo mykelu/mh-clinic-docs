@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Reporting Persona Guides](../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-MAN-06` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-06` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ![BI Dashboards, R01–R30 Turnkey Report Suite, Report Studio, and Database-Enforced k-Anonymity Map](../assets/visuals/bi-30-reports-map.svg)
 
@@ -17,6 +17,44 @@
 *Synthetic administrator-training capture, November 2026. Cells below the brand's $k$-anonymity cohort floor ($k \ge 5$) are suppressed directly by PostgreSQL before leaving the database.*
 
 ## 2. Complete `R01`–`R30` Turnkey Report Directory
+
+### Checked company administrator report workflows
+
+These synthetic GCP guides show 12 Company administrator report screens and their observed read outcomes. They cover filter setup, report loading and recovery from a rejected default date. Where group counts were suppressed, the guides preserve the displayed privacy state.
+
+- [Review the cross-brand utilization and capacity report scope](../decks/persona-features/1209-company-administrator-review-the-cross-brand-utilization-and-capacity-report-scope.md)
+- [Load the cross-brand utilization and capacity report](../decks/persona-features/1210-company-administrator-load-the-cross-brand-utilization-and-capacity-report.md)
+- [Review the served volume by billing arrangement report scope](../decks/persona-features/1211-company-administrator-review-the-served-volume-by-billing-arrangement-report-scope.md)
+- [Load the served volume by billing arrangement report](../decks/persona-features/1212-company-administrator-load-the-served-volume-by-billing-arrangement-report.md)
+- [Check why the access benchmark is unavailable](../decks/persona-features/1213-company-administrator-check-why-the-access-benchmark-is-unavailable.md)
+- [Review the aggregate safety and follow-up SLA report scope](../decks/persona-features/1214-company-administrator-review-the-aggregate-safety-and-follow-up-sla-report-scope.md)
+- [Load the aggregate safety and follow-up SLA report](../decks/persona-features/1215-company-administrator-load-the-aggregate-safety-and-follow-up-sla-report.md)
+- [Review the aggregate psychotropic monitoring report scope](../decks/persona-features/1216-company-administrator-review-the-aggregate-psychotropic-monitoring-report-scope.md)
+- [Load the aggregate psychotropic monitoring report](../decks/persona-features/1217-company-administrator-load-the-aggregate-psychotropic-monitoring-report.md)
+- [Review the unsigned-note and supervision queue aging report scope](../decks/persona-features/1218-company-administrator-review-the-unsigned-note-and-supervision-queue-aging-report-scope.md)
+- [Load the unsigned-note and supervision queue aging report](../decks/persona-features/1219-company-administrator-load-the-unsigned-note-and-supervision-queue-aging-report.md)
+- [Review the six-pillar Lifestyle Rx trajectory report scope](../decks/persona-features/1220-company-administrator-review-the-six-pillar-lifestyle-rx-trajectory-report-scope.md)
+- [Load the six-pillar Lifestyle Rx trajectory report](../decks/persona-features/1221-company-administrator-load-the-six-pillar-lifestyle-rx-trajectory-report.md)
+- [Review the aggregate neurology frequency report scope](../decks/persona-features/1222-company-administrator-review-the-aggregate-neurology-frequency-report-scope.md)
+- [Load the aggregate neurology frequency report](../decks/persona-features/1223-company-administrator-load-the-aggregate-neurology-frequency-report.md)
+- [Review the tiered volume contract utilization report scope](../decks/persona-features/1224-company-administrator-review-the-tiered-volume-contract-utilization-report-scope.md)
+- [Load the tiered volume contract utilization report](../decks/persona-features/1225-company-administrator-load-the-tiered-volume-contract-utilization-report.md)
+- [Review the membership and prepaid deferred revenue report scope](../decks/persona-features/1226-company-administrator-review-the-membership-and-prepaid-deferred-revenue-report-scope.md)
+- [Load the membership and prepaid deferred revenue report](../decks/persona-features/1227-company-administrator-load-the-membership-and-prepaid-deferred-revenue-report.md)
+- [Review the receivables aging and clinician payout report scope](../decks/persona-features/1228-company-administrator-review-the-receivables-aging-and-clinician-payout-report-scope.md)
+- [Load the receivables aging and clinician payout report](../decks/persona-features/1229-company-administrator-load-the-receivables-aging-and-clinician-payout-report.md)
+- [Review the post-session satisfaction preview report scope](../decks/persona-features/1230-company-administrator-review-the-post-session-satisfaction-preview-report-scope.md)
+- [Load the post-session satisfaction preview report](../decks/persona-features/1231-company-administrator-load-the-post-session-satisfaction-preview-report.md)
+- [Correct the prefilled month fields in the cross-brand utilization report](../decks/persona-features/1232-company-administrator-correct-the-prefilled-month-fields-in-the-cross-brand-utilization-repo.md)
+- [Correct the prefilled month fields in the post-session satisfaction preview](../decks/persona-features/1233-company-administrator-correct-the-prefilled-month-fields-in-the-post-session-satisfaction-pr.md)
+
+Nine report screens started with a month-only entry. The first query failed, and the same month loaded when both fields included its first day. [Executive default month](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-default-start-2026-12-02.png) · [Executive query error](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-default-error-2026-12-02.png) · [Corrected executive date](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-start-month-2026-12-02.png) · [Commercial query error](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-default-error-2026-12-02.png) · [Corrected commercial date](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-start-month-2026-12-02.png).
+
+R01 uses all authorized brands within the company selected through Brand. Check the scope shown with the loaded report. [Brand selection](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-brand-2026-12-02.png) · [Loaded company scope](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-loaded-scope-2026-12-02.png).
+
+R04 withheld slot figures in the checked workspace. R30 defines a preview from 1–5 ratings without a recommendation question. [Benchmark guidance](../assets/screenshots/short-guides/company-admin-report-workflows-r04-capacity-guidance-2026-12-02.png) · [Rating preview definition](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-rating-definition-2026-12-02.png).
+
+The checked empty report tables put several column headings directly beside one another. [R02 billing headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-table-headings-2026-12-02.png) · [R07 monitoring headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-table-headings-2026-12-02.png) · [R25 contract headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-table-headings-2026-12-02.png).
 
 ### Executive & Operations (`/staff/reports` & `/admin/configuration/consultation-retention`)
 | Code | Report | Route |
@@ -62,7 +100,7 @@
 | **R27** | Membership MRR & Prepaid Bundle Deferred Revenue | `/staff/reports/membership-deferred-revenue` |
 | **R28** | AR Aging, Clinician Payout & Accounting Reconciliation | `/staff/reports/ar-payout-reconciliation` |
 | **R29** | Waitlist Backfill & Recovery | `/staff/reports/waitlist` |
-| **R30** | Post-Session Client Satisfaction & NPS Summary | `/staff/reports/client-satisfaction-nps` |
+| **R30** | Post-session satisfaction preview from 1–5 session ratings | `/staff/reports/client-satisfaction-nps` |
 
 ## 3. No-Code Report Studio (`/admin/reports-studio`)
 Allows company administrators to build saved appointment recipes, apply privacy-filtered previews, and export 1-click `.xlsx`, `.pdf`, and `.pptx` decks.

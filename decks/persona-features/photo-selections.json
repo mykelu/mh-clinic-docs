@@ -153180,5 +153180,4748 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e149678076c326226b5dc441edcd7e54dce80dfcbae971d2035a6788e151f0f",
+    "alt": "R01 cross-brand utilization",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 1,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "entry"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "entry"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "802f248b481c0e40cb68b137daf19aa97b644b6aec454afc41d870ee8a092d26",
+    "alt": "R01 cross-brand utilization & capacity",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 2,
+      "Load the cross-brand utilization and capacity report": 1,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "form"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 3,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "action"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 1
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 2,
+      "Correct the prefilled month fields in the cross-brand utilization report": 2
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "form"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f0815d87ea6fc922b1038104e0aa9f05ed0e2745311b8c4263cfb5fc41906bdf",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 3,
+      "Correct the prefilled month fields in the cross-brand utilization report": 3
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "action"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cb59bce6e8c4c5ba37ca962bdfab2c39dc2368c4b0223ce8dc1d75fbdd1051f7",
+    "alt": "Loaded scope: Company 1 · All authorized brands · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-table-headings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df51645e26adc676927837b112d448131f4acbff99491ecbce5a210d48be0318",
+    "alt": "Brand Status Total Served No-Show Cancelled Open Slots Utilization %",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f7525d3550b99cb0f0e69ed171ce0907b64a77a711a587615e7b1ce35d2efab9",
+    "alt": "suppressed",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "detail"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r01-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/cross-brand-utilization",
+    "guide_routes": [
+      "/staff/reports/cross-brand-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f7525d3550b99cb0f0e69ed171ce0907b64a77a711a587615e7b1ce35d2efab9",
+    "alt": "suppressed",
+    "guide_features": [
+      "Review the cross-brand utilization and capacity report scope",
+      "Load the cross-brand utilization and capacity report",
+      "Correct the prefilled month fields in the cross-brand utilization report"
+    ],
+    "guide_steps": {
+      "Review the cross-brand utilization and capacity report scope": 0,
+      "Load the cross-brand utilization and capacity report": 0,
+      "Correct the prefilled month fields in the cross-brand utilization report": 0
+    },
+    "guide_phases": {
+      "Review the cross-brand utilization and capacity report scope": [
+        "result"
+      ],
+      "Load the cross-brand utilization and capacity report": [
+        "result"
+      ],
+      "Correct the prefilled month fields in the cross-brand utilization report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6ed50d53bb8a5c089e32e50454ca8871b03144407f078cdd345cbe1c7423a66d",
+    "alt": "R02 operating mode mix",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 1,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "entry"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "86955aa4bc847f6afd21e83b7e118fb6c9d59e00b6d094738f5f6f6ff2f9b5ec",
+    "alt": "R02 served volume and recorded fees by billing arrangement",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 2,
+      "Load the served volume by billing arrangement report": 1
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "form"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 3,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "action"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 2
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38a770125967720953b40f7c92b01248143c8bc19eda5f452e82d5c52520d5fc",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 3
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-table-headings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aeabf41bdaf8f607db9ab57674af2157257f0a8ba70e165bf4c31349a2279975",
+    "alt": "Billing arrangement Currency Status Served Visits Clients Recorded fee (minor units)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aeabf41bdaf8f607db9ab57674af2157257f0a8ba70e165bf4c31349a2279975",
+    "alt": "Billing arrangement Currency Status Served Visits Clients Recorded fee (minor units)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "detail"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/operating-mode-mix",
+    "guide_routes": [
+      "/staff/reports/operating-mode-mix"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aeabf41bdaf8f607db9ab57674af2157257f0a8ba70e165bf4c31349a2279975",
+    "alt": "Billing arrangement Currency Status Served Visits Clients Recorded fee (minor units)",
+    "guide_features": [
+      "Review the served volume by billing arrangement report scope",
+      "Load the served volume by billing arrangement report"
+    ],
+    "guide_steps": {
+      "Review the served volume by billing arrangement report scope": 0,
+      "Load the served volume by billing arrangement report": 0
+    },
+    "guide_phases": {
+      "Review the served volume by billing arrangement report scope": [
+        "result"
+      ],
+      "Load the served volume by billing arrangement report": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7445e571eb17b5ac343f9cefef569c4638c66af3094d81e6a6342b85e7a4bef9",
+    "alt": "R04 access benchmark (TNAS)",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 1
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7455c6f1f1a870d37ff5a6462da6f25464e97cd3207bb708bc67419e016ddd3",
+    "alt": "R04 third-next-available-slot access benchmark",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 0
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 2
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "232c7ac65af228aae7649991953bb479a3e74a475930fe0a90d58bd87bb946f5",
+    "alt": "Load report",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 3
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53479e13bfd56e721ab002f93601b2593873e9b288d0e55be2b966b67d13c9cc",
+    "alt": "Loaded scope: MindWell.PH",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 0
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-capacity-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d3c75373af9b7559f3e02d3da61f624177bb55e68cfd43fb74656a2b998ab8ba",
+    "alt": "Third-next-available-slot figures are withheld until a verified capacity model is available. Calendar commitments and held appointments do not represent open slots.",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 0
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "37c95bd723e8282bed782f3d363a4f3a7664981363799768fb2849e36cc785f5",
+    "alt": "Access benchmark unavailable",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 0
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-r04-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/access-benchmark",
+    "guide_routes": [
+      "/staff/reports/access-benchmark"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "37c95bd723e8282bed782f3d363a4f3a7664981363799768fb2849e36cc785f5",
+    "alt": "Access benchmark unavailable",
+    "guide_features": [
+      "Check why the access benchmark is unavailable"
+    ],
+    "guide_steps": {
+      "Check why the access benchmark is unavailable": 0
+    },
+    "guide_phases": {
+      "Check why the access benchmark is unavailable": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e75a70028aad2b4eb988a3cad58f080f211181d28a7a227e4b6fe56613db8774",
+    "alt": "R06 safety & suicide risk registry",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 1,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "entry"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "269b5e26d1c58f28d4f96a2f1b28033bf6121cfaf55240765a1e84da7c083f0e",
+    "alt": "R06 safety & suicide risk registry + follow-up SLA",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 2,
+      "Load the aggregate safety and follow-up SLA report": 1
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "form"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 3,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "action"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 2
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f0815d87ea6fc922b1038104e0aa9f05ed0e2745311b8c4263cfb5fc41906bdf",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 3
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-followup-sla-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8527d65d36e233a0db9b7cc9f24be6d885cd4439114412547af5a138f33359ee",
+    "alt": "Follow-up SLA: — / — (Suppressed)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "412c65a7981bf6bc643042530e247ac799e9d6c36015342a759bee6754fd7059",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "detail"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r06-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/safety-risk-registry",
+    "guide_routes": [
+      "/staff/reports/safety-risk-registry"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "412c65a7981bf6bc643042530e247ac799e9d6c36015342a759bee6754fd7059",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the aggregate safety and follow-up SLA report scope",
+      "Load the aggregate safety and follow-up SLA report"
+    ],
+    "guide_steps": {
+      "Review the aggregate safety and follow-up SLA report scope": 0,
+      "Load the aggregate safety and follow-up SLA report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate safety and follow-up SLA report scope": [
+        "result"
+      ],
+      "Load the aggregate safety and follow-up SLA report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dcc75c3734049ef33b3c6706bb67cf1ef475e552b1faec9fadccefe8512ea65",
+    "alt": "R07 psychotropic monitoring compliance",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 1,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "entry"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "35104e523c6c53d37134c515f708aebe75a2a4c03968db67978b28f1c1cf85b9",
+    "alt": "R07 psychotropic metabolic / QTc / AIMS / ANC compliance",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 2,
+      "Load the aggregate psychotropic monitoring report": 1
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "form"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 3,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "action"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 2
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f0815d87ea6fc922b1038104e0aa9f05ed0e2745311b8c4263cfb5fc41906bdf",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 3
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-table-headings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd7d665d7078faffcd5fd3482d31e64fa72f853ec5d9cd53f3618b430d77de15",
+    "alt": "Phase Status Observations",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd7d665d7078faffcd5fd3482d31e64fa72f853ec5d9cd53f3618b430d77de15",
+    "alt": "Phase Status Observations",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "detail"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/psychotropic-monitoring",
+    "guide_routes": [
+      "/staff/reports/psychotropic-monitoring"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd7d665d7078faffcd5fd3482d31e64fa72f853ec5d9cd53f3618b430d77de15",
+    "alt": "Phase Status Observations",
+    "guide_features": [
+      "Review the aggregate psychotropic monitoring report scope",
+      "Load the aggregate psychotropic monitoring report"
+    ],
+    "guide_steps": {
+      "Review the aggregate psychotropic monitoring report scope": 0,
+      "Load the aggregate psychotropic monitoring report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate psychotropic monitoring report scope": [
+        "result"
+      ],
+      "Load the aggregate psychotropic monitoring report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1598278ad27bcfd482954a3d0c646bd72b727873a6f96a9e6dab0ed4db313f55",
+    "alt": "R08 unsigned notes & supervision aging",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 1,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "entry"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "84ac2190ea7e465fc547c5977007451d6acc6cacff9b44a9cb42b35ae8a72b66",
+    "alt": "R08 unsigned note & supervision co-sign aging",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "detail"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 2,
+      "Load the unsigned-note and supervision queue aging report": 1
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "form"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "232c7ac65af228aae7649991953bb479a3e74a475930fe0a90d58bd87bb946f5",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 3,
+      "Load the unsigned-note and supervision queue aging report": 2
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "action"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53479e13bfd56e721ab002f93601b2593873e9b288d0e55be2b966b67d13c9cc",
+    "alt": "Loaded scope: MindWell.PH",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "detail"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-supervision-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9b15bfe442c42f0e9ac890fab3e5d4a63b361e1961f2eb74011642445a49085",
+    "alt": "Supervision Co-Sign Queue",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "detail"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-note-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d693c30f098b05d819f56416e2d6ef3c1b2459f60d2f06ca101281575a3ffd1b",
+    "alt": "Status: suppressed · 0–24h: Suppressed · 24–72h: Suppressed · >72h: Suppressed",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "detail"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c8b54093969eaa5832905e7e2f163daa3bc8ac6d8cae4b30267f14b019d43ba",
+    "alt": "Unsigned Session Notes",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 3
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "detail"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r08-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/unsigned-notes-supervision",
+    "guide_routes": [
+      "/staff/reports/unsigned-notes-supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c8b54093969eaa5832905e7e2f163daa3bc8ac6d8cae4b30267f14b019d43ba",
+    "alt": "Unsigned Session Notes",
+    "guide_features": [
+      "Review the unsigned-note and supervision queue aging report scope",
+      "Load the unsigned-note and supervision queue aging report"
+    ],
+    "guide_steps": {
+      "Review the unsigned-note and supervision queue aging report scope": 0,
+      "Load the unsigned-note and supervision queue aging report": 0
+    },
+    "guide_phases": {
+      "Review the unsigned-note and supervision queue aging report scope": [
+        "result"
+      ],
+      "Load the unsigned-note and supervision queue aging report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d9ed407b0091afd02defd8fc7cd65367f2b10929249bad822c081ad112e892ff",
+    "alt": "R10 6-pillar Lifestyle Rx trajectory",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 1,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "entry"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1acd704f6bcb9d92bb8b5be1b661e13cab9c5ac54a74cee4bec257d276057aa3",
+    "alt": "R10 6-pillar Lifestyle Rx trajectory",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 2,
+      "Load the six-pillar Lifestyle Rx trajectory report": 1
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "form"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 3,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "action"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 2
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f0815d87ea6fc922b1038104e0aa9f05ed0e2745311b8c4263cfb5fc41906bdf",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 3
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-table-headings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6aa75f04add5f844166f3fb661464da4fbf1ed5116a60b4ddc0904db5f302895",
+    "alt": "Pillar Status Published Cards Completed Partly Skipped",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "99665328575498f1ee668a492649aec33dc5fe9e41ade1d57e01e6842e564214",
+    "alt": "suppressed",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "detail"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r10-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/lifestyle-rx-trajectory",
+    "guide_routes": [
+      "/staff/reports/lifestyle-rx-trajectory"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "99665328575498f1ee668a492649aec33dc5fe9e41ade1d57e01e6842e564214",
+    "alt": "suppressed",
+    "guide_features": [
+      "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "Load the six-pillar Lifestyle Rx trajectory report"
+    ],
+    "guide_steps": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": 0,
+      "Load the six-pillar Lifestyle Rx trajectory report": 0
+    },
+    "guide_phases": {
+      "Review the six-pillar Lifestyle Rx trajectory report scope": [
+        "result"
+      ],
+      "Load the six-pillar Lifestyle Rx trajectory report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6a57cedb494b5d0d50f1f097a4165e3f97b68eeaf827be45d16e713d032849d0",
+    "alt": "R13 neurology seizure & migraine frequency",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 1,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "entry"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e0259f9e324b21036994fa165f1a2780a0b7893a1473a03aced1e67d8b8cbd7",
+    "alt": "R13 neurology seizure & migraine frequency",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 2,
+      "Load the aggregate neurology frequency report": 1
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "form"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 3,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "action"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ee1c1e239d5bcdec641fece0c64f10b6b118bc24b7e750d7be4aff71ad0265c",
+    "alt": "Invalid executive or clinical report query.",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 2
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f0815d87ea6fc922b1038104e0aa9f05ed0e2745311b8c4263cfb5fc41906bdf",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 3
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-frequency-metric-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d71751f518d3c2946ca7b073927a996b4be90bfa612e0b6a1fd0131d4cebf4eb",
+    "alt": "Avg Migraine Days: Suppressed",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5f8806f0313579e3d4e117fc2459b3e853169c8131c007f650cefda76a4bda57",
+    "alt": "Status: suppressed · Finalized Charts: Suppressed",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "detail"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-detail-r13-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/neurology-frequency",
+    "guide_routes": [
+      "/staff/reports/neurology-frequency"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5f8806f0313579e3d4e117fc2459b3e853169c8131c007f650cefda76a4bda57",
+    "alt": "Status: suppressed · Finalized Charts: Suppressed",
+    "guide_features": [
+      "Review the aggregate neurology frequency report scope",
+      "Load the aggregate neurology frequency report"
+    ],
+    "guide_steps": {
+      "Review the aggregate neurology frequency report scope": 0,
+      "Load the aggregate neurology frequency report": 0
+    },
+    "guide_phases": {
+      "Review the aggregate neurology frequency report scope": [
+        "result"
+      ],
+      "Load the aggregate neurology frequency report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7643859c93a189d3d0f34d1bff018fea550bbfa40da3e0389caa06d1cac76d3",
+    "alt": "R25 tiered volume utilization",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 1,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "entry"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56d16deb24e5f9b3c437afada1ddb1a55fa6508576ddb162c8f3b76c41b35899",
+    "alt": "R25 monthly tiered volume contract utilization",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 2,
+      "Load the tiered volume contract utilization report": 1
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "form"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 3,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "action"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d08fd038eb9b5ec013b7777a56491ddc4085b06582d1ff10f052587339b5fc2",
+    "alt": "Invalid commercial finance report query.",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 2
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38a770125967720953b40f7c92b01248143c8bc19eda5f452e82d5c52520d5fc",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 3
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-table-headings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ccd12bb65420400eb10ea537fcb297169ea8e2623fb5b05fb2f6cda61f4af144",
+    "alt": "Contract Month Tier Band Invoices Encounters Subtotal (Minor) Withheld (Minor) Net (Minor)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ccd12bb65420400eb10ea537fcb297169ea8e2623fb5b05fb2f6cda61f4af144",
+    "alt": "Contract Month Tier Band Invoices Encounters Subtotal (Minor) Withheld (Minor) Net (Minor)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "detail"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/tiered-volume-utilization",
+    "guide_routes": [
+      "/staff/reports/tiered-volume-utilization"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ccd12bb65420400eb10ea537fcb297169ea8e2623fb5b05fb2f6cda61f4af144",
+    "alt": "Contract Month Tier Band Invoices Encounters Subtotal (Minor) Withheld (Minor) Net (Minor)",
+    "guide_features": [
+      "Review the tiered volume contract utilization report scope",
+      "Load the tiered volume contract utilization report"
+    ],
+    "guide_steps": {
+      "Review the tiered volume contract utilization report scope": 0,
+      "Load the tiered volume contract utilization report": 0
+    },
+    "guide_phases": {
+      "Review the tiered volume contract utilization report scope": [
+        "result"
+      ],
+      "Load the tiered volume contract utilization report": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e3b0185c338a046b6fbb167f7523e08833f79f6376196018445f0610675b25e3",
+    "alt": "R27 membership & deferred revenue",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 1,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "entry"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65f94a43d2f9f1fe8fcef692e432aafd2a701f2454a04c8f8dbbfca2b2a3ca88",
+    "alt": "R27 membership MRR & prepaid bundle deferred-revenue rollforward",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 2,
+      "Load the membership and prepaid deferred revenue report": 1
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "form"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 3,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "action"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d08fd038eb9b5ec013b7777a56491ddc4085b06582d1ff10f052587339b5fc2",
+    "alt": "Invalid commercial finance report query.",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 2
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38a770125967720953b40f7c92b01248143c8bc19eda5f452e82d5c52520d5fc",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 3
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "412c65a7981bf6bc643042530e247ac799e9d6c36015342a759bee6754fd7059",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "detail"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r27-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/membership-deferred-revenue",
+    "guide_routes": [
+      "/staff/reports/membership-deferred-revenue"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "412c65a7981bf6bc643042530e247ac799e9d6c36015342a759bee6754fd7059",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the membership and prepaid deferred revenue report scope",
+      "Load the membership and prepaid deferred revenue report"
+    ],
+    "guide_steps": {
+      "Review the membership and prepaid deferred revenue report scope": 0,
+      "Load the membership and prepaid deferred revenue report": 0
+    },
+    "guide_phases": {
+      "Review the membership and prepaid deferred revenue report scope": [
+        "result"
+      ],
+      "Load the membership and prepaid deferred revenue report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80d07da0fef6c84ce8d62cd49a211512e9b81e86744831b37c528a37a7c4ee76",
+    "alt": "R28 AR aging & payout reconciliation",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 1,
+      "Load the receivables aging and clinician payout report": 0
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "entry"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "49f372110e01259992788ba294f399f9cd297fa45658023dd26a6fcc96edf674",
+    "alt": "R28 AR aging, clinician payout & accounting reconciliation",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 0,
+      "Load the receivables aging and clinician payout report": 0
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "detail"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 2,
+      "Load the receivables aging and clinician payout report": 1
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "form"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "57d5470db8dcd512abaa3b8befafc200b3a437f06333a8f312990bc8d88314a9",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 3,
+      "Load the receivables aging and clinician payout report": 2
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "action"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53479e13bfd56e721ab002f93601b2593873e9b288d0e55be2b966b67d13c9cc",
+    "alt": "Loaded scope: MindWell.PH",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 0,
+      "Load the receivables aging and clinician payout report": 0
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "detail"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-clinician-summary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e762efee883c758e106610c728e9a30b5904f3a65efb892c6afaee5b5e060dcd",
+    "alt": "Clinician Payout Reconciliation (Minor Units)",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 0,
+      "Load the receivables aging and clinician payout report": 0
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "detail"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21a8c33131bcd9825e081f4edff3832996ca59132461482c8f2a19f86fb0f9db",
+    "alt": "AR Aging (Open HMO Invoice Balances, Minor Units)",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 0,
+      "Load the receivables aging and clinician payout report": 3
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "detail"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/ar-payout-reconciliation",
+    "guide_routes": [
+      "/staff/reports/ar-payout-reconciliation"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21a8c33131bcd9825e081f4edff3832996ca59132461482c8f2a19f86fb0f9db",
+    "alt": "AR Aging (Open HMO Invoice Balances, Minor Units)",
+    "guide_features": [
+      "Review the receivables aging and clinician payout report scope",
+      "Load the receivables aging and clinician payout report"
+    ],
+    "guide_steps": {
+      "Review the receivables aging and clinician payout report scope": 0,
+      "Load the receivables aging and clinician payout report": 0
+    },
+    "guide_phases": {
+      "Review the receivables aging and clinician payout report scope": [
+        "result"
+      ],
+      "Load the receivables aging and clinician payout report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "db8c0ed5b729f0475231d98bf52946a9285a828ee45df9a91302448f1f1c7581",
+    "alt": "R30 post-session satisfaction preview",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 1,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "entry"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "entry"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e4baaad9d244a006b332f0496666cc3d76491f769b88cce1453de6a712ba121e",
+    "alt": "R30 post-session satisfaction preview",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e5d68c1cc02b1e9d9926324597bcc1316afb8657fde9cb01d51cd51ac0cf8e0",
+    "alt": "MindWell.PH",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 2,
+      "Load the post-session satisfaction preview report": 1,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "form"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-default-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80c256871fc3ac9d00c48ece307c206fb6556d9aae4cf66a6b8c3cd0744a0826",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 3,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "action"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-default-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "565f72cc20634b5d81d7c2b962d583b95fe8f474d0a768cb890812f3088b5a6a",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-default-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d08fd038eb9b5ec013b7777a56491ddc4085b06582d1ff10f052587339b5fc2",
+    "alt": "Invalid commercial finance report query.",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 1
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-start-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd3cb9a779483ea6e5a219bf4b31a3be6feb5f0b2e9a1b1dfbb088197687116c",
+    "alt": "Start month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 2,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 2
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "form"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e5432254b83c379e27009395455d48da090b515e2269f4a5b9444400c429248",
+    "alt": "End month (YYYY-MM-01)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-load-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38a770125967720953b40f7c92b01248143c8bc19eda5f452e82d5c52520d5fc",
+    "alt": "Load report",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 3,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 3
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "action"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-loaded-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00497ef9770194b0a53196c3fe69a335f15ca16ede67a75f944504efcd345c1f",
+    "alt": "Loaded scope: MindWell.PH · 2026-11-01 – 2026-11-01",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-rating-definition-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff459ca1c6076eff305c50e5ef0726396923edb26f178dff5d006de004d53a84",
+    "alt": "This preview summarizes 1–5 session ratings. Its rating-based proxy is not a Net Promoter Score; a recommendation question is not collected here.",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8042232aa597d7f94b2071e4a66dead1bc432bdf61198740a86d5fd2feaf83a4",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "detail"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "detail"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-report-workflows-retake-r30-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/client-satisfaction-nps",
+    "guide_routes": [
+      "/staff/reports/client-satisfaction-nps"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8042232aa597d7f94b2071e4a66dead1bc432bdf61198740a86d5fd2feaf83a4",
+    "alt": "Status: suppressed (minimum cohort: 5)",
+    "guide_features": [
+      "Review the post-session satisfaction preview report scope",
+      "Load the post-session satisfaction preview report",
+      "Correct the prefilled month fields in the post-session satisfaction preview"
+    ],
+    "guide_steps": {
+      "Review the post-session satisfaction preview report scope": 0,
+      "Load the post-session satisfaction preview report": 0,
+      "Correct the prefilled month fields in the post-session satisfaction preview": 0
+    },
+    "guide_phases": {
+      "Review the post-session satisfaction preview report scope": [
+        "result"
+      ],
+      "Load the post-session satisfaction preview report": [
+        "result"
+      ],
+      "Correct the prefilled month fields in the post-session satisfaction preview": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

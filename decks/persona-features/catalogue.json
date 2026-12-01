@@ -61780,6 +61780,874 @@
         "Service and booking channels",
         "Select company and brand"
       ]
+    },
+    {
+      "key": "company-admin-report-workflows-1209",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/cross-brand-utilization",
+      "feature": "Review the cross-brand utilization and capacity report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R01 cross-brand utilization and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. The Brand choice determines the company. The resulting query reviews all authorized brands in that company.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report organizes appointments, available capacity and utilization by authorized brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The Brand choice determines the company. The resulting query reviews all authorized brands in that company.",
+      "ui_labels": [
+        "R01 cross-brand utilization",
+        "R01 cross-brand utilization & capacity",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1210",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/cross-brand-utilization",
+      "feature": "Load the cross-brand utilization and capacity report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R01 cross-brand utilization from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The scoped synthetic report loaded and displayed suppressed cells. Check the visible scope before interpreting the result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The Brand choice determines the company. The resulting query reviews all authorized brands in that company.",
+      "ui_labels": [
+        "R01 cross-brand utilization",
+        "R01 cross-brand utilization & capacity",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1211",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/operating-mode-mix",
+      "feature": "Review the served volume by billing arrangement report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R02 operating mode mix and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and the closed month range for the funding arrangement review.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report groups served visits by recorded funding source. Unclassified is a defined result for older visits without arrangement evidence.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and the closed month range for the funding arrangement review.",
+      "ui_labels": [
+        "R02 operating mode mix",
+        "R02 served volume and recorded fees by billing arrangement",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1212",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/operating-mode-mix",
+      "feature": "Load the served volume by billing arrangement report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R02 operating mode mix from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The corrected synthetic query loaded the scoped table headers and returned no visible rows.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and the closed month range for the funding arrangement review.",
+      "ui_labels": [
+        "R02 operating mode mix",
+        "R02 served volume and recorded fees by billing arrangement",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1213",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/access-benchmark",
+      "feature": "Check why the access benchmark is unavailable",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the access benchmark",
+        "Select the brand",
+        "Load the current status"
+      ],
+      "steps": [
+        "In Clinic operations, choose R04 access benchmark (TNAS).",
+        "Choose the intended Brand and confirm the report scope. This view uses the current benchmark state.",
+        "Select Load report and read the availability guidance."
+      ],
+      "result": "The checked result said Access benchmark unavailable. The page withholds figures until a verified capacity model is available. Check availability for a specific service through booking.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. The verified scope opens the report without a month filter.",
+      "ui_labels": [
+        "R04 access benchmark (TNAS)",
+        "R04 third-next-available-slot access benchmark",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1214",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/safety-risk-registry",
+      "feature": "Review the aggregate safety and follow-up SLA report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R06 safety & suicide risk registry and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and a closed-month period for aggregate monitoring.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report shows scoped aggregate risk and follow-up measures. Individual clinical responses use the separate authorized workflow.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month period for aggregate monitoring.",
+      "ui_labels": [
+        "R06 safety & suicide risk registry",
+        "R06 safety & suicide risk registry + follow-up SLA",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1215",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/safety-risk-registry",
+      "feature": "Load the aggregate safety and follow-up SLA report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R06 safety & suicide risk registry from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The synthetic result for the selected scope showed Status: suppressed (minimum cohort: 5). The same status returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month period for aggregate monitoring.",
+      "ui_labels": [
+        "R06 safety & suicide risk registry",
+        "R06 safety & suicide risk registry + follow-up SLA",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1216",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/psychotropic-monitoring",
+      "feature": "Review the aggregate psychotropic monitoring report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R07 psychotropic monitoring compliance and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and a closed-month period for the aggregate compliance report.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report summarizes monitoring cohorts. The guide only interprets the synthetic report layout and its displayed privacy state.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month period for the aggregate compliance report.",
+      "ui_labels": [
+        "R07 psychotropic monitoring compliance",
+        "R07 psychotropic metabolic / QTc / AIMS / ANC compliance",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1217",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/psychotropic-monitoring",
+      "feature": "Load the aggregate psychotropic monitoring report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R07 psychotropic monitoring compliance from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The corrected synthetic query loaded the scoped table headers and returned no visible rows.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month period for the aggregate compliance report.",
+      "ui_labels": [
+        "R07 psychotropic monitoring compliance",
+        "R07 psychotropic metabolic / QTc / AIMS / ANC compliance",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1218",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/unsigned-notes-supervision",
+      "feature": "Review the unsigned-note and supervision queue aging report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Locate the current report control"
+      ],
+      "steps": [
+        "Choose R08 unsigned notes & supervision aging and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand. This checked view uses the current queue state without a month filter.",
+        "Locate Load report for the selected brand. The checked view has no month filters."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report shows Unsigned Session Notes and Supervision Co-Sign Queue as separate summaries.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. This checked view uses the current queue state without a month filter.",
+      "ui_labels": [
+        "R08 unsigned notes & supervision aging",
+        "R08 unsigned note & supervision co-sign aging",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1219",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/unsigned-notes-supervision",
+      "feature": "Load the unsigned-note and supervision queue aging report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Select Load report",
+        "Read the displayed sections"
+      ],
+      "steps": [
+        "Open R08 unsigned notes & supervision aging from Clinic operations. Select the intended Brand.",
+        "Select Load report. Confirm Loaded scope matches the selected brand.",
+        "Review the two sections for the checked current view. The report shows Unsigned Session Notes and Supervision Co-Sign Queue as separate summaries."
+      ],
+      "result": "The selected brand loaded both report sections. Running the view again after reload showed the same section headings.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. This checked view uses the current queue state without a month filter.",
+      "ui_labels": [
+        "R08 unsigned notes & supervision aging",
+        "R08 unsigned note & supervision co-sign aging",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1220",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/lifestyle-rx-trajectory",
+      "feature": "Review the six-pillar Lifestyle Rx trajectory report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R10 6-pillar Lifestyle Rx trajectory and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and a closed-month range for the aggregate trajectory.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report is organized by Lifestyle Rx pillar. Read the published card and check-in states in the result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month range for the aggregate trajectory.",
+      "ui_labels": [
+        "R10 6-pillar Lifestyle Rx trajectory",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1221",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/lifestyle-rx-trajectory",
+      "feature": "Load the six-pillar Lifestyle Rx trajectory report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R10 6-pillar Lifestyle Rx trajectory from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The scoped synthetic report loaded and displayed suppressed cells. Check the visible scope before interpreting the result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month range for the aggregate trajectory.",
+      "ui_labels": [
+        "R10 6-pillar Lifestyle Rx trajectory",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1222",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/neurology-frequency",
+      "feature": "Review the aggregate neurology frequency report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R13 neurology seizure & migraine frequency and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and a closed-month range for the cohort report.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report shows separate seizure and migraine counts and respects the displayed privacy state.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month range for the cohort report.",
+      "ui_labels": [
+        "R13 neurology seizure & migraine frequency",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1223",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/neurology-frequency",
+      "feature": "Load the aggregate neurology frequency report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R13 neurology seizure & migraine frequency from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The synthetic result for the selected scope showed Status: suppressed · Finalized Charts: Suppressed. The same status returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and a closed-month range for the cohort report.",
+      "ui_labels": [
+        "R13 neurology seizure & migraine frequency",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1224",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/tiered-volume-utilization",
+      "feature": "Review the tiered volume contract utilization report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R25 tiered volume utilization and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and closed-month range for the contract summary.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report presents tiers, invoices and encounters. Monetary amounts are in minor currency units.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range for the contract summary.",
+      "ui_labels": [
+        "R25 tiered volume utilization",
+        "R25 monthly tiered volume contract utilization",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1225",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/tiered-volume-utilization",
+      "feature": "Load the tiered volume contract utilization report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R25 tiered volume utilization from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The corrected synthetic query loaded the scoped table headers and returned no visible rows.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range for the contract summary.",
+      "ui_labels": [
+        "R25 tiered volume utilization",
+        "R25 monthly tiered volume contract utilization",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1226",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/membership-deferred-revenue",
+      "feature": "Review the membership and prepaid deferred revenue report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R27 membership & deferred revenue and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and closed-month range to review membership and bundle totals.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report lists purchase, funding, credits and recognition values. Read the cohort status before interpreting amounts.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range to review membership and bundle totals.",
+      "ui_labels": [
+        "R27 membership & deferred revenue",
+        "R27 membership MRR & prepaid bundle deferred-revenue rollforward",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1227",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/membership-deferred-revenue",
+      "feature": "Load the membership and prepaid deferred revenue report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R27 membership & deferred revenue from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The synthetic result for the selected scope showed Status: suppressed (minimum cohort: 5). The same status returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range to review membership and bundle totals.",
+      "ui_labels": [
+        "R27 membership & deferred revenue",
+        "R27 membership MRR & prepaid bundle deferred-revenue rollforward",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1228",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/ar-payout-reconciliation",
+      "feature": "Review the receivables aging and clinician payout report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Locate the current report control"
+      ],
+      "steps": [
+        "Choose R28 AR aging & payout reconciliation and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand. This checked snapshot uses the current position without a month filter.",
+        "Locate Load report for the selected brand. The checked view has no month filters."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The report separates open HMO invoice aging and clinician payout reconciliation. Amounts are in minor currency units.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. This checked snapshot uses the current position without a month filter.",
+      "ui_labels": [
+        "R28 AR aging & payout reconciliation",
+        "R28 AR aging, clinician payout & accounting reconciliation",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1229",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/ar-payout-reconciliation",
+      "feature": "Load the receivables aging and clinician payout report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Select Load report",
+        "Read the displayed sections"
+      ],
+      "steps": [
+        "Open R28 AR aging & payout reconciliation from Clinic operations. Select the intended Brand.",
+        "Select Load report. Confirm Loaded scope matches the selected brand.",
+        "Review the two sections for the checked current view. The report separates open HMO invoice aging and clinician payout reconciliation. Amounts are in minor currency units."
+      ],
+      "result": "The selected brand loaded both report sections. Running the view again after reload showed the same section headings.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. This checked snapshot uses the current position without a month filter.",
+      "ui_labels": [
+        "R28 AR aging & payout reconciliation",
+        "R28 AR aging, clinician payout & accounting reconciliation",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1230",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/client-satisfaction-nps",
+      "feature": "Review the post-session satisfaction preview report scope",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the report from Clinic operations",
+        "Check the report scope",
+        "Review the closed-month fields"
+      ],
+      "steps": [
+        "Choose R30 post-session satisfaction preview and check the opened page title.",
+        "Read the Brand choice and verify which scope the report uses. Choose the authorized brand and closed-month range for the rating preview.",
+        "The tested page prefilled month keys such as 2026-11. For the tested closed-month reports, use a YYYY-MM-01 date for each month."
+      ],
+      "result": "The checked report page displayed its permitted scope fields and Load report. The preview summarizes session ratings on a 1–5 scale. It has a rating-based proxy and collects no recommendation question.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range for the rating preview.",
+      "ui_labels": [
+        "R30 post-session satisfaction preview",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1231",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/client-satisfaction-nps",
+      "feature": "Load the post-session satisfaction preview report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the report scope",
+        "Enter the first day of each covered month",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R30 post-session satisfaction preview from Clinic operations. Select Brand for the intended scope.",
+        "Use YYYY-MM-01 for Start month and End month. The synthetic example used 2026-11-01 in both fields.",
+        "Select Load report and read the Loaded scope and the displayed result."
+      ],
+      "result": "The synthetic result for the selected scope showed Status: suppressed (minimum cohort: 5). The same status returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand and closed-month range for the rating preview.",
+      "ui_labels": [
+        "R30 post-session satisfaction preview",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1232",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/cross-brand-utilization",
+      "feature": "Correct the prefilled month fields in the cross-brand utilization report",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the default-date error",
+        "Enter full month dates",
+        "Load the corrected scope"
+      ],
+      "steps": [
+        "Try Load report with the initial month fields and read Invalid executive or clinical report query.",
+        "Keep the intended closed month and add the first day to both dates. For November 2026, type 2026-11-01.",
+        "Select Load report after both fields use YYYY-MM-01. Check the Loaded scope and the displayed result."
+      ],
+      "result": "The training report rejected the initial month keys. It loaded after both values were entered as first-of-month dates.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access. This GCP walkthrough covers a report opened with the default month fields.",
+      "ui_labels": [
+        "R01 cross-brand utilization",
+        "R01 cross-brand utilization & capacity",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
+    },
+    {
+      "key": "company-admin-report-workflows-1233",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/client-satisfaction-nps",
+      "feature": "Correct the prefilled month fields in the post-session satisfaction preview",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Recognize the default-date error",
+        "Enter full month dates",
+        "Load the corrected scope"
+      ],
+      "steps": [
+        "Try Load report with the initial month fields and read Invalid commercial finance report query.",
+        "Keep the intended closed month and add the first day to both dates. For November 2026, type 2026-11-01.",
+        "Select Load report after both fields use YYYY-MM-01. Check the Loaded scope and the displayed result."
+      ],
+      "result": "The training report rejected the initial month keys. It loaded after both values were entered as first-of-month dates.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access. This GCP walkthrough covers a report opened with the default month fields.",
+      "ui_labels": [
+        "R30 post-session satisfaction preview",
+        "Load report",
+        "Loaded scope",
+        "Brand"
+      ]
     }
   ],
   "revised": "2 December 2026"

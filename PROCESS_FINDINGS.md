@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,205 / 1,786 checked task paths (67.5%)**, 5,365 reviewed images and 581 pending Clinic candidates. Use the [1,205-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,230 / 1,788 checked task paths (68.8%)**, 5,506 reviewed images and 558 pending Clinic candidates. Use the [1,230-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -115,6 +115,10 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-095](#f-095) | The isolated QA sender service is unavailable | QA limitation · Engineering and Solutions | Medium |
 | [F-096](#f-096) | The statutory register clips the selected branch label | Observed · Design and Documentation | Medium |
 | [F-097](#f-097) | Attendance policies and the SLA timer studio apply different no-show ranges | Observed · Engineering and Solutions | Medium |
+| [F-098](#f-098) | Nine dated reports reject their prefilled month values | Observed · Engineering and Solutions | Medium |
+| [F-099](#f-099) | The R01 Brand selector loads a company-wide scope | Observed · Design and Documentation | Medium |
+| [F-100](#f-100) | The reporting manual called the R30 preview an NPS summary | Documentation corrected · Documentation | Medium |
+| [F-101](#f-101) | Some report table headers run together visually | Observed · Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -338,7 +342,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 581 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 558 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1281,6 +1285,54 @@ Reader or process impact. A valid existing brand value appears in the timer edit
 Suggested next action. Confirm the intended range for each workflow. Align the controls if both should edit the same policy, or explain the narrower scope beside the field and direct users to Attendance policies when needed.
 
 [Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions).
+
+### F-098
+
+**Nine dated reports reject their prefilled month values** · Observed · Engineering and Solutions. Suggested priority Medium.
+
+Observed. R01, R02, R06, R07, R10, R13, R25, R27 and R30 displayed prefilled YYYY-MM values in fields labeled YYYY-MM-01. The default Load report requests returned HTTP 400 with generic query errors. Entering the first day of the same month in both fields allowed each report to load.
+
+Reader or process impact. The starting values look ready, but the first report load fails. The error gives no date-format hint.
+
+Suggested next action. Prefill the date form with the format accepted by the report. Put a field-level message beside an invalid month and add coverage for the first load with untouched defaults.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows).
+
+### F-099
+
+**The R01 Brand selector loads a company-wide scope** · Observed · Design and Documentation. Suggested priority Medium.
+
+Observed. R01 displayed a Brand selector. Choosing MindWell.PH and loading the report returned the company scope and all authorized brands. The resulting scope line showed a numeric company label.
+
+Reader or process impact. A reader can select one brand and assume the figures are filtered to that brand.
+
+Suggested next action. Label the selector for the report scope it controls and display the company name with an explicit all-authorized-brands caption.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows).
+
+### F-100
+
+**The reporting manual called the R30 preview an NPS summary** · Documentation corrected · Documentation. Suggested priority Medium.
+
+Observed. The manual’s report directory described R30 as a Net Promoter Score summary. The native preview defines its input as 1–5 session ratings and says it does not collect a recommendation question.
+
+Reader or process impact. A reader can interpret the preview proxy as a standardized recommendation measure.
+
+Suggested next action. Use the rating-preview name in manuals, release notes and handoff material. Keep the outcome definition alongside any exported label.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows).
+
+### F-101
+
+**Some report table headers run together visually** · Observed · Design. Suggested priority Low.
+
+Observed. The desktop GCP results for R02, R07 and R25 displayed adjacent table headings with no visible separation in the tested empty-table state.
+
+Reader or process impact. A reader may interpret adjoining labels as one field or miss which headings go together.
+
+Suggested next action. Add cell spacing or quiet rules for report headings and check the empty and populated tables at the supported widths.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows).
 
 ## 4. Record findings during every remaining walkthrough
 

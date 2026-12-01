@@ -10480,6 +10480,443 @@
         "variant": "action"
       },
       "reason": "The native scoped control was exercised with synthetic records and its retained outcome was verified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "62f1cba1d8fb6b58d93b",
+          "route": "/staff/reports/cross-brand-utilization",
+          "feature": "R01 cross-brand utilization & capacity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/cross-brand-utilization",
+        "feature": "Review the cross-brand utilization and capacity report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4cf0f8ee32f52424dab3",
+          "route": "/staff/reports/cross-brand-utilization",
+          "feature": "Load report — R01 cross-brand utilization & capacity",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/cross-brand-utilization",
+        "feature": "Load the cross-brand utilization and capacity report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0d2897e7d74c4f14c7b6",
+          "route": "/staff/reports/operating-mode-mix",
+          "feature": "R02 served volume and recorded fees by billing arrangement",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/operating-mode-mix",
+        "feature": "Review the served volume by billing arrangement report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8870110c75dc6f4f42b8",
+          "route": "/staff/reports/operating-mode-mix",
+          "feature": "Load report — R02 served volume and recorded fees by billing arrangement",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/operating-mode-mix",
+        "feature": "Load the served volume by billing arrangement report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "923005d22c011902e380",
+          "route": "/staff/reports/access-benchmark",
+          "feature": "R04 third-next-available-slot access benchmark",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/access-benchmark",
+        "feature": "Check why the access benchmark is unavailable",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "92acab8e91c330db455c",
+          "route": "/staff/reports/safety-risk-registry",
+          "feature": "R06 safety & suicide risk registry + follow-up SLA",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/safety-risk-registry",
+        "feature": "Review the aggregate safety and follow-up SLA report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9d85d50e3f3ff7b33d92",
+          "route": "/staff/reports/safety-risk-registry",
+          "feature": "Load report — R06 safety & suicide risk registry + follow-up SLA",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/safety-risk-registry",
+        "feature": "Load the aggregate safety and follow-up SLA report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7c9e9cfa0c4a1a5bbb7c",
+          "route": "/staff/reports/psychotropic-monitoring",
+          "feature": "R07 psychotropic metabolic / QTc / AIMS / ANC compliance",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/psychotropic-monitoring",
+        "feature": "Review the aggregate psychotropic monitoring report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "460cdb0a4bd18e7504dc",
+          "route": "/staff/reports/psychotropic-monitoring",
+          "feature": "Load report — R07 psychotropic metabolic / QTc / AIMS / ANC compliance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/psychotropic-monitoring",
+        "feature": "Load the aggregate psychotropic monitoring report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ae1a3e93dee3650c50d4",
+          "route": "/staff/reports/unsigned-notes-supervision",
+          "feature": "R08 unsigned note & supervision co-sign aging",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/unsigned-notes-supervision",
+        "feature": "Review the unsigned-note and supervision queue aging report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a43093761c4d2963be78",
+          "route": "/staff/reports/unsigned-notes-supervision",
+          "feature": "Load report — R08 unsigned note & supervision co-sign aging",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/unsigned-notes-supervision",
+        "feature": "Load the unsigned-note and supervision queue aging report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "78442ef17d0c4aaef3ea",
+          "route": "/staff/reports/lifestyle-rx-trajectory",
+          "feature": "R10 6-pillar Lifestyle Rx trajectory",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/lifestyle-rx-trajectory",
+        "feature": "Review the six-pillar Lifestyle Rx trajectory report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b06f805e37f39a480ab6",
+          "route": "/staff/reports/lifestyle-rx-trajectory",
+          "feature": "Load report — R10 6-pillar Lifestyle Rx trajectory",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/lifestyle-rx-trajectory",
+        "feature": "Load the six-pillar Lifestyle Rx trajectory report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "57e5e3f3d05014b53bc5",
+          "route": "/staff/reports/neurology-frequency",
+          "feature": "R13 neurology seizure & migraine frequency",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/neurology-frequency",
+        "feature": "Review the aggregate neurology frequency report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1916310433953d95176a",
+          "route": "/staff/reports/neurology-frequency",
+          "feature": "Load report — R13 neurology seizure & migraine frequency",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/neurology-frequency",
+        "feature": "Load the aggregate neurology frequency report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aec3e177927f102c866a",
+          "route": "/staff/reports/tiered-volume-utilization",
+          "feature": "R25 monthly tiered volume contract utilization",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/tiered-volume-utilization",
+        "feature": "Review the tiered volume contract utilization report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e99eb442ea71273b6d80",
+          "route": "/staff/reports/tiered-volume-utilization",
+          "feature": "Load report — R25 monthly tiered volume contract utilization",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/tiered-volume-utilization",
+        "feature": "Load the tiered volume contract utilization report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "87c54ff2969b260eb089",
+          "route": "/staff/reports/membership-deferred-revenue",
+          "feature": "R27 membership MRR & prepaid bundle deferred-revenue rollforward",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/membership-deferred-revenue",
+        "feature": "Review the membership and prepaid deferred revenue report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e0ba2eb1d506ad71819b",
+          "route": "/staff/reports/membership-deferred-revenue",
+          "feature": "Load report — R27 membership MRR & prepaid bundle deferred-revenue rollforward",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/membership-deferred-revenue",
+        "feature": "Load the membership and prepaid deferred revenue report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1dffb27c62b663a40fd8",
+          "route": "/staff/reports/ar-payout-reconciliation",
+          "feature": "R28 AR aging, clinician payout & accounting reconciliation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/ar-payout-reconciliation",
+        "feature": "Review the receivables aging and clinician payout report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bd0638b868f9cfe8f1e5",
+          "route": "/staff/reports/ar-payout-reconciliation",
+          "feature": "Load report — R28 AR aging, clinician payout & accounting reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/ar-payout-reconciliation",
+        "feature": "Load the receivables aging and clinician payout report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "404f61f20876112a0bdf",
+          "route": "/staff/reports/client-satisfaction-nps",
+          "feature": "R30 post-session satisfaction preview",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/client-satisfaction-nps",
+        "feature": "Review the post-session satisfaction preview report scope",
+        "variant": "review"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "54cc34eb8b129652f8f9",
+          "route": "/staff/reports/client-satisfaction-nps",
+          "feature": "Load report — R30 post-session satisfaction preview",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/client-satisfaction-nps",
+        "feature": "Load the post-session satisfaction preview report",
+        "variant": "action"
+      },
+      "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
     }
   ]
 }

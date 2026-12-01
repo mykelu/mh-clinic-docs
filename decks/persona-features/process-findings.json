@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 581 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 558 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -971,6 +971,46 @@
       "impact": "A valid existing brand value appears in the timer editor as an invalid draft. A user opening the compact editor cannot save that existing value from this screen.",
       "suggested_next_action": "Confirm the intended range for each workflow. Align the controls if both should edit the same policy, or explain the narrower scope beside the field and direct users to Attendance policies when needed.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions"
+    },
+    {
+      "id": "F-098",
+      "category": "Nine dated reports reject their prefilled month values",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "R01, R02, R06, R07, R10, R13, R25, R27 and R30 displayed prefilled YYYY-MM values in fields labeled YYYY-MM-01. The default Load report requests returned HTTP 400 with generic query errors. Entering the first day of the same month in both fields allowed each report to load.",
+      "impact": "The starting values look ready, but the first report load fails. The error gives no date-format hint.",
+      "suggested_next_action": "Prefill the date form with the format accepted by the report. Put a field-level message beside an invalid month and add coverage for the first load with untouched defaults.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows"
+    },
+    {
+      "id": "F-099",
+      "category": "The R01 Brand selector loads a company-wide scope",
+      "status": "Observed · Design and Documentation",
+      "priority": "Medium",
+      "observed": "R01 displayed a Brand selector. Choosing MindWell.PH and loading the report returned the company scope and all authorized brands. The resulting scope line showed a numeric company label.",
+      "impact": "A reader can select one brand and assume the figures are filtered to that brand.",
+      "suggested_next_action": "Label the selector for the report scope it controls and display the company name with an explicit all-authorized-brands caption.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows"
+    },
+    {
+      "id": "F-100",
+      "category": "The reporting manual called the R30 preview an NPS summary",
+      "status": "Documentation corrected · Documentation",
+      "priority": "Medium",
+      "observed": "The manual’s report directory described R30 as a Net Promoter Score summary. The native preview defines its input as 1–5 session ratings and says it does not collect a recommendation question.",
+      "impact": "A reader can interpret the preview proxy as a standardized recommendation measure.",
+      "suggested_next_action": "Use the rating-preview name in manuals, release notes and handoff material. Keep the outcome definition alongside any exported label.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows"
+    },
+    {
+      "id": "F-101",
+      "category": "Some report table headers run together visually",
+      "status": "Observed · Design",
+      "priority": "Low",
+      "observed": "The desktop GCP results for R02, R07 and R25 displayed adjacent table headings with no visible separation in the tested empty-table state.",
+      "impact": "A reader may interpret adjoining labels as one field or miss which headings go together.",
+      "suggested_next_action": "Add cell spacing or quiet rules for report headings and check the empty and populated tables at the supported widths.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows"
     }
   ]
 }
