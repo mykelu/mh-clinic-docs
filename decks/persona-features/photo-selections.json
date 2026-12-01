@@ -114663,11 +114663,11 @@
       "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Correct a repeated eligible service before reviewing a prepaid bundle": 1
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
     },
     "guide_phases": {
       "Correct a repeated eligible service before reviewing a prepaid bundle": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -114688,11 +114688,11 @@
       "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Correct a repeated eligible service before reviewing a prepaid bundle": 2
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
     },
     "guide_phases": {
       "Correct a repeated eligible service before reviewing a prepaid bundle": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -114713,11 +114713,11 @@
       "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Correct a repeated eligible service before reviewing a prepaid bundle": 3
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
     },
     "guide_phases": {
       "Correct a repeated eligible service before reviewing a prepaid bundle": [
-        "action"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -114738,11 +114738,11 @@
       "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 1
     },
     "guide_phases": {
       "Correct a repeated eligible service before reviewing a prepaid bundle": [
-        "result"
+        "form"
       ]
     },
     "layout": "wide"
@@ -114810,13 +114810,18 @@
     "sha256": "73a6cb1276a78c27e794631aff18149f566d568d9569a55344cef490c69cedcf",
     "alt": "Remove service 2 removes the local duplicate row without deleting any saved plan or credit.",
     "guide_features": [
-      "Remove a duplicate prepaid service row while retaining the original draft"
+      "Remove a duplicate prepaid service row while retaining the original draft",
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Remove a duplicate prepaid service row while retaining the original draft": 1
+      "Remove a duplicate prepaid service row while retaining the original draft": 1,
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 2
     },
     "guide_phases": {
       "Remove a duplicate prepaid service row while retaining the original draft": [
+        "form"
+      ],
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
         "form"
       ]
     },
@@ -114860,13 +114865,18 @@
     "sha256": "76a7e6b785189c2cf4214b300eef5c20a5f54bd3d1225d371e2aff65b1d94aa5",
     "alt": "The original two-credit quantity remains after removing the second row.",
     "guide_features": [
-      "Remove a duplicate prepaid service row while retaining the original draft"
+      "Remove a duplicate prepaid service row while retaining the original draft",
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Remove a duplicate prepaid service row while retaining the original draft": 3
+      "Remove a duplicate prepaid service row while retaining the original draft": 3,
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 3
     },
     "guide_phases": {
       "Remove a duplicate prepaid service row while retaining the original draft": [
+        "action"
+      ],
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
         "action"
       ]
     },
@@ -114910,13 +114920,18 @@
     "sha256": "be22c4f5ea99603276dd5328df305fe5d16bf194d57cb0a336060d6e5ce5af73",
     "alt": "Review plan is available for a fresh review of the corrected draft.",
     "guide_features": [
-      "Remove a duplicate prepaid service row while retaining the original draft"
+      "Remove a duplicate prepaid service row while retaining the original draft",
+      "Correct a repeated eligible service before reviewing a prepaid bundle"
     ],
     "guide_steps": {
-      "Remove a duplicate prepaid service row while retaining the original draft": 0
+      "Remove a duplicate prepaid service row while retaining the original draft": 0,
+      "Correct a repeated eligible service before reviewing a prepaid bundle": 0
     },
     "guide_phases": {
       "Remove a duplicate prepaid service row while retaining the original draft": [
+        "result"
+      ],
+      "Correct a repeated eligible service before reviewing a prepaid bundle": [
         "result"
       ]
     },
@@ -115588,11 +115603,11 @@
       "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Correct an invalid late-credit confirmation without saving a policy": 1
+      "Correct an invalid late-credit confirmation without saving a policy": 0
     },
     "guide_phases": {
       "Correct an invalid late-credit confirmation without saving a policy": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -115613,11 +115628,11 @@
       "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Correct an invalid late-credit confirmation without saving a policy": 2
+      "Correct an invalid late-credit confirmation without saving a policy": 0
     },
     "guide_phases": {
       "Correct an invalid late-credit confirmation without saving a policy": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -115638,11 +115653,11 @@
       "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Correct an invalid late-credit confirmation without saving a policy": 3
+      "Correct an invalid late-credit confirmation without saving a policy": 0
     },
     "guide_phases": {
       "Correct an invalid late-credit confirmation without saving a policy": [
-        "action"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -115663,11 +115678,11 @@
       "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Correct an invalid late-credit confirmation without saving a policy": 0
+      "Correct an invalid late-credit confirmation without saving a policy": 1
     },
     "guide_phases": {
       "Correct an invalid late-credit confirmation without saving a policy": [
-        "result"
+        "form"
       ]
     },
     "layout": "wide"
@@ -115710,14 +115725,19 @@
     "sha256": "f1192968471f6f8b8a53cceeb59f9969164ed0fe87f28b357693aec35f63e64f",
     "alt": "Forfeit late client cancellations is selected for a signed policy on exact bundle plan revision 2.",
     "guide_features": [
-      "Record a signed late-client credit policy for an exact bundle revision"
+      "Record a signed late-client credit policy for an exact bundle revision",
+      "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Record a signed late-client credit policy for an exact bundle revision": 1
+      "Record a signed late-client credit policy for an exact bundle revision": 1,
+      "Correct an invalid late-credit confirmation without saving a policy": 0
     },
     "guide_phases": {
       "Record a signed late-client credit policy for an exact bundle revision": [
         "form"
+      ],
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "result"
       ]
     },
     "layout": "wide"
@@ -115760,14 +115780,19 @@
     "sha256": "78731898569a8a76640c34cb20137f1e0e93e8ac5ecfe4e55a10a4e4f13e31db",
     "alt": "Synthetic plan learner matches the signed-in fictional account name for this signature exercise.",
     "guide_features": [
-      "Record a signed late-client credit policy for an exact bundle revision"
+      "Record a signed late-client credit policy for an exact bundle revision",
+      "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Record a signed late-client credit policy for an exact bundle revision": 2
+      "Record a signed late-client credit policy for an exact bundle revision": 2,
+      "Correct an invalid late-credit confirmation without saving a policy": 3
     },
     "guide_phases": {
       "Record a signed late-client credit policy for an exact bundle revision": [
         "form"
+      ],
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "action"
       ]
     },
     "layout": "wide"
@@ -115785,14 +115810,19 @@
     "sha256": "26eb7e916381e3df9890b89dd14cc6ca06c4767c70e130dde4ba611b3da6d740",
     "alt": "APPROVE LATE CREDIT POLICY is entered exactly for the reviewed fictional policy choice.",
     "guide_features": [
-      "Record a signed late-client credit policy for an exact bundle revision"
+      "Record a signed late-client credit policy for an exact bundle revision",
+      "Correct an invalid late-credit confirmation without saving a policy"
     ],
     "guide_steps": {
-      "Record a signed late-client credit policy for an exact bundle revision": 3
+      "Record a signed late-client credit policy for an exact bundle revision": 3,
+      "Correct an invalid late-credit confirmation without saving a policy": 2
     },
     "guide_phases": {
       "Record a signed late-client credit policy for an exact bundle revision": [
         "action"
+      ],
+      "Correct an invalid late-credit confirmation without saving a policy": [
+        "form"
       ]
     },
     "layout": "wide"
@@ -116063,11 +116093,11 @@
       "Save a monthly membership with a limited helpline term and learning access"
     ],
     "guide_steps": {
-      "Save a monthly membership with a limited helpline term and learning access": 2
+      "Save a monthly membership with a limited helpline term and learning access": 0
     },
     "guide_phases": {
       "Save a monthly membership with a limited helpline term and learning access": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -116113,11 +116143,11 @@
       "Save a monthly membership with a limited helpline term and learning access"
     ],
     "guide_steps": {
-      "Save a monthly membership with a limited helpline term and learning access": 3
+      "Save a monthly membership with a limited helpline term and learning access": 0
     },
     "guide_phases": {
       "Save a monthly membership with a limited helpline term and learning access": [
-        "action"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -116442,6 +116472,771 @@
     },
     "guide_phases": {
       "Reload the self-pay catalog and distinguish retired and active plans": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-type-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0b164ff232eee6d0ff7a9fcafaaa8cfc5ef4040c8ac7071780517c55aa245555",
+    "alt": "Recurring membership selects the separate fictional monthly draft type before any save.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 1
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-helpline-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "689b56b2f4cf9c62888c240b93454418fdcab8b5ed3e754ee7dcaea2d293ee7c",
+    "alt": "Limited calls per month is selected as an unsent catalog term.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-calls-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "11e87401b11104c1fe631671c2f39cecb157d23e1f0d0c5ce610a7dd47077951",
+    "alt": "Two monthly helpline calls are entered for the limited-call draft term, not issued client access.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a0683f8d7a33c778b30493cce0f2d63b440addfed377e6b4eeb06dfa14329708",
+    "alt": "Include learning hub access is checked in the separate native unsent monthly exercise.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access",
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 2,
+      "Save a monthly membership with a limited helpline term and learning access": 2
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "form"
+      ],
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-full-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8c6890f9b62af9386c55d8900c293fbcd15afe4154e801f61ab6f472276a2a7c",
+    "alt": "The complete unsent monthly review shows the fictional name/code, price, discount, check-ins, two calls, learning inclusion and reason before Confirm save.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access",
+      "Save a monthly membership with a limited helpline term and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 3,
+      "Save a monthly membership with a limited helpline term and learning access": 3
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "action"
+      ],
+      "Save a monthly membership with a limited helpline term and learning access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-limited-review-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "17ea42b2adf2c99b17ff49a9871f73b8b2b9b8ddebb3a336bf98b0b4607800d8",
+    "alt": "Learning hub access included is visible in the native unsent review; no learning entitlement is granted.",
+    "guide_features": [
+      "Review an unsent monthly membership with limited calls and learning access"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with limited calls and learning access": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with limited calls and learning access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-type-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0b164ff232eee6d0ff7a9fcafaaa8cfc5ef4040c8ac7071780517c55aa245555",
+    "alt": "Recurring membership is selected for the separate fictional monthly basic draft.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 1
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-helpline-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d428c9415bf6e7bd98819afa3d8443a743a09a9897c23d4a38f75d910417c1b6",
+    "alt": "No helpline access is selected for the unsent monthly basic terms.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 0
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bc5968da7943c373a7c526a7b9f9dc3e1f83a6f4b891108abcbdcf9c5c154b26",
+    "alt": "Include learning hub access is unchecked for the unsent basic draft.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 2
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-cadence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1118c162527fc2172b80737d0f541d46120bcd069030ac80786908eef77c9b51",
+    "alt": "Monthly is the selected cadence for the basic unsent draft.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 0
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-full-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eff2621b1425e7cfa03f75606d5d83c515c16ea0fdc03f47c8c9b6b48913b83a",
+    "alt": "The complete unsent basic review shows monthly cadence, explicit zero discount/check-ins, no helpline, excluded learning and the fictional reason.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 3
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-none-review-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a5ab635c7a835187e17ae6f963c7627948db5d0a7947fbcfa76698d4a01f699",
+    "alt": "Learning hub access excluded is the reviewed basic draft choice, without a saved plan.",
+    "guide_features": [
+      "Review a monthly membership without helpline or learning access"
+    ],
+    "guide_steps": {
+      "Review a monthly membership without helpline or learning access": 0
+    },
+    "guide_phases": {
+      "Review a monthly membership without helpline or learning access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-helpline-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "887212322018f92529a90fdd66acb6e4a0dc25917c1ce4c600c054600ceddfb0",
+    "alt": "Unlimited 24/7 access is selected only as a fictional unsent catalog term, not actual service availability.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 1
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "934b22351c0e4ddcaa7e1356ace018e07d89013bab802c082a249b58ca3d51bc",
+    "alt": "The fictional unlimited monthly draft includes the learning term, without granting access.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 2
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-checkins-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eb27d0f83141271564b23da6d20d6cc12651ca2a75ba01952cbe9a8415e82b3a",
+    "alt": "Two monthly check-ins are entered as unsent catalog terms, not a client benefit balance.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-price-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b7072751559ee7c21d34c4d72f4b906137d32a3926abd07524f9ade3e8920ea1",
+    "alt": "The fictional PHP 500.25 price remains an unsent training amount.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-full-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "03ea309c8390815b0e7eb8ecd4bedb3e8f2edc484676da9a07e2f526586b32fc",
+    "alt": "The complete unsent unlimited monthly review includes the fictional price, discount, check-ins, unlimited helpline term, learning inclusion and reason.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 3
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-unlimited-review-helpline-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "115e2c2286b715213cec3d247e6a90c1aaa02ceaa40b8508ac0d50dff20f86e3",
+    "alt": "Unlimited 24/7 access is visible in the unsent review; no issuer approval, token or dispatch is demonstrated.",
+    "guide_features": [
+      "Review an unsent monthly membership with an unlimited helpline term"
+    ],
+    "guide_steps": {
+      "Review an unsent monthly membership with an unlimited helpline term": 0
+    },
+    "guide_phases": {
+      "Review an unsent monthly membership with an unlimited helpline term": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-cadence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ffaf0d6ff1ed36caff85827a48342ce49f5ea9b9b146a2070ca17f920ace5d7f",
+    "alt": "Annual is selected in Billing cadence for the separate unsent membership example.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 1
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bc5968da7943c373a7c526a7b9f9dc3e1f83a6f4b891108abcbdcf9c5c154b26",
+    "alt": "Learning access remains unchecked in the unsent annual example.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 2
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-discount-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "db42d7099f989d116f49d84dc71979ef95936ad984617f914e0f8f97cc77f957",
+    "alt": "The fictional annual draft has discount percentage 12.5 without any saved entitlement.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 0
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-checkins-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eb27d0f83141271564b23da6d20d6cc12651ca2a75ba01952cbe9a8415e82b3a",
+    "alt": "The annual-cadence draft still labels its two check-ins as monthly terms.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 0
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-full-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5e6c49d34b6267afee90854d479d6ea21eeddba6ca916fb53fcece2d45846cb0",
+    "alt": "The complete annual unsent review shows annual cadence, a 12.5-percent discount, two monthly check-ins, no helpline, excluded learning and a fictional reason.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 3
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-annual-review-terms-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52f590fa612fda806b636bf54476da1d2b7588a61e70a1b6f4b781b50b0523d1",
+    "alt": "The native summary distinguishes annual cadence from the two monthly check-in label.",
+    "guide_features": [
+      "Review an unsent annual membership and its monthly benefit labels"
+    ],
+    "guide_steps": {
+      "Review an unsent annual membership and its monthly benefit labels": 0
+    },
+    "guide_phases": {
+      "Review an unsent annual membership and its monthly benefit labels": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e17f23d138a83ef7ccb5734fdb23d78b6ec64aa9b67c5e0713553f257e3d7f10",
+    "alt": "Return to editing closes the annual review without selecting Confirm save.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 1
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-cadence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ffaf0d6ff1ed36caff85827a48342ce49f5ea9b9b146a2070ca17f920ace5d7f",
+    "alt": "Annual remains selected after returning from the native unsent review.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 2
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-discount-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "db42d7099f989d116f49d84dc71979ef95936ad984617f914e0f8f97cc77f957",
+    "alt": "Discount percentage remains 12.5 after returning to the editable annual draft.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 0
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-helpline-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d428c9415bf6e7bd98819afa3d8443a743a09a9897c23d4a38f75d910417c1b6",
+    "alt": "No helpline access remains selected after returning from the annual review.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 0
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-learning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fbd8f8010cd778cab593f59e758888315d45c4f33106c3063f5a8cff26a22bf0",
+    "alt": "The learning checkbox remains unchecked after returning from the annual review.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 3
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-membership-details-return-review-required-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator in a separate unsent membership exercise, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b238736dd778bf75493651bf6a4e3830ff67fc6b389fe1ed4aff7cb04e0deab",
+    "alt": "Review plan is available again for the retained unsent annual draft; no plan was saved.",
+    "guide_features": [
+      "Return from an annual membership review to the retained unsent draft"
+    ],
+    "guide_steps": {
+      "Return from an annual membership review to the retained unsent draft": 0
+    },
+    "guide_phases": {
+      "Return from an annual membership review to the retained unsent draft": [
         "result"
       ]
     },

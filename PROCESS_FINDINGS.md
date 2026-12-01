@@ -1,0 +1,297 @@
+# Process, Flow and Capture Findings
+
+> **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Reviewed Images](decks/persona-features/screenshots.md) · [Coverage](decks/persona-features/coverage.csv)
+>
+> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 1 December 2026 · All examples use synthetic data.
+
+This register brings together findings noticed while following processes, checking variations and capturing visual guides. It separates observed behavior, design questions, missing evidence and resolved documentation defects. A suggestion is not a confirmed product bug or an approved change. Priorities below are triage suggestions; team assignment and acceptance remain pending.
+
+## 1. Evidence and coverage
+
+The current update contains **939 / 1,704 checked task paths (55.1%)**, 4,069 reviewed images and 765 pending Clinic candidates. Use the [939-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+
+The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
+
+This is a continuing register, not the requested final official Elephant-Goldfish review. Earlier capture notes are still being reconciled for additional actionable findings; absence from this table does not establish that a flow is sound. No real client data, private infrastructure, authentication material or internal execution logs belong here.
+
+## 2. Triage overview
+
+| ID | Topic | Current status | Suggested priority |
+| :--- | :--- | :--- | :--- |
+| [F-001](#f-001) | Export rendering | Open · Engineering | High |
+| [F-002](#f-002) | Repeated-image preview | Open root cause · Engineering | High |
+| [F-003](#f-003) | Secondary text size | Open · Design/documentation | Medium |
+| [F-004](#f-004) | Enlarged controls | Open · Design/documentation | Medium |
+| [F-005](#f-005) | Long headings and summary copy | Open · Documentation | Medium |
+| [F-006](#f-006) | Summary illustration meaning | Open · Solutions/documentation | Medium |
+| [F-007](#f-007) | Partial label formatting | Open · Engineering/documentation | Low |
+| [F-008](#f-008) | Correction walkthrough mismatch | Resolved in this update · Documentation | Medium |
+| [F-009](#f-009) | Missing membership detail images | Resolved in this update · Documentation | Medium |
+| [F-010](#f-010) | Annual cadence versus monthly benefits | Observed · Solutions decision requested | Medium |
+| [F-011](#f-011) | Unlimited access wording | Observed · Solutions decision requested | Medium |
+| [F-012](#f-012) | Review versus save and entitlement | Observed boundary · Solutions/documentation | Medium |
+| [F-013](#f-013) | Unsent draft retention and reload | Observed boundary · Solutions decision requested | Medium |
+| [F-014](#f-014) | Default policy versus signed record | Observed · Solutions decision requested | Medium |
+| [F-015](#f-015) | Selection context missing from illustration | Open capture follow-up · Documentation | Medium |
+| [F-016](#f-016) | Browser confirmation not pictured | Open capture limitation · Documentation | Low |
+| [F-017](#f-017) | Generic dynamic-action inventory | Observed · Engineering/documentation | Medium |
+| [F-018](#f-018) | Placeholder versus stored rules | Observed · Solutions decision requested | Medium |
+| [F-019](#f-019) | Unverified variations and missing options | Open verification backlog · Solutions/engineering | High |
+| [F-020](#f-020) | Accessibility and translation coverage | Open verification limitation · Design/documentation | Medium |
+
+## 3. Findings and suggested follow-up
+
+### F-001
+
+**Export rendering** — Open · Engineering. Suggested priority: High.
+
+Observed: Converted slide previews can omit persona labels, leading letters/words and left-edge image text. Editable PowerPoint and checked converted PDF text retain the content; Microsoft PowerPoint visual behavior is not verified.
+
+Reader or process impact: Readers can lose instructions in a converted presentation. In the latest converted preview, deck 926 slide 3 loses the leading R in Remove and slide 6 loses the leading C in Continue; checked source and extracted titles retain both.
+
+Suggested next action: Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.
+
+Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation).
+
+### F-002
+
+**Repeated-image preview** — Open root cause · Engineering. Suggested priority: High.
+
+Observed: Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established.
+
+Reader or process impact: A technically valid presentation relationship does not establish a visible result.
+
+Suggested next action: Test repeated identical pixels as well as repeated paths, and verify all result slides after a shared fix. Preserve the difference between an illustration and actual after-state evidence.
+
+Evidence: [recorded guide or source](CHANGELOG.md).
+
+### F-003
+
+**Secondary text size** — Open · Design/documentation. Suggested priority: Medium.
+
+Observed: Some prerequisites and secondary form/review text are small at slide scale. Original images are linked for closer inspection.
+
+Reader or process impact: Readers may need zoom to follow a step. Complete review images in decks 935 and 938 are current examples.
+
+Suggested next action: Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.
+
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation).
+
+### F-004
+
+**Enlarged controls** — Open · Design/documentation. Suggested priority: Medium.
+
+Observed: Some enlarged native buttons and cropped controls appear soft.
+
+Reader or process impact: Enlargement can reduce visual clarity without adding context.
+
+Suggested next action: Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.
+
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation).
+
+### F-005
+
+**Long headings and summary copy** — Open · Documentation. Suggested priority: Medium.
+
+Observed: Tight long headings, awkward summary grammar/acronym casing and repeated prerequisites remain recorded.
+
+Reader or process impact: The action or next step can be harder to scan.
+
+Suggested next action: Review all deck titles, step headings and summary sentences during the official final review; preserve exact interface labels where needed.
+
+Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation).
+
+### F-006
+
+**Summary illustration meaning** — Open · Solutions/documentation. Suggested priority: Medium.
+
+Observed: Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state.
+
+Reader or process impact: Readers may mistake illustrative context for evidence of a completed action.
+
+Suggested next action: Label illustrations consistently and use actual checked results when available. Do not infer a saved outcome from a reused entry image.
+
+Evidence: [recorded guide or source](CHANGELOG.md).
+
+### F-007
+
+**Partial label formatting** — Open · Engineering/documentation. Suggested priority: Low.
+
+Observed: Generated room-guide prose contains **Cancel**ling because the interface-label formatter matches part of a longer word. The persona manual correction does not establish a shared formatter fix.
+
+Reader or process impact: Formatting suggests a label where there is only ordinary prose.
+
+Suggested next action: Use word boundaries centrally and inspect earlier generated prose before regenerating affected exports.
+
+Evidence: [recorded guide or source](decks/persona-features/0757-company-administrator-cancel-an-unsent-room-draft-and-reopen-a-blank-editor.md).
+
+### F-008
+
+**Correction walkthrough mismatch** — Resolved in this update · Documentation. Suggested priority: Medium.
+
+Observed: Decks 926 and 932 previously stopped at validation although their titles promised correction. They now continue to actual duplicate-row removal or corrected unsent policy inputs.
+
+Reader or process impact: A standalone reader previously had to find the next guide to complete the promised correction.
+
+Suggested next action: Keep the actual correction and resulting check in the same short deck; keep later save/sign actions separate.
+
+Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-plans.md).
+
+### F-009
+
+**Missing membership detail images** — Resolved in this update · Documentation. Suggested priority: Medium.
+
+Observed: Learning checkbox states and complete membership review terms were missing from the earlier detail pictures. Thirty new native captures include these details and distinct unsent combinations.
+
+Reader or process impact: Important included/excluded terms were not independently visible in the earlier close-ups.
+
+Suggested next action: Retain the separate-exercise label on supplemental images and the original saved-result evidence. Add equivalent details for later meaningful combinations.
+
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md).
+
+### F-010
+
+**Annual cadence versus monthly benefits** — Observed · Solutions decision requested. Suggested priority: Medium.
+
+Observed: The annual draft review still labels included check-ins as monthly. No collection, renewal or benefit calculation is demonstrated.
+
+Reader or process impact: Users may assume cadence and benefit allowance use the same period.
+
+Suggested next action: Confirm the intended commercial model and make both periods explicit in the editor, review and client-facing terms. This is a design question, not a proven calculation defect.
+
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#5-review-an-unsent-annual-membership-and-its-monthly-benefit-labels).
+
+### F-011
+
+**Unlimited access wording** — Observed · Solutions decision requested. Suggested priority: Medium.
+
+Observed: Unlimited 24/7 access is selectable as a catalog term; the checked unsent example establishes no issuer readiness, staffing, actual availability or granted benefit.
+
+Reader or process impact: A catalog label can be read as a current service promise.
+
+Suggested next action: Review whether readiness and activation context should be visible alongside the term. Check actual entitlement and admission flows separately before promising availability.
+
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#4-review-an-unsent-monthly-membership-with-an-unlimited-helpline-term).
+
+### F-012
+
+**Review versus save and entitlement** — Observed boundary · Solutions/documentation. Suggested priority: Medium.
+
+Observed: Review plan is local and separate from Confirm save; saved catalog terms are also separate from purchases, funded membership and usable benefits.
+
+Reader or process impact: Users can mistake a review or saved product definition for client access.
+
+Suggested next action: Keep explicit unsent/saved states and link the next purchase/funding/admission step when it is available and verified.
+
+Evidence: [recorded guide or source](FAQ.md#does-review-plan-save-a-membership-or-grant-benefits).
+
+### F-013
+
+**Unsent draft retention and reload** — Observed boundary · Solutions decision requested. Suggested priority: Medium.
+
+Observed: Program verification can retain local inputs while browser Reload clears them. Returning from a membership review also retains only the local draft.
+
+Reader or process impact: Users may assume draft persistence or recovery that was never demonstrated.
+
+Suggested next action: Agree a consistent draft-retention policy; consider clear unsaved-state and discard guidance. Verify reload, navigation and account-change behavior separately.
+
+Evidence: [recorded guide or source](FAQ.md#why-does-program-verification-retain-my-draft-while-browser-reload-clears-it).
+
+### F-014
+
+**Default policy versus signed record** — Observed · Solutions decision requested. Suggested priority: Medium.
+
+Observed: Initial Restore credit has policy revision zero and no previous signature. A later signed Restore credit record is a different state.
+
+Reader or process impact: A default treatment may look like an independently signed policy.
+
+Suggested next action: Consider a visible default/not-yet-signed distinction and exact plan-revision context; preserve separate signed actor/reference evidence.
+
+Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-plans.md).
+
+### F-015
+
+**Selection context missing from illustration** — Open capture follow-up · Documentation. Suggested priority: Medium.
+
+Observed: The earlier Company location creation guide instructs native-verified brand selection while its entry illustration is an Add location heading.
+
+Reader or process impact: A new reader may need a contextual view of which brand/site is selected.
+
+Suggested next action: Capture the actual selector/context in the next appropriate synthetic exercise and keep its account/scope provenance clear.
+
+Evidence: [recorded guide or source](personas/28-company-locations.md).
+
+### F-016
+
+**Browser confirmation not pictured** — Open capture limitation · Documentation. Suggested priority: Low.
+
+Observed: The brand-program retirement confirmation is observed and accepted but is not pictured.
+
+Reader or process impact: The confirmation stage is described without a matching native image.
+
+Suggested next action: Investigate a supported native-dialog capture. Until captured, keep the omission explicit and do not fabricate or reconstruct the dialog.
+
+Evidence: [recorded guide or source](personas/49-company-administrator-brand-programs.md).
+
+### F-017
+
+**Generic dynamic-action inventory** — Observed · Engineering/documentation. Suggested priority: Medium.
+
+Observed: The source inventory uses a generic Record approval label while assessment review actions have distinct clinical, scoring and safety meanings. Those variants are documented separately.
+
+Reader or process impact: A static control inventory can hide meaningful persona/feature combinations.
+
+Suggested next action: Inventory dynamic label/type/state combinations and preserve distinct workflows rather than treating one button string as exhaustive coverage.
+
+Evidence: [recorded guide or source](personas/44-psychotherapist-assessment-reviews.md).
+
+### F-018
+
+**Placeholder versus stored rules** — Observed · Solutions decision requested. Suggested priority: Medium.
+
+Observed: A new assessment v2 can show an empty scoring editor placeholder; it does not carry saved scoring or reviews from v1, even when an edition label is retained.
+
+Reader or process impact: Readers may mistake a placeholder or retained label for copied configuration.
+
+Suggested next action: Review placeholder and version wording; keep stored draft version, source edition and scoring definition version visually distinct.
+
+Evidence: [recorded guide or source](personas/41-company-administrator-assessment-rights.md).
+
+### F-019
+
+**Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
+
+Observed: The current coverage plan retains 765 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+
+Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
+
+Suggested next action: Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.
+
+Evidence: [recorded guide or source](decks/persona-features/coverage.csv).
+
+### F-020
+
+**Accessibility and translation coverage** — Open verification limitation · Design/documentation. Suggested priority: Medium.
+
+Observed: The older accessibility statement records dated checks, raster-image limitations and translations awaiting native-speaker review. It is not an accessibility certification for the expanded library.
+
+Reader or process impact: Historic counts or translation status can be mistaken for a current whole-library audit.
+
+Suggested next action: Refresh accessibility checks for the completed library and retain human translation review as a distinct task.
+
+Evidence: [recorded guide or source](ACCESSIBILITY.md).
+
+## 4. Record findings during every remaining walkthrough
+
+1. Record the exact persona, business scope, starting state, intended task and expected outcome. Use synthetic examples.
+2. Describe what actually happens, including confusing ordering, unavailable actions, missing prerequisites, unexpected retention, validation and incomplete recovery. Distinguish a role boundary from a missing feature.
+3. Link native before/action/result images and the guide. If an important control or dialog was not pictured, mark the evidence gap and capture it when supported; never create a simulated image as proof.
+4. Name meaningful combinations that need separate checks: role, state, feature options, approval/review type, saved versus unsent, reload, changed context, conflicts and uncertain outcomes. An unchecked variation remains pending.
+5. Separate confirmed behavior from interpretation and the proposed improvement. Record suggested team, impact, priority, reproduction context and remaining uncertainty.
+6. When fixed, link the change and fresh verification; retain the original finding with a resolved status. A documentation workaround does not close a product or shared-renderer root cause.
+
+Keep private operational incidents and sensitive findings in the private source of record. This public register contains safe product, process and documentation observations only. The existing documentation issue tracks the continuing work; no product change or release is authorized by a suggestion in this page.
+
+---
+
+← Previous: [Visual Guide](VISUAL_GUIDE.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Short Deck Library](decks/04-persona-feature-library.md) →

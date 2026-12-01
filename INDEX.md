@@ -11,6 +11,8 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 
 [Visual Guide](VISUAL_GUIDE.md): Find screenshots by task. [Glossary](GLOSSARY.md) defines the shared vocabulary used in the manuals and labs.
 
+
+[Process, Flow and Capture Findings](PROCESS_FINDINGS.md) — triaged observations and the complete checked-deck process-note ledger.
 ## Start Here
 
 | Document | Purpose |
@@ -64,6 +66,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/overview` — Read-only company workspace with **Brand** and **Search** filters ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
+
+### Company Administrator Membership Draft Reviews
+- `/admin/configuration/self-pay-plans` — Unsent monthly limited-call, basic, unlimited-term and annual reviews, and return to editing ([Membership Draft Reviews](personas/51-company-administrator-membership-draft-reviews.md)).
 
 ### Company Administrator Self-Pay Plans
 - `/admin/configuration/self-pay-plans` — Empty catalog, prepaid draft/review, saved revisions, exact-revision late-credit choices, monthly membership and retirement ([Company Administrator Self-Pay Plans](personas/50-company-administrator-self-pay-plans.md)).

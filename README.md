@@ -16,6 +16,8 @@ Staff standard operating procedures live in the internal operator documentation.
 
 ---
 
+
+[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up.
 ## Contents
 
 - [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish draft)](GETTING_STARTED_FIL.md)
@@ -244,6 +246,8 @@ Twelve Company administrator guides cover brand-program draft guards, in-app ver
 
 Fourteen Company administrator guides distinguish unsent self-pay drafts, duplicate-service correction, frozen review, saved bundle revisions, signed exact-revision late-credit policies, one monthly membership and retained retirement. Catalog terms remain separate from purchases, payments, client credits and issued helpline access.
 
+Five additional Company administrator guides show unsent monthly limited-call, basic, unlimited-term and annual membership reviews, plus return to the retained annual draft. Complete review and learning-control close-ups distinguish chosen terms from a saved catalog plan or granted benefits.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -319,6 +323,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [48 · Company Administrator Assessment Publication](personas/48-company-administrator-assessment-publication.md)
 - [49 · Company Administrator Brand Programs](personas/49-company-administrator-brand-programs.md)
 - [50 · Company Administrator Self-Pay Plans](personas/50-company-administrator-self-pay-plans.md)
+- [51 · Company Administrator Membership Draft Reviews](personas/51-company-administrator-membership-draft-reviews.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

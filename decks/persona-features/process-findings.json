@@ -1,0 +1,206 @@
+{
+  "revised": "1 December 2026",
+  "priority_is_triage_suggestion": true,
+  "findings": [
+    {
+      "id": "F-001",
+      "category": "Export rendering",
+      "status": "Open · Engineering",
+      "priority": "High",
+      "observed": "Converted slide previews can omit persona labels, leading letters/words and left-edge image text. Editable PowerPoint and checked converted PDF text retain the content; Microsoft PowerPoint visual behavior is not verified. In the latest converted preview, deck 926 slide 3 omits the leading R in Remove and slide 6 omits the leading C in Continue; checked source and extracted titles are intact.",
+      "impact": "Readers can lose instructions in a converted presentation.",
+      "suggested_next_action": "Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.",
+      "evidence": "personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation"
+    },
+    {
+      "id": "F-002",
+      "category": "Repeated-image preview",
+      "status": "Open root cause · Engineering",
+      "priority": "High",
+      "observed": "Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established.",
+      "impact": "A technically valid presentation relationship does not establish a visible result.",
+      "suggested_next_action": "Test repeated identical pixels as well as repeated paths, and verify all result slides after a shared fix. Preserve the difference between an illustration and actual after-state evidence.",
+      "evidence": "CHANGELOG.md"
+    },
+    {
+      "id": "F-003",
+      "category": "Secondary text size",
+      "status": "Open · Design/documentation",
+      "priority": "Medium",
+      "observed": "Some prerequisites and secondary form/review text are small at slide scale. Original images are linked for closer inspection. The complete review image in decks 935 and 938 is one current example of small secondary text at slide scale.",
+      "impact": "Readers may need zoom to follow a step.",
+      "suggested_next_action": "Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.",
+      "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
+    },
+    {
+      "id": "F-004",
+      "category": "Enlarged controls",
+      "status": "Open · Design/documentation",
+      "priority": "Medium",
+      "observed": "Some enlarged native buttons and cropped controls appear soft.",
+      "impact": "Enlargement can reduce visual clarity without adding context.",
+      "suggested_next_action": "Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.",
+      "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
+    },
+    {
+      "id": "F-005",
+      "category": "Long headings and summary copy",
+      "status": "Open · Documentation",
+      "priority": "Medium",
+      "observed": "Tight long headings, awkward summary grammar/acronym casing and repeated prerequisites remain recorded.",
+      "impact": "The action or next step can be harder to scan.",
+      "suggested_next_action": "Review all deck titles, step headings and summary sentences during the official final review; preserve exact interface labels where needed.",
+      "evidence": "personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation"
+    },
+    {
+      "id": "F-006",
+      "category": "Summary illustration meaning",
+      "status": "Open · Solutions/documentation",
+      "priority": "Medium",
+      "observed": "Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state.",
+      "impact": "Readers may mistake illustrative context for evidence of a completed action.",
+      "suggested_next_action": "Label illustrations consistently and use actual checked results when available. Do not infer a saved outcome from a reused entry image.",
+      "evidence": "CHANGELOG.md"
+    },
+    {
+      "id": "F-007",
+      "category": "Partial label formatting",
+      "status": "Open · Engineering/documentation",
+      "priority": "Low",
+      "observed": "Generated room-guide prose contains **Cancel**ling because the interface-label formatter matches part of a longer word. The persona manual correction does not establish a shared formatter fix.",
+      "impact": "Formatting suggests a label where there is only ordinary prose.",
+      "suggested_next_action": "Use word boundaries centrally and inspect earlier generated prose before regenerating affected exports.",
+      "evidence": "decks/persona-features/0757-company-administrator-cancel-an-unsent-room-draft-and-reopen-a-blank-editor.md"
+    },
+    {
+      "id": "F-008",
+      "category": "Correction walkthrough mismatch",
+      "status": "Resolved in this update · Documentation",
+      "priority": "Medium",
+      "observed": "Decks 926 and 932 previously stopped at validation although their titles promised correction. They now continue to actual duplicate-row removal or corrected unsent policy inputs.",
+      "impact": "A standalone reader previously had to find the next guide to complete the promised correction.",
+      "suggested_next_action": "Keep the actual correction and resulting check in the same short deck; keep later save/sign actions separate.",
+      "evidence": "personas/50-company-administrator-self-pay-plans.md"
+    },
+    {
+      "id": "F-009",
+      "category": "Missing membership detail images",
+      "status": "Resolved in this update · Documentation",
+      "priority": "Medium",
+      "observed": "Learning checkbox states and complete membership review terms were missing from the earlier detail pictures. Thirty new native captures include these details and distinct unsent combinations.",
+      "impact": "Important included/excluded terms were not independently visible in the earlier close-ups.",
+      "suggested_next_action": "Retain the separate-exercise label on supplemental images and the original saved-result evidence. Add equivalent details for later meaningful combinations.",
+      "evidence": "personas/51-company-administrator-membership-draft-reviews.md"
+    },
+    {
+      "id": "F-010",
+      "category": "Annual cadence versus monthly benefits",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The annual draft review still labels included check-ins as monthly. No collection, renewal or benefit calculation is demonstrated.",
+      "impact": "Users may assume cadence and benefit allowance use the same period.",
+      "suggested_next_action": "Confirm the intended commercial model and make both periods explicit in the editor, review and client-facing terms. This is a design question, not a proven calculation defect.",
+      "evidence": "personas/51-company-administrator-membership-draft-reviews.md#5-review-an-unsent-annual-membership-and-its-monthly-benefit-labels"
+    },
+    {
+      "id": "F-011",
+      "category": "Unlimited access wording",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Unlimited 24/7 access is selectable as a catalog term; the checked unsent example establishes no issuer readiness, staffing, actual availability or granted benefit.",
+      "impact": "A catalog label can be read as a current service promise.",
+      "suggested_next_action": "Review whether readiness and activation context should be visible alongside the term. Check actual entitlement and admission flows separately before promising availability.",
+      "evidence": "personas/51-company-administrator-membership-draft-reviews.md#4-review-an-unsent-monthly-membership-with-an-unlimited-helpline-term"
+    },
+    {
+      "id": "F-012",
+      "category": "Review versus save and entitlement",
+      "status": "Observed boundary · Solutions/documentation",
+      "priority": "Medium",
+      "observed": "Review plan is local and separate from Confirm save; saved catalog terms are also separate from purchases, funded membership and usable benefits.",
+      "impact": "Users can mistake a review or saved product definition for client access.",
+      "suggested_next_action": "Keep explicit unsent/saved states and link the next purchase/funding/admission step when it is available and verified.",
+      "evidence": "FAQ.md#does-review-plan-save-a-membership-or-grant-benefits"
+    },
+    {
+      "id": "F-013",
+      "category": "Unsent draft retention and reload",
+      "status": "Observed boundary · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Program verification can retain local inputs while browser Reload clears them. Returning from a membership review also retains only the local draft.",
+      "impact": "Users may assume draft persistence or recovery that was never demonstrated.",
+      "suggested_next_action": "Agree a consistent draft-retention policy; consider clear unsaved-state and discard guidance. Verify reload, navigation and account-change behavior separately.",
+      "evidence": "FAQ.md#why-does-program-verification-retain-my-draft-while-browser-reload-clears-it"
+    },
+    {
+      "id": "F-014",
+      "category": "Default policy versus signed record",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Initial Restore credit has policy revision zero and no previous signature. A later signed Restore credit record is a different state.",
+      "impact": "A default treatment may look like an independently signed policy.",
+      "suggested_next_action": "Consider a visible default/not-yet-signed distinction and exact plan-revision context; preserve separate signed actor/reference evidence.",
+      "evidence": "personas/50-company-administrator-self-pay-plans.md"
+    },
+    {
+      "id": "F-015",
+      "category": "Selection context missing from illustration",
+      "status": "Open capture follow-up · Documentation",
+      "priority": "Medium",
+      "observed": "The earlier Company location creation guide instructs native-verified brand selection while its entry illustration is an Add location heading.",
+      "impact": "A new reader may need a contextual view of which brand/site is selected.",
+      "suggested_next_action": "Capture the actual selector/context in the next appropriate synthetic exercise and keep its account/scope provenance clear.",
+      "evidence": "personas/28-company-locations.md"
+    },
+    {
+      "id": "F-016",
+      "category": "Browser confirmation not pictured",
+      "status": "Open capture limitation · Documentation",
+      "priority": "Low",
+      "observed": "The brand-program retirement confirmation is observed and accepted but is not pictured.",
+      "impact": "The confirmation stage is described without a matching native image.",
+      "suggested_next_action": "Investigate a supported native-dialog capture. Until captured, keep the omission explicit and do not fabricate or reconstruct the dialog.",
+      "evidence": "personas/49-company-administrator-brand-programs.md"
+    },
+    {
+      "id": "F-017",
+      "category": "Generic dynamic-action inventory",
+      "status": "Observed · Engineering/documentation",
+      "priority": "Medium",
+      "observed": "The source inventory uses a generic Record approval label while assessment review actions have distinct clinical, scoring and safety meanings. Those variants are documented separately.",
+      "impact": "A static control inventory can hide meaningful persona/feature combinations.",
+      "suggested_next_action": "Inventory dynamic label/type/state combinations and preserve distinct workflows rather than treating one button string as exhaustive coverage.",
+      "evidence": "personas/44-psychotherapist-assessment-reviews.md"
+    },
+    {
+      "id": "F-018",
+      "category": "Placeholder versus stored rules",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "A new assessment v2 can show an empty scoring editor placeholder; it does not carry saved scoring or reviews from v1, even when an edition label is retained.",
+      "impact": "Readers may mistake a placeholder or retained label for copied configuration.",
+      "suggested_next_action": "Review placeholder and version wording; keep stored draft version, source edition and scoring definition version visually distinct.",
+      "evidence": "personas/41-company-administrator-assessment-rights.md"
+    },
+    {
+      "id": "F-019",
+      "category": "Unverified variations and missing options",
+      "status": "Open verification backlog · Solutions/engineering",
+      "priority": "High",
+      "observed": "The current coverage plan retains 765 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
+      "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
+      "evidence": "decks/persona-features/coverage.csv"
+    },
+    {
+      "id": "F-020",
+      "category": "Accessibility and translation coverage",
+      "status": "Open verification limitation · Design/documentation",
+      "priority": "Medium",
+      "observed": "The older accessibility statement records dated checks, raster-image limitations and translations awaiting native-speaker review. It is not an accessibility certification for the expanded library.",
+      "impact": "Historic counts or translation status can be mistaken for a current whole-library audit.",
+      "suggested_next_action": "Refresh accessibility checks for the completed library and retain human translation review as a distinct task.",
+      "evidence": "ACCESSIBILITY.md"
+    }
+  ]
+}

@@ -1045,6 +1045,14 @@ In the [checked original practice example](personas/41-company-administrator-ass
 
 The checked [Counselor and Coach examples](personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
+## Where can engineering see confusing flows and missing variations?
+
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 939 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+
+## Does Review plan save a membership or grant benefits?
+
+**Review plan** shows the chosen terms before a separate **Confirm save** decision. The [membership draft examples](personas/51-company-administrator-membership-draft-reviews.md) leave every review unsent, so they create no plan, funded membership, learning entitlement or helpline access; returning to editing retains only the local draft.
+
 ## Does saving a self-pay plan issue credits or helpline access?
 
 The [checked self-pay catalog examples](personas/50-company-administrator-self-pay-plans.md) save commercial terms and exact-revision late-credit choices. They create no purchase, payment, usable client credits, funded membership, learning grant or helpline token; issuer-key **Sign and save** is a separate pending workflow.

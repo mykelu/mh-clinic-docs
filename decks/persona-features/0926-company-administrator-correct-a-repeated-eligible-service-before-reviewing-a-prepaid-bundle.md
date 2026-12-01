@@ -18,43 +18,43 @@
 
 Use this short guide as company administrator.
 
-Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. This is the client-side duplicate-service check. No forced request or server rejection, aggregate credit-limit attempt or complete invalid-input matrix is exercised.
+Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. The validation stop, actual duplicate-row removal and retained one-row draft occur in one checked native exercise. A later frozen review and catalog save are separate actions; no forced request or server rejection is demonstrated.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
-## Slide 2: 1. Add the same eligible service twice
+## Slide 2: 1. Read the duplicate-service validation
 
-On the prepared bundle select **Add service**, then choose Demo consultation again as **Eligible service 2**.
+On the prepared bundle choose Demo consultation twice, with two credits on the first row and one on the second. Select **Review plan** and read Choose each service only once.
 
-![Demo consultation is deliberately selected again in Eligible service 2 for the duplicate-service exercise.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-service-2026-12-01.png)
-
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
-
-## Slide 3: 2. Enter a quantity for the duplicate row
-
-Enter one credit for service 2 while leaving the original two-credit service row in place.
-
-![One credit is entered on the repeated service row while the original has two.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-quantity-2026-12-01.png)
+![Choose each service only once is the native validation message; no save request is sent.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-message-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
-## Slide 4: 3. Request review and read the validation message
+## Slide 3: 2. Remove the repeated service row
 
-Select **Review plan**. Read Choose each service only once. before making a publication decision.
+Select **Remove service 2** to remove the repeated row from the unsent draft.
 
-![Review plan requests local validation of the duplicate-service draft.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-review-2026-12-01.png)
+![Remove service 2 removes the local duplicate row without deleting any saved plan or credit.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-control-2026-12-01.png)
+
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Check the corrected one-row draft
+
+Check the remaining Demo consultation row still has two credits and the fictional reason is retained. Keep the corrected draft unsent before a fresh review.
+
+![The original two-credit quantity remains after removing the second row.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-credits-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
-The native editor rejects the duplicate service for review without sending a save request or creating a plan revision.
+One eligible service row remains and **Review plan** is offered again. Correcting the duplicate creates no catalog revision or save request.
 
 If the intended result is not shown, read the message and keep the current record until the outcome is clear.
 
-![Choose each service only once is the native validation message; no save request is sent.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-message-2026-12-01.png)
+![Review plan is available for a fresh review of the corrected draft.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-review-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 

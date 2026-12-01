@@ -51,15 +51,15 @@ An active PHP full-payment service is an operator fixture. These examples do not
 
 ## 4. Correct a repeated eligible service before reviewing a prepaid bundle
 
-1. On the prepared bundle select **Add service**, then choose Demo consultation again as **Eligible service 2**.
+1. On the prepared bundle choose Demo consultation twice, with two credits on the first row and one on the second. Select **Review plan** and read Choose each service only once.
 
-2. Enter one credit for service 2 while leaving the original two-credit service row in place.
+2. Select **Remove service 2** to remove the repeated row from the unsent draft.
 
-3. Select **Review plan**. Read Choose each service only once. before making a publication decision.
+3. Check the remaining Demo consultation row still has two credits and the fictional reason is retained. Keep the corrected draft unsent before a fresh review.
 
-The native editor rejects the duplicate service for review without sending a save request or creating a plan revision.
+One eligible service row remains and **Review plan** is offered again. Correcting the duplicate creates no catalog revision or save request.
 
-This is the client-side duplicate-service check. No forced request or server rejection, aggregate credit-limit attempt or complete invalid-input matrix is exercised.
+The validation stop, actual duplicate-row removal and retained one-row draft occur in one checked native exercise. A later frozen review and catalog save are separate actions; no forced request or server rejection is demonstrated.
 
 ## 5. Remove a duplicate prepaid service row while retaining the original draft
 
@@ -123,15 +123,15 @@ This checks two revisions of one catalog plan. Existing purchases, historical pa
 
 ## 10. Correct an invalid late-credit confirmation without saving a policy
 
-1. Select **Edit plan** on Demo care bundle revised. Under **Late credit policy** read Current policy · **Restore credit**.
+1. With the fictional policy choice, reference and account name entered, type WRONG in **Confirmation** and select **Save late credit policy**. Read Check the policy fields and confirmation.
 
-2. Choose **Forfeit late client cancellations**, enter reference Demo late policy and your synthetic account full name, then enter WRONG as **Confirmation**.
+2. Replace WRONG with APPROVE LATE CREDIT POLICY exactly. Keep the corrected inputs unsent.
 
-3. Select **Save late credit policy**. Read Check the policy fields and confirmation.
+3. Check **Approver name** matches your account and **Forfeit late client cancellations** is the intended choice. The fictional example uses Synthetic plan learner and reference Demo late policy; leave the separate save for the signed-policy guide.
 
-The exact-phrase check blocks the native editor before a policy request. No late-credit policy revision is created.
+The confirmation is corrected and the intended policy choice is ready for a separate signed save. Correcting these inputs creates no policy revision.
 
-The initial **Restore credit** display is a default at policy revision zero, not an earlier signed policy. No forced request or server rejection is demonstrated.
+These captures continue from the native invalid-phrase stop to corrected, still-unsent inputs in the same exercise, before its first policy request. The following signed-save guide shows the separate save. The initial **Restore credit** display is a policy-revision-zero default, not an earlier signature.
 
 ## 11. Record a signed late-client credit policy for an exact bundle revision
 
@@ -169,6 +169,8 @@ The saved card shows the fictional price and monthly membership at active revisi
 
 Only this monthly membership combination is exercised. Saving catalog terms creates no funded membership period, discount entitlement, learning grant, token, issuer-key approval or real helpline dispatch.
 
+Supplementary learning-control and complete-review close-ups recreate identical monthly terms in a separate unsent exercise. The original saved result remains the earlier checked catalog save. See [Membership Draft Reviews](51-company-administrator-membership-draft-reviews.md) for the additional combinations and their limits.
+
 ## 14. Retire a reviewed prepaid bundle while retaining its commercial history
 
 1. Select **Edit plan** on Demo care bundle revised and enter Demo bundle retirement as **Review reference or reason**.
@@ -203,9 +205,9 @@ The native empty catalog, duplicate-service correction, frozen review and return
 
 Other checked business, identity, clinical, financial, service/resource and issuer state remains unchanged. Read-access audits and normal signed-in activity are separate. No client purchase, payment, credit grant, reservation, refund, funded membership period, learning entitlement, token or real helpline dispatch occurs. Fictional prices and care quantities are record examples, not fee or treatment recommendations.
 
-The raw **Sign and save** candidate belongs to the separate **Anonymous helpline issuer** review and remains pending. No issuer-key approval, replacement or disabling is demonstrated by these catalog guides. Other membership cadence/helpline/learning combinations, long catalog pagination, changed accounts, conflicts, replays, retries and uncertain outcomes remain separate paths. No complete stored command payload or signing secret is pictured or claimed.
+The raw **Sign and save** candidate belongs to the separate **Anonymous helpline issuer** review and remains pending. No issuer-key approval, replacement or disabling is demonstrated by these catalog guides. Additional unsent membership combinations are illustrated in the following guide; unillustrated combinations, long catalog pagination, changed accounts, conflicts, replays, retries and uncertain outcomes remain separate paths. No complete stored command payload or signing secret is pictured or claimed.
 
-The duplicate-service and invalid-confirmation decks identify validation stops. Removing the duplicate row and entering the exact signing phrase are illustrated in the following guides. Their standalone correction titles remain a clarity issue for the final review.
+The two correction decks now continue from native validation stops to actual row removal or corrected confirmation inputs. They stop before the separate frozen review or signed policy save. All reused captures belong to the same checked exercise and precede the corresponding first save.
 
 ## 17. Short task guides
 
@@ -232,4 +234,4 @@ Microsoft PowerPoint itself is not visually verified. Use browser HTML or the br
 
 ---
 
-← Previous: [Company Administrator Brand Programs](49-company-administrator-brand-programs.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Brand Programs](49-company-administrator-brand-programs.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Membership Draft Reviews](51-company-administrator-membership-draft-reviews.md) →

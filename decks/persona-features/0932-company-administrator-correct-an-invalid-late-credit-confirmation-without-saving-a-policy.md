@@ -18,43 +18,43 @@
 
 Use this short guide as company administrator.
 
-Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. The initial **Restore credit** display is a default at policy revision zero, not an earlier signed policy. No forced request or server rejection is demonstrated.
+Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. These captures continue from the native invalid-phrase stop to corrected, still-unsent inputs in the same exercise, before its first policy request. The following signed-save guide shows the separate save. The initial **Restore credit** display is a policy-revision-zero default, not an earlier signature.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
-## Slide 2: 1. Read the current default treatment
+## Slide 2: 1. Read the incorrect-confirmation guard
 
-Select **Edit plan** on Demo care bundle revised. Under **Late credit policy** read Current policy · **Restore credit**.
+With the fictional policy choice, reference and account name entered, type WRONG in **Confirmation** and select **Save late credit policy**. Read Check the policy fields and confirmation.
 
-![Current policy Restore credit is the initial policy-revision-zero display before any signed choice.](../../assets/screenshots/short-guides/company-self-pay-plans-policyguard-default-2026-12-01.png)
-
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
-
-## Slide 3: 2. Enter the fictional review with an incorrect phrase
-
-Choose **Forfeit late client cancellations**, enter reference Demo late policy and your synthetic account full name, then enter WRONG as **Confirmation**.
-
-![WRONG is deliberately entered instead of the exact required policy confirmation.](../../assets/screenshots/short-guides/company-self-pay-plans-policyguard-phrase-2026-12-01.png)
+![Check the policy fields and confirmation is the native client-side guard; no policy request is sent.](../../assets/screenshots/short-guides/company-self-pay-plans-policyguard-message-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
-## Slide 4: 3. Attempt the policy save and read the guard
+## Slide 3: 2. Replace the incorrect confirmation
 
-Select **Save late credit policy**. Read Check the policy fields and confirmation.
+Replace WRONG with APPROVE LATE CREDIT POLICY exactly. Keep the corrected inputs unsent.
 
-![Save late credit policy attempts the native editor’s confirmation validation.](../../assets/screenshots/short-guides/company-self-pay-plans-policyguard-save-2026-12-01.png)
+![APPROVE LATE CREDIT POLICY is entered exactly for the reviewed fictional policy choice.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-confirmation-2026-12-01.png)
+
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Check the matching name and intended choice
+
+Check **Approver name** matches your account and **Forfeit late client cancellations** is the intended choice. The fictional example uses Synthetic plan learner and reference Demo late policy; leave the separate save for the signed-policy guide.
+
+![Synthetic plan learner matches the signed-in fictional account name for this signature exercise.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-name-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
-The exact-phrase check blocks the native editor before a policy request. No late-credit policy revision is created.
+The confirmation is corrected and the intended policy choice is ready for a separate signed save. Correcting these inputs creates no policy revision.
 
 If the intended result is not shown, read the message and keep the current record until the outcome is clear.
 
-![Check the policy fields and confirmation is the native client-side guard; no policy request is sent.](../../assets/screenshots/short-guides/company-self-pay-plans-policyguard-message-2026-12-01.png)
+![Forfeit late client cancellations is selected for a signed policy on exact bundle plan revision 2.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-choice-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 

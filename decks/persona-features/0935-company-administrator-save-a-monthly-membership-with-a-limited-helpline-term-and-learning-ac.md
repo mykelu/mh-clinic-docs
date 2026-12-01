@@ -18,7 +18,7 @@
 
 Use this short guide as company administrator.
 
-Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. Only this monthly membership combination is exercised. Saving catalog terms creates no funded membership period, discount entitlement, learning grant, token, issuer-key approval or real helpline dispatch.
+Use your existing Company administrator account and complete its required sign-in checks. The fictional company display name, brand, eligible service and one company-wide administrator account/grant are operator fixtures. No catalog plan or late-credit-policy revision is preseeded. Prices are fictional Philippine peso ([PHP](../../GLOSSARY.md)) training amounts. Quantities and choices are fictional examples. Catalog terms do not establish a funded purchase, client credits, membership entitlement or helpline token. Only this monthly membership combination is exercised. Saving catalog terms creates no funded membership period, discount entitlement, learning grant, token, issuer-key approval or real helpline dispatch. Supplementary learning-control and full-review close-ups recreate identical terms in a separate native unsent exercise. The saved result remains the earlier checked catalog save; the supplemental exercise sends no save request.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
@@ -36,17 +36,17 @@ Select **Create another plan** and choose **Recurring membership**. Use code dem
 
 Choose Monthly, discount 12.5%, two monthly check-ins and **Limited calls per month** with two calls. **Include learning hub access** and reason Demo membership review.
 
-![Two monthly helpline calls are entered for the limited-call catalog term, not issued access.](../../assets/screenshots/short-guides/company-self-pay-plans-member-calls-2026-12-01.png)
+![Include learning hub access is checked in the separate native unsent monthly exercise.](../../assets/screenshots/short-guides/company-membership-details-limited-learning-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 4: 3. Review all terms and confirm the catalog save
 
 Select **Review plan** and check the displayed monthly, discount, check-in, call and learning terms. Select **Confirm save**.
 
-![The reviewed monthly membership shows 12.5 percent discount and two monthly check-ins.](../../assets/screenshots/short-guides/company-self-pay-plans-member-terms-2026-12-01.png)
+![The complete unsent monthly review shows the fictional name/code, price, discount, check-ins, two calls, learning inclusion and reason before Confirm save.](../../assets/screenshots/short-guides/company-membership-details-limited-full-review-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 

@@ -8,6 +8,8 @@ Use this guide to find a screenshot or architecture diagram at the point where y
 
 ---
 
+
+Use [Process, Flow and Capture Findings](PROCESS_FINDINGS.md) for confusing flows, missing evidence, meaningful variations and suggested engineering/solutions follow-up.
 ## Short visual decks by persona and task
 
 The [Short Deck Library](decks/04-persona-feature-library.md) groups new walkthroughs by persona, application and task. Each exported guide has Markdown, HTML, PDF and editable PowerPoint formats. The [coverage tracker](decks/persona-features/coverage.csv) records unfinished content and missing entry, form or result captures.

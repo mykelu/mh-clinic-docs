@@ -9226,7 +9226,7 @@
     "feature": "Correct a repeated eligible service before reviewing a prepaid bundle",
     "application": "Clinic",
     "area": "Administration: self-pay plan catalog, reviews and exact-revision late-credit choices",
-    "photo_count": 7,
+    "photo_count": 10,
     "slide_count": 6
   },
   {
@@ -9286,7 +9286,7 @@
     "feature": "Correct an invalid late-credit confirmation without saving a policy",
     "application": "Clinic",
     "area": "Administration: self-pay plan catalog, reviews and exact-revision late-credit choices",
-    "photo_count": 7,
+    "photo_count": 10,
     "slide_count": 6
   },
   {
@@ -9316,7 +9316,7 @@
     "feature": "Save a monthly membership with a limited helpline term and learning access",
     "application": "Clinic",
     "area": "Administration: self-pay plan catalog, reviews and exact-revision late-credit choices",
-    "photo_count": 7,
+    "photo_count": 9,
     "slide_count": 6
   },
   {
@@ -9337,6 +9337,56 @@
     "application": "Clinic",
     "area": "Administration: self-pay plan catalog, reviews and exact-revision late-credit choices",
     "photo_count": 7,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-938",
+    "name": "0938-company-administrator-review-an-unsent-monthly-membership-with-limited-calls-and-learning-ac",
+    "persona": "company-administrator",
+    "feature": "Review an unsent monthly membership with limited calls and learning access",
+    "application": "Clinic",
+    "area": "Administration: unsent membership combinations and detailed review",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-939",
+    "name": "0939-company-administrator-review-a-monthly-membership-without-helpline-or-learning-access",
+    "persona": "company-administrator",
+    "feature": "Review a monthly membership without helpline or learning access",
+    "application": "Clinic",
+    "area": "Administration: unsent membership combinations and detailed review",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-940",
+    "name": "0940-company-administrator-review-an-unsent-monthly-membership-with-an-unlimited-helpline-term",
+    "persona": "company-administrator",
+    "feature": "Review an unsent monthly membership with an unlimited helpline term",
+    "application": "Clinic",
+    "area": "Administration: unsent membership combinations and detailed review",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-941",
+    "name": "0941-company-administrator-review-an-unsent-annual-membership-and-its-monthly-benefit-labels",
+    "persona": "company-administrator",
+    "feature": "Review an unsent annual membership and its monthly benefit labels",
+    "application": "Clinic",
+    "area": "Administration: unsent membership combinations and detailed review",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-942",
+    "name": "0942-company-administrator-return-from-an-annual-membership-review-to-the-retained-unsent-draft",
+    "persona": "company-administrator",
+    "feature": "Return from an annual membership review to the retained unsent draft",
+    "application": "Clinic",
+    "area": "Administration: unsent membership combinations and detailed review",
+    "photo_count": 6,
     "slide_count": 6
   }
 ]
