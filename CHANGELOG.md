@@ -6,6 +6,19 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator assessment publication and retirement
+
+- Added eight original-practice publication/retirement tasks and 44 reviewed native captures. The fictional company-wide administrator, separate verified same-brand Psychologist reviewer, two original scored versions and all eight exact-version reviews are operator setup, not native professional review creation, real clinical validity or real instrument rights.
+- Unsent publication/retirement reloads add no requests. Mismatched activation returns 400 and mismatched retirement returns 403 without state changes; corrected confirmations are captured still unsent. Two native publications and one explicit retirement return 200 with exact native request/response and stored publication/version checks.
+- First publication activates v1 while v2 remains Draft. Publishing same-brand/code v2 automatically retires v1, preserving its publication metadata and all review records. Explicit retirement preserves v2 publication metadata and reviews. Retired cards are excluded from fresh exact-account list reads and full reload; the scoped empty message is not deletion or global absence.
+- All other checked templates, staff/identity, resources/policies and clinical/financial/client-assessment snapshots remain unchanged; read-access audits and normal signed-in activity are separate. Private approver identifiers, authentication values, real instrument content and clinical answers are not pictured. No complete stored-command ledger, other accounts, client assignments/collection, reactivation, replay, concurrent or service-error behavior is claimed.
+- Two exact source candidates map to publication and retirement; six additional meaningful paths remain distinct. The expanded 1,678-path plan has 908 checked decks, 3,883 reviewed captures and 770 pending Clinic candidates; consolidations preserve 431 source entries across 330 checked tasks.
+- All 908 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 900 retain content. Eight complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 48 LibreOffice-to-Cairo slide previews and the mobile gallery are reviewed individually; all 24 distinct native pixel groups are reviewed, with hashes/privacy sidecars checked for all 44 originals. The 3,883-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Known shared-format limits remain: small secondary prerequisites, soft enlarged close-ups, tight long headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Both PPM and independent Cairo previews omit some persona labels and leading letters; alternate rendering restores some fragments but does not resolve every omission. Checked missing text remains in editable PowerPoint and converted PDF extraction. All 48 Cairo previews are reviewed with this open finding; no complete visual-rendering correction or Microsoft PowerPoint certification is claimed. Browser HTML and browser-generated printable PDF remain alternatives.
+- Added Persona Guide 48, preceding-guide links, README/index/register/FAQ and wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Companion wiki entry points are published at commit `95892d2` (reviewed four-page update).
+
 ## 1 December 2026: Psychologist patient-result release and revocation
 
 - Added nine tasks and 37 reviewed native captures for initial visit/attestation safeguards, selection change, unsent reload, explicit release, current-state reads, cancelled and confirmed revocation, and retained revoked status.

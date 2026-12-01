@@ -111291,5 +111291,1140 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7c5fb9254d347483be103120dadc812d3625993778bef32e43e4be782370cf50",
+    "alt": "Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version",
+      "Discard an unsent assessment publication confirmation by reloading",
+      "Correct an assessment publication confirmation that does not match",
+      "Publish the first reviewed original practice assessment version",
+      "Discard an unsent assessment retirement confirmation by reloading",
+      "Correct an assessment retirement confirmation that does not match",
+      "Publish a newer reviewed assessment version and retire the prior active version",
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 0,
+      "Discard an unsent assessment publication confirmation by reloading": 0,
+      "Correct an assessment publication confirmation that does not match": 0,
+      "Publish the first reviewed original practice assessment version": 0,
+      "Discard an unsent assessment retirement confirmation by reloading": 0,
+      "Correct an assessment retirement confirmation that does not match": 0,
+      "Publish a newer reviewed assessment version and retire the prior active version": 0,
+      "Retire the current published original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "entry"
+      ],
+      "Discard an unsent assessment publication confirmation by reloading": [
+        "entry"
+      ],
+      "Correct an assessment publication confirmation that does not match": [
+        "entry"
+      ],
+      "Publish the first reviewed original practice assessment version": [
+        "entry"
+      ],
+      "Discard an unsent assessment retirement confirmation by reloading": [
+        "entry"
+      ],
+      "Correct an assessment retirement confirmation that does not match": [
+        "entry"
+      ],
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "entry"
+      ],
+      "Retire the current published original practice assessment version": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70db1ffc903cabbe40ba6c94a5d440935aac0a60a945512ec6307dee568ae57b",
+    "alt": "Demo publication v1 and Demo publication training identify the exact intended original practice version and brand.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 1
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7dbcb0df924c1c9538330537dcbcb4f1b1c8533eca869ffaf7f56e601d31e9dc",
+    "alt": "The original practice code, v1, language and edition identify the initial Draft state.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 0
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "19061b8f27358eb8a1709dfefeea465adaed468201c09209854ac354af6349b0",
+    "alt": "Type ACTIVATE to publish this approved exact version is the native publication confirmation requirement, initially blank.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 2
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-publish-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3da89b9b682df1ca75720020c38dc139e269dafa12d7ca27384e4ae215fe32b3",
+    "alt": "Publish and activate is available for the exact prepared original practice version; reading the button does not publish it.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 3
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-read-safety-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d6f20f7f723443fc66c5fb9b5c9d1b856594ca104b2fbbc3b6a08b551efb41fb",
+    "alt": "The native risk-classification line reflects its prepared fictional safety review, not real clinical validity.",
+    "guide_features": [
+      "Inspect publication controls for a reviewed original practice version"
+    ],
+    "guide_steps": {
+      "Inspect publication controls for a reviewed original practice version": 0
+    },
+    "guide_phases": {
+      "Inspect publication controls for a reviewed original practice version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-activate-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc70c3381d4fe28d8e5542bd3414f58f0b8a81089ea39e606f89c9882d16e1c9",
+    "alt": "ACTIVATE is entered for the intended original practice version but remains unsent.",
+    "guide_features": [
+      "Discard an unsent assessment publication confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment publication confirmation by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent assessment publication confirmation by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-activate-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3da89b9b682df1ca75720020c38dc139e269dafa12d7ca27384e4ae215fe32b3",
+    "alt": "Publish and activate is left unselected on the unsent reload path.",
+    "guide_features": [
+      "Discard an unsent assessment publication confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment publication confirmation by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent assessment publication confirmation by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-activate-cleared-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "19061b8f27358eb8a1709dfefeea465adaed468201c09209854ac354af6349b0",
+    "alt": "After browser reload the unsent publication confirmation is blank again.",
+    "guide_features": [
+      "Discard an unsent assessment publication confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment publication confirmation by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent assessment publication confirmation by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-activate-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7dbcb0df924c1c9538330537dcbcb4f1b1c8533eca869ffaf7f56e601d31e9dc",
+    "alt": "After the unsent reload the same original v1 remains Draft with no publication request.",
+    "guide_features": [
+      "Discard an unsent assessment publication confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment publication confirmation by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent assessment publication confirmation by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-activate-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "376d03b3ac77481378756bd843750b11c170cc9d409e4f9e9837b546de4ec07b",
+    "alt": "REVIEW LATER is deliberately entered instead of the required ACTIVATE for the fictional validation exercise.",
+    "guide_features": [
+      "Correct an assessment publication confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment publication confirmation that does not match": 1
+    },
+    "guide_phases": {
+      "Correct an assessment publication confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-activate-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3da89b9b682df1ca75720020c38dc139e269dafa12d7ca27384e4ae215fe32b3",
+    "alt": "Publish and activate submits the checked mismatched confirmation for the prepared original practice version.",
+    "guide_features": [
+      "Correct an assessment publication confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment publication confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct an assessment publication confirmation that does not match": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-activate-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73dbe611b54e4ec8f3e28f01213a447f8efa685dea428af8a00f5504d2537ef3",
+    "alt": "Required assessment fields or approval evidence are invalid is the generic native rejection of the checked mismatched publication confirmation.",
+    "guide_features": [
+      "Correct an assessment publication confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment publication confirmation that does not match": 2
+    },
+    "guide_phases": {
+      "Correct an assessment publication confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-activate-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7dbcb0df924c1c9538330537dcbcb4f1b1c8533eca869ffaf7f56e601d31e9dc",
+    "alt": "After the rejected publication attempt and reload the original v1 remains Draft.",
+    "guide_features": [
+      "Correct an assessment publication confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment publication confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct an assessment publication confirmation that does not match": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-activate-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc70c3381d4fe28d8e5542bd3414f58f0b8a81089ea39e606f89c9882d16e1c9",
+    "alt": "ACTIVATE replaces the mismatched publication confirmation and is pictured still unsent.",
+    "guide_features": [
+      "Correct an assessment publication confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment publication confirmation that does not match": 3
+    },
+    "guide_phases": {
+      "Correct an assessment publication confirmation that does not match": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7dbcb0df924c1c9538330537dcbcb4f1b1c8533eca869ffaf7f56e601d31e9dc",
+    "alt": "The intended original v1 is Draft immediately before the first checked publication.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 1
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc70c3381d4fe28d8e5542bd3414f58f0b8a81089ea39e606f89c9882d16e1c9",
+    "alt": "ACTIVATE is entered in the exact original v1 publication confirmation field.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 2
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3da89b9b682df1ca75720020c38dc139e269dafa12d7ca27384e4ae215fe32b3",
+    "alt": "Publish and activate records the first checked native publication for the original practice version.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 3
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9d3e35550b6f2ea8c98c5a49e6df646e512baf4fadce3cf2d329d2b565771b31",
+    "alt": "Saved is immediate native feedback after first publication; retained publication fields are independently checked.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-retained-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c96e5b8045c4f0665e2198c95731a181569662f92761bcb3dff0f4e46c8ef3e",
+    "alt": "After full reload the same original v1 is Active, matching fresh current-account reads and retained publication fields.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-activate-retire-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6c5b65a9ae58919f936ccbbfd0b6930b590b3e33a698693285788f46cad2358",
+    "alt": "Retire version becomes available on the published original v1; the publication control is no longer shown there.",
+    "guide_features": [
+      "Publish the first reviewed original practice assessment version"
+    ],
+    "guide_steps": {
+      "Publish the first reviewed original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Publish the first reviewed original practice assessment version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-retire-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6c1a2f3266fda5620db5bc0d6e49677c1057a3042671ab2f8e7e3e2a4e6d390",
+    "alt": "RETIRE is prepared for the original Active v1 but remains unsent.",
+    "guide_features": [
+      "Discard an unsent assessment retirement confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment retirement confirmation by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent assessment retirement confirmation by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-retire-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6c5b65a9ae58919f936ccbbfd0b6930b590b3e33a698693285788f46cad2358",
+    "alt": "Retire version is left unselected on the unsent retirement reload path.",
+    "guide_features": [
+      "Discard an unsent assessment retirement confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment retirement confirmation by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent assessment retirement confirmation by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-retire-cleared-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b32c0d11c500ffba6b75656c0b7d10e6099361bbe3b37d890dcc5e3acbd010a5",
+    "alt": "After browser reload the unsent retirement confirmation is blank again.",
+    "guide_features": [
+      "Discard an unsent assessment retirement confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment retirement confirmation by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent assessment retirement confirmation by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-unsent-retire-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c96e5b8045c4f0665e2198c95731a181569662f92761bcb3dff0f4e46c8ef3e",
+    "alt": "The original v1 remains Active after discarding the unsent retirement confirmation.",
+    "guide_features": [
+      "Discard an unsent assessment retirement confirmation by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent assessment retirement confirmation by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent assessment retirement confirmation by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-retire-filled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "547df95a3894d56e0b95230044adc24270ac62c9921cdb0ec1ed2f15d1dd1e7b",
+    "alt": "REVIEW LATER is deliberately entered instead of RETIRE for the fictional retirement validation exercise.",
+    "guide_features": [
+      "Correct an assessment retirement confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment retirement confirmation that does not match": 1
+    },
+    "guide_phases": {
+      "Correct an assessment retirement confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-retire-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6c5b65a9ae58919f936ccbbfd0b6930b590b3e33a698693285788f46cad2358",
+    "alt": "Retire version submits the checked mismatched retirement confirmation.",
+    "guide_features": [
+      "Correct an assessment retirement confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment retirement confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct an assessment retirement confirmation that does not match": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-retire-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "33d3500de8029edeb736f696340b7e440bbfdfb567cb2605b9f4573614fa0127",
+    "alt": "You are not authorized for this assessment action is the generic native rejection after the checked wrong retirement confirmation; the administrator grant remains valid.",
+    "guide_features": [
+      "Correct an assessment retirement confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment retirement confirmation that does not match": 2
+    },
+    "guide_phases": {
+      "Correct an assessment retirement confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-retire-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c96e5b8045c4f0665e2198c95731a181569662f92761bcb3dff0f4e46c8ef3e",
+    "alt": "After the rejected retirement attempt and reload the original v1 remains Active.",
+    "guide_features": [
+      "Correct an assessment retirement confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment retirement confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct an assessment retirement confirmation that does not match": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-wrong-retire-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6c1a2f3266fda5620db5bc0d6e49677c1057a3042671ab2f8e7e3e2a4e6d390",
+    "alt": "RETIRE replaces the mismatched retirement confirmation and is pictured still unsent.",
+    "guide_features": [
+      "Correct an assessment retirement confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct an assessment retirement confirmation that does not match": 3
+    },
+    "guide_phases": {
+      "Correct an assessment retirement confirmation that does not match": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c96e5b8045c4f0665e2198c95731a181569662f92761bcb3dff0f4e46c8ef3e",
+    "alt": "The original v1 is Active before the newer same-brand same-code version is published.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 0
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-new-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a25e79f3f777fd90f0fb2f9a1f74b7ef8e42e874f1fa892399bced1a2b28b460",
+    "alt": "The separately prepared v2 is Draft before its own checked publication.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 1
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c1b21a147046110e71b118d1a2e07b125a89252c1c85bae95f5ce8ec01320f3d",
+    "alt": "ACTIVATE is entered on the newer v2 card, separate from the earlier Active v1.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 2
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c730650fcabc47e328e598b55b9e4fac1e0ca60756f625b71d50506008baabd",
+    "alt": "Publish and activate on v2 publishes that exact version and automatically retires the prior active same-code version.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 3
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5b21aad1e22046977ae43642d85356fad75efa0a3fb24c5db8644101064607f4",
+    "alt": "Saved is immediate native feedback after publishing the newer version; both retained rows are checked independently.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 0
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-retained-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6aad99803349b1706105fc98e9406bdafe5b5c6853d2dc0a46c85eb941397b2c",
+    "alt": "After replacement and reload Demo publication v2 is the remaining returned original practice card.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 0
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-retained-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4b883fc64afa83c657bdb841ba78313e4559bedb7591b97ea3acad1a3b897e85",
+    "alt": "After publishing v2 and reloading the newer same-code version is Active; v1 is retained retired and excluded from the workspace.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 0
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-replace-retire-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6c5b65a9ae58919f936ccbbfd0b6930b590b3e33a698693285788f46cad2358",
+    "alt": "Retire version is offered for the newer current Active v2 after replacement.",
+    "guide_features": [
+      "Publish a newer reviewed assessment version and retire the prior active version"
+    ],
+    "guide_steps": {
+      "Publish a newer reviewed assessment version and retire the prior active version": 0
+    },
+    "guide_phases": {
+      "Publish a newer reviewed assessment version and retire the prior active version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-before-active-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4b883fc64afa83c657bdb841ba78313e4559bedb7591b97ea3acad1a3b897e85",
+    "alt": "The intended current v2 is Active immediately before its explicit retirement.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 1
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6c1a2f3266fda5620db5bc0d6e49677c1057a3042671ab2f8e7e3e2a4e6d390",
+    "alt": "RETIRE is entered for the exact current published v2.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 2
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6c5b65a9ae58919f936ccbbfd0b6930b590b3e33a698693285788f46cad2358",
+    "alt": "Retire version records the checked explicit retirement of current v2.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 3
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9d3e35550b6f2ea8c98c5a49e6df646e512baf4fadce3cf2d329d2b565771b31",
+    "alt": "Saved is immediate native feedback after retirement; stored rows and unchanged review records are checked independently.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-configured-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "490463c1eb70460ff9daf7f4ee29bdb1725635b79b91a1c5ac333287aacb0ca4",
+    "alt": "Configured versions identifies the refreshed native list after both original practice versions are retired.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-publication-retire-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic original assessment publication and retirement, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b5bc75eb1bb11ec53a134dcd6ba0af1765657008556bfc1b7a0c5214d2f88a37",
+    "alt": "No assessment definitions have been added is the native scoped empty-list message after retirement, not proof of global absence or record deletion.",
+    "guide_features": [
+      "Retire the current published original practice assessment version"
+    ],
+    "guide_steps": {
+      "Retire the current published original practice assessment version": 0
+    },
+    "guide_phases": {
+      "Retire the current published original practice assessment version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

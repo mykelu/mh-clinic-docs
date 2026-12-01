@@ -1045,6 +1045,10 @@ In the [checked original practice example](personas/41-company-administrator-ass
 
 The checked [Counselor and Coach examples](personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
 
+## Why did the previous assessment version disappear after publication or retirement?
+
+In the checked [Company administrator examples](personas/48-company-administrator-assessment-publication.md), publishing a newer same-brand/code version automatically retires the earlier active version, and explicit retirement also removes that card from the refreshed list. The version rows and review records remain stored; an absent card does not mean deletion.
+
 ## Does revoking a patient-result release delete an existing download?
 
 The checked [Psychologist revocation examples](personas/47-psychologist-patient-result-release.md) remove the fixture result from eligibility for future approved exports while retaining the original release history. The exercise creates no patient download and does not demonstrate deleting any existing file; export authorization and delivery are separate workflows.

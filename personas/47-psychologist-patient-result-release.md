@@ -160,4 +160,4 @@ LibreOffice previews omit or clip some leading letters in summary headings and t
 
 ---
 
-← Previous: [Counselor and Coach Assessment Workspace Checks](46-counselor-coach-assessment-workspaces.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Counselor and Coach Assessment Workspace Checks](46-counselor-coach-assessment-workspaces.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Assessment Publication](48-company-administrator-assessment-publication.md) →
