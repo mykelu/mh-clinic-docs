@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Psychometrician Assessment Draft Reviews Route
+- `/professional/assessments` — Exact original drafts, missing scoring, unsent/invalid entries and separate clinical/scoring/safety records ([Psychometrician Assessment Draft Reviews](personas/45-psychometrician-assessment-reviews.md)). Patient-result release and revocation remain separate.
+
 ### Psychotherapist Assessment Draft Reviews Route
 - `/professional/assessments` — Exact original drafts, missing scoring, unsent/invalid entries and separate clinical/scoring/safety records ([Psychotherapist Assessment Draft Reviews](personas/44-psychotherapist-assessment-reviews.md)). Patient-result release and revocation remain separate.
 

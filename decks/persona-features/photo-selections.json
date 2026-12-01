@@ -108363,5 +108363,1545 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d6a65d9bd6ee5a39599ea035ff0428974024b9ded17e30660cc2f9314e6ff26",
+    "alt": "Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review",
+      "Recognize when draft scoring review is unavailable",
+      "Discard an unsent clinical-use review by reloading",
+      "Correct a clinical-use confirmation that does not match",
+      "Replace a whitespace-only clinical-use review reference",
+      "Record clinical-use review for an original practice draft",
+      "Record scoring review for an original practice definition",
+      "Record a not-risk-bearing classification for an original practice draft",
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0,
+      "Recognize when draft scoring review is unavailable": 0,
+      "Discard an unsent clinical-use review by reloading": 0,
+      "Correct a clinical-use confirmation that does not match": 0,
+      "Replace a whitespace-only clinical-use review reference": 0,
+      "Record clinical-use review for an original practice draft": 0,
+      "Record scoring review for an original practice definition": 0,
+      "Record a not-risk-bearing classification for an original practice draft": 0,
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "entry"
+      ],
+      "Recognize when draft scoring review is unavailable": [
+        "entry"
+      ],
+      "Discard an unsent clinical-use review by reloading": [
+        "entry"
+      ],
+      "Correct a clinical-use confirmation that does not match": [
+        "entry"
+      ],
+      "Replace a whitespace-only clinical-use review reference": [
+        "entry"
+      ],
+      "Record clinical-use review for an original practice draft": [
+        "entry"
+      ],
+      "Record scoring review for an original practice definition": [
+        "entry"
+      ],
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "entry"
+      ],
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "507c50dff6434ab5d70eceb122802e31be902ea146bdcd24ef0ba42cf4bfaf1e",
+    "alt": "Draft assessment reviews identifies the exact-version clinical, scoring and safety review section.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "Demo review training, demo-review v1, English demo and Original demo 1 identify the prepared original practice version.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 1
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-items-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ab4c2448b1810d5f184c74c66c8d95b1a57ac1bdabdc3bb858060d3a418c81f1",
+    "alt": "The original practice question asks Pick a practice option, with Practice A and Practice B; these are not clinical instrument items.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 2
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-definition-toggle-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f69db1a784d83b9400ad061cee834d00c4cf32c910cbbbdd947966b46f920fd",
+    "alt": "Versioned scoring definition for review opens the native read-only disclosure for this exact draft.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 3
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6d10eb4f21d5d6d8904a6d2fe972d5b97b8493cc0a6888128ca5f8a7d4db9be4",
+    "alt": "The native disclosure shows the complete original demo-review scoring definition, definitionVersion 1 and the practice item mapping.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-proposed-risk-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64ee3e60fb38cec554b180bac8d0a45b54bafdcf3236e6a4c5b9f55f7a643385",
+    "alt": "The original draft is proposed as not marked risk-bearing; the safety reviewer records the final choice separately.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-read-clinical-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "af8c59c0b37f065ad4799d843e412b4a49eebc5758125f0e9e8a10dd39c783e7",
+    "alt": "Clinical-use review identifies the intended exact-version professional review form.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-blocked-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a99418c509ca836b87edd88d6b6bfc4c611311f5793fdcc525d4c3714b22442",
+    "alt": "Demo unscored form is a separate original v1 practice draft in the same training brand.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-blocked-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b9cd2a755506132ddea71a16624d9bb09510a74b86ab696aa7b7389578aa97c0",
+    "alt": "The native disclosure says no scoring definition has been authored and scoring approval remains blocked.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-blocked-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9cce2f43b0e09456360d28bc95df3be328be06645d85800a3c6e5f6b17ae1946",
+    "alt": "The scoring form explains that an administrator must first save a versioned scoring definition.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-blocked-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba858c3dd6928d687e0faafb9e470f0c149bca10af9ec79ae8ae34ae40011dd5",
+    "alt": "Record scoring approval is disabled on the checked unscored draft and sends no scoring submission.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 0
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "98291487d04da30d451196b34a85264cd04903f255a41e0d3002589ad589f073",
+    "alt": "Unsent reference is fictional text entered into the clinical-use form without recording.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "APPROVE is typed in the clinical-use confirmation field but remains unsent on this path.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-cleared-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "091d42384c29a6c303156bc5eca61cd8425582d03fabe47edb3b8b716c82c126",
+    "alt": "The clinical-use evidence reference is blank after standard browser Reload discards the unsent entry.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-cleared-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22937c6799f7aacea58ee76d83e6704c7b78676cda23922d8625e717acf179c8",
+    "alt": "The clinical-use confirmation is also blank after reloading the unsent fields.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The same original practice v1 and language/source-edition labels remain after unsent reload.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-confirmation-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review is the intended fictional reference in the mismatched-confirmation attempt.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-confirmation-wrong-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6f36421ad082991f63d7978a5d1298b65acf28f5a7663e0e1afe294bc460f575",
+    "alt": "REVIEW LATER differs from the required native confirmation APPROVE.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 1
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-confirmation-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "af8826dbfb8b89bbc10bac1ea065d8d232a338c137a4f223664b802e24fbbc81",
+    "alt": "Record clinical approval submits the deliberately mismatched confirmation for native validation.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 2
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-confirmation-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "491e87f9c91dfc466f41ef727f02574e4af184d53198b523d563045c015bbca8",
+    "alt": "Approval evidence or review note is invalid is the checked mismatched-confirmation error; no record is created.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 3
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-confirmation-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "After reload the corrected APPROVE value is re-entered with the intended fictional reference but remains unsent.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-reference-blank-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de388f7de2c64a875b8b1f88530e1e87e49670906ebf269d23bb9528faf714f9",
+    "alt": "The clinical-use reference looks blank because the checked request contains five spaces; the picture alone cannot prove their count.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 1
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-reference-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "97c3a05e68a8854abe6ed256dcf21b2be227eadd20ff0340eded422655e28228",
+    "alt": "The whitespace-reference attempt uses the correct APPROVE confirmation.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 0
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-reference-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "af8826dbfb8b89bbc10bac1ea065d8d232a338c137a4f223664b802e24fbbc81",
+    "alt": "Record clinical approval submits the whitespace-only reference for trimmed-reference validation.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 2
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-reference-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7cdca11984f62445bdaca99350ce659be1de90a64f5448acaac62c0bd33962df",
+    "alt": "Check the approval type, reference, and safety classification is the checked whitespace-reference error, distinct from the confirmation error.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 3
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-reference-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review replaces the spaces after reload; the corrected reference and APPROVE remain unsent.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 0
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The exact original practice v1 is identified before recording a fictional clinical-use review.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 1
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review is the fictional evidence reference for the original nonclinical practice version.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "The exact APPROVE words prepare the clinical-use entry; typing alone does not record it.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 2
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "af8826dbfb8b89bbc10bac1ea065d8d232a338c137a4f223664b802e24fbbc81",
+    "alt": "Record clinical approval directly submits the checked fictional clinical-use entry for this version.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 3
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "13927a55e904f0e80cf5102aee2bfb91a14f684a7fba07e2e4c879342012a708",
+    "alt": "The native clinical review recorded notice is immediate feedback; the exact retained record is checked independently and after reload.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The same original version metadata remains after clinical-use recording and reload; this picture is not an expanded review record.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-clinical-scoring-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d355535ff6fcec9633153567c48fad70f7e277b54631059cf080e563f913ac3",
+    "alt": "Scoring review remains a separate form after the clinical-use record is retained.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The same original v1 is identified before recording its separate scoring review.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6d10eb4f21d5d6d8904a6d2fe972d5b97b8493cc0a6888128ca5f8a7d4db9be4",
+    "alt": "The complete original read-only practice scoring definition is opened before recording scoring review.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 1
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d22fa17c1195d26b6e8ad46e357d43c4964b037224ed4278780e6f1a9341036d",
+    "alt": "Demo scoring review is the fictional evidence reference in the exact-version scoring form.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 2
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "APPROVE prepares the scoring review entry without itself recording a decision.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8c11790f17d2b408c1d88752609ebcaa205014d87386bc3a40794442fdb2f6e1",
+    "alt": "Record scoring approval directly submits the fictional review of the existing original rules.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 3
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa982104c1d93b510af1313413af936c1b2e4aa67ac7ea36dbc2af6bbf35e908",
+    "alt": "The native scoring review recorded notice is immediate feedback, not a client score, publication or expanded record.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The original v1 metadata and independently checked rules remain after scoring review and reload.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "Demo review form v1 is the intended original version for the not-risk-bearing safety-choice exercise.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 1
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-proposed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae069f97d1d4a47f2daf5b8fc9062542808d4ac74b75b3a7387b581c3b9c23f4",
+    "alt": "The initial not marked risk-bearing proposal is separate from an actual retained safety review record.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c014a497b22ff5fafeca58da46ae327981360ddd99990df0230eac052e28bf5",
+    "alt": "Not risk-bearing after review is explicitly selected in the native Safety classification field.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 2
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6a48cfbcd9e4d86cbf4b1ee1629bc925123431decea8e55e21223afb02ac19d8",
+    "alt": "Demo safety review is the fictional evidence reference for the false risk-bearing choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "APPROVE prepares the exact-version safety entry for the not-risk-bearing choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a209b82a3017b47ee66ed6302a392aafec5a29f05d1bdbcb090ebea17b03f075",
+    "alt": "Record safety approval directly submits the selected not-risk-bearing classification and fictional reference.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 3
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "10f3beac786d776203582dd3148ef6bef508009cd7014c425ec1bf742aaa50f8",
+    "alt": "The native safety review recorded notice is immediate feedback; the retained false choice is checked independently after reload.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91273f24257f27b9bbd59d677b8565f12122854c16d6201ceeebc103a40fc5b8",
+    "alt": "The same original v1 remains inactive after the not-risk-bearing safety record and reload.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-no-retained-classification-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae069f97d1d4a47f2daf5b8fc9062542808d4ac74b75b3a7387b581c3b9c23f4",
+    "alt": "The not marked risk-bearing classification remains after reload; an independent exact-version safety record confirms the recorded false choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83979cef6831441bca90c7574788386603c9dfcc92e62d09c22c796a434ca332",
+    "alt": "Demo safety form v1 is a separate original practice draft for the risk-bearing flag exercise.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae069f97d1d4a47f2daf5b8fc9062542808d4ac74b75b3a7387b581c3b9c23f4",
+    "alt": "The separate safety practice draft initially displays not marked risk-bearing before the true choice is recorded.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 1
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58605169fc3bae908d6fb38aaeec092f50e82dfba9c86dcaed8aebb56abf9979",
+    "alt": "Risk-bearing; requires approved response workflow is selected; this choice does not configure or establish that workflow.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 2
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "026fd1966b3daf1db3538a7c53d4e133cbaf0f1e9bef4a572d6632ff48049ab4",
+    "alt": "Demo risk flag only is the fictional reference for the true risk-bearing choice on the separate practice version.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "APPROVE prepares the separate practice draft’s safety entry for recording.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a209b82a3017b47ee66ed6302a392aafec5a29f05d1bdbcb090ebea17b03f075",
+    "alt": "Record safety approval directly submits the separate draft’s true risk-bearing choice and fictional reference.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 3
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b13afd91438abd651b012adee756331b0d93b27334e6561449ccd44ee9c55b2a",
+    "alt": "The native safety review recorded notice is immediate feedback for the separate practice draft, not proof of a response workflow.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83979cef6831441bca90c7574788386603c9dfcc92e62d09c22c796a434ca332",
+    "alt": "The same separate original v1 remains after recording the true risk-bearing flag and reloading.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-retained-classification-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "799405f9da00a104a259ef94c91aa3ac5e54894802dcad20da045d4ed865a22a",
+    "alt": "The separate draft now displays risk-bearing after reload, matching its independently checked true safety record; the draft stays inactive.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychometrician-assessment-reviews-safety-yes-clinical-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychometrician",
+    "shared": false,
+    "capture_persona": "Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a074df71dbb3f2484f0226c62af878f6e8e1c2bb2e2293bc9419664160fcb0b",
+    "alt": "Clinical-use review remains separate and unrecorded on the safety-flag-only practice draft.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]
