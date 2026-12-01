@@ -230,6 +230,8 @@ Nine Psychiatrist guides cover exact original draft inspection, missing scoring,
 
 Nine Psychologist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
 
+Nine Psychotherapist guides cover exact original draft inspection, missing scoring, unsent reload, mismatched confirmation, whitespace references, separate clinical/scoring records and both safety choices. All practice versions remain inactive; real clinical validity, rights, response workflows and patient-result release remain separate.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -298,6 +300,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [41 · Company Administrator Assessment Rights](personas/41-company-administrator-assessment-rights.md)
 - [42 · Psychiatrist Assessment Draft Reviews](personas/42-psychiatrist-assessment-reviews.md)
 - [43 · Psychologist Assessment Draft Reviews](personas/43-psychologist-assessment-reviews.md)
+- [44 · Psychotherapist Assessment Draft Reviews](personas/44-psychotherapist-assessment-reviews.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

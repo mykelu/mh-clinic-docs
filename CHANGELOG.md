@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Psychotherapist original assessment draft reviews
+
+- Added nine tasks and 60 reviewed native captures for exact original version/items/scoring, missing scoring, unsent reload, mismatched confirmation, whitespace references and separate clinical/scoring/two safety choices.
+- The exact actor has one same-brand professional grant and a fictional verified Psychotherapist qualification. Account/grant/qualification/brand/three independently authored original v1 drafts are operator setup. All content is original nonclinical practice, with no real instrument or client answers.
+- Six native attempts have two rejections and four retained records. Confirmation and whitespace errors differ; corrected fields remain unsent before later recording. Exact stored actor/company/brand/version/type/reference/time and safety choices match fresh current-account reads and reload. Native private approver lines are checked without being pictured; notices are immediate feedback.
+- Missing scoring disables its recording control without a submission. Clinical/scoring/not-risk-bearing records leave the original template unchanged. Safety true on a separate practice draft changes only its own risk flag. All three drafts remain inactive/unpublished/unretired, with no rights records or activation/retirement controls. A risk-bearing flag does not configure a response workflow or establish real clinical safety.
+- Other templates, staff/identities, resources/policies, clinical/financial and client-assessment snapshots stay unchanged; normal session activity is classified separately. No full command ledger, separate dialog confirmation, direct submission-response inspection, clinical validity, real instrument rights, patient result release or activation is claimed.
+- Two exact Psychotherapist source candidates map to the checked draft-read and clinical-use tasks; the generic Record approval label omits its dynamic type. Separate scoring and safety tasks preserve distinct outcomes. The expanded 1,657-path plan has 880 checked decks, 3,726 reviewed captures and 777 pending Clinic candidates; consolidations preserve 424 source entries across 325 checked tasks. Other personas and result revocation are not consolidated here.
+- All 880 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 871 retain content. Nine complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 54 LibreOffice slide previews and the mobile gallery are reviewed individually. All 39 distinct native pixel groups exactly match previously reviewed pixels; the separate native run establishes the checked Psychotherapist account and outcomes. Hashes/privacy sidecars match all 60 originals. The 3,726-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- The clinical confirmation step pictures the native confirmation field. Known shared-format limits remain: small secondary prerequisites and full-JSON preview text, soft enlarged controls, tight long headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Full-size originals and the complete original practice JSON in Persona Guide 44 remain available. No central renderer correction is claimed.
+- Added Persona Guide 44, linked the Psychologist guide and updated README/index/FAQ/register/wiki entry points. The shared FAQ links three checked roles without duplicating its question. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors are updated in commit `6c42b813bf8a841b15a976210c80d96ee5031e43`.
+
 ## 1 December 2026: Psychologist original assessment draft reviews
 
 - Added nine tasks and 60 reviewed native captures for exact original version/items/scoring, missing scoring, unsent reload, mismatched confirmation, whitespace references and separate clinical/scoring/two safety choices.

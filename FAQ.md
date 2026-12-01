@@ -1043,7 +1043,7 @@ In the [checked original practice example](personas/41-company-administrator-ass
 
 ## Does recording an assessment draft review release a patient result?
 
-The checked [Psychiatrist practice tasks](personas/42-psychiatrist-assessment-reviews.md) and [Psychologist practice tasks](personas/43-psychologist-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result review/release/revocation and administrator rights/activation remain separate workflows.
+The checked [Psychiatrist](personas/42-psychiatrist-assessment-reviews.md), [Psychologist](personas/43-psychologist-assessment-reviews.md) and [Psychotherapist practice tasks](personas/44-psychotherapist-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result review/release/revocation and administrator rights/activation remain separate workflows.
 
 ---
 
