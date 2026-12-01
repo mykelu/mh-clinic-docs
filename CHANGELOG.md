@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Company administrator workspaces
+
+- Added 13 company administrator guides and 77 reviewed synthetic images covering operational workspaces, timer scope and consultation follow-up reporting.
+- Corrected the configuration manual’s description of consultation follow-up. The guide records the actual withheld report result.
+- Coverage is 1,184 of 1,785 checked paths, with 601 pending.
+
 ## 2 December 2026: Professional worklist states
 
 - Added 30 role-specific guides and 170 reviewed synthetic captures. The guides cover the empty assigned-client list, the empty disclosure follow-up worklist and the unavailable risk alert state.

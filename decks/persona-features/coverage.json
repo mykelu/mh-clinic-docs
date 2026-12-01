@@ -26933,29 +26933,303 @@
     "exported": true
   },
   {
-    "plan_key": "6313794ec6b37ae12a6b",
-    "id": null,
+    "plan_key": "98e627fa47c02fe1f508",
+    "id": "MHD-DCK-1175",
     "persona": "company-administrator",
     "persona_name": "Company administrator",
     "application": "Clinic",
     "area": "Administration and configuration",
-    "feature": "Background jobs",
+    "feature": "Review the background job monitor with an empty company queue",
     "route": "/admin/background-jobs",
     "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1175-company-administrator-review-the-background-job-monitor-with-an-empty-company-queue.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "35fe31a86c121ccb8c46",
+    "id": "MHD-DCK-1176",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the rules for clinical note approver designations",
+    "route": "/admin/clinical-note-approvers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1176-company-administrator-review-the-rules-for-clinical-note-approver-designations.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dc1087c93abe092faa34",
+    "id": "MHD-DCK-1177",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review an unconfigured cognitive instrument release",
+    "route": "/admin/cognitive-releases",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1177-company-administrator-review-an-unconfigured-cognitive-instrument-release.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5030d1ba8e9cc8141d82",
+    "id": "MHD-DCK-1178",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review an empty Clinic mapping list",
+    "route": "/admin/connected-workspaces",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1178-company-administrator-review-an-empty-clinic-mapping-list.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1aa55ad9ab1597a012dd",
+    "id": "MHD-DCK-1179",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review an empty prescription encoding support list",
+    "route": "/admin/document-signers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1179-company-administrator-review-an-empty-prescription-encoding-support-list.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0d5cac65a5886208d899",
+    "id": "MHD-DCK-1180",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review completion correction approvers when no professional profiles are available",
+    "route": "/admin/encounter-approvers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1180-company-administrator-review-completion-correction-approvers-when-no-professional-profiles-a.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f5caf498b78d1aaf0d46",
+    "id": "MHD-DCK-1181",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the separate HMO contract and coordinator areas",
+    "route": "/admin/hmo-contracts",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1181-company-administrator-review-the-separate-hmo-contract-and-coordinator-areas.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "46d3384d965692771cb5",
+    "id": "MHD-DCK-1182",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review HMO service mapping before a payer contract exists",
+    "route": "/admin/hmo-services",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1182-company-administrator-review-hmo-service-mapping-before-a-payer-contract-exists.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a061d0ecc022ed689356",
+    "id": "MHD-DCK-1183",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the initial assessment risk monitoring policy",
+    "route": "/admin/risk-response",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1183-company-administrator-review-the-initial-assessment-risk-monitoring-policy.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "46ffa6c7337775581c2d",
+    "id": "MHD-DCK-1184",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review a brand with no eligible clinical follow-up reviewers",
+    "route": "/admin/safety-followup-reviewers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1184-company-administrator-review-a-brand-with-no-eligible-clinical-follow-up-reviewers.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7eb5fd0c7b8ac4b5325e",
+    "id": "MHD-DCK-1185",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the current timers for a brand",
+    "route": "/admin/workflows/timers",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1185-company-administrator-review-the-current-timers-for-a-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4ae70165eb3badfaa2e1",
+    "id": "MHD-DCK-1186",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the consultation follow-up report scope",
+    "route": "/admin/configuration/consultation-retention",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1186-company-administrator-review-the-consultation-follow-up-report-scope.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9c10a8172c1e3f2fa84e",
+    "id": "MHD-DCK-1187",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Run the consultation follow-up report and check a withheld result",
+    "route": "/admin/configuration/consultation-retention",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1187-company-administrator-run-the-consultation-follow-up-report-and-check-a-withheld-result.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "a08eda6a2bc59a8dae1a",
@@ -26998,56 +27272,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b562a4f46ae963b065ea",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Clinical note approvers",
-    "route": "/admin/clinical-note-approvers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3860fcc299cbe3704a1a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Cognitive instrument releases",
-    "route": "/admin/cognitive-releases",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -27170,58 +27394,6 @@
     "area": "Administration and configuration",
     "feature": "Save reason — Consult reason catalog",
     "route": "/admin/configuration/clinical-catalog",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8ef442a06e8cdf62a870",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Consultation follow-up retention",
-    "route": "/admin/configuration/consultation-retention",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f2aca3a3d812eb939ffa",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Run report — Consultation follow-up retention",
-    "route": "/admin/configuration/consultation-retention",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -27923,31 +28095,6 @@
     "exported": false
   },
   {
-    "plan_key": "fedae2642d6e1b942eac",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Connected workspace access",
-    "route": "/admin/connected-workspaces",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "34ace57e68ba79ec9850",
     "id": null,
     "persona": "company-administrator",
@@ -27975,31 +28122,6 @@
     "exported": false
   },
   {
-    "plan_key": "55c9a0359656f826f76f",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Prescription encoding support",
-    "route": "/admin/document-signers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "72c9d27a133f467b9bfd",
     "id": null,
     "persona": "company-administrator",
@@ -28015,31 +28137,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e03b4c8a0adbb8359166",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Clinical completion correction approvers",
-    "route": "/admin/encounter-approvers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -28119,56 +28216,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "30815b01ff8008376f68",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "HMO contracts and coordinator access",
-    "route": "/admin/hmo-contracts",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "789c0b3ff1ae1a1e27aa",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Contract service mapping",
-    "route": "/admin/hmo-services",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -29298,31 +29345,6 @@
     "exported": false
   },
   {
-    "plan_key": "d5c228fd35ee7a2f0d1a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Assessment response policy and team",
-    "route": "/admin/risk-response",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "d557edb37a16c1a6bc28",
     "id": null,
     "persona": "company-administrator",
@@ -29338,31 +29360,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c44ce3d43522ad55175e",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Clinical follow-up reviewers",
-    "route": "/admin/safety-followup-reviewers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -29835,31 +29832,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a9e4a1604b891b89b6cc",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "SLA timer studio",
-    "route": "/admin/workflows/timers",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

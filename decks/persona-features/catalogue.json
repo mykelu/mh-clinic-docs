@@ -60700,6 +60700,416 @@
         "Refresh worklist",
         "No authorized disclosure follow-up records."
       ]
+    },
+    {
+      "key": "company-admin-operational-review-jobs",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/background-jobs",
+      "feature": "Review the background job monitor with an empty company queue",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Background jobs",
+        "Review Queue status",
+        "Refresh the monitor"
+      ],
+      "steps": [
+        "In Policy control center & audit, choose Background jobs.",
+        "Find Queue status. Each observation reflects the company scope and observation time shown by the monitor.",
+        "Select Refresh monitor. Read the current company queue message."
+      ],
+      "result": "No mapped appointment jobs were recorded in the tested company scope before or after Refresh monitor.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Sign in with company administrator access. This monitor covers appointment-linked work in the companies you administer.",
+      "ui_labels": [
+        "Background jobs"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-note-approvers",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/clinical-note-approvers",
+      "feature": "Review the rules for clinical note approver designations",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical note approvers",
+        "Read the approver prerequisites",
+        "Locate Designation history"
+      ],
+      "steps": [
+        "In Workforce & readiness, choose Clinical note approvers.",
+        "Read which professionals may decide. An explicit designation depends on active brand access and MFA. Note authors can also decide requests.",
+        "Look below the designation controls for Designation history. Reload to reopen the same section."
+      ],
+      "result": "The designation rules and Designation history section were visible. The verified path was a review of the existing workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the Company administrator workspace. The page covers decisions about read-only note access within a brand.",
+      "ui_labels": [
+        "Clinical note approvers"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-cognitive-releases",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/cognitive-releases",
+      "feature": "Review an unconfigured cognitive instrument release",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Cognitive instrument releases",
+        "Read the current instrument",
+        "Check the release status"
+      ],
+      "steps": [
+        "In Clinical catalog & care pathways, choose Cognitive instrument releases.",
+        "Check Instrument. The initial instrument in the training run was MMSE.",
+        "Read the status and revision. Reload to verify the same entry."
+      ],
+      "result": "MMSE showed Status · unconfigured · revision 0 for the tested scope before and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a brand you administer. Cognitive methods require their own instrument and exact-form rights and clinical approval records for scored entry.",
+      "ui_labels": [
+        "Cognitive instrument releases"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-workspace-mappings",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/connected-workspaces",
+      "feature": "Review an empty Clinic mapping list",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Connected workspace access",
+        "Check the destination requirements",
+        "Check the mapping list"
+      ],
+      "steps": [
+        "In Commercial, HMO & billing, choose Connected workspace access.",
+        "Read the Clinic mappings guidance about destination opt-in and a current destination role for Accounting or CRM.",
+        "Read the native list for the current scope. Reload to confirm No mappings on this page."
+      ],
+      "result": "The page showed No mappings on this page. for the tested Clinic scope after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company and brand in the Connected workspace access selectors. This page shows mappings maintained from Clinic.",
+      "ui_labels": [
+        "Connected workspace access"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-prescription-encoding",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/document-signers",
+      "feature": "Review an empty prescription encoding support list",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Prescription encoding support",
+        "Locate Current encoding support",
+        "Check the current list"
+      ],
+      "steps": [
+        "In Workforce & readiness, choose Prescription encoding support.",
+        "Use the Current encoding support heading to find the existing designations.",
+        "Read the status below Current encoding support. Reload to confirm the same status."
+      ],
+      "result": "The tested scope showed No case-manager prescription encoding support is configured. before and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company administrator workspace for brand-scoped case-manager help with prescription drafts. Prescribing, signing and clinical record access require their own authority.",
+      "ui_labels": [
+        "Prescription encoding support"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-completion-correction",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/encounter-approvers",
+      "feature": "Review completion correction approvers when no professional profiles are available",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Completion correction approvers",
+        "Check Brand",
+        "Read the onboarding guidance"
+      ],
+      "steps": [
+        "In Workforce & readiness, choose Completion correction approvers. The page is titled Clinical completion correction approvers.",
+        "Identify the company and brand in the Brand selector before interpreting the list.",
+        "The tested brand displayed No professional profiles are available in this brand. Read the accompanying onboarding instruction and confirm the state after reload."
+      ],
+      "result": "The tested brand still showed no professional profiles after reload. The page directed the administrator to professional onboarding and verification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the company administrator workspace. The permission is brand-specific and requires the professional’s existing care access and verified qualification.",
+      "ui_labels": [
+        "Completion correction approvers",
+        "Clinical completion correction approvers"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-payer-contracts",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/hmo-contracts",
+      "feature": "Review the separate HMO contract and coordinator areas",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open HMO contracts and access",
+        "Locate Create payer contract",
+        "Locate Assign HMO coordinator"
+      ],
+      "steps": [
+        "In Commercial, HMO & billing, choose HMO contracts and access. The page title includes coordinator access.",
+        "Find Create payer contract. This area is for the payer contract associated with a brand.",
+        "Find Assign HMO coordinator. Keep the contract and coordinator grant tasks distinct."
+      ],
+      "result": "Both separate sections were visible after reload. The tested workflow reviewed the page with zero business writes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account. HMO coordinators work with operational requests within the granted scope.",
+      "ui_labels": [
+        "HMO contracts and access",
+        "HMO contracts and coordinator access"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-service-mapping",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/hmo-services",
+      "feature": "Review HMO service mapping before a payer contract exists",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open HMO service mapping",
+        "Locate Review payer visits",
+        "Check the payer contract prerequisite"
+      ],
+      "steps": [
+        "In Commercial, HMO & billing, choose HMO service mapping. The page is titled Contract service mapping.",
+        "Locate Review payer visits for the separate payer visit workspace.",
+        "Read Create a payer contract first in HMO contracts and access. The final text links to the prerequisite screen."
+      ],
+      "result": "The payer contract prerequisite remained visible after reload. The synthetic initial scope had no contract to map.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account. Service mapping links a configured brand service to a consultation category.",
+      "ui_labels": [
+        "HMO service mapping",
+        "Contract service mapping"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-risk-policy",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/risk-response",
+      "feature": "Review the initial assessment risk monitoring policy",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk response configuration",
+        "Check the company",
+        "Reload the current risk configuration"
+      ],
+      "steps": [
+        "In Policy control center & audit, choose Risk response configuration. The page is titled Assessment response policy and team.",
+        "Read Risk company and the introduction. Establish actual staffed coverage through the organization’s operational process.",
+        "Check the Monitoring policy version and use Reload risk configuration to check the same company scope again."
+      ],
+      "result": "The tested company showed Monitoring policy · v0 before and after reload. The check reviewed configuration without a policy publication or dispatch.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access with verified MFA. The workspace addresses monitoring, responder order and trained coordinator permissions.",
+      "ui_labels": [
+        "Risk response configuration",
+        "Assessment response policy and team"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-followup-reviewers",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/safety-followup-reviewers",
+      "feature": "Review a brand with no eligible clinical follow-up reviewers",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up reviewers",
+        "Read the reviewer requirements",
+        "Check who is available for designation"
+      ],
+      "steps": [
+        "In Workforce & readiness, choose Clinical follow-up reviewers.",
+        "Read the guidance about verified brand professionals, qualification and training references, and explicit designation.",
+        "Read the state for the selected brand. The tested workspace directed the administrator to assign and verify a professional first."
+      ],
+      "result": "The tested brand had no verified brand professionals available. The same requirement was shown after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access. Designations require trained professionals with their own existing client access.",
+      "ui_labels": [
+        "Clinical follow-up reviewers"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-timer-studio",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows/timers",
+      "feature": "Review the current timers for a brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the SLA timer studio",
+        "Check the selected brand",
+        "Read the current no-show grace"
+      ],
+      "steps": [
+        "In Care pathways, choose Open the SLA timer studio.",
+        "Read the Brand control and check When booking is requested for current booking timer values.",
+        "Use After the scheduled start to read the current no-show grace and source. Reload the page to confirm the same value."
+      ],
+      "result": "The tested brand showed No-show grace · 15 minutes · Release default before and after browser reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access. Timer values in this studio apply to the selected brand. Check service and channel rules for narrower overrides.",
+      "ui_labels": [
+        "Open the SLA timer studio",
+        "SLA timer studio"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-consultation-retention",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/consultation-retention",
+      "feature": "Review the consultation follow-up report scope",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultation follow-up retention",
+        "Review the first-consultation months",
+        "Read a result with small groups"
+      ],
+      "steps": [
+        "Choose Consultation follow-up retention in Configuration and permissions.",
+        "Check the brand and the start and end month. The first-consultation months use Manila time and need a fully elapsed return window.",
+        "If the result shows Withheld for privacy, both outcome counts are suppressed. Continue to the report-run guide for the button and exact result."
+      ],
+      "result": "The checked synthetic month displayed Withheld for privacy after the default query was run. The workspace showed no outcome counts.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use company administrator access for a brand you administer. This report examines a second individual consultation within 30 elapsed days of the first verified individual consultation.",
+      "ui_labels": [
+        "Consultation follow-up retention"
+      ]
+    },
+    {
+      "key": "company-admin-operational-review-consultation-retention-run",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/consultation-retention",
+      "feature": "Run the consultation follow-up report and check a withheld result",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the report scope",
+        "Select Run report",
+        "Read the privacy result"
+      ],
+      "steps": [
+        "Review the Brand and the default Start first-consultation month and End first-consultation month.",
+        "Choose Run report. Check the heading and row for the selected brand and month.",
+        "The tested row showed Withheld for privacy across both outcome columns. Another run after reload returned the same state."
+      ],
+      "result": "The native report returned one row with both outcome counts withheld. Small-group counts stay private.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a company administrator account, an authorized brand and a first-consultation month whose 30-day return window has elapsed.",
+      "ui_labels": [
+        "Consultation follow-up retention",
+        "Run report",
+        "Withheld for privacy"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Developer Deck](../decks/02-engineering-and-developer-deck.md) · [Admin Training](../training/03-admin-training-curriculum.md) · [Go-Live Checklist](../training/02-content-and-data-onboarding-checklist.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-11` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-11` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -14,12 +14,34 @@ The **Configuration Hub** (`/admin/configuration`) centralizes tenant-level poli
 
 *Synthetic administrator-training capture, November 2026. The Configuration and permissions hub organizes company-level and branch-level governance controls in one audited index.*
 
+### Checked company administrator review paths
+
+These GCP walkthroughs use a synthetic company-scoped administrator with native verified MFA. They cover the exact screens and outcomes reached from the existing administration menu links. They include two read-only refresh controls and the consultation follow-up report. The reported paths made zero business writes.
+
+- [Review the background job monitor with an empty company queue](../decks/persona-features/1175-company-administrator-review-the-background-job-monitor-with-an-empty-company-queue.md)
+- [Review the rules for clinical note approver designations](../decks/persona-features/1176-company-administrator-review-the-rules-for-clinical-note-approver-designations.md)
+- [Review an unconfigured cognitive instrument release](../decks/persona-features/1177-company-administrator-review-an-unconfigured-cognitive-instrument-release.md)
+- [Review an empty Clinic mapping list](../decks/persona-features/1178-company-administrator-review-an-empty-clinic-mapping-list.md)
+- [Review an empty prescription encoding support list](../decks/persona-features/1179-company-administrator-review-an-empty-prescription-encoding-support-list.md)
+- [Review completion correction approvers when no professional profiles are available](../decks/persona-features/1180-company-administrator-review-completion-correction-approvers-when-no-professional-profiles-a.md)
+- [Review the separate HMO contract and coordinator areas](../decks/persona-features/1181-company-administrator-review-the-separate-hmo-contract-and-coordinator-areas.md)
+- [Review HMO service mapping before a payer contract exists](../decks/persona-features/1182-company-administrator-review-hmo-service-mapping-before-a-payer-contract-exists.md)
+- [Review the initial assessment risk monitoring policy](../decks/persona-features/1183-company-administrator-review-the-initial-assessment-risk-monitoring-policy.md)
+- [Review a brand with no eligible clinical follow-up reviewers](../decks/persona-features/1184-company-administrator-review-a-brand-with-no-eligible-clinical-follow-up-reviewers.md)
+- [Review the current timers for a brand](../decks/persona-features/1185-company-administrator-review-the-current-timers-for-a-brand.md)
+- [Review the consultation follow-up report scope](../decks/persona-features/1186-company-administrator-review-the-consultation-follow-up-report-scope.md)
+- [Run the consultation follow-up report and check a withheld result](../decks/persona-features/1187-company-administrator-run-the-consultation-follow-up-report-and-check-a-withheld-result.md)
+
+The consultation follow-up report uses first-consultation months in Manila time. It compares a recorded second consultation within 30 elapsed days against no recorded second consultation in that window. The checked synthetic month showed **Withheld for privacy** across both outcome columns. [Report scope](../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-scope-2026-12-02.png) · [Withheld report row](../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-result-2026-12-02.png).
+
+Four tested menu labels use shorter or different wording than their destination titles. [HMO service mapping menu](../assets/screenshots/short-guides/company-admin-operational-review-service-mapping-menu-2026-12-02.png) · [Contract service mapping heading](../assets/screenshots/short-guides/company-admin-operational-review-service-mapping-heading-2026-12-02.png) · [Risk response configuration menu](../assets/screenshots/short-guides/company-admin-operational-review-risk-policy-menu-2026-12-02.png) · [Assessment response policy and team heading](../assets/screenshots/short-guides/company-admin-operational-review-risk-policy-heading-2026-12-02.png).
+
 ### 1.1 Policy & Governance Configurations
 | Sub-Module | Route | Purpose |
 | :--- | :--- | :--- |
 | **Policy Registry Editor** | `/admin/configuration` (`policy-registry-editor`) | Manages the 6-layer policy engine (booking windows, idle locks, `k`-anonymity thresholds, feature flags) |
 | **Case Management** | `/admin/configuration/case-management` | Configures `MDT` escalation SLAs, `C-SSRS` follow-up intervals, and outreach rules |
-| **Consultation Retention** | `/admin/configuration/consultation-retention` | Sets record retention schedules and archival windows under `RA 10173` |
+| **Consultation follow-up retention** | `/admin/configuration/consultation-retention` | Reports whether a second individual consultation was recorded within 30 elapsed days of the first verified individual consultation, with small groups withheld |
 
 ### 1.2 Clinical, Formulary & Specialty Track Configurations
 | Sub-Module | Route | Purpose |

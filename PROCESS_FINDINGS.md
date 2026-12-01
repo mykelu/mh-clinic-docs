@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,171 / 1,785 checked task paths (65.6%)**, 5,140 reviewed images and 614 pending Clinic candidates. Use the [1,171-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,184 / 1,785 checked task paths (66.3%)**, 5,217 reviewed images and 601 pending Clinic candidates. Use the [1,184-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -107,6 +107,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-087](#f-087) | The requester sees the same hidden-note copy across different request states | Observed · Solutions and Design | Low |
 | [F-088](#f-088) | Risk alerts gives the same access checklist for the tested unavailable scopes | Observed · Solutions and Design | Medium |
 | [F-089](#f-089) | Two professional menu entries use different wording from the opened pages | Observed · Design and Documentation | Low |
+| [F-090](#f-090) | Four administration links use wording different from their page headings | Observed · Design and Documentation | Low |
+| [F-091](#f-091) | The configuration manual described the consultation follow-up report as record retention | Documentation corrected · Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -330,7 +332,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 614 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 601 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1177,6 +1179,30 @@ Reader or process impact. Users searching by the page title may overlook the cor
 Suggested next action. Use consistent menu and page labels where practical or show both labels together in navigation help.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states).
+
+### F-090
+
+**Four administration links use wording different from their page headings** · Observed · Design and Documentation. Suggested priority Low.
+
+Observed. Completion correction approvers opened Clinical completion correction approvers. HMO contracts and access opened HMO contracts and coordinator access. HMO service mapping opened Contract service mapping. Risk response configuration opened Assessment response policy and team.
+
+Reader or process impact. Administrators may not recognize a menu link when a handoff uses the destination page title.
+
+Suggested next action. Review the four link names together and align the terms people search for. Include both names in staff help while labels differ.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths).
+
+### F-091
+
+**The configuration manual described the consultation follow-up report as record retention** · Documentation corrected · Documentation. Suggested priority Medium.
+
+Observed. The configuration manual previously described the route as record retention and archival windows. The native screen and report show whether a second individual consultation was recorded within 30 elapsed days and withhold both counts for small groups.
+
+Reader or process impact. Staff looking for records retention can open a follow-up analytics report and mistake the workflow for an archival control.
+
+Suggested next action. Review related orientation material for the same wording. Use the report’s 30-day return definition and locate records retention separately in approved governance material.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths).
 
 ## 4. Record findings during every remaining walkthrough
 

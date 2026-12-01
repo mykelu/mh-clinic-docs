@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 614 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 601 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -891,6 +891,26 @@
       "impact": "Users searching by the page title may overlook the corresponding menu entry.",
       "suggested_next_action": "Use consistent menu and page labels where practical or show both labels together in navigation help.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states"
+    },
+    {
+      "id": "F-090",
+      "category": "Four administration links use wording different from their page headings",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "Completion correction approvers opened Clinical completion correction approvers. HMO contracts and access opened HMO contracts and coordinator access. HMO service mapping opened Contract service mapping. Risk response configuration opened Assessment response policy and team.",
+      "impact": "Administrators may not recognize a menu link when a handoff uses the destination page title.",
+      "suggested_next_action": "Review the four link names together and align the terms people search for. Include both names in staff help while labels differ.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths"
+    },
+    {
+      "id": "F-091",
+      "category": "The configuration manual described the consultation follow-up report as record retention",
+      "status": "Documentation corrected · Documentation",
+      "priority": "Medium",
+      "observed": "The configuration manual previously described the route as record retention and archival windows. The native screen and report show whether a second individual consultation was recorded within 30 elapsed days and withhold both counts for small groups.",
+      "impact": "Staff looking for records retention can open a follow-up analytics report and mistake the workflow for an archival control.",
+      "suggested_next_action": "Review related orientation material for the same wording. Use the report’s 30-day return definition and locate records retention separately in approved governance material.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-review-paths"
     }
   ]
 }

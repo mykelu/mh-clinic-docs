@@ -146840,5 +146840,2201 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/policy-audit",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "d5242f534320cd7186f2bf575675c6cf94090d03425d885906221642c5f7db37",
+    "alt": "Background jobs",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 1
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "b80493fcd123ba7ead4057f9bc84c15702a804ee0a6277e4180c86318de44301",
+    "alt": "Background jobs",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 0
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "2cbccea52c27ed6d4b734d96a3026aa7671d0ece230397d1fc29317d7c7265e8",
+    "alt": "Read-only queue status for appointment-linked work in the companies you administer.",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 0
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "3e429af8602a4e6e7026b6cf68920477e467183300ca24e22aabb463af8fe202",
+    "alt": "Queue status",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 2
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "63637a3cc564bea234b04447ae1afc47a19b0a41c127f6172e053bcb7a08c665",
+    "alt": "No mapped appointment jobs are recorded in your company scope as of this observation.",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 0
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-refresh-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "79d4fe52239ebba1d4733f4bcda98b68a0e04616e897943b2f58804bc33ce65a",
+    "alt": "Refresh monitor",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 3
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-jobs-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/background-jobs",
+    "guide_routes": [
+      "/admin/background-jobs"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "63637a3cc564bea234b04447ae1afc47a19b0a41c127f6172e053bcb7a08c665",
+    "alt": "No mapped appointment jobs are recorded in your company scope as of this observation.",
+    "guide_features": [
+      "Review the background job monitor with an empty company queue"
+    ],
+    "guide_steps": {
+      "Review the background job monitor with an empty company queue": 0
+    },
+    "guide_phases": {
+      "Review the background job monitor with an empty company queue": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/workforce",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "b9143cf2c539cc71058c177744b6e2c85f2cb8e59c9e0f269713b35f31b17722",
+    "alt": "Clinical note approvers",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 1
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/clinical-note-approvers",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "63267be45aa9e43c00749e8b4e0b39a9cf07b16908a29a54cc707a19fcbdbd2c",
+    "alt": "Clinical note approvers",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 0
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/clinical-note-approvers",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "610721c01ff7d40ff8ed70e7c2198adc1ab9f56de36ad863c76a4c986a305e60",
+    "alt": "Designate active professionals to decide requests for read-only note access within a brand. The note author can also decide requests.",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 0
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/clinical-note-approvers",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "b8b91d419bbc3b32229a51a50ae1be602e7981a1b8295d22b4d7d2c7af9b180e",
+    "alt": "Administrator status and professional type do not grant approval authority.",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 2
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/clinical-note-approvers",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "8eb756e752da2f5368fd6c95d1e4b5d2f12f587b577fbfda6b5dbafaaa86ebaf",
+    "alt": "Designation history",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 3
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-note-approvers-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/clinical-note-approvers",
+    "guide_routes": [
+      "/admin/clinical-note-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "8eb756e752da2f5368fd6c95d1e4b5d2f12f587b577fbfda6b5dbafaaa86ebaf",
+    "alt": "Designation history",
+    "guide_features": [
+      "Review the rules for clinical note approver designations"
+    ],
+    "guide_steps": {
+      "Review the rules for clinical note approver designations": 0
+    },
+    "guide_phases": {
+      "Review the rules for clinical note approver designations": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/clinical-catalog",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "00fd5e4137e673b004f8533c8630e998aa48a8ae988a8122b6b9bdd730c15c4e",
+    "alt": "Cognitive instrument releases",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 1
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/cognitive-releases",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0dede9f2698e69b494183152e2ad9a314363a1987443bbb274bfdd3615d3e0ec",
+    "alt": "Cognitive instrument releases",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 0
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/cognitive-releases",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "cb84e3e3b5f5c65169737403e72ad6447466a9f55eed7ad420f5eb609ccd5cb0",
+    "alt": "Record verified rights and clinical approval for each exact form before enabling scored entry in SOAP.",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 0
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/cognitive-releases",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "da24e43ad01319c0f7e1a5f52d3d43d13dd60f19f7c3cddf32e5304198964fc0",
+    "alt": "MMSE",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 2
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/cognitive-releases",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "92a1f468ce1284f6f5902b519eb5729e19f839a558ef827ee3dd0023a975e5e7",
+    "alt": "Status · unconfigured · revision 0",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 3
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-cognitive-releases-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/cognitive-releases",
+    "guide_routes": [
+      "/admin/cognitive-releases"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "92a1f468ce1284f6f5902b519eb5729e19f839a558ef827ee3dd0023a975e5e7",
+    "alt": "Status · unconfigured · revision 0",
+    "guide_features": [
+      "Review an unconfigured cognitive instrument release"
+    ],
+    "guide_steps": {
+      "Review an unconfigured cognitive instrument release": 0
+    },
+    "guide_phases": {
+      "Review an unconfigured cognitive instrument release": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/commercial",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "4e8165c44bd70634d96634cd66f3445ddbc0768265e1c082078b2a488e4c5ccd",
+    "alt": "Connected workspace access",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 1
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "4d538af24194fdf0082f2b6c8bc5f158a7b24a3a0fa1e92a94e4d31306d81219",
+    "alt": "Connected workspace access",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 0
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "80a015211ac6fad07e4ce9ca95c153172dec697d8da0fc0ab99fe1f8be1ae0e8",
+    "alt": "Review or remove the Clinic mappings for an approved Accounting book or CRM workspace.",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 0
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "2a1ad08a22fb5061b9595d837ef369a3f2ec4f3e13d6ac0be85e146300c33d83",
+    "alt": "Connected entry also requires destination opt-in and a current destination role.",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 2
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "ce88321fe48049e9d37e8f7c8a547c9ea009ce661113f937de2a547de4cb74fd",
+    "alt": "No mappings on this page.",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 3
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "ce88321fe48049e9d37e8f7c8a547c9ea009ce661113f937de2a547de4cb74fd",
+    "alt": "No mappings on this page.",
+    "guide_features": [
+      "Review an empty Clinic mapping list"
+    ],
+    "guide_steps": {
+      "Review an empty Clinic mapping list": 0
+    },
+    "guide_phases": {
+      "Review an empty Clinic mapping list": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/workforce",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "e7f3addd0406cf56ceb4591022305b7bb55221d783a0bf3c0bfb2b3f3569542f",
+    "alt": "Prescription encoding support",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 1
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "8d0f050c0aa241cb08302de3d8b75d1c44df83d1b14c195012e1414d09d88f3d",
+    "alt": "Prescription encoding support",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 0
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "4b845e015e5f43794cfd9036357c3e0046a1eac12444ab5893e807c2cf3ebe6f",
+    "alt": "Grant brand-scoped case-manager access to help encode prescription drafts. Encoding support does not authorize prescribing, signing, or access to client intake, assessment answers or session notes.",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 0
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "09173b1e26a585fc86ae0816d11e1486605af2887167c5fd29693f939ec1dc53",
+    "alt": "Current encoding support",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 2
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "7faed0a67b76454668a56c9fcadbe7122c41197797bfd8a300e61b2db71f91e9",
+    "alt": "No case-manager prescription encoding support is configured.",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 3
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-prescription-encoding-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "7faed0a67b76454668a56c9fcadbe7122c41197797bfd8a300e61b2db71f91e9",
+    "alt": "No case-manager prescription encoding support is configured.",
+    "guide_features": [
+      "Review an empty prescription encoding support list"
+    ],
+    "guide_steps": {
+      "Review an empty prescription encoding support list": 0
+    },
+    "guide_phases": {
+      "Review an empty prescription encoding support list": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/workforce",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "d160334936eb976d199570da3a3f23078e1b453affbaef3c8da413b6f4e62c16",
+    "alt": "Completion correction approvers",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 1
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/encounter-approvers",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "22f50195a6806c2246a9e85ce72fd99deac6e4be024ccbc2b0ad7f76d7cc65f2",
+    "alt": "Clinical completion correction approvers",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 0
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/encounter-approvers",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "cdfd002988ae32f5204d798fe5414bf5c18d95acdfd043197d554e1c8509ebd8",
+    "alt": "Designate a qualified professional to correct a recorded consultation completion when its author is unavailable.",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 0
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/encounter-approvers",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0b2f3cfacf830d1dde1aa267cc31eba0403fb5132ad824e33bde68d24e89d4ba",
+    "alt": "Brand selection. CML Psychological and Well-being Services",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 2
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/encounter-approvers",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "5ab4df6742a55daf90bcd7afd1ca018190ccc2a1597a758095231508259a6f29",
+    "alt": "No professional profiles are available in this brand. Prepare and verify the professional through the existing onboarding tools first.",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 3
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-completion-correction-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/encounter-approvers",
+    "guide_routes": [
+      "/admin/encounter-approvers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "5ab4df6742a55daf90bcd7afd1ca018190ccc2a1597a758095231508259a6f29",
+    "alt": "No professional profiles are available in this brand. Prepare and verify the professional through the existing onboarding tools first.",
+    "guide_features": [
+      "Review completion correction approvers when no professional profiles are available"
+    ],
+    "guide_steps": {
+      "Review completion correction approvers when no professional profiles are available": 0
+    },
+    "guide_phases": {
+      "Review completion correction approvers when no professional profiles are available": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/commercial",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "28f0b123abd9da1b845b584e5eb82b673bb8fd763e65825ab40e601b75e7cee6",
+    "alt": "HMO contracts and access",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 1
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-contracts",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "450e856cee24944fd10256a1f1726d1ce8aa2de23bafc0a6e2d03dc61438eda5",
+    "alt": "HMO contracts and coordinator access",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 0
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-contracts",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "ca81513d997c31e0b874bfe574aeec5704d4888b742dc0dac59c1bd6e3dc2d75",
+    "alt": "Keep payer contracts and brand access separate. An HMO coordinator sees operational requests, not clinical records.",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 0
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-contracts",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "f4eb3f1937966e65f12f793a3c06eee93b55ba2667b3ac011ae2e62c65aa74fa",
+    "alt": "Create payer contract",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 2
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-contracts",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0176f0504df5dfe2c369e3c769ad5e1268a9d1b60cf65621bea290068e78ae7b",
+    "alt": "Assign HMO coordinator",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 3
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-payer-contracts-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-contracts",
+    "guide_routes": [
+      "/admin/hmo-contracts"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "0176f0504df5dfe2c369e3c769ad5e1268a9d1b60cf65621bea290068e78ae7b",
+    "alt": "Assign HMO coordinator",
+    "guide_features": [
+      "Review the separate HMO contract and coordinator areas"
+    ],
+    "guide_steps": {
+      "Review the separate HMO contract and coordinator areas": 0
+    },
+    "guide_phases": {
+      "Review the separate HMO contract and coordinator areas": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/commercial",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "3b3c0aac978f2a2f3d7a2c8b28347a6d0a7acb014a78edd3c5e48354f39f9b01",
+    "alt": "HMO service mapping",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 1
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-services",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "e57706e6ba78d838a1050d3959d57e769c66a0d646b66125260320ac6dc316c9",
+    "alt": "Contract service mapping",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 0
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-services",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "89abb34d6ae33354b099ec79bd052686adf18fefccedb1a009ea5412ab0eaed5",
+    "alt": "Map each consultation category to a configured brand service. HMO contract rates and professional payouts are separate.",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 0
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-services",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "89ab52aa71813c264b503a85792eb5a3e36a3342abba674a18365968b1b97485",
+    "alt": "Review payer visits",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 2
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-services",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0acb16a479cbc9517828b9da978822e0b55267c475b6f9e619e0cad4eaba1e1d",
+    "alt": "Create a payer contract first in HMO contracts and access.",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 3
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-service-mapping-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hmo-services",
+    "guide_routes": [
+      "/admin/hmo-services"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "0acb16a479cbc9517828b9da978822e0b55267c475b6f9e619e0cad4eaba1e1d",
+    "alt": "Create a payer contract first in HMO contracts and access.",
+    "guide_features": [
+      "Review HMO service mapping before a payer contract exists"
+    ],
+    "guide_steps": {
+      "Review HMO service mapping before a payer contract exists": 0
+    },
+    "guide_phases": {
+      "Review HMO service mapping before a payer contract exists": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/policy-audit",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "08cba3772426769cff4233981296ee24c428467ef92d2824a79af0f6391fe201",
+    "alt": "Risk response configuration",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 1
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0495c449ab14eb9533462bf219c617dbb402988341057239194c5894d0bc629e",
+    "alt": "Assessment response policy and team",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 0
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "800a7db81880451fa37810a686bdbf538b8d0a3ffab132a0150d7e5009b34bc5",
+    "alt": "Prepare monitoring rules, ordered responders and trained coordinator permissions separately.",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 0
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0b2f3cfacf830d1dde1aa267cc31eba0403fb5132ad824e33bde68d24e89d4ba",
+    "alt": "Risk company selection. CML Psychological and Well-being Services",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 2
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "ff7a93286ae794007548d69990a212da710a7488b9371f84ce0bee53ad6d5130",
+    "alt": "Monitoring policy · v0",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 0
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-refresh-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "da6dd6b979ca025c5948558c188c0128b133b30b6fab399b4012196c991df84b",
+    "alt": "Reload risk configuration",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 3
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-risk-policy-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "ff7a93286ae794007548d69990a212da710a7488b9371f84ce0bee53ad6d5130",
+    "alt": "Monitoring policy · v0",
+    "guide_features": [
+      "Review the initial assessment risk monitoring policy"
+    ],
+    "guide_steps": {
+      "Review the initial assessment risk monitoring policy": 0
+    },
+    "guide_phases": {
+      "Review the initial assessment risk monitoring policy": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/workforce",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "018e7e669c6f6201135cadfc01cf66a1ef7a40cca7f183820742e2efe3d2a1bf",
+    "alt": "Clinical follow-up reviewers",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 1
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "1a986e4f9086fb89c4c83f4e819b44f88710504bcf63167b6ec073b747c3d288",
+    "alt": "Clinical follow-up reviewers",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 0
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "a55558692c8689295decf49d91b3880bbab9bc4f7dd45f26466429a93b8f2724",
+    "alt": "Designate trained professionals to review and close disclosure follow-up records. Existing access to the client is required separately. This does not grant access to clients or session notes.",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 0
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "0caca9e788bc273af5382ff948a62e11dacb6512bb08376350fc295fc0fd0a98",
+    "alt": "No reviewer is designated automatically. Qualification and training references should be short internal review references, without license numbers or credential documents.",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 2
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "8ea33e442dba07974782a9b721fb0ad673db49ed1bc44edfb532b0da01d34e5c",
+    "alt": "No verified brand professionals are available. Assign and verify a professional before designating a reviewer.",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 3
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "8ea33e442dba07974782a9b721fb0ad673db49ed1bc44edfb532b0da01d34e5c",
+    "alt": "No verified brand professionals are available. Assign and verify a professional before designating a reviewer.",
+    "guide_features": [
+      "Review a brand with no eligible clinical follow-up reviewers"
+    ],
+    "guide_steps": {
+      "Review a brand with no eligible clinical follow-up reviewers": 0
+    },
+    "guide_phases": {
+      "Review a brand with no eligible clinical follow-up reviewers": [
+        "result"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "8fa3264482a19d2b7b6e637048ead54db556dcd514aed86fe7871b4d3ade4df9",
+    "alt": "Open the SLA timer studio",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 1
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "37d86caeaa1b16933b06f943e6eff1bbfa766dea240131c5471162b9d6681bef",
+    "alt": "SLA timer studio",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 0
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "cebc0297595e495a785d3c944d16b207f1d335f94864ecfe978d0edc0719783c",
+    "alt": "Review when booking, attendance and clinical timers take effect for a brand.",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 0
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "988e608f98c75b4e4cd4a56acc20f5b419dfef9effe3645edb7e995376699767",
+    "alt": "Timer brand selection. CML Psychological and Well-being Services · CML Psychological and Well-being Services",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 2
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "7a5925fb60a4d9a670764295dfa4cc86f242cb8970555f4b8a70edbe563fb764",
+    "alt": "No-show grace · 15 minutes · Release default",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 3
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-booking-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "ccdb67ab9971904d6302ef106336c884a0c9cad35f3081f04712625174974d9c",
+    "alt": "When booking is requested",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 0
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-timer-studio-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows/timers",
+    "guide_routes": [
+      "/admin/workflows/timers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "7a5925fb60a4d9a670764295dfa4cc86f242cb8970555f4b8a70edbe563fb764",
+    "alt": "No-show grace · 15 minutes · Release default",
+    "guide_features": [
+      "Review the current timers for a brand"
+    ],
+    "guide_steps": {
+      "Review the current timers for a brand": 0
+    },
+    "guide_phases": {
+      "Review the current timers for a brand": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "sha256": "6ff1cc4f04ff0ecd10248795cfe8edd3ee30ada675d7f97d57cf255d16b52996",
+    "alt": "Consultation follow-up retention",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 1,
+      "Run the consultation follow-up report and check a withheld result": 0
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "entry"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "entry"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "59759f2b9c1e44eb91e297333a69531776d95a0194459e217a586ddf4bc7e5ec",
+    "alt": "Consultation follow-up retention",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 0,
+      "Run the consultation follow-up report and check a withheld result": 0
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "924cb61cfbd07ddd23d36b4c485ad44c7b02a401ca613ffbdfe023e8a03d79ad",
+    "alt": "Review returns within 30 elapsed days of a client’s first verified individual consultation in the selected brand.",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 0,
+      "Run the consultation follow-up report and check a withheld result": 0
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "detail"
+      ]
+    },
+    "layout": "wide",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "71cc794f5cc5e47729e1475c5ea8e5692f726ef3958ea5945243f360211c36d8",
+    "alt": "Start first-consultation month",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 2,
+      "Run the consultation follow-up report and check a withheld result": 0
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "detail"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-end-month-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "4e0d40cf8177bda6a78116bc33d60a9f8e29e8cb2aca763f34d2e8dedc1b5d06",
+    "alt": "End first-consultation month",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 0,
+      "Run the consultation follow-up report and check a withheld result": 1
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "form"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "36165cd8773c831f68cc18d0c2bbaf98217b1563036696a7f0c32d0569cb31e7",
+    "alt": "Run report",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 0,
+      "Run the consultation follow-up report and check a withheld result": 2
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "action"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "sha256": "57d025689a7dfb27b90c2dd8327c2ec86436bc5e9fa60c119cad1798a0abff44",
+    "alt": "Withheld for privacy",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 3,
+      "Run the consultation follow-up report and check a withheld result": 3
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "detail"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/consultation-retention",
+    "guide_routes": [
+      "/admin/configuration/consultation-retention"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "sha256": "57d025689a7dfb27b90c2dd8327c2ec86436bc5e9fa60c119cad1798a0abff44",
+    "alt": "Withheld for privacy",
+    "guide_features": [
+      "Review the consultation follow-up report scope",
+      "Run the consultation follow-up report and check a withheld result"
+    ],
+    "guide_steps": {
+      "Review the consultation follow-up report scope": 0,
+      "Run the consultation follow-up report and check a withheld result": 0
+    },
+    "guide_phases": {
+      "Review the consultation follow-up report scope": [
+        "result"
+      ],
+      "Run the consultation follow-up report and check a withheld result": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026"
   }
 ]

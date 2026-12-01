@@ -9853,6 +9853,253 @@
         "variant": "review"
       },
       "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6313794ec6b37ae12a6b",
+          "route": "/admin/background-jobs",
+          "feature": "Background jobs",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/background-jobs",
+        "feature": "Review the background job monitor with an empty company queue",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b562a4f46ae963b065ea",
+          "route": "/admin/clinical-note-approvers",
+          "feature": "Clinical note approvers",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/clinical-note-approvers",
+        "feature": "Review the rules for clinical note approver designations",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3860fcc299cbe3704a1a",
+          "route": "/admin/cognitive-releases",
+          "feature": "Cognitive instrument releases",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/cognitive-releases",
+        "feature": "Review an unconfigured cognitive instrument release",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fedae2642d6e1b942eac",
+          "route": "/admin/connected-workspaces",
+          "feature": "Connected workspace access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/connected-workspaces",
+        "feature": "Review an empty Clinic mapping list",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "55c9a0359656f826f76f",
+          "route": "/admin/document-signers",
+          "feature": "Prescription encoding support",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/document-signers",
+        "feature": "Review an empty prescription encoding support list",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e03b4c8a0adbb8359166",
+          "route": "/admin/encounter-approvers",
+          "feature": "Clinical completion correction approvers",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/encounter-approvers",
+        "feature": "Review completion correction approvers when no professional profiles are available",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "30815b01ff8008376f68",
+          "route": "/admin/hmo-contracts",
+          "feature": "HMO contracts and coordinator access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-contracts",
+        "feature": "Review the separate HMO contract and coordinator areas",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "789c0b3ff1ae1a1e27aa",
+          "route": "/admin/hmo-services",
+          "feature": "Contract service mapping",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-services",
+        "feature": "Review HMO service mapping before a payer contract exists",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d5c228fd35ee7a2f0d1a",
+          "route": "/admin/risk-response",
+          "feature": "Assessment response policy and team",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/risk-response",
+        "feature": "Review the initial assessment risk monitoring policy",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c44ce3d43522ad55175e",
+          "route": "/admin/safety-followup-reviewers",
+          "feature": "Clinical follow-up reviewers",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/safety-followup-reviewers",
+        "feature": "Review a brand with no eligible clinical follow-up reviewers",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a9e4a1604b891b89b6cc",
+          "route": "/admin/workflows/timers",
+          "feature": "SLA timer studio",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows/timers",
+        "feature": "Review the current timers for a brand",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8ef442a06e8cdf62a870",
+          "route": "/admin/configuration/consultation-retention",
+          "feature": "Consultation follow-up retention",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/consultation-retention",
+        "feature": "Review the consultation follow-up report scope",
+        "variant": "review"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f2aca3a3d812eb939ffa",
+          "route": "/admin/configuration/consultation-retention",
+          "feature": "Run report — Consultation follow-up retention",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/consultation-retention",
+        "feature": "Run the consultation follow-up report and check a withheld result",
+        "variant": "action"
+      },
+      "reason": "The new guide records the exact verified company administrator path and its observed scope or outcome. Other action paths retain their own coverage rows."
     }
   ]
 }
