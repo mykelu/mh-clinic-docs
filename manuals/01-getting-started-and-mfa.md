@@ -132,6 +132,30 @@ Each account saw **Sign out and verify again** on **Staff passkeys**. The captur
 | Psychiatrist | [Check where the generic authenticator setup link leads](../decks/persona-features/1057-psychiatrist-check-where-the-generic-authenticator-setup-link-leads.md) |
 | Psychiatrist | [Check where the generic authenticator verification link leads](../decks/persona-features/1058-psychiatrist-check-where-the-generic-authenticator-verification-link-leads.md) |
 
+### Checked Neurologist, Lifestyle medicine, and Institutional counselor identity paths
+
+The synthetic Neurologist completed first-time authenticator setup and a later password sign-in challenge before reaching **My schedule**. The **Verify MFA again** control on **Staff passkeys** accepted the current authenticator code and returned to the list.
+
+The independently verified Lifestyle medicine physician and Institutional counselor accounts reached **My schedule** without a pending authenticator requirement. Their generic setup and verification links returned to the same workspace. Their **Staff passkeys** pages showed **Sign out and verify again**. The same institutional account opened **IHC Today** in a separate navigation. [Supplementary institutional workspace capture](../assets/screenshots/short-guides/staff-identity-ihc-professional-institutional-workspace-2026-12-02.png).
+
+Each account registered a separate virtual training passkey and retained it after reload. Physical device prompts, later passkey sign-in, and recovery are outside this evidence.
+
+| Persona | Short guide |
+| :--- | :--- |
+| Lifestyle medicine physician | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1059-lifestyle-medicine-physician-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Lifestyle medicine physician | [Add a staff passkey with a virtual training device](../decks/persona-features/1060-lifestyle-medicine-physician-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Lifestyle medicine physician | [Check where the generic authenticator setup link leads](../decks/persona-features/1061-lifestyle-medicine-physician-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Lifestyle medicine physician | [Check where the generic authenticator verification link leads](../decks/persona-features/1062-lifestyle-medicine-physician-check-where-the-generic-authenticator-verification-link-leads.md) |
+| Institutional counselor | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1063-ihc-professional-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Institutional counselor | [Add a staff passkey with a virtual training device](../decks/persona-features/1064-ihc-professional-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Institutional counselor | [Check where the generic authenticator setup link leads](../decks/persona-features/1065-ihc-professional-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Institutional counselor | [Check where the generic authenticator verification link leads](../decks/persona-features/1066-ihc-professional-check-where-the-generic-authenticator-verification-link-leads.md) |
+| Neurologist | [Set up an authenticator for Neurologist](../decks/persona-features/1067-neurologist-set-up-an-authenticator-for-neurologist.md) |
+| Neurologist | [Verify a later Neurologist password sign-in](../decks/persona-features/1068-neurologist-verify-a-later-neurologist-password-sign-in.md) |
+| Neurologist | [Review Staff passkeys for Neurologist](../decks/persona-features/1069-neurologist-review-staff-passkeys-for-neurologist.md) |
+| Neurologist | [Reverify identity before managing Neurologist passkeys](../decks/persona-features/1070-neurologist-reverify-identity-before-managing-neurologist-passkeys.md) |
+| Neurologist | [Add a virtual training passkey for Neurologist](../decks/persona-features/1071-neurologist-add-a-virtual-training-passkey-for-neurologist.md) |
+
 ### Checked Company oversight viewer authentication
 
 Six additional [short visual guides](../decks/04-persona-feature-library.md) independently check a **Company oversight viewer** with only its existing company-wide oversight grant and no operations role or clinical qualification. First-time authenticator setup and the later inline password challenge are distinct tasks. Accepted native codes return to **Cross-brand oversight**, where **COMPANY OVERSIGHT / READ ONLY** remains after reload with a verified session.

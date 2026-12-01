@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 710 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 698 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -607,7 +607,7 @@
       "category": "Generic authenticator links return to the schedule without explanation",
       "status": "Observed · Engineering and Solutions",
       "priority": "Medium",
-      "observed": "In separate signed-in synthetic Coach and Counselor sessions, opening either /mfa/setup or /mfa/verify returned to My schedule. The tested accounts did not require an authenticator. The browser showed no setup form, verification input or status explaining the redirect. Separate Psychologist, Psychotherapist, and Psychiatrist sessions with no additional duties showed the same destination and absence of a verification prompt.",
+      "observed": "In separate signed-in synthetic Coach and Counselor sessions, opening either /mfa/setup or /mfa/verify returned to My schedule. The tested accounts did not require an authenticator. The browser showed no setup form, verification input or status explaining the redirect. Separate Psychologist, Psychotherapist, and Psychiatrist sessions with no additional duties showed the same destination and absence of a verification prompt. The verified Lifestyle medicine physician and Institutional counselor accounts also returned to My schedule without a new prompt.",
       "impact": "A person sent a generic identity link may see the schedule and wonder whether setup ran, the link expired or the account policy differs.",
       "suggested_next_action": "Confirm whether staff should share the generic links. Make the destination explain that no setup or verification is pending when direct links redirect, or guide the person to the policy-specific entry point.",
       "evidence": "manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths"
@@ -617,7 +617,7 @@
       "category": "Passkey identity refresh uses the word verify for two different actions",
       "status": "Observed · Solutions and design",
       "priority": "Low",
-      "observed": "Staff passkeys offered Sign out and verify again to the tested Coach and Counselor accounts, whose configured policy did not require MFA. Administrator and Coordinator examples show Verify MFA again. Native passkey registration succeeded for both professional accounts using their fresh sessions. This run pictured the sign-out control without pressing it. The tested Psychologist, Psychotherapist, and Psychiatrist accounts with no additional duties also offered the sign-out option and retained their individual training credentials.",
+      "observed": "Staff passkeys offered Sign out and verify again to the tested Coach and Counselor accounts, whose configured policy did not require MFA. Administrator and Coordinator examples show Verify MFA again. Native passkey registration succeeded for both professional accounts using their fresh sessions. This run pictured the sign-out control without pressing it. The tested Psychologist, Psychotherapist, and Psychiatrist accounts with no additional duties also offered the sign-out option and retained their individual training credentials. The verified Lifestyle medicine physician and Institutional counselor accounts showed the sign-out control. The verified Neurologist account used the in-session MFA recheck.",
       "impact": "The two labels can imply the same authenticator step even though one explicitly ends the current session.",
       "suggested_next_action": "Consider naming the sign-in-again option for the action it performs, and mention that it ends the current session before a new sign-in. Decide how to explain this to staff without an authenticator prompt.",
       "evidence": "manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths"
@@ -667,10 +667,20 @@
       "category": "Authenticator requirements differ between professional accounts",
       "status": "Observed · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies. The separately tested Psychologist, Psychotherapist, and Psychiatrist accounts without additional duties also reached the schedule without an authenticator prompt.",
+      "observed": "The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies. The separately tested Psychologist, Psychotherapist, and Psychiatrist accounts without additional duties also reached the schedule without an authenticator prompt. The Neurologist account completed authenticator setup and a separate later challenge. The Lifestyle medicine physician and Institutional counselor accounts reached the same schedule without the prompt.",
       "impact": "People who land in the same workspace can need different sign-in instructions. A single professional onboarding checklist could send some readers down an unnecessary setup path or skip an authenticator step.",
       "suggested_next_action": "Make the account-specific setup expectation visible in onboarding. Keep the instructions for each verified specialty and staff assignment tied to its actual prompts.",
       "evidence": "manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths"
+    },
+    {
+      "id": "F-068",
+      "category": "Supplementary screenshot appeared next to an unrelated step",
+      "status": "Corrected in the Institutional counselor guide · Documentation",
+      "priority": "Medium",
+      "observed": "In the first rendered Institutional counselor setup-link guide, an IHC Today screenshot appeared beside the instruction to open the generic authenticator link. The link actually returned to My schedule. IHC Today was verified in a separate navigation.",
+      "impact": "The position of the screenshot could suggest that the setup link opens the institutional calendar.",
+      "suggested_next_action": "Keep supplementary verification captures outside the walkthrough steps unless their image describes the action or outcome shown. Check other decks that reuse a small image set.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths"
     }
   ]
 }

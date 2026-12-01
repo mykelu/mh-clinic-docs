@@ -8029,6 +8029,234 @@
         "variant": "review"
       },
       "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b7cac7b918caf199324a",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review staff passkeys and the sign-in-again option",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "eec098757ed35f1b56f4",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6deec889db9ab8b2e168",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Check where the generic authenticator setup link leads",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fd40bc7f3544f1194502",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Check where the generic authenticator verification link leads",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9c5bf49b10eb742fe584",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review staff passkeys and the sign-in-again option",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "db4c839355fcb0b77b10",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a staff passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c246cd7ab4407e775a2c",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Check where the generic authenticator setup link leads",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3b665697ba6d2607209c",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Check where the generic authenticator verification link leads",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0fa9fccd4683559639cc",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up an authenticator for Neurologist",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "75cfa92339fd631c9367",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review Staff passkeys for Neurologist",
+        "variant": "review"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c83ae340a6105a4719ad",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Reverify identity before managing Neurologist passkeys",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "77c220e3cab689344f06",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a virtual training passkey for Neurologist",
+        "variant": "action"
+      },
+      "reason": "Exact verified specialty and role, native web controls and actual result. The later inline password challenge is a separate task."
     }
   ]
 }

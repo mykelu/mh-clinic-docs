@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,055 / 1,765 checked task paths (59.8%)**, 4,518 reviewed images and 710 pending Clinic candidates. Use the [1,055-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,068 / 1,766 checked task paths (60.5%)**, 4,559 reviewed images and 698 pending Clinic candidates. Use the [1,068-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -85,6 +85,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-065](#f-065) | Passkey registration confirmation does not explain Case manager verification | Open verification gap · Engineering and Solutions | Medium |
 | [F-066](#f-066) | Generated summary can read awkwardly for action titles | Observed · Engineering and documentation | Low |
 | [F-067](#f-067) | Authenticator requirements differ between professional accounts | Observed · Solutions and documentation | Medium |
+| [F-068](#f-068) | Supplementary screenshot appeared next to an unrelated step | Corrected in the Institutional counselor guide · Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -308,7 +309,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 710 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 698 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -812,7 +813,7 @@ Suggested next action. Check each newly documented role in the screenshot galler
 
 **Generic authenticator links return to the schedule without explanation** · Observed · Engineering and Solutions. Suggested priority Medium.
 
-Observed. In separate signed-in synthetic Coach and Counselor sessions, opening either /mfa/setup or /mfa/verify returned to My schedule. The tested accounts did not require an authenticator. The browser showed no setup form, verification input or status explaining the redirect. Separate Psychologist, Psychotherapist, and Psychiatrist sessions with no additional duties showed the same destination and absence of a verification prompt.
+Observed. In separate signed-in synthetic Coach and Counselor sessions, opening either /mfa/setup or /mfa/verify returned to My schedule. The tested accounts did not require an authenticator. The browser showed no setup form, verification input or status explaining the redirect. Separate Psychologist, Psychotherapist, and Psychiatrist sessions with no additional duties showed the same destination and absence of a verification prompt. The verified Lifestyle medicine physician and Institutional counselor accounts also returned to My schedule without a new prompt.
 
 Reader or process impact. A person sent a generic identity link may see the schedule and wonder whether setup ran, the link expired or the account policy differs.
 
@@ -824,7 +825,7 @@ Suggested next action. Confirm whether staff should share the generic links. Mak
 
 **Passkey identity refresh uses the word verify for two different actions** · Observed · Solutions and design. Suggested priority Low.
 
-Observed. Staff passkeys offered Sign out and verify again to the tested Coach and Counselor accounts, whose configured policy did not require MFA. Administrator and Coordinator examples show Verify MFA again. Native passkey registration succeeded for both professional accounts using their fresh sessions. This run pictured the sign-out control without pressing it. The tested Psychologist, Psychotherapist, and Psychiatrist accounts with no additional duties also offered the sign-out option and retained their individual training credentials.
+Observed. Staff passkeys offered Sign out and verify again to the tested Coach and Counselor accounts, whose configured policy did not require MFA. Administrator and Coordinator examples show Verify MFA again. Native passkey registration succeeded for both professional accounts using their fresh sessions. This run pictured the sign-out control without pressing it. The tested Psychologist, Psychotherapist, and Psychiatrist accounts with no additional duties also offered the sign-out option and retained their individual training credentials. The verified Lifestyle medicine physician and Institutional counselor accounts showed the sign-out control. The verified Neurologist account used the in-session MFA recheck.
 
 Reader or process impact. The two labels can imply the same authenticator step even though one explicitly ends the current session.
 
@@ -884,13 +885,25 @@ Suggested next action. During the library-wide review, use a complete outcome se
 
 **Authenticator requirements differ between professional accounts** · Observed · Solutions and documentation. Suggested priority Medium.
 
-Observed. The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies. The separately tested Psychologist, Psychotherapist, and Psychiatrist accounts without additional duties also reached the schedule without an authenticator prompt.
+Observed. The verified Medical acupuncturist and Registered nutritionist-dietitian examples enrolled an authenticator and used it during a later password sign-in before reaching My schedule. The checked Coach and Counselor examples reached the same workspace without an authenticator prompt. Staff passkeys also offered different recheck controls for these policies. The separately tested Psychologist, Psychotherapist, and Psychiatrist accounts without additional duties also reached the schedule without an authenticator prompt. The Neurologist account completed authenticator setup and a separate later challenge. The Lifestyle medicine physician and Institutional counselor accounts reached the same schedule without the prompt.
 
 Reader or process impact. People who land in the same workspace can need different sign-in instructions. A single professional onboarding checklist could send some readers down an unnecessary setup path or skip an authenticator step.
 
 Suggested next action. Make the account-specific setup expectation visible in onboarding. Keep the instructions for each verified specialty and staff assignment tied to its actual prompts.
 
 [Evidence](manuals/01-getting-started-and-mfa.md#checked-medical-acupuncturist-and-dietitian-identity-paths).
+
+### F-068
+
+**Supplementary screenshot appeared next to an unrelated step** · Corrected in the Institutional counselor guide · Documentation. Suggested priority Medium.
+
+Observed. In the first rendered Institutional counselor setup-link guide, an IHC Today screenshot appeared beside the instruction to open the generic authenticator link. The link actually returned to My schedule. IHC Today was verified in a separate navigation.
+
+Reader or process impact. The position of the screenshot could suggest that the setup link opens the institutional calendar.
+
+Suggested next action. Keep supplementary verification captures outside the walkthrough steps unless their image describes the action or outcome shown. Check other decks that reuse a small image set.
+
+[Evidence](manuals/01-getting-started-and-mfa.md#checked-neurologist-lifestyle-medicine-and-institutional-counselor-identity-paths).
 
 ## 4. Record findings during every remaining walkthrough
 

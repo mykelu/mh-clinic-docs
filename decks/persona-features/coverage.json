@@ -24265,6 +24265,305 @@
     "exported": true
   },
   {
+    "plan_key": "cba17194c5ae30ed27a2",
+    "id": "MHD-DCK-1059",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review staff passkeys and the sign-in-again option",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1059-lifestyle-medicine-physician-review-staff-passkeys-and-the-sign-in-again-option.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "61796f92f3b735fd8178",
+    "id": "MHD-DCK-1060",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a staff passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1060-lifestyle-medicine-physician-add-a-staff-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "770467f4c5968cadec31",
+    "id": "MHD-DCK-1061",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Check where the generic authenticator setup link leads",
+    "route": "/mfa/setup",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/1061-lifestyle-medicine-physician-check-where-the-generic-authenticator-setup-link-leads.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "545fcbe0fc7dfe2437cb",
+    "id": "MHD-DCK-1062",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Check where the generic authenticator verification link leads",
+    "route": "/mfa/verify",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/1062-lifestyle-medicine-physician-check-where-the-generic-authenticator-verification-link-leads.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "611680a7e775523f1055",
+    "id": "MHD-DCK-1063",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review staff passkeys and the sign-in-again option",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1063-ihc-professional-review-staff-passkeys-and-the-sign-in-again-option.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c44aad48b34633084c57",
+    "id": "MHD-DCK-1064",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a staff passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1064-ihc-professional-add-a-staff-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "127e8036e3f70f625d10",
+    "id": "MHD-DCK-1065",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Check where the generic authenticator setup link leads",
+    "route": "/mfa/setup",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/1065-ihc-professional-check-where-the-generic-authenticator-setup-link-leads.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d6066960db2582579675",
+    "id": "MHD-DCK-1066",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Check where the generic authenticator verification link leads",
+    "route": "/mfa/verify",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 1,
+    "file": "decks/persona-features/1066-ihc-professional-check-where-the-generic-authenticator-verification-link-leads.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "766181f0a7f54bbf9266",
+    "id": "MHD-DCK-1067",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Set up an authenticator for Neurologist",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1067-neurologist-set-up-an-authenticator-for-neurologist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1ab1e69e414613a0195e",
+    "id": "MHD-DCK-1068",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Verify a later Neurologist password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1068-neurologist-verify-a-later-neurologist-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dcd8000ccb638fb44ed9",
+    "id": "MHD-DCK-1069",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review Staff passkeys for Neurologist",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1069-neurologist-review-staff-passkeys-for-neurologist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "47a37baa9a2a4f98f15f",
+    "id": "MHD-DCK-1070",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Reverify identity before managing Neurologist passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1070-neurologist-reverify-identity-before-managing-neurologist-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1ae7567840ba81267381",
+    "id": "MHD-DCK-1071",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a virtual training passkey for Neurologist",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1071-neurologist-add-a-virtual-training-passkey-for-neurologist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -28498,210 +28797,6 @@
     "area": "Clinic operations",
     "feature": "Psychoeducation Library & Self-Reading Hub",
     "route": "/learn",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9c5bf49b10eb742fe584",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "75cfa92339fd631c9367",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "db4c839355fcb0b77b10",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "77c220e3cab689344f06",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c246cd7ab4407e775a2c",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0fa9fccd4683559639cc",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3b665697ba6d2607209c",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c83ae340a6105a4719ad",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -41289,108 +41384,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b7cac7b918caf199324a",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "eec098757ed35f1b56f4",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6deec889db9ab8b2e168",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fd40bc7f3544f1194502",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

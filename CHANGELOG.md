@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Neurologist, Lifestyle medicine, and Institutional counselor identity
+
+- Added 13 short guides and 41 reviewed images for native sign-in, passkey review and registration, and the tested authenticator paths.
+- Expanded three findings with role-specific proof, corrected a misplaced supplementary image, and separated the later Neurologist sign-in challenge. Coverage is 1,068 of 1,766 paths, with 698 pending.
+
 ## 2 December 2026: Psychologist, Psychotherapist, and Psychiatrist identity
 
 - Added twelve guides and 27 independently reviewed role captures. Generic authenticator links returned to the schedule for the tested accounts. Each role registered and retained its own virtual training passkey.
