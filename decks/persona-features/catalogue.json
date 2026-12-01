@@ -59700,6 +59700,1006 @@
         "Saved.",
         "Note body hidden. Request access from the note author."
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1145",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1146",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1147",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1148",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1149",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1150",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1151",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1152",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1153",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1154",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1155",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1156",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1157",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1158",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1159",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1160",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1161",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1162",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1163",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1164",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1165",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1166",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1167",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1168",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1169",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1170",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1171",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1172",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients",
+      "feature": "Check an empty assigned-client directory",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Read how clients are listed",
+        "Check the empty directory"
+      ],
+      "steps": [
+        "Choose Assigned clients from the professional workspace menu. The page is titled Client clinical history.",
+        "Read the listing criteria. Current care assignments and eligible historical appointments can supply client entries.",
+        "Check for client entries. Reload once to confirm No assigned client relationships yet."
+      ],
+      "result": "The directory stayed empty after reload. It showed No assigned client relationships yet. in the tested account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no current or eligible historical client relationships in this test.",
+      "ui_labels": [
+        "Assigned clients",
+        "Client clinical history",
+        "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1173",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/risk-alerts",
+      "feature": "Check an unavailable assessment risk alert worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk alerts",
+        "Read the access requirements",
+        "Check the guidance and reload"
+      ],
+      "steps": [
+        "Choose Risk alerts in the professional workspace. The page is titled Assessment risk alerts.",
+        "Read the requirements shown for current designation, qualification, brand authority and verified MFA.",
+        "The page offers Verify MFA. In this training case reloading the same session left the access message in place."
+      ],
+      "result": "The alert list was unavailable in the tested session. The same access requirements returned after reload and no alert details were shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the synthetic signed-in role shown here. The workspace checks current designation, qualification, brand authority and verified MFA before listing alerts.",
+      "ui_labels": [
+        "Risk alerts",
+        "Assessment risk alerts",
+        "Verify MFA"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-worklist-review-1174",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/safety-followup",
+      "feature": "Review an empty disclosure and follow-up worklist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical follow-up",
+        "Read the worklist scope",
+        "Refresh and check the list"
+      ],
+      "steps": [
+        "Choose Clinical follow-up in the professional menu. The page is titled Disclosure and follow-up worklist.",
+        "Read the scope text about authorized episode metadata. The clinical narrative stays in the client history.",
+        "Select Refresh worklist. Check the No authorized disclosure follow-up records. message."
+      ],
+      "result": "The worklist was empty on opening and after Refresh worklist. No individual episode was opened in this walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the signed-in professional workspace. The synthetic account has no authorized disclosure follow-up records.",
+      "ui_labels": [
+        "Clinical follow-up",
+        "Disclosure and follow-up worklist",
+        "Refresh worklist",
+        "No authorized disclosure follow-up records."
+      ]
     }
   ],
   "revised": "2 December 2026"

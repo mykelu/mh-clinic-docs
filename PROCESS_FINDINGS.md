@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,141 / 1,785 checked task paths (63.9%)**, 4,970 reviewed images and 644 pending Clinic candidates. Use the [1,141-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,171 / 1,785 checked task paths (65.6%)**, 5,140 reviewed images and 614 pending Clinic candidates. Use the [1,171-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -105,6 +105,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-085](#f-085) | The requester gets a generic Saved message after requesting note access | Observed · Design and Solutions | Low |
 | [F-086](#f-086) | A disallowed note access expiry produces a generic note-details message | Observed · Engineering and Design | Medium |
 | [F-087](#f-087) | The requester sees the same hidden-note copy across different request states | Observed · Solutions and Design | Low |
+| [F-088](#f-088) | Risk alerts gives the same access checklist for the tested unavailable scopes | Observed · Solutions and Design | Medium |
+| [F-089](#f-089) | Two professional menu entries use different wording from the opened pages | Observed · Design and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -328,7 +330,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 644 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 614 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1151,6 +1153,30 @@ Reader or process impact. The requester cannot tell from the note entry whether 
 Suggested next action. Consider showing the requester the status of their own request or grant while preserving the private note body and clinician details.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions).
+
+### F-088
+
+**Risk alerts gives the same access checklist for the tested unavailable scopes** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. All ten exact synthetic accounts could open Assessment risk alerts from the menu. Their alert lists stayed unavailable after reload. The page showed the same checklist for designation, qualification, brand authority and verified MFA, with Verify MFA as a visible action.
+
+Reader or process impact. The clinician can see the general requirements and still be unsure which condition to review or whom to contact.
+
+Suggested next action. Provide a scope-appropriate eligibility or support hint for the signed-in account. Preserve the existing confidentiality of alerts and other roles.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states).
+
+### F-089
+
+**Two professional menu entries use different wording from the opened pages** · Observed · Design and Documentation. Suggested priority Low.
+
+Observed. Assigned clients opened Client clinical history. Clinical follow-up opened Disclosure and follow-up worklist. The same text differences were visible across all ten tested roles.
+
+Reader or process impact. Users searching by the page title may overlook the corresponding menu entry.
+
+Suggested next action. Use consistent menu and page labels where practical or show both labels together in navigation help.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states).
 
 ## 4. Record findings during every remaining walkthrough
 

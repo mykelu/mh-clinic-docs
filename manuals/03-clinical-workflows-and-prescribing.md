@@ -162,6 +162,49 @@ Four specialty training roles opened Reviews and drafts for their assigned visit
 - Neurologist · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
 - Lifestyle medicine physician · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md)
 
+### Checked professional worklist states
+
+GCP checked three workspaces for ten exact synthetic roles. The assigned-client directory and disclosure worklist stayed empty. Risk alerts opened and displayed the access checklist without loading alert records. The verification covered these empty and unavailable states. [Empty assigned-client list](../assets/screenshots/short-guides/professional-worklist-review-guides-psychologist-clients-reloaded-2026-12-02.png) · [Risk access checklist](../assets/screenshots/short-guides/professional-worklist-review-guides-psychologist-risk-scope-message-2026-12-02.png) · [Empty follow-up worklist](../assets/screenshots/short-guides/professional-worklist-review-guides-psychologist-followup-reloaded-2026-12-02.png).
+
+#### Client clinical history
+
+- Psychologist · [Check an empty assigned-client directory](../decks/persona-features/1145-psychologist-check-an-empty-assigned-client-directory.md)
+- Psychotherapist · [Check an empty assigned-client directory](../decks/persona-features/1148-psychotherapist-check-an-empty-assigned-client-directory.md)
+- Psychiatrist · [Check an empty assigned-client directory](../decks/persona-features/1151-psychiatrist-check-an-empty-assigned-client-directory.md)
+- Counselor · [Check an empty assigned-client directory](../decks/persona-features/1154-counselor-check-an-empty-assigned-client-directory.md)
+- Coach · [Check an empty assigned-client directory](../decks/persona-features/1157-coach-check-an-empty-assigned-client-directory.md)
+- Institutional counselor · [Check an empty assigned-client directory](../decks/persona-features/1160-ihc-professional-check-an-empty-assigned-client-directory.md)
+- Medical acupuncturist · [Check an empty assigned-client directory](../decks/persona-features/1163-acupuncturist-check-an-empty-assigned-client-directory.md)
+- Registered nutritionist-dietitian · [Check an empty assigned-client directory](../decks/persona-features/1166-dietitian-check-an-empty-assigned-client-directory.md)
+- Neurologist · [Check an empty assigned-client directory](../decks/persona-features/1169-neurologist-check-an-empty-assigned-client-directory.md)
+- Lifestyle medicine physician · [Check an empty assigned-client directory](../decks/persona-features/1172-lifestyle-medicine-physician-check-an-empty-assigned-client-directory.md)
+
+#### Assessment risk alerts
+
+- Psychologist · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1146-psychologist-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Psychotherapist · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1149-psychotherapist-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Psychiatrist · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1152-psychiatrist-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Counselor · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1155-counselor-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Coach · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1158-coach-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Institutional counselor · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1161-ihc-professional-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Medical acupuncturist · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1164-acupuncturist-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Registered nutritionist-dietitian · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1167-dietitian-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Neurologist · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1170-neurologist-check-an-unavailable-assessment-risk-alert-worklist.md)
+- Lifestyle medicine physician · [Check an unavailable assessment risk alert worklist](../decks/persona-features/1173-lifestyle-medicine-physician-check-an-unavailable-assessment-risk-alert-worklist.md)
+
+#### Disclosure and follow-up worklist
+
+- Psychologist · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1147-psychologist-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Psychotherapist · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1150-psychotherapist-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Psychiatrist · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1153-psychiatrist-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Counselor · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1156-counselor-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Coach · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1159-coach-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Institutional counselor · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1162-ihc-professional-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Medical acupuncturist · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1165-acupuncturist-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Registered nutritionist-dietitian · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1168-dietitian-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Neurologist · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1171-neurologist-review-an-empty-disclosure-and-follow-up-worklist.md)
+- Lifestyle medicine physician · [Review an empty disclosure and follow-up worklist](../decks/persona-features/1174-lifestyle-medicine-physician-review-an-empty-disclosure-and-follow-up-worklist.md)
+
 ### Checked empty note access requests
 
 The 10 tested professional roles opened Note access requests. The page identifies the note author and designated clinical approver as the permitted reviewers. Approved access is read-only and expires. The empty queue remained empty after reload. Approval and denial of an actual request require separate verification. [Reviewer and expiry rules](../assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-read-only-expiring-scope-2026-12-02.png) · [Empty queue](../assets/screenshots/short-guides/professional-note-access-empty-guides-psychologist-empty-queue-reloaded-2026-12-02.png).

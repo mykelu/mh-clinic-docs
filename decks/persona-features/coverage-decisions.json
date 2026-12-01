@@ -9283,6 +9283,576 @@
         "variant": "review"
       },
       "reason": "The exact native role verified an empty review queue and the same result after reload. Populated author and designated-approver actions require separate cases."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cb8378ad79a4a31db499",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e58786aa00dc9eeefef5",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9bfdfba15db8f529080f",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a03f6469d26b0d3f45f0",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "346ba3a3536b5707d18a",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "95ccea48d667e3d78a22",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e5f479c95e25e3ab2b51",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "215f09af4306c85384ad",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "70ccee91c9c03d700653",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6dd9bb3aa1b23081ac6f",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5bbabc189786433d021b",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9a8673f6e28e17f59be",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ce66419fb30eb6dcfef",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f5cf3eb6c61b67e72c16",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "84d198621356b0483968",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "084b3e1f3e1192b92b1e",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cac945a331e497c93b99",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6a32487f3fe98cf350ba",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "13f393719dfc4d4fe348",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "63faa1a9d24e156c9957",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "44de4a7ec9624853bd43",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1814837c9d559b449b07",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bdf9d156eba3f2146d9d",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "afe76c3f91d3a1241d44",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c40d8b462181641361f2",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e1adc7cb899c808b77e3",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e2282d4ac80fb00d8650",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "14c632f8f2d72d912c0b",
+          "route": "/professional/clients",
+          "feature": "Client clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check an empty assigned-client directory",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "704628b927a5ea0fe294",
+          "route": "/professional/risk-alerts",
+          "feature": "Assessment risk alerts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/risk-alerts",
+        "feature": "Check an unavailable assessment risk alert worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "43a81bb5535851baf640",
+          "route": "/professional/safety-followup",
+          "feature": "Disclosure and follow-up worklist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/safety-followup",
+        "feature": "Review an empty disclosure and follow-up worklist",
+        "variant": "review"
+      },
+      "reason": "The reviewed role proof is scoped to this empty or unavailable native worklist after reload. Populated work remains a separate variation."
     }
   ]
 }

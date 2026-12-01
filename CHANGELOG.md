@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Professional worklist states
+
+- Added 30 role-specific guides and 170 reviewed synthetic captures. The guides cover the empty assigned-client list, the empty disclosure follow-up worklist and the unavailable risk alert state.
+- Coverage is 1,171 of 1,785 checked paths, with 614 pending.
+
 ## 2 December 2026: Note access request decisions
 
 - Added seven role-specific guides and 20 reviewed synthetic screenshots for requesting, approval, denial, expiry validation and requester outcomes. All seven observed cases add tracked workflow variations.

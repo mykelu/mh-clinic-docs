@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 644 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 614 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -871,6 +871,26 @@
       "impact": "The requester cannot tell from the note entry whether the last request was declined or a prior grant expired.",
       "suggested_next_action": "Consider showing the requester the status of their own request or grant while preserving the private note body and clinician details.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions"
+    },
+    {
+      "id": "F-088",
+      "category": "Risk alerts gives the same access checklist for the tested unavailable scopes",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "All ten exact synthetic accounts could open Assessment risk alerts from the menu. Their alert lists stayed unavailable after reload. The page showed the same checklist for designation, qualification, brand authority and verified MFA, with Verify MFA as a visible action.",
+      "impact": "The clinician can see the general requirements and still be unsure which condition to review or whom to contact.",
+      "suggested_next_action": "Provide a scope-appropriate eligibility or support hint for the signed-in account. Preserve the existing confidentiality of alerts and other roles.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states"
+    },
+    {
+      "id": "F-089",
+      "category": "Two professional menu entries use different wording from the opened pages",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "Assigned clients opened Client clinical history. Clinical follow-up opened Disclosure and follow-up worklist. The same text differences were visible across all ten tested roles.",
+      "impact": "Users searching by the page title may overlook the corresponding menu entry.",
+      "suggested_next_action": "Use consistent menu and page labels where practical or show both labels together in navigation help.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-professional-worklist-states"
     }
   ]
 }
