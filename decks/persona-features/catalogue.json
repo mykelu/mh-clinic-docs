@@ -59472,6 +59472,234 @@
         "My schedule",
         "No pending requests are available to you."
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1138",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Request read-only access to a colleague’s note",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the note entry",
+        "Enter the reason for access",
+        "Send and check the request"
+      ],
+      "steps": [
+        "Find the colleague’s note in Client clinical history. Check that the body is hidden.",
+        "Enter the legitimate care reason in Reason to request access. Use a fictional reason when rehearsing.",
+        "Select Request access. Check the Saved. message. In this walkthrough the request is pending and the note stays hidden."
+      ],
+      "result": "The test confirmed a pending request for the author. The requester saw Saved. and the note body stayed hidden until the author made a decision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned synthetic client history. A note authored by another professional is listed with its body hidden.",
+      "ui_labels": [
+        "Client clinical history",
+        "Reason to request access",
+        "Request access",
+        "Saved."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1139",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Approve a note access request with an expiry",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the pending request",
+        "Choose an expiry in local time",
+        "Approve read-only access"
+      ],
+      "steps": [
+        "Open Note access requests. Read the requester’s reason on the matching case.",
+        "Set Access expires (your local time). Choose a time more than one hour and no more than 30 days from now.",
+        "Select Approve read-only access. Check Access decision recorded. and confirm the processed request leaves the queue."
+      ],
+      "result": "The test recorded read-only access to the exact note with a future expiry and removed the processed request from the pending list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Note access requests as the author of the assigned synthetic note. The request is pending.",
+      "ui_labels": [
+        "Note access requests",
+        "Access expires (your local time)",
+        "Approve read-only access",
+        "Access decision recorded."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1140",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Deny a pending note access request",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Match the pending request",
+        "Choose Deny access",
+        "Check that the decision was recorded"
+      ],
+      "steps": [
+        "Read the requester’s reason and confirm you are reviewing the intended case.",
+        "Leave the expiry field blank and select Deny access for this request.",
+        "Check Access decision recorded. In this example the final pending request disappears from the author’s queue."
+      ],
+      "result": "The test recorded a denial without an expiry. This decision granted no read-only access to the requester.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Note access requests as the author of the assigned synthetic note. This example follows a separate pending request.",
+      "ui_labels": [
+        "Deny access",
+        "Access decision recorded."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1141",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Correct an expiry that falls outside the note access approval window",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the pending request",
+        "Read the rejected expiry message",
+        "Enter an allowed time and approve"
+      ],
+      "steps": [
+        "Open Note access requests and choose the matching pending request.",
+        "For the training case, a future time about 30 minutes away produced Check the note details and try again. The request stayed pending.",
+        "Correct Access expires (your local time) to an allowed time and select Approve read-only access. Check the recorded decision."
+      ],
+      "result": "The too-short expiry left the request pending. After correcting it to about two hours in the future, approval succeeded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a pending synthetic access request as its note author. The approval window is more than one hour and no more than 30 days from now.",
+      "ui_labels": [
+        "Note access requests",
+        "Access expires (your local time)",
+        "Approve read-only access",
+        "Check the note details and try again."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1142",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Read a colleague’s note after access is approved",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to the assigned client history",
+        "Open the note with an active grant",
+        "Read the note in the existing scope"
+      ],
+      "steps": [
+        "Return to the same assigned client’s Clinical history after the author records approval.",
+        "Find the colleague’s note again. The body is now available during the approved access window.",
+        "Read within the permitted scope. The training requester has a read-only view."
+      ],
+      "result": "The synthetic note body appeared during the valid grant. The requester’s view had no editing controls for this note.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The note author granted this synthetic Psychologist read-only access with an expiry. Open the same assigned client history.",
+      "ui_labels": [
+        "Clinical history"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1143",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Recognize a colleague’s note after read-only access expires",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the previously granted note",
+        "Return after expiry",
+        "Read the current access message"
+      ],
+      "steps": [
+        "Review the same fictional note while the read-only grant is still active.",
+        "Return to the same assigned client history after the grant expires.",
+        "Check the note entry. It displays Note body hidden. Request access from the note author."
+      ],
+      "result": "The note body was visible before expiry and hidden after expiry in the same requester role.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The note initially has an approved synthetic grant. This QA example simulates the elapsed expiry on that exact grant.",
+      "ui_labels": [
+        "Note body hidden. Request access from the note author."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "note-access-decisions-1144",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check a colleague’s note after an access request is denied",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the note you requested",
+        "Reload the client history",
+        "Check whether the note body is available"
+      ],
+      "steps": [
+        "Find the synthetic note you previously requested. The request confirmation said Saved.",
+        "Return to the same assigned client history after the author makes the decision.",
+        "Check the note entry. The body stays hidden in this denied case."
+      ],
+      "result": "No note body became available after denial. The requester’s message was the same generic hidden-note message shown before the request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The note author denied this separate synthetic request. Return to the same assigned client history.",
+      "ui_labels": [
+        "Saved.",
+        "Note body hidden. Request access from the note author."
+      ]
     }
   ],
   "revised": "2 December 2026"

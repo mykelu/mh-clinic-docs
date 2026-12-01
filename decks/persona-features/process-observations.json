@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1134 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1141 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15877,6 +15877,104 @@
       "walkthrough_steps": "In the professional workspace menu, choose Note access requests. | Read the scope text. The note author or a designated clinical approver can decide requests for the brand. Approved access is read-only and expires. | Check the queue for requests available to your account. If it is empty, reload once to confirm the message.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1137-lifestyle-medicine-physician-check-an-empty-note-access-request-queue.md"
+    },
+    {
+      "key": "note-access-decisions-1138",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Request read-only access to a colleague’s note",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Open the assigned synthetic client history. A note authored by another professional is listed with its body hidden.",
+      "checked_expected_result": "The test confirmed a pending request for the author. The requester saw Saved. and the note body stayed hidden until the author made a decision.",
+      "walkthrough_steps": "Find the colleague’s note in Client clinical history. Check that the body is hidden. | Enter the legitimate care reason in Reason to request access. Use a fictional reason when rehearsing. | Select Request access. Check the Saved. message. In this walkthrough the request is pending and the note stays hidden.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1138-psychologist-request-read-only-access-to-a-colleague-s-note.md"
+    },
+    {
+      "key": "note-access-decisions-1139",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Approve a note access request with an expiry",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Note access requests as the author of the assigned synthetic note. The request is pending.",
+      "checked_expected_result": "The test recorded read-only access to the exact note with a future expiry and removed the processed request from the pending list.",
+      "walkthrough_steps": "Open Note access requests. Read the requester’s reason on the matching case. | Set Access expires (your local time). Choose a time more than one hour and no more than 30 days from now. | Select Approve read-only access. Check Access decision recorded. and confirm the processed request leaves the queue.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1139-psychotherapist-approve-a-note-access-request-with-an-expiry.md"
+    },
+    {
+      "key": "note-access-decisions-1140",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Deny a pending note access request",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Note access requests as the author of the assigned synthetic note. This example follows a separate pending request.",
+      "checked_expected_result": "The test recorded a denial without an expiry. This decision granted no read-only access to the requester.",
+      "walkthrough_steps": "Read the requester’s reason and confirm you are reviewing the intended case. | Leave the expiry field blank and select Deny access for this request. | Check Access decision recorded. In this example the final pending request disappears from the author’s queue.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1140-psychotherapist-deny-a-pending-note-access-request.md"
+    },
+    {
+      "key": "note-access-decisions-1141",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/note-access",
+      "feature": "Correct an expiry that falls outside the note access approval window",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use a pending synthetic access request as its note author. The approval window is more than one hour and no more than 30 days from now.",
+      "checked_expected_result": "The too-short expiry left the request pending. After correcting it to about two hours in the future, approval succeeded.",
+      "walkthrough_steps": "Open Note access requests and choose the matching pending request. | For the training case, a future time about 30 minutes away produced Check the note details and try again. The request stayed pending. | Correct Access expires (your local time) to an allowed time and select Approve read-only access. Check the recorded decision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1141-psychotherapist-correct-an-expiry-that-falls-outside-the-note-access-approval-window.md"
+    },
+    {
+      "key": "note-access-decisions-1142",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Read a colleague’s note after access is approved",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The note author granted this synthetic Psychologist read-only access with an expiry. Open the same assigned client history.",
+      "checked_expected_result": "The synthetic note body appeared during the valid grant. The requester’s view had no editing controls for this note.",
+      "walkthrough_steps": "Return to the same assigned client’s Clinical history after the author records approval. | Find the colleague’s note again. The body is now available during the approved access window. | Read within the permitted scope. The training requester has a read-only view.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1142-psychologist-read-a-colleague-s-note-after-access-is-approved.md"
+    },
+    {
+      "key": "note-access-decisions-1143",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Recognize a colleague’s note after read-only access expires",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The note initially has an approved synthetic grant. This QA example simulates the elapsed expiry on that exact grant.",
+      "checked_expected_result": "The note body was visible before expiry and hidden after expiry in the same requester role.",
+      "walkthrough_steps": "Review the same fictional note while the read-only grant is still active. | Return to the same assigned client history after the grant expires. | Check the note entry. It displays Note body hidden. Request access from the note author.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1143-psychologist-recognize-a-colleague-s-note-after-read-only-access-expires.md"
+    },
+    {
+      "key": "note-access-decisions-1144",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check a colleague’s note after an access request is denied",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The note author denied this separate synthetic request. Return to the same assigned client history.",
+      "checked_expected_result": "No note body became available after denial. The requester’s message was the same generic hidden-note message shown before the request.",
+      "walkthrough_steps": "Find the synthetic note you previously requested. The request confirmation said Saved. | Return to the same assigned client history after the author makes the decision. | Check the note entry. The body stays hidden in this denied case.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1144-psychologist-check-a-colleague-s-note-after-an-access-request-is-denied.md"
     }
   ]
 }

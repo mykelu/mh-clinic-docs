@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Note access request decisions
+
+- Added seven role-specific guides and 20 reviewed synthetic screenshots for requesting, approval, denial, expiry validation and requester outcomes. All seven observed cases add tracked workflow variations.
+- Coverage is 1,141 of 1,785 checked paths, with 644 pending.
+
 ## 2 December 2026: Note access request queue
 
 - Added 10 role-specific guides and 60 reviewed synthetic screenshots of the empty request queue, its reviewer and expiry rules, and the reload outcome.

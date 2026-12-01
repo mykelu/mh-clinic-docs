@@ -841,6 +841,36 @@
       "impact": "The clinician has no indication that signing requires MFA or how to reach the supported verification flow.",
       "suggested_next_action": "Show the signing MFA requirement before submission and provide the supported enrollment or verification path for that session. Keep role and care checks in place.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal"
+    },
+    {
+      "id": "F-085",
+      "category": "The requester gets a generic Saved message after requesting note access",
+      "status": "Observed · Design and Solutions",
+      "priority": "Low",
+      "observed": "The two synthetic note-access requests returned Saved. The requester’s note body stayed hidden while each request was pending.",
+      "impact": "The requester may be unsure whether a request was submitted or note access was granted.",
+      "suggested_next_action": "Show that the request was submitted and is pending the author or authorized approver’s decision.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions"
+    },
+    {
+      "id": "F-086",
+      "category": "A disallowed note access expiry produces a generic note-details message",
+      "status": "Observed · Engineering and Design",
+      "priority": "Medium",
+      "observed": "The expiry field accepted a time about 30 minutes in the future and enabled approval. The server kept the request pending. The form displayed Check the note details and try again. Correcting the expiry to about two hours allowed approval.",
+      "impact": "The reviewer may reread the note or request instead of correcting the time field.",
+      "suggested_next_action": "Validate the selected expiry against the range already shown. Identify the expiry field in the feedback when the time falls outside that range.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions"
+    },
+    {
+      "id": "F-087",
+      "category": "The requester sees the same hidden-note copy across different request states",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "The requesting Psychologist saw Note body hidden. Request access from the note author. before requesting access, after the separate denial, and after the approved grant expired.",
+      "impact": "The requester cannot tell from the note entry whether the last request was declined or a prior grant expired.",
+      "suggested_next_action": "Consider showing the requester the status of their own request or grant while preserving the private note body and clinician details.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions"
     }
   ]
 }

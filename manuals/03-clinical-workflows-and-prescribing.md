@@ -177,6 +177,18 @@ The 10 tested professional roles opened Note access requests. The page identifie
 - Neurologist · [Check an empty note access request queue](../decks/persona-features/1136-neurologist-check-an-empty-note-access-request-queue.md)
 - Lifestyle medicine physician · [Check an empty note access request queue](../decks/persona-features/1137-lifestyle-medicine-physician-check-an-empty-note-access-request-queue.md)
 
+#### Checked note access request decisions
+
+The tested Psychologist requested access to two private synthetic notes. The images use the fixture display name Synthetic Supervisor for this requester. The note author, a Psychotherapist, approved one with an expiry and denied the other. The approved body was read-only and became hidden when the test grant expired. A too-short expiry was rejected and its request stayed pending until corrected. [Decision receipt](../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approval-recorded-2026-12-02.png) · [Rejected expiry](../assets/screenshots/short-guides/psychotherapist-note-access-decisions-short-expiry-rejected-2026-12-02.png) · [Expired access](../assets/screenshots/short-guides/psychotherapist-note-access-decisions-expired-peer-note-hidden-2026-12-02.png).
+
+- Psychologist · [Request read-only access to a colleague’s note](../decks/persona-features/1138-psychologist-request-read-only-access-to-a-colleague-s-note.md)
+- Psychotherapist · [Approve a note access request with an expiry](../decks/persona-features/1139-psychotherapist-approve-a-note-access-request-with-an-expiry.md)
+- Psychotherapist · [Deny a pending note access request](../decks/persona-features/1140-psychotherapist-deny-a-pending-note-access-request.md)
+- Psychotherapist · [Correct an expiry that falls outside the note access approval window](../decks/persona-features/1141-psychotherapist-correct-an-expiry-that-falls-outside-the-note-access-approval-window.md)
+- Psychologist · [Read a colleague’s note after access is approved](../decks/persona-features/1142-psychologist-read-a-colleague-s-note-after-access-is-approved.md)
+- Psychologist · [Recognize a colleague’s note after read-only access expires](../decks/persona-features/1143-psychologist-recognize-a-colleague-s-note-after-read-only-access-expires.md)
+- Psychologist · [Check a colleague’s note after an access request is denied](../decks/persona-features/1144-psychologist-check-a-colleague-s-note-after-an-access-request-is-denied.md)
+
 ### Checked couples session chart and addenda
 
 The supervised synthetic Psychotherapist rehearsed a couples visit with two attending participants. The chart opened after both participants were within the authorized care scope. Signing required a recorded served outcome. After signing, each individual chart showed its own addendum. [Unavailable chart](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-no-secondary-care-2026-12-02.png) · [Served prerequisite](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-before-served-signing-prerequisite-2026-12-02.png) · [Signed revision](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-group-narrative-2026-12-02.png).

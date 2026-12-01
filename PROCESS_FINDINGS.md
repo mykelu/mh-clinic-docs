@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,134 / 1,778 checked task paths (63.8%)**, 4,950 reviewed images and 644 pending Clinic candidates. Use the [1,134-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,141 / 1,785 checked task paths (63.9%)**, 4,970 reviewed images and 644 pending Clinic candidates. Use the [1,141-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -102,6 +102,9 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-082](#f-082) | The specialty report opens a generic unavailable page | Observed · Solutions and Design | Low |
 | [F-083](#f-083) | The couples chart link appears before all roster care access is ready | Observed · Engineering and Solutions | Medium |
 | [F-084](#f-084) | Group signing gives a generic refusal when signing MFA is missing | Observed · Engineering and Solutions | Medium |
+| [F-085](#f-085) | The requester gets a generic Saved message after requesting note access | Observed · Design and Solutions | Low |
+| [F-086](#f-086) | A disallowed note access expiry produces a generic note-details message | Observed · Engineering and Design | Medium |
+| [F-087](#f-087) | The requester sees the same hidden-note copy across different request states | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -1112,6 +1115,42 @@ Reader or process impact. The clinician has no indication that signing requires 
 Suggested next action. Show the signing MFA requirement before submission and provide the supported enrollment or verification path for that session. Keep role and care checks in place.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal).
+
+### F-085
+
+**The requester gets a generic Saved message after requesting note access** · Observed · Design and Solutions. Suggested priority Low.
+
+Observed. The two synthetic note-access requests returned Saved. The requester’s note body stayed hidden while each request was pending.
+
+Reader or process impact. The requester may be unsure whether a request was submitted or note access was granted.
+
+Suggested next action. Show that the request was submitted and is pending the author or authorized approver’s decision.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions).
+
+### F-086
+
+**A disallowed note access expiry produces a generic note-details message** · Observed · Engineering and Design. Suggested priority Medium.
+
+Observed. The expiry field accepted a time about 30 minutes in the future and enabled approval. The server kept the request pending. The form displayed Check the note details and try again. Correcting the expiry to about two hours allowed approval.
+
+Reader or process impact. The reviewer may reread the note or request instead of correcting the time field.
+
+Suggested next action. Validate the selected expiry against the range already shown. Identify the expiry field in the feedback when the time falls outside that range.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions).
+
+### F-087
+
+**The requester sees the same hidden-note copy across different request states** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. The requesting Psychologist saw Note body hidden. Request access from the note author. before requesting access, after the separate denial, and after the approved grant expired.
+
+Reader or process impact. The requester cannot tell from the note entry whether the last request was declined or a prior grant expired.
+
+Suggested next action. Consider showing the requester the status of their own request or grant while preserving the private note body and clinician details.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-note-access-request-decisions).
 
 ## 4. Record findings during every remaining walkthrough
 

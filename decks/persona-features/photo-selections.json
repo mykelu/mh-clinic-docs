@@ -141494,5 +141494,591 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-body-hidden-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1e15b5858427e42cf2b53aa31c727dda8e969f054e651ce3805fac85cb43ec8",
+    "alt": "The colleague’s note body is hidden before requesting access.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 1
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-reason-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4a7450c147c321b0ee6ad341415ab8a3cbe779cc6d3263b224cf38030d6c3fc7",
+    "alt": "The requester enters a fictional authorized care reason.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 2
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2bfb1726bf6fc2d67b8d67004d58b01e1c17fcb0d80443d404cddab00d30b20b",
+    "alt": "Request access submits the completed reason.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 3
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "996f4a24045024c601f98b7ff57bf19b51afbd4dbbf7d4af8cb6e38b51ffbe2c",
+    "alt": "The requester sees the generic Saved. confirmation.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note",
+      "Read a colleague’s note after access is approved"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 0,
+      "Read a colleague’s note after access is approved": 1
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "result"
+      ],
+      "Read a colleague’s note after access is approved": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denied-peer-request-reason-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e42e755144c88e7ec5dfd26d398b77280a1a53ce198e7ee2a69ba1ae4fd21596",
+    "alt": "A separate synthetic case used the same request form.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 0
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denied-peer-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2bfb1726bf6fc2d67b8d67004d58b01e1c17fcb0d80443d404cddab00d30b20b",
+    "alt": "The second case uses the same Request access control.",
+    "guide_features": [
+      "Request read-only access to a colleague’s note"
+    ],
+    "guide_steps": {
+      "Request read-only access to a colleague’s note": 0
+    },
+    "guide_phases": {
+      "Request read-only access to a colleague’s note": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-author-queue-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bb7107a0e8a5ab7ebac61232b53e516a4ea3a34fbfdacfbb270ae08f5015959b",
+    "alt": "The note author opens Note access requests.",
+    "guide_features": [
+      "Approve a note access request with an expiry"
+    ],
+    "guide_steps": {
+      "Approve a note access request with an expiry": 1
+    },
+    "guide_phases": {
+      "Approve a note access request with an expiry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approval-card-before-expiry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e1254a5fa93058c888bf8c8e0f8d4a12dbd7b92cbf33d560fb4d722828520c3",
+    "alt": "Approve read-only access is disabled before an expiry is entered.",
+    "guide_features": [
+      "Approve a note access request with an expiry",
+      "Correct an expiry that falls outside the note access approval window"
+    ],
+    "guide_steps": {
+      "Approve a note access request with an expiry": 0,
+      "Correct an expiry that falls outside the note access approval window": 1
+    },
+    "guide_phases": {
+      "Approve a note access request with an expiry": [
+        "detail"
+      ],
+      "Correct an expiry that falls outside the note access approval window": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approval-card-with-expiry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1d6cdb6485fbb41dc6bfefb7f1c71a2448d45df3145e7b1d01bec892e5b6e362",
+    "alt": "The author enters a permitted future expiry on the pending request.",
+    "guide_features": [
+      "Approve a note access request with an expiry",
+      "Correct an expiry that falls outside the note access approval window"
+    ],
+    "guide_steps": {
+      "Approve a note access request with an expiry": 2,
+      "Correct an expiry that falls outside the note access approval window": 3
+    },
+    "guide_phases": {
+      "Approve a note access request with an expiry": [
+        "form"
+      ],
+      "Correct an expiry that falls outside the note access approval window": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approval-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9de279f27b3b0ebe6fbe6cd3d121cc39ff555e8e048305d0d7767ce6f76d2ad",
+    "alt": "The queue confirms Access decision recorded.",
+    "guide_features": [
+      "Approve a note access request with an expiry",
+      "Correct an expiry that falls outside the note access approval window"
+    ],
+    "guide_steps": {
+      "Approve a note access request with an expiry": 3,
+      "Correct an expiry that falls outside the note access approval window": 0
+    },
+    "guide_phases": {
+      "Approve a note access request with an expiry": [
+        "result"
+      ],
+      "Correct an expiry that falls outside the note access approval window": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denial-card-before-decision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1462c85b525377c52d6eb2deb39acee4581fdb9dd5a55b6f449e5e540e58a847",
+    "alt": "The targeted pending request has no expiry entered.",
+    "guide_features": [
+      "Deny a pending note access request"
+    ],
+    "guide_steps": {
+      "Deny a pending note access request": 1
+    },
+    "guide_phases": {
+      "Deny a pending note access request": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-deny-access-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "10076cec73480de189a7ec5501d71df41e8abd3195c8ac8c8cd0c4f12eec2300",
+    "alt": "Deny access is available for the selected request.",
+    "guide_features": [
+      "Deny a pending note access request"
+    ],
+    "guide_steps": {
+      "Deny a pending note access request": 2
+    },
+    "guide_phases": {
+      "Deny a pending note access request": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denial-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9de279f27b3b0ebe6fbe6cd3d121cc39ff555e8e048305d0d7767ce6f76d2ad",
+    "alt": "The queue acknowledges the denial decision.",
+    "guide_features": [
+      "Deny a pending note access request"
+    ],
+    "guide_steps": {
+      "Deny a pending note access request": 3
+    },
+    "guide_phases": {
+      "Deny a pending note access request": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-queue-after-both-decisions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8edcca33ebad26e2eabb4a742fbea64d8aed10d77af7946716f180052eb249d4",
+    "alt": "After both decisions the author’s queue shows no pending requests.",
+    "guide_features": [
+      "Deny a pending note access request"
+    ],
+    "guide_steps": {
+      "Deny a pending note access request": 0
+    },
+    "guide_phases": {
+      "Deny a pending note access request": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-short-expiry-rejected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/note-access",
+    "guide_routes": [
+      "/professional/note-access"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0880d491bfd7c8af5cb0f7b70d2bc684a599d44b73be252a7a1a9fbce6448bcb",
+    "alt": "The too-short expiry produced the generic note-details message.",
+    "guide_features": [
+      "Correct an expiry that falls outside the note access approval window"
+    ],
+    "guide_steps": {
+      "Correct an expiry that falls outside the note access approval window": 2
+    },
+    "guide_phases": {
+      "Correct an expiry that falls outside the note access approval window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-read-only-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "abf97eb5f9b205b6cc9d2d81664bcc79404efae3be1896a223d3171dde3a799a",
+    "alt": "The exact fictional body is visible in the granted read-only view.",
+    "guide_features": [
+      "Read a colleague’s note after access is approved",
+      "Recognize a colleague’s note after read-only access expires"
+    ],
+    "guide_steps": {
+      "Read a colleague’s note after access is approved": 2,
+      "Recognize a colleague’s note after read-only access expires": 1
+    },
+    "guide_phases": {
+      "Read a colleague’s note after access is approved": [
+        "result"
+      ],
+      "Recognize a colleague’s note after read-only access expires": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-expired-peer-note-hidden-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1e15b5858427e42cf2b53aa31c727dda8e969f054e651ce3805fac85cb43ec8",
+    "alt": "After the simulated expiry the same note body is hidden.",
+    "guide_features": [
+      "Recognize a colleague’s note after read-only access expires"
+    ],
+    "guide_steps": {
+      "Recognize a colleague’s note after read-only access expires": 3
+    },
+    "guide_phases": {
+      "Recognize a colleague’s note after read-only access expires": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denied-peer-body-hidden-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1e15b5858427e42cf2b53aa31c727dda8e969f054e651ce3805fac85cb43ec8",
+    "alt": "This second note was hidden before the request.",
+    "guide_features": [
+      "Check a colleague’s note after an access request is denied"
+    ],
+    "guide_steps": {
+      "Check a colleague’s note after an access request is denied": 1
+    },
+    "guide_phases": {
+      "Check a colleague’s note after an access request is denied": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denied-peer-request-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "996f4a24045024c601f98b7ff57bf19b51afbd4dbbf7d4af8cb6e38b51ffbe2c",
+    "alt": "The second request also returned the generic Saved. confirmation.",
+    "guide_features": [
+      "Check a colleague’s note after an access request is denied"
+    ],
+    "guide_steps": {
+      "Check a colleague’s note after an access request is denied": 2
+    },
+    "guide_phases": {
+      "Check a colleague’s note after an access request is denied": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-note-access-decisions-denied-peer-note-stays-hidden-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist in a synthetic note access review, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1e15b5858427e42cf2b53aa31c727dda8e969f054e651ce3805fac85cb43ec8",
+    "alt": "After denial the requester still sees the same generic hidden-note message.",
+    "guide_features": [
+      "Check a colleague’s note after an access request is denied"
+    ],
+    "guide_steps": {
+      "Check a colleague’s note after an access request is denied": 3
+    },
+    "guide_phases": {
+      "Check a colleague’s note after an access request is denied": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
