@@ -80,6 +80,21 @@ On the same synthetic sponsored visit, the authorized staff operator recorded th
 - Apply **"Normal Baseline (WNL)"** in 1 click, then toggle domain-specific chips across all 14 MSE domains (`Appearance`, `Behavior`, `Engagement`, `Orientation`, `Speech`, `Reported Mood`, `Observed Affect`, `Thought Process`, `Thought Content`, `Perception`, `Attention & Cognition`, `Insight`, `Judgment`, `Context & Limitations`).
 - Scored cognitive screens (`MMSE` `/30`, `MoCA` `/30`, `Mini-Cog` `/5`) auto-calculate totals and plot longitudinal trends.
 
+### Checked guided MSE narrative review
+
+The synthetic brand used the v1 guided form with a recorded review for Psychologist, Psychotherapist and Psychiatrist. With an editable appointment note, each role previewed an example client-reported line after supplying its information source. Review left the existing SOAP fields unchanged. Adding the narrative and saving the note are separate actions. [Missing-source message](../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-review-validation-2026-12-02.png) · [Narrative preview](../assets/screenshots/short-guides/mse-narrative-review-focused-psychotherapist-review-synthetic-text-2026-12-02.png) · [Separate add control](../assets/screenshots/short-guides/mse-narrative-review-focused-psychiatrist-separate-add-action-2026-12-02.png).
+
+- [Psychologist](../decks/persona-features/1088-psychologist-review-a-guided-mse-narrative-before-inserting-it.md)
+- [Psychotherapist](../decks/persona-features/1089-psychotherapist-review-a-guided-mse-narrative-before-inserting-it.md)
+- [Psychiatrist](../decks/persona-features/1090-psychiatrist-review-a-guided-mse-narrative-before-inserting-it.md)
+
+Coach and Counselor in that brand saw preview-only wording because their practice types were outside the recorded review. Ordinary SOAP remained available. [Collapsed hint](../assets/screenshots/short-guides/mse-narrative-review-nonpilot-coach-disclosure-2026-12-02.png) · [Practice-type message](../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-practice-boundary-2026-12-02.png).
+
+- [Coach](../decks/persona-features/1086-coach-check-why-guided-mse-review-is-unavailable.md)
+- [Counselor](../decks/persona-features/1087-counselor-check-why-guided-mse-review-is-unavailable.md)
+
+[Process findings](../PROCESS_FINDINGS.md#f-075).
+
 ## 3. Suicide & Safety Risk Protocol (`WP-22`)
 - Embedded **`C-SSRS`** screening + **6-step Stanley-Brown Safety Plan** (`Warning Signs`, `Internal Coping`, `Social/Distraction`, `People Who Can Help`, `Professionals/Crisis Lines`, `Making Environment Safe`).
 - Author-only safety follow-up episodes (`/professional/safety-followup`) track SLA timers (`R06`) and closed-loop **"Referral Out"** handoffs.

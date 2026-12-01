@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Guided MSE narrative review
+
+- Added five role-specific guides and 38 reviewed synthetic captures. Three roles previewed and cleared unsaved narrative text. Coach and Counselor verified the preview-only practice-type limit.
+- Recorded the collapsed practice hint and validation wording. Coverage is 1,087 of 1,768 paths, with 681 pending.
+
 ## 2 December 2026: Lifestyle consultation access comparison
 
 - Added a separate Lifestyle medicine physician guide and eight reviewed synthetic captures. The same upcoming visit appeared in My schedule but did not appear in the consultation queue. Direct links for both tested visits showed the access verification message.

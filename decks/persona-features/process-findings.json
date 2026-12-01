@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 686 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 681 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -517,7 +517,7 @@
       "category": "Sticky save bar overlaps early close-up captures",
       "status": "Observed · Capture and design review",
       "priority": "Low",
-      "observed": "In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content.",
+      "observed": "In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content. The first MSE narrative captures also showed the save bar over the add-to-SOAP button. A fresh centered capture showed the intended control.",
       "impact": "An obscured image can point readers to the save status instead of the control they need. Ordinary scroll and keyboard behavior at the same size remain unchecked.",
       "suggested_next_action": "Check focused source and clear controls at the affected viewport and browser zoom levels. Verify that the sticky bar leaves each focused control visible.",
       "evidence": "personas/56-coach-intake-followup.md#9-scope-of-the-evidence"
@@ -741,6 +741,26 @@
       "impact": "The physician has no visible explanation for why a visit appears on the schedule but cannot be reviewed through the encounter link.",
       "suggested_next_action": "Clarify the allowed recovery action for a signed-in professional. Distinguish an expired session from an unavailable encounter when the UI can do so without exposing records.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup"
+    },
+    {
+      "id": "F-075",
+      "category": "MSE panel summary gives the same setup hint for a practice restriction",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "The collapsed MSE panel told Coach and Counselor that capture awaits clinical review or setup. On expansion the panel said the guided form was unavailable for their current practice type. The synthetic brand already had a recorded review for other eligible types.",
+      "impact": "A practitioner can read the summary as a pending setup task and may miss that the current practice type is excluded.",
+      "suggested_next_action": "Present the same role-specific reason in the collapsed and expanded views. Verify distinct copy for unavailable scope, an unreviewed form and a restricted practice type.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review"
+    },
+    {
+      "id": "F-076",
+      "category": "MSE validation identifies the domain and leaves the missing field implicit",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "After entering the fictional mood text without its source, Review MSE narrative showed a general information-source and entry message with a link to the mood domain. Selecting Client report let the same entry reach narrative review.",
+      "impact": "The domain link helps users find the error. The correction still requires them to decide whether the missing piece is status, source or text.",
+      "suggested_next_action": "Name the missing field in the validation links when the reason is known. Check separate empty source, missing text and retained-text states.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review"
     }
   ]
 }

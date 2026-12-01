@@ -8485,6 +8485,101 @@
         "variant": "action"
       },
       "reason": "Native GCP synthetic QA checked the assigned professional and compared the same visit in the staff workspace. Sleep remained selected after reload. The category was saved for aggregate sponsor reporting."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1af583c7c3bda60b8bc7",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Check why guided MSE review is unavailable",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The role could open the panel and read the preview. The guided review action stayed disabled. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a613319b701d0d9b2920",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Check why guided MSE review is unavailable",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The role could open the panel and read the preview. The guided review action stayed disabled. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0ae43392e0f315bf76f6",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Review a guided MSE narrative before inserting it",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "742e3e9e036085a7e817",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Review a guided MSE narrative before inserting it",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f763384e1ae29ccfa407",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Review a guided MSE narrative before inserting it",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved."
     }
   ]
 }

@@ -57688,6 +57688,179 @@
         "Showing 0 of 0 scoped appointments",
         "Current encounter access could not be verified."
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "mse-narrative-review-1086",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check why guided MSE review is unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the MSE panel",
+        "Read the practice-type message",
+        "Confirm the available note workspace"
+      ],
+      "steps": [
+        "Open Session notes for the assigned visit. Expand Mental Status Examination (MSE).",
+        "Read the Preview only notice. It says the guided form is unavailable for your current practice type.",
+        "Check that Review MSE narrative is disabled. Ordinary SOAP documentation remains available in this workspace."
+      ],
+      "result": "The role could open the panel and read the preview. The guided review action stayed disabled. No note was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic brand had a recorded review for other eligible practice types. This role can open Session notes.",
+      "ui_labels": [
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Preview only",
+        "Review MSE narrative"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "mse-narrative-review-1087",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check why guided MSE review is unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the MSE panel",
+        "Read the practice-type message",
+        "Confirm the available note workspace"
+      ],
+      "steps": [
+        "Open Session notes for the assigned visit. Expand Mental Status Examination (MSE).",
+        "Read the Preview only notice. It says the guided form is unavailable for your current practice type.",
+        "Check that Review MSE narrative is disabled. Ordinary SOAP documentation remains available in this workspace."
+      ],
+      "result": "The role could open the panel and read the preview. The guided review action stayed disabled. No note was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic brand had a recorded review for other eligible practice types. This role can open Session notes.",
+      "ui_labels": [
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Preview only",
+        "Review MSE narrative"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "mse-narrative-review-1088",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Review a guided MSE narrative before inserting it",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the guided MSE panel",
+        "Enter an example and choose its source",
+        "Review and clear the unsaved narrative"
+      ],
+      "steps": [
+        "Open Session notes and expand Mental Status Examination (MSE). Check that the guided form is available.",
+        "Open the mood domain and enter fictional text. Choose Client report as the information source. A missing source triggers a validation message.",
+        "Select Review MSE narrative and check the labelled destination. Select Clear uninserted MSE after reviewing this example. Adding to SOAP is a separate action."
+      ],
+      "result": "The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic brand used the v1 guided form with a recorded review for this practice type. The example uses an editable appointment note and one fictional client-report entry.",
+      "ui_labels": [
+        "Mental Status Examination (MSE)",
+        "Client report",
+        "Review MSE narrative",
+        "Clear uninserted MSE",
+        "Add reviewed MSE to SOAP draft"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "mse-narrative-review-1089",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Review a guided MSE narrative before inserting it",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the guided MSE panel",
+        "Enter an example and choose its source",
+        "Review and clear the unsaved narrative"
+      ],
+      "steps": [
+        "Open Session notes and expand Mental Status Examination (MSE). Check that the guided form is available.",
+        "Open the mood domain and enter fictional text. Choose Client report as the information source. A missing source triggers a validation message.",
+        "Select Review MSE narrative and check the labelled destination. Select Clear uninserted MSE after reviewing this example. Adding to SOAP is a separate action."
+      ],
+      "result": "The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic brand used the v1 guided form with a recorded review for this practice type. The example uses an editable appointment note and one fictional client-report entry.",
+      "ui_labels": [
+        "Mental Status Examination (MSE)",
+        "Client report",
+        "Review MSE narrative",
+        "Clear uninserted MSE",
+        "Add reviewed MSE to SOAP draft"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "mse-narrative-review-1090",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Review a guided MSE narrative before inserting it",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the guided MSE panel",
+        "Enter an example and choose its source",
+        "Review and clear the unsaved narrative"
+      ],
+      "steps": [
+        "Open Session notes and expand Mental Status Examination (MSE). Check that the guided form is available.",
+        "Open the mood domain and enter fictional text. Choose Client report as the information source. A missing source triggers a validation message.",
+        "Select Review MSE narrative and check the labelled destination. Select Clear uninserted MSE after reviewing this example. Adding to SOAP is a separate action."
+      ],
+      "result": "The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic brand used the v1 guided form with a recorded review for this practice type. The example uses an editable appointment note and one fictional client-report entry.",
+      "ui_labels": [
+        "Mental Status Examination (MSE)",
+        "Client report",
+        "Review MSE narrative",
+        "Clear uninserted MSE",
+        "Add reviewed MSE to SOAP draft"
+      ]
     }
   ],
   "revised": "2 December 2026"

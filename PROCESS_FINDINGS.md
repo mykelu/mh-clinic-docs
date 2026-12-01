@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,082 / 1,768 checked task paths (61.2%)**, 4,657 reviewed images and 686 pending Clinic candidates. Use the [1,082-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,087 / 1,768 checked task paths (61.5%)**, 4,695 reviewed images and 681 pending Clinic candidates. Use the [1,087-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -92,6 +92,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-072](#f-072) | Professional task inventory lists a staff benefit action | Observed · Engineering and Documentation | Medium |
 | [F-073](#f-073) | A presenting concern can be saved after a sponsored no-show | Observed · Solutions decision requested | Medium |
 | [F-074](#f-074) | Direct encounter links offer generic sign-in guidance for a scoped visit | Observed · Engineering and Design | Medium |
+| [F-075](#f-075) | MSE panel summary gives the same setup hint for a practice restriction | Observed · Solutions and Design | Medium |
+| [F-076](#f-076) | MSE validation identifies the domain and leaves the missing field implicit | Observed · Design and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -315,7 +317,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 686 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 681 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -711,7 +713,7 @@ Suggested next action. Repeat the entire sequence in a synthetic appointment. Ca
 
 **Sticky save bar overlaps early close-up captures** · Observed · Capture and design review. Suggested priority Low.
 
-Observed. In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content.
+Observed. In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content. The first MSE narrative captures also showed the save bar over the add-to-SOAP button. A fresh centered capture showed the intended control.
 
 Reader or process impact. An obscured image can point readers to the save status instead of the control they need. Ordinary scroll and keyboard behavior at the same size remain unchecked.
 
@@ -982,6 +984,30 @@ Reader or process impact. The physician has no visible explanation for why a vis
 Suggested next action. Clarify the allowed recovery action for a signed-in professional. Distinguish an expired session from an unavailable encounter when the UI can do so without exposing records.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-lifestyle-schedule-and-encounter-lookup).
+
+### F-075
+
+**MSE panel summary gives the same setup hint for a practice restriction** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. The collapsed MSE panel told Coach and Counselor that capture awaits clinical review or setup. On expansion the panel said the guided form was unavailable for their current practice type. The synthetic brand already had a recorded review for other eligible types.
+
+Reader or process impact. A practitioner can read the summary as a pending setup task and may miss that the current practice type is excluded.
+
+Suggested next action. Present the same role-specific reason in the collapsed and expanded views. Verify distinct copy for unavailable scope, an unreviewed form and a restricted practice type.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review).
+
+### F-076
+
+**MSE validation identifies the domain and leaves the missing field implicit** · Observed · Design and Documentation. Suggested priority Low.
+
+Observed. After entering the fictional mood text without its source, Review MSE narrative showed a general information-source and entry message with a link to the mood domain. Selecting Client report let the same entry reach narrative review.
+
+Reader or process impact. The domain link helps users find the error. The correction still requires them to decide whether the missing piece is status, source or text.
+
+Suggested next action. Name the missing field in the validation links when the reason is known. Check separate empty source, missing text and retained-text states.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review).
 
 ## 4. Record findings during every remaining walkthrough
 
