@@ -1041,6 +1041,10 @@ No. In the [original fictional draft examples](personas/40-company-administrator
 
 In the [checked original practice example](personas/41-company-administrator-assessment-rights.md), re-entering the same brand/code after a rights record creates a separate inactive v2 with no scoring or reviews. The original v1 and its rights record stay unchanged. The rights entry does not perform the professional clinical, scoring or safety reviews or establish permission to reuse a real instrument.
 
+## Does recording an assessment draft review release a patient result?
+
+No. The [checked Psychiatrist practice tasks](personas/42-psychiatrist-assessment-reviews.md) retain separate exact-version clinical, scoring and safety records while every draft remains inactive. They contain no client answers or scores. Patient-result review, release and revocation are separate workflows, as are administrator rights and activation.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

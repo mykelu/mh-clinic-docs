@@ -103743,5 +103743,1545 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d6a65d9bd6ee5a39599ea035ff0428974024b9ded17e30660cc2f9314e6ff26",
+    "alt": "Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review",
+      "Recognize when draft scoring review is unavailable",
+      "Discard an unsent clinical-use review by reloading",
+      "Correct a clinical-use confirmation that does not match",
+      "Replace a whitespace-only clinical-use review reference",
+      "Record clinical-use review for an original practice draft",
+      "Record scoring review for an original practice definition",
+      "Record a not-risk-bearing classification for an original practice draft",
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0,
+      "Recognize when draft scoring review is unavailable": 0,
+      "Discard an unsent clinical-use review by reloading": 0,
+      "Correct a clinical-use confirmation that does not match": 0,
+      "Replace a whitespace-only clinical-use review reference": 0,
+      "Record clinical-use review for an original practice draft": 0,
+      "Record scoring review for an original practice definition": 0,
+      "Record a not-risk-bearing classification for an original practice draft": 0,
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "entry"
+      ],
+      "Recognize when draft scoring review is unavailable": [
+        "entry"
+      ],
+      "Discard an unsent clinical-use review by reloading": [
+        "entry"
+      ],
+      "Correct a clinical-use confirmation that does not match": [
+        "entry"
+      ],
+      "Replace a whitespace-only clinical-use review reference": [
+        "entry"
+      ],
+      "Record clinical-use review for an original practice draft": [
+        "entry"
+      ],
+      "Record scoring review for an original practice definition": [
+        "entry"
+      ],
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "entry"
+      ],
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "507c50dff6434ab5d70eceb122802e31be902ea146bdcd24ef0ba42cf4bfaf1e",
+    "alt": "Draft assessment reviews identifies the exact-version clinical, scoring and safety review section.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "Demo review training, demo-review v1, English demo and Original demo 1 identify the prepared original practice version.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 1
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-items-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6ae06d1c4e3a7f3295022c307d9ae7be217b6a731c7aaf56b8fe5043a5f3cc2",
+    "alt": "The original practice question asks Pick a practice option, with Practice A and Practice B; these are not clinical instrument items.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 2
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-definition-toggle-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e6998739f6d896d6b9a97d5015c5943417db16ee43c7cf811f3a45ab9a4c286",
+    "alt": "Versioned scoring definition for review opens the native read-only disclosure for this exact draft.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 3
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7841a1bb4071c28af2b671fbe7e004ac597c9cfb0de3c03989f48386e675e6d0",
+    "alt": "The native disclosure shows the complete original demo-review scoring definition, definitionVersion 1 and the practice item mapping.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-proposed-risk-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae069f97d1d4a47f2daf5b8fc9062542808d4ac74b75b3a7387b581c3b9c23f4",
+    "alt": "The original draft is proposed as not marked risk-bearing; the safety reviewer records the final choice separately.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-clinical-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a074df71dbb3f2484f0226c62af878f6e8e1c2bb2e2293bc9419664160fcb0b",
+    "alt": "Clinical-use review identifies the intended exact-version professional review form.",
+    "guide_features": [
+      "Inspect an exact original assessment draft for professional review"
+    ],
+    "guide_steps": {
+      "Inspect an exact original assessment draft for professional review": 0
+    },
+    "guide_phases": {
+      "Inspect an exact original assessment draft for professional review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-blocked-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "62b62d43977407cec1bed5fdaf1b5914f655ec3a943d51c808abf5dfd1e7ba72",
+    "alt": "Demo unscored form is a separate original v1 practice draft in the same training brand.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-blocked-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3608b08bc1649a68fd208d2f24f0a97b7492090102ce4e856b10bd92d51ed9f6",
+    "alt": "The native disclosure says no scoring definition has been authored and scoring approval remains blocked.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-blocked-explanation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5e0168e72d40f756b05e1d1769b63cbba9fff072dc652ee3e9075c12ca02f33",
+    "alt": "The scoring form explains that an administrator must first save a versioned scoring definition.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-blocked-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "696d7313b6aa9861ce78be993876f6a46a8a0d199974248b6714c5735540fabb",
+    "alt": "Record scoring approval is disabled on the checked unscored draft and sends no scoring submission.",
+    "guide_features": [
+      "Recognize when draft scoring review is unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when draft scoring review is unavailable": 0
+    },
+    "guide_phases": {
+      "Recognize when draft scoring review is unavailable": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-unsent-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "54f5ddda3ec2e971acd7d661669c523191b7323c2808eeba17f34b716fdefec9",
+    "alt": "Unsent reference is fictional text entered into the clinical-use form without recording.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-unsent-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dcb6a098cfe701dc71c6de0eff4874c3268ef4753362d64dc1e71ce3c8dc88ab",
+    "alt": "APPROVE is typed in the clinical-use confirmation field but remains unsent on this path.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-unsent-cleared-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "091d42384c29a6c303156bc5eca61cd8425582d03fabe47edb3b8b716c82c126",
+    "alt": "The clinical-use evidence reference is blank after standard browser Reload discards the unsent entry.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-unsent-cleared-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22937c6799f7aacea58ee76d83e6704c7b78676cda23922d8625e717acf179c8",
+    "alt": "The clinical-use confirmation is also blank after reloading the unsent fields.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-unsent-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The same original practice v1 and language/source-edition labels remain after unsent reload.",
+    "guide_features": [
+      "Discard an unsent clinical-use review by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent clinical-use review by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent clinical-use review by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-confirmation-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review is the intended fictional reference in the mismatched-confirmation attempt.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-confirmation-wrong-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6f36421ad082991f63d7978a5d1298b65acf28f5a7663e0e1afe294bc460f575",
+    "alt": "REVIEW LATER differs from the required native confirmation APPROVE.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 1
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-confirmation-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "59b06cc045d68cac2775312cc20fc3cdb4afd6036618bf5c37a6ac50659adfcb",
+    "alt": "Record clinical approval submits the deliberately mismatched confirmation for native validation.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 2
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-confirmation-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52c6b568dda13f94f51e001a2bd1865060f73794a5bd8a675412269958512e3e",
+    "alt": "Approval evidence or review note is invalid is the checked mismatched-confirmation error; no record is created.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 3
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-confirmation-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "After reload the corrected APPROVE value is re-entered with the intended fictional reference but remains unsent.",
+    "guide_features": [
+      "Correct a clinical-use confirmation that does not match"
+    ],
+    "guide_steps": {
+      "Correct a clinical-use confirmation that does not match": 0
+    },
+    "guide_phases": {
+      "Correct a clinical-use confirmation that does not match": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-reference-blank-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de388f7de2c64a875b8b1f88530e1e87e49670906ebf269d23bb9528faf714f9",
+    "alt": "The clinical-use reference looks blank because the checked request contains five spaces; the picture alone cannot prove their count.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 1
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-reference-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "97c3a05e68a8854abe6ed256dcf21b2be227eadd20ff0340eded422655e28228",
+    "alt": "The whitespace-reference attempt uses the correct APPROVE confirmation.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 0
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-reference-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "59b06cc045d68cac2775312cc20fc3cdb4afd6036618bf5c37a6ac50659adfcb",
+    "alt": "Record clinical approval submits the whitespace-only reference for trimmed-reference validation.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 2
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-reference-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "19092d4047fc8c42ce5fb253f74bdc252db0fcd98d71ebd36b232061ff09f78b",
+    "alt": "Check the approval type, reference, and safety classification is the checked whitespace-reference error, distinct from the confirmation error.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 3
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-reference-corrected-unsent-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review replaces the spaces after reload; the corrected reference and APPROVE remain unsent.",
+    "guide_features": [
+      "Replace a whitespace-only clinical-use review reference"
+    ],
+    "guide_steps": {
+      "Replace a whitespace-only clinical-use review reference": 0
+    },
+    "guide_phases": {
+      "Replace a whitespace-only clinical-use review reference": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The exact original practice v1 is identified before recording a fictional clinical-use review.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 1
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e0f6d3637b06b584aecb1d7bd513b93416bc67536a5a63ee19f7d6a037362e4",
+    "alt": "Demo clinical review is the fictional evidence reference for the original nonclinical practice version.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "The exact APPROVE words prepare the clinical-use entry; typing alone does not record it.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 2
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "59b06cc045d68cac2775312cc20fc3cdb4afd6036618bf5c37a6ac50659adfcb",
+    "alt": "Record clinical approval directly submits the checked fictional clinical-use entry for this version.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 3
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e098dcba8764e3f81d4880d8dcc7c337b31224c92d8759feeef4fc6705e3ccc2",
+    "alt": "The native clinical review recorded notice is immediate feedback; the exact retained record is checked independently and after reload.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The same original version metadata remains after clinical-use recording and reload; this picture is not an expanded review record.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-scoring-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1196e57bbaaa270432c7aa5b65a0a6d5b8b2d82ae8e107086223f602e4934fa8",
+    "alt": "Scoring review remains a separate form after the clinical-use record is retained.",
+    "guide_features": [
+      "Record clinical-use review for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record clinical-use review for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record clinical-use review for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The same original v1 is identified before recording its separate scoring review.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-definition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7841a1bb4071c28af2b671fbe7e004ac597c9cfb0de3c03989f48386e675e6d0",
+    "alt": "The complete original read-only practice scoring definition is opened before recording scoring review.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 1
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d22fa17c1195d26b6e8ad46e357d43c4964b037224ed4278780e6f1a9341036d",
+    "alt": "Demo scoring review is the fictional evidence reference in the exact-version scoring form.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 2
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed403be92bcf5741a24ad8bfead3512dccf743068e30289e0c734ed6da1e2c41",
+    "alt": "APPROVE prepares the scoring review entry without itself recording a decision.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "79b7f38d08dad8e362be72f8357f65e71112203980f31ddf6db88d98e1bd1fb3",
+    "alt": "Record scoring approval directly submits the fictional review of the existing original rules.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 3
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9078cc3f259dc262d2ad1607245f276be79ede8cf379c9a4e968cd19c0a3943d",
+    "alt": "The native scoring review recorded notice is immediate feedback, not a client score, publication or expanded record.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-scoring-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The original v1 metadata and independently checked rules remain after scoring review and reload.",
+    "guide_features": [
+      "Record scoring review for an original practice definition"
+    ],
+    "guide_steps": {
+      "Record scoring review for an original practice definition": 0
+    },
+    "guide_phases": {
+      "Record scoring review for an original practice definition": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "Demo review form v1 is the intended original version for the not-risk-bearing safety-choice exercise.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 1
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-proposed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64ee3e60fb38cec554b180bac8d0a45b54bafdcf3236e6a4c5b9f55f7a643385",
+    "alt": "The initial not marked risk-bearing proposal is separate from an actual retained safety review record.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64a8752a68a51727be6c32d8a153581ba85d972502d3268f2f38af0943e8511f",
+    "alt": "Not risk-bearing after review is explicitly selected in the native Safety classification field.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 2
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be7fe253fcfff588aa5c915f3ef946abb32448db3d16e063542ebb3cd8547c02",
+    "alt": "Demo safety review is the fictional evidence reference for the false risk-bearing choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b40c83830fcb41204f84f323cccc3094fd313bd2851306fc806ded0ebd5ca00a",
+    "alt": "APPROVE prepares the exact-version safety entry for the not-risk-bearing choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "864164cf433b1a35af40e5a30d277c34d00839f12ea15c97306e74cbc56376fd",
+    "alt": "Record safety approval directly submits the selected not-risk-bearing classification and fictional reference.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 3
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d781be1dd01611a66ef9cf710818a33e2c8324f6d6c909a257d5a13cbf9a031b",
+    "alt": "The native safety review recorded notice is immediate feedback; the retained false choice is checked independently after reload.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "767ccd83df9d3061a49e99b245a40117f1c109d0dca9e1fa79e2dabfb268871d",
+    "alt": "The same original v1 remains inactive after the not-risk-bearing safety record and reload.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-no-retained-classification-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64ee3e60fb38cec554b180bac8d0a45b54bafdcf3236e6a4c5b9f55f7a643385",
+    "alt": "The not marked risk-bearing classification remains after reload; an independent exact-version safety record confirms the recorded false choice.",
+    "guide_features": [
+      "Record a not-risk-bearing classification for an original practice draft"
+    ],
+    "guide_steps": {
+      "Record a not-risk-bearing classification for an original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a not-risk-bearing classification for an original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa1d65c905d3757b2eec12ea2f4fd7e90276917a81a957c204bc74cfa24e232f",
+    "alt": "Demo safety form v1 is a separate original practice draft for the risk-bearing flag exercise.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "64ee3e60fb38cec554b180bac8d0a45b54bafdcf3236e6a4c5b9f55f7a643385",
+    "alt": "The separate safety practice draft initially displays not marked risk-bearing before the true choice is recorded.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 1
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6123dc34c64da8cf563514141c60dcd016902c7d18bd28e5608ef164f4f10ca",
+    "alt": "Risk-bearing; requires approved response workflow is selected; this choice does not configure or establish that workflow.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 2
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6031a28376e374b5657129000fe60482cba9477b84b599864b23d066fb748f4",
+    "alt": "Demo risk flag only is the fictional reference for the true risk-bearing choice on the separate practice version.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-confirmation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b40c83830fcb41204f84f323cccc3094fd313bd2851306fc806ded0ebd5ca00a",
+    "alt": "APPROVE prepares the separate practice draft’s safety entry for recording.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "864164cf433b1a35af40e5a30d277c34d00839f12ea15c97306e74cbc56376fd",
+    "alt": "Record safety approval directly submits the separate draft’s true risk-bearing choice and fictional reference.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 3
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "39708c22a4be88680abc609a99e4517bb717ff46f6d33268f8e56d725b3b483c",
+    "alt": "The native safety review recorded notice is immediate feedback for the separate practice draft, not proof of a response workflow.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa1d65c905d3757b2eec12ea2f4fd7e90276917a81a957c204bc74cfa24e232f",
+    "alt": "The same separate original v1 remains after recording the true risk-bearing flag and reloading.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-retained-classification-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "acd2732e1e3d3479656695082c762ba35be159a86a480f1db244d6e41478c2e8",
+    "alt": "The separate draft now displays risk-bearing after reload, matching its independently checked true safety record; the draft stays inactive.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychiatrist-assessment-reviews-safety-yes-clinical-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "af8c59c0b37f065ad4799d843e412b4a49eebc5758125f0e9e8a10dd39c783e7",
+    "alt": "Clinical-use review remains separate and unrecorded on the safety-flag-only practice draft.",
+    "guide_features": [
+      "Record a risk-bearing flag on a separate original practice draft"
+    ],
+    "guide_steps": {
+      "Record a risk-bearing flag on a separate original practice draft": 0
+    },
+    "guide_phases": {
+      "Record a risk-bearing flag on a separate original practice draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

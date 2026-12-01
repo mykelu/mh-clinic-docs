@@ -19619,6 +19619,213 @@
     "exported": true
   },
   {
+    "plan_key": "5a1fce45ec65476b0caf",
+    "id": "MHD-DCK-857",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Inspect an exact original assessment draft for professional review",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0857-psychiatrist-inspect-an-exact-original-assessment-draft-for-professional-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d734e0e86165cf45a8f6",
+    "id": "MHD-DCK-858",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Recognize when draft scoring review is unavailable",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0858-psychiatrist-recognize-when-draft-scoring-review-is-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "74be56575a59ddbafb01",
+    "id": "MHD-DCK-859",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Discard an unsent clinical-use review by reloading",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0859-psychiatrist-discard-an-unsent-clinical-use-review-by-reloading.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8978579829bbac576afc",
+    "id": "MHD-DCK-860",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Correct a clinical-use confirmation that does not match",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0860-psychiatrist-correct-a-clinical-use-confirmation-that-does-not-match.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1b525241bdb2bd856254",
+    "id": "MHD-DCK-861",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Replace a whitespace-only clinical-use review reference",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0861-psychiatrist-replace-a-whitespace-only-clinical-use-review-reference.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "62db24874c4d337a528b",
+    "id": "MHD-DCK-862",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Record clinical-use review for an original practice draft",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0862-psychiatrist-record-clinical-use-review-for-an-original-practice-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c49c5aaa0f0e01d9abb9",
+    "id": "MHD-DCK-863",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Record scoring review for an original practice definition",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0863-psychiatrist-record-scoring-review-for-an-original-practice-definition.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "053699b40c3fa6aaf4bc",
+    "id": "MHD-DCK-864",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Record a not-risk-bearing classification for an original practice draft",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/0864-psychiatrist-record-a-not-risk-bearing-classification-for-an-original-practice-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c42e2ec0206a66437a62",
+    "id": "MHD-DCK-865",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional work: exact-version original draft reviews",
+    "feature": "Record a risk-bearing flag on a separate original practice draft",
+    "route": "/professional/assessments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0865-psychiatrist-record-a-risk-bearing-flag-on-a-separate-original-practice-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "f9f844a0cc98a3b27c76",
     "id": null,
     "persona": "company-administrator",
@@ -26899,31 +27106,6 @@
     "exported": false
   },
   {
-    "plan_key": "112a0f6a7d83e75f9337",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "a11e20555c024498db2b",
     "id": null,
     "persona": "psychologist",
@@ -27062,33 +27244,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "95ecc9781358c5e34523",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record approval — Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

@@ -46107,6 +46107,474 @@
         "JSON"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-read",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Inspect an exact original assessment draft for professional review",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find Draft assessment reviews",
+        "Check the exact practice version and items",
+        "Open the versioned scoring definition"
+      ],
+      "steps": [
+        "Open Reviews and drafts with your existing assigned Psychiatrist account. Find Draft assessment reviews and the intended brand and original practice form.",
+        "Check the code, v1, English demo and Original demo 1. Read the practice question and both options. The displayed proposed risk classification is separate from the safety reviewer’s final choice.",
+        "Open Versioned scoring definition for review. Read the matching original rules before using any clinical, scoring or safety form. Rights and activation remain administrator actions."
+      ],
+      "result": "The intended original draft, item text and scoring definition are identified. Reading them creates no review record and does not activate the form.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The account, same-brand professional grant, fictional verified Psychiatrist qualification, brand and three original v1 drafts are operator setup. The author is a different account. This example establishes interface behavior with original nonclinical practice content, not real clinical validity or professional judgment.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-blocked",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Recognize when draft scoring review is unavailable",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the original draft without scoring",
+        "Read why scoring review is blocked",
+        "Check the unavailable recording control"
+      ],
+      "steps": [
+        "Under Draft assessment reviews find Demo unscored form in Demo review training. Check its exact v1, language and source-edition label.",
+        "Open Versioned scoring definition for review. Read No scoring definition has been authored. Scoring approval remains blocked.",
+        "Read the separate explanation that an administrator must save a versioned scoring definition. Record scoring approval is disabled; do not substitute the clinical or safety form for scoring review."
+      ],
+      "result": "The checked unscored draft has no scoring record, and the disabled control sends no scoring submission. The original draft remains inactive.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. This is the native missing-definition restriction for the checked account and version. No administrator scoring save, forced submission, server rejection or automatic unblocking is demonstrated.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-unsent",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Discard an unsent clinical-use review by reloading",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Enter a fictional reference",
+        "Prepare the exact confirmation without submitting",
+        "Reload and check the cleared fields"
+      ],
+      "steps": [
+        "On Demo review form v1 find Clinical-use review. Enter Unsent reference in Evidence/reference for this exact version.",
+        "Enter APPROVE in Type APPROVE after reviewing this exact version. Keep the fields unsent; do not select Record clinical approval on this path.",
+        "Use your browser’s Reload. Check the same version and the blank clinical reference and confirmation fields."
+      ],
+      "result": "The unsent clinical-use fields clear on reload without creating a review record. The same original v1 remains.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. This uses standard browser Reload. No in-app Cancel, discard dialog or automatic saved draft is illustrated. Typing APPROVE alone does not record a decision.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-confirmation",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Correct a clinical-use confirmation that does not match",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the practice reference and a different confirmation",
+        "Try recording the clinical-use entry",
+        "Read the rejection and prepare corrected unsent fields"
+      ],
+      "steps": [
+        "On Demo review form v1 enter Demo clinical review as the fictional evidence reference. For this validation exercise enter REVIEW LATER instead of the required APPROVE.",
+        "Select Record clinical approval. Read Approval evidence or review note is invalid. The reference alone does not replace the exact confirmation.",
+        "Reload and check the retained original version. Re-enter Demo clinical review and APPROVE, leaving the corrected fields unsent. Recording is a separate task."
+      ],
+      "result": "The mismatched confirmation creates no record. The corrected APPROVE value is prepared but remains unsent; the original draft stays unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The displayed rejection is generic. This checked attempt has the intended fictional reference and deliberately mismatched confirmation; it does not establish every validation or authorization outcome.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-reference",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Replace a whitespace-only clinical-use review reference",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Inspect the blank-looking practice reference",
+        "Try recording with the exact confirmation",
+        "Read the rejection and prepare a meaningful reference"
+      ],
+      "steps": [
+        "For this validation exercise enter five spaces in the clinical Evidence/reference for this exact version field. A blank-looking reference is not review evidence.",
+        "Enter APPROVE and select Record clinical approval. Read Check the approval type, reference, and safety classification.",
+        "Reload and check the same original v1. Enter Demo clinical review and APPROVE, leaving the corrected entry unsent."
+      ],
+      "result": "The whitespace-only attempt creates no record. A meaningful fictional reference replaces the spaces but remains unsent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The picture cannot prove how many spaces were entered. The five-space request is checked independently. This reference rejection has different wording from the mismatched-confirmation error; the message still does not identify only one possible field.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-clinical",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Record clinical-use review for an original practice draft",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the exact version and enter the practice reference",
+        "Enter the required confirmation",
+        "Record and check the retained version"
+      ],
+      "steps": [
+        "Find Demo review form v1 and review its exact item text, language, source edition and original practice rules. In Clinical-use review enter Demo clinical review for this fictional exercise.",
+        "Type APPROVE after checking this exact version. Typing prepares the entry; selecting Record clinical approval records it.",
+        "Select Record clinical approval. Read the clinical review recorded notice, then reload. Check the same version; its clinical-use form is no longer offered while the scoring and safety forms remain."
+      ],
+      "result": "One exact-version clinical-use record is retained. The original template and scoring definition remain unchanged, inactive and unpublished.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The notice is immediate feedback. Its stored actor, brand, version, type, evidence and timestamp match fresh current-account reads and reload. The retained native approver line contains a private identifier and is checked without being pictured. Metadata pictures support version identity, not an expanded record. This fictional exercise is not real clinical validation.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-scoring",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Record scoring review for an original practice definition",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the exact versioned practice rules",
+        "Enter the scoring reference and confirmation",
+        "Record and reload the original version"
+      ],
+      "steps": [
+        "On Demo review form v1 open Versioned scoring definition for review. Check the original demo-review definition and its practice item mapping before using Scoring review.",
+        "Enter Demo scoring review and the exact confirmation APPROVE in the scoring form. The original definitionVersion 1 is a scoring-definition label, separate from template v1 and Original demo 1.",
+        "Select Record scoring approval. Read the scoring review recorded notice, then reload and check the same original version. The scoring form is no longer offered."
+      ],
+      "result": "One scoring review is retained for the existing original rules. Recording does not change the rules, activate the draft or generate a client score.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The complete fictional definition is visible in the native disclosure and supplied in the persona guide. Stored actor/version/type/evidence and fresh reads match; the private native approver line is checked without being pictured. The notice is immediate feedback. No client response, real instrument scoring validity or patient result release is established.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-safety-no",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Record a not-risk-bearing classification for an original practice draft",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the original version and proposed classification",
+        "Choose the final practice classification and prepare evidence",
+        "Record and check the retained classification"
+      ],
+      "steps": [
+        "Find Demo review form v1 and its Proposed risk classification. The proposal is not the final recorded safety choice.",
+        "In Safety workflow review choose Not risk-bearing after review. Enter Demo safety review and APPROVE after reviewing this original fictional version.",
+        "Select Record safety approval. Read the safety review recorded notice, then reload. Check the same version and its not marked risk-bearing classification; the safety form is no longer offered."
+      ],
+      "result": "The exact-version safety record retains the false risk-bearing choice. The original version remains inactive, with no rights record or activation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. The native proposal starts false and remains false here; the independently checked record distinguishes an actual safety decision from merely reading the original proposal. The private approver line is checked without being pictured. This exercise does not establish the clinical safety of a real instrument or configure a response workflow.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "psychiatrist-assessment-reviews-safety-yes",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/42-psychiatrist-assessment-reviews.md",
+      "scope": "your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Record a risk-bearing flag on a separate original practice draft",
+      "area": "Professional work: exact-version original draft reviews",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Identify the separate practice draft and its original proposal",
+        "Choose the risk-bearing option and prepare fictional evidence",
+        "Record and check the changed classification"
+      ],
+      "steps": [
+        "Find Demo safety form v1, a separate original practice draft. Its proposal initially reads not marked risk-bearing; do not reuse another version’s review.",
+        "In Safety workflow review choose Risk-bearing; requires approved response workflow. Enter Demo risk flag only and APPROVE after checking this exact version.",
+        "Select Record safety approval. Read the recorded notice, then reload. Check the same v1 now displays risk-bearing; its clinical and scoring forms remain separate."
+      ],
+      "result": "One safety record retains the true risk-bearing choice, and only that draft’s risk flag changes. It remains inactive, unpublished and unretired.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing assigned Psychiatrist account and complete its required sign-in checks. The fictional account, same-brand professional grant, verified qualification, brand and three original v1 practice drafts are operator setup. Their author is a different account. No real clinical instrument, client answer or clinical validity is demonstrated. This is a fictional flag-selection exercise, not a clinical risk assessment or an approved response workflow. The selected option explicitly requires a response workflow; recording the flag does not configure one. Exact actor/version/evidence/choice and reload match independently, while private native approver text is checked without being pictured. No client answers, risk alert, responder action, rights or activation is demonstrated.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "Versioned scoring definition for review",
+        "Clinical-use review",
+        "Scoring review",
+        "Safety workflow review",
+        "Evidence/reference for this exact version",
+        "Type APPROVE after reviewing this exact version",
+        "APPROVE",
+        "REVIEW LATER",
+        "Record clinical approval",
+        "Record scoring approval",
+        "Record safety approval",
+        "Safety classification",
+        "Not risk-bearing after review",
+        "Risk-bearing; requires approved response workflow",
+        "Approval evidence or review note is invalid.",
+        "Check the approval type, reference, and safety classification."
+      ],
+      "glossary_terms": [
+        "JSON"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

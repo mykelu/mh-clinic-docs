@@ -163,6 +163,8 @@ Other templates, staff/identities, resources/policies, clinical/financial record
 
 Only the raw **Record rights approval** candidate maps to this checked recording task. Six additional tasks preserve distinct read, unsent, validation, scoring-lock and version-split outcomes; existing read/save/scoring source mappings are not reused. The whole-repository official Elephant-Goldfish review remains after coverage completion.
 
+The separate [Psychiatrist Assessment Draft Reviews](42-psychiatrist-assessment-reviews.md) guide illustrates exact-version clinical, scoring and two safety choices on independently authored original practice drafts. It does not establish all professional roles or real clinical validity.
+
 ## 10. Short task guides
 
 - [Inspect source-rights review for an original assessment draft](../decks/persona-features/0850-company-administrator-inspect-source-rights-review-for-an-original-assessment-draft.md)
