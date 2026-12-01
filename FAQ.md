@@ -949,6 +949,18 @@ The [equipment guides](personas/30-company-equipment.md) use explicit fictional 
 
 The [equipment guide](personas/30-company-equipment.md) documents the source restriction when an active reservation is linked to an active appointment that has not ended. The captured example deactivates unused equipment; the rejection path and populated booking-history preservation are not demonstrated.
 
+## Does Keep editing discard my booking-policy draft?
+
+No. The [checked review-return task](personas/31-company-booking-policies.md) closes the review panel while retaining the entered windows. No submission or policy command occurs.
+
+## Can a valid lead-time number still fail booking-policy review?
+
+Yes. The [cross-field example](personas/31-company-booking-policies.md) retains a 49-hour lead time and one-day horizon with linked errors because the horizon cannot contain that lead time. No confirmation or save occurs.
+
+## Does saving a policy currency convert charges or transfer money?
+
+The [currency task](personas/31-company-booking-policies.md) saves a fictional three-letter policy value while retaining booking windows. It does not verify exchange rates, service-price conversion, payment support or any financial transfer.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

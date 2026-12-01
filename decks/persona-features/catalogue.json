@@ -40783,6 +40783,324 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Read brand booking-policy defaults and empty history",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the intended brand policy",
+        "Read the booking and notice windows",
+        "Reload and inspect the saved baseline"
+      ],
+      "steps": [
+        "Open Booking policies using your verified Company administrator account. Find the intended fictional brand. Other company brands also appear; selecting this policy does not narrow your company-wide administrator grant.",
+        "Read the initial defaults: 24 hours minimum lead time, 30 days maximum booking horizon, four hours online / teleconsult cancellation notice, eight hours in-person notice and Philippine peso (PHP) currency. Staff confirmation remains required and is not editable here.",
+        "Reload and find the same brand. The five defaults remain and Saved change history (0) has no recorded changes. Reading does not configure a policy, book an appointment or move money. Reads create access-audit entries."
+      ],
+      "result": "The unconfigured brand retains its default windows and PHP currency after reload, with no policy command or recorded policy change. The empty native history shown here belongs to that default baseline.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. This is one fictional brand with empty appointment and clinical tables. Actual booking eligibility, appointment cancellation, service-level notice overrides and populated historical preservation are not exercised.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-invalid-horizon",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Identify an invalid booking horizon without saving",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Read the current booking horizon",
+        "Enter an invalid zero-day draft",
+        "Review and inspect the retained error"
+      ],
+      "steps": [
+        "Find the intended brand and read Maximum booking horizon (days). The fictional default is 30 days; the editor accepts whole days from 1 to 366.",
+        "For this deliberate validation example, enter 0 in Maximum booking horizon (days). Keep the other saved defaults. This changes only the local draft.",
+        "Select Review policy changes. Read the field-error summary and linked maximum-horizon error. No review confirmation opens and the zero remains in the draft. Correct the invalid field before attempting another review."
+      ],
+      "result": "Validation retains the entered invalid value and blocks review without a policy submission or command. The empty-history illustration shows the unchanged saved baseline; the error itself is pictured in the walkthrough.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. The native example checks zero days only. Other out-of-range values, decimals, currency errors, access rejection and server-side conflicts are separate cases. The correction itself is not pictured as a separate result.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-invalid-cross",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Identify lead time beyond the booking horizon without saving",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a 49-hour minimum lead-time draft",
+        "Set a one-day maximum horizon",
+        "Review and inspect both linked errors"
+      ],
+      "steps": [
+        "At the intended fictional brand, enter 49 in Minimum lead time (hours). This is a deliberate unsaved validation example.",
+        "Set Maximum booking horizon (days) to 1. One day is 24 hours, so this draft cannot contain its 49-hour lead time even though each number is individually within its field range.",
+        "Select Review policy changes. Read the two linked errors: lead time must fit within the horizon, and the horizon must cover the lead time. Both entered values remain; no review confirmation opens. Correct the relationship before reviewing again."
+      ],
+      "result": "Cross-field validation retains the 49-hour / one-day draft without a policy submission or command. The illustrated empty history is the unchanged saved baseline. The walkthrough shows the actual linked errors.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. This checks one inconsistent pair, not all boundaries. Correcting fields, actual appointment eligibility, rejected server saves and conflict or uncertain-result recovery require separate checked examples.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Return from booking-policy review to editing without saving",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter fictional booking-window changes",
+        "Review the target and proposed differences",
+        "Keep editing and inspect the retained draft"
+      ],
+      "steps": [
+        "At the intended brand, enter 36 hours minimum lead time, 45 days maximum horizon, six hours online / teleconsult notice and ten hours in-person notice. Keep Currency as Philippine peso (PHP). These are fictional unsaved examples, not recommended operating settings.",
+        "Select Review policy changes. Check the intended company and brand and every before-and-after window. Opening this review does not save the policy.",
+        "Select Keep editing. The review panel closes while all four entered window values remain in the editor. In particular, the minimum lead time remains 36 and the maximum horizon remains 45. No policy submission or command occurs."
+      ],
+      "result": "Keep editing returns to the retained unsent draft. It does not discard the edited windows or save a policy. The illustration shows the retained 45-day draft; the walkthrough also shows the retained 36-hour lead time.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. This is a pre-submission return to editing. Leaving a dirty page, Escape dismissal, unknown saves, replayed commands and comparison actions are separate workflows.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-windows",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Review and save brand booking and notice windows",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter fictional windows for the intended brand",
+        "Check the review target and every proposed change",
+        "Confirm the save and reload the policy"
+      ],
+      "steps": [
+        "At the intended brand, enter 36 hours minimum lead time, 45 days maximum horizon, six hours online / teleconsult notice and ten hours in-person notice. Leave Currency as Philippine peso (PHP). These are fictional examples, not recommended operating settings.",
+        "Select Review policy changes. Check the intended company and brand and the four before-and-after differences. Staff confirmation remains fixed; refund decisions use a separate editor and service-level notice overrides still apply.",
+        "Select Confirm save policy and wait for Saved. Reload the page and inspect the retained windows and Saved change history (1). The native client matches the reviewed command receipt before marking the policy saved."
+      ],
+      "result": "The reviewed brand windows remain after a full reload, with PHP currency unchanged and one saved history entry. The retained lead-time field is illustrated; all four saved values are checked independently. Existing appointment and clinical tables stay empty.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. This saves configuration only. It does not book, confirm or cancel an appointment, change a service price, exercise actual notice enforcement or demonstrate preservation of populated appointment history.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-booking-policy-currency",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/31-company-booking-policies.md",
+      "scope": "your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand",
+      "application": "Clinic",
+      "route": "/admin/booking-policies",
+      "feature": "Review a policy-currency change while retaining booking windows",
+      "area": "Company administration: reviewed brand booking policies",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional three-letter policy currency",
+        "Review the isolated currency difference",
+        "Confirm and reload the saved policy"
+      ],
+      "steps": [
+        "At the intended brand with the previously saved 36-hour / 45-day / six-hour / ten-hour windows, enter usd in Currency. The native field normalizes it to United States dollar (USD). This is a fictional policy example; it does not establish a supported payment or settlement currency.",
+        "Select Review policy changes. Check the intended company and brand. The proposed difference is Currency from Philippine peso (PHP) to USD; the four saved windows remain unchanged.",
+        "Select Confirm save policy and wait for Saved. Reload to inspect Currency as USD and the same four windows. Saved change history (2) now contains the earlier window change and this separate currency change."
+      ],
+      "result": "USD remains in the policy field after reload and the four booking windows are unchanged. Two policy history entries are retained. The saved Currency field is illustrated; no appointment, charge, payment, refund or conversion is performed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Find the intended fictional brand among company policies. Your administrator grant remains company-wide. These examples read or save policy configuration; they do not book or cancel appointments, change service prices or transfer money. The editor checks three uppercase letters. This does not verify an exchange rate, pricing conversion, service-catalog currency compatibility, a payment provider or any financial transfer. Other currencies, errors and recovery paths remain separate.",
+      "ui_labels": [
+        "Booking policies",
+        "Minimum lead time (hours)",
+        "Maximum booking horizon (days)",
+        "Online / teleconsult cancellation notice (hours)",
+        "In-person cancellation notice (hours)",
+        "Minimum lead time",
+        "Maximum booking horizon",
+        "Online / teleconsult cancellation notice",
+        "In-person cancellation notice",
+        "Currency",
+        "Review policy changes",
+        "Confirm save policy",
+        "Keep editing",
+        "Saved change history (0)",
+        "Saved change history (1)",
+        "Saved change history (2)",
+        "Saved"
+      ],
+      "glossary_terms": [
+        "MFA",
+        "PHP",
+        "USD"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

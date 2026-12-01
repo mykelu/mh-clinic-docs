@@ -83,6 +83,7 @@ Terms used across the manuals, persona guides, training labs, and decks. Route p
 | **Synthetic data** | Invented training records such as `patient.demo@example.test` or `ANON-9042`. Never use real patient or live credential data here. |
 | **Telehealth room** | Appointment-scoped session at `/telehealth/[appointmentId]`. Clients also prepare from `/client/[brand]/appointments/[appointmentId]/prepare`. |
 | **CSV** | Comma-separated values: a text-table file format. Opening imports use the named template headers; a successful row check does not save a journal. |
+| **USD** | Currency code for the United States dollar. A fictional policy-currency setting does not verify exchange rates, service-price conversion, payment support or financial transfers. |
 | **XLSX** | Excel workbook file format (`.xlsx`). The opening-import example uses an `Opening balances` worksheet and reviewed cell values instead of formulas. |
 | **TSV** | Tab-separated values. The formulary worksheet uses a tab-separated header and product rows. Local preview does not save them, and preparation is separate from clinical publication. |
 | **URL** | Uniform resource locator: a web address. A syntactically accepted example address does not verify the referenced evidence. |

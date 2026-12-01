@@ -84755,5 +84755,1030 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6922e800ee06fccb7098b4e67272bb9729d76b71ea5939d790e992988e07dc7d",
+    "alt": "Booking policies is the Company administrator policy entry point.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history",
+      "Identify an invalid booking horizon without saving",
+      "Identify lead time beyond the booking horizon without saving",
+      "Return from booking-policy review to editing without saving",
+      "Review and save brand booking and notice windows",
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 0,
+      "Identify an invalid booking horizon without saving": 0,
+      "Identify lead time beyond the booking horizon without saving": 0,
+      "Return from booking-policy review to editing without saving": 0,
+      "Review and save brand booking and notice windows": 0,
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "entry"
+      ],
+      "Identify an invalid booking horizon without saving": [
+        "entry"
+      ],
+      "Identify lead time beyond the booking horizon without saving": [
+        "entry"
+      ],
+      "Return from booking-policy review to editing without saving": [
+        "entry"
+      ],
+      "Review and save brand booking and notice windows": [
+        "entry"
+      ],
+      "Review a policy-currency change while retaining booking windows": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da2f7d717a479c33eee7ce145c3221bb49aa4cba36797b790c165036d665d8ac",
+    "alt": "The fictional brand heading identifies the intended policy among company brands.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 1
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-minimum-lead-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "86c38cdf0db510e5da5c87451ab4551821a9c722d134542de14b603e16541667",
+    "alt": "The unconfigured brand shows its initial 24-hour minimum lead time.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 2
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-maximum-horizon-days-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b3d3fed3d363e53abd88887896fd785bd91518d93367c360fa4dd2b1e9066556",
+    "alt": "The unconfigured brand shows its initial 30-day maximum horizon.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history",
+      "Identify an invalid booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 0,
+      "Identify an invalid booking horizon without saving": 1
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "detail"
+      ],
+      "Identify an invalid booking horizon without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-online-cancellation-cutoff-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f80d9100dcc9cfae5086afb4b35c62e9991513f65c8f7e8906042e95d2aa0b39",
+    "alt": "The initial online / teleconsult cancellation notice is four hours.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 0
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-in-person-cancellation-cutoff-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6fafdd0d65f9a9456b6b61b0b2695f6a373701754c3342c6d5fe6f5fe507394",
+    "alt": "The initial in-person cancellation notice is eight hours.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 0
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-currency-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a214c167ad507d922c4d47b9c060c90e78358e37bdd7ae7c5e646834d52d7ce",
+    "alt": "The default policy currency is PHP; reading does not transfer money.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 3
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-read-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f8ca5b8e37c4c495801f2a1d4a72b39c57c75318449c4e1445abbcfad8b4b8c7",
+    "alt": "The unconfigured default policy has no recorded changes.",
+    "guide_features": [
+      "Read brand booking-policy defaults and empty history",
+      "Identify an invalid booking horizon without saving",
+      "Identify lead time beyond the booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Read brand booking-policy defaults and empty history": 0,
+      "Identify an invalid booking horizon without saving": 0,
+      "Identify lead time beyond the booking horizon without saving": 0
+    },
+    "guide_phases": {
+      "Read brand booking-policy defaults and empty history": [
+        "result"
+      ],
+      "Identify an invalid booking horizon without saving": [
+        "result"
+      ],
+      "Identify lead time beyond the booking horizon without saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-invalid-horizon-value-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e83bdb5a0eef4ee2edaf55bdf408b551433f810e8207946dc96467adb2172e00",
+    "alt": "Zero days is a deliberately invalid unsaved horizon.",
+    "guide_features": [
+      "Identify an invalid booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Identify an invalid booking horizon without saving": 2
+    },
+    "guide_phases": {
+      "Identify an invalid booking horizon without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-invalid-horizon-errors-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "182b640c1809121829e394efd3986bdd52136511af6b3c4aacfc78b025c051ff",
+    "alt": "The linked field error requires whole days between 1 and 366 and retains the invalid draft.",
+    "guide_features": [
+      "Identify an invalid booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Identify an invalid booking horizon without saving": 3
+    },
+    "guide_phases": {
+      "Identify an invalid booking horizon without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-invalid-cross-lead-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b307d2b14c30a27a654d1d9c55dc183393d31f1632389ece83a32914748976ad",
+    "alt": "A deliberate 49-hour lead-time draft is still unsaved.",
+    "guide_features": [
+      "Identify lead time beyond the booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Identify lead time beyond the booking horizon without saving": 1
+    },
+    "guide_phases": {
+      "Identify lead time beyond the booking horizon without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-invalid-cross-horizon-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a0ab1bcc3279b39a0ae80ea51bffdcf9d308ac80c3e6a43226b2822771c864d2",
+    "alt": "The unsaved one-day horizon cannot contain a 49-hour lead time.",
+    "guide_features": [
+      "Identify lead time beyond the booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Identify lead time beyond the booking horizon without saving": 2
+    },
+    "guide_phases": {
+      "Identify lead time beyond the booking horizon without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-invalid-cross-errors-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "452cbac576056bb56cfae4e7357d048bd12fd583e0888773633f4437217b5bfd",
+    "alt": "The two linked errors identify the inconsistent lead-time and horizon relationship.",
+    "guide_features": [
+      "Identify lead time beyond the booking horizon without saving"
+    ],
+    "guide_steps": {
+      "Identify lead time beyond the booking horizon without saving": 3
+    },
+    "guide_phases": {
+      "Identify lead time beyond the booking horizon without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-draft-review-changes-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7e49ffb6747721b9b31add288b6dbe358f773b83bb84cdbe9df6d31fd688cf6d",
+    "alt": "The review lists four proposed window differences without saving them.",
+    "guide_features": [
+      "Return from booking-policy review to editing without saving"
+    ],
+    "guide_steps": {
+      "Return from booking-policy review to editing without saving": 2
+    },
+    "guide_phases": {
+      "Return from booking-policy review to editing without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-draft-keep-editing-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6a74e5240807d37398ab5184a15f967a9799bbbac1ec7c255bff6e99e25511b9",
+    "alt": "Keep editing closes the review while retaining its unsent draft.",
+    "guide_features": [
+      "Return from booking-policy review to editing without saving"
+    ],
+    "guide_steps": {
+      "Return from booking-policy review to editing without saving": 0
+    },
+    "guide_phases": {
+      "Return from booking-policy review to editing without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-draft-retained-lead-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf5f6579d762f3117d20ef8a90c5db3e20a98aa15e23ac8216194b159aadda98",
+    "alt": "The 36-hour minimum lead-time draft remains after Keep editing.",
+    "guide_features": [
+      "Return from booking-policy review to editing without saving"
+    ],
+    "guide_steps": {
+      "Return from booking-policy review to editing without saving": 3
+    },
+    "guide_phases": {
+      "Return from booking-policy review to editing without saving": [
+        "action"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-draft-retained-horizon-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d147f0101e4f94a6954952228a5d8f0c10fee6c17dba45a90a24905d074ba450",
+    "alt": "The 45-day maximum-horizon draft remains after Keep editing without a save.",
+    "guide_features": [
+      "Return from booking-policy review to editing without saving"
+    ],
+    "guide_steps": {
+      "Return from booking-policy review to editing without saving": 0
+    },
+    "guide_phases": {
+      "Return from booking-policy review to editing without saving": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-minimum-lead-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf5f6579d762f3117d20ef8a90c5db3e20a98aa15e23ac8216194b159aadda98",
+    "alt": "The fictional minimum lead-time draft is 36 hours.",
+    "guide_features": [
+      "Review and save brand booking and notice windows",
+      "Return from booking-policy review to editing without saving"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 1,
+      "Return from booking-policy review to editing without saving": 1
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "form"
+      ],
+      "Return from booking-policy review to editing without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-maximum-horizon-days-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d147f0101e4f94a6954952228a5d8f0c10fee6c17dba45a90a24905d074ba450",
+    "alt": "The fictional maximum-horizon draft is 45 days.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-online-cancellation-cutoff-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1bd6930f02557a5dbcc56da3e6f4dc0a85f9f540dd5469a059b3ca61aaa98ba",
+    "alt": "The fictional online / teleconsult notice draft is six hours.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-in-person-cancellation-cutoff-hours-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fddee75e89bf64efb6539c7b3dcf6b457d6e3ec7ce1da35849a21c831ea5b6e6",
+    "alt": "The fictional in-person notice draft is ten hours.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5a1b1790cbb23303432956ae7ac554ae1b9327d0cb30adf500b262458f7e9833",
+    "alt": "The native review names the intended company and fictional brand before confirmation.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-changes-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7e49ffb6747721b9b31add288b6dbe358f773b83bb84cdbe9df6d31fd688cf6d",
+    "alt": "The native review lists each of the four before-and-after window changes.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 2
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e0c5c31fdba8377df0f00176c06f0044855e9741a13d121311e522e6b057fa27",
+    "alt": "Confirm save policy submits the reviewed window command.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a5b971e61009a3cf36725ab35245f35dbe2f3500342b5d7cfd0a46105ac7e9b",
+    "alt": "Saved appears after the native client matches the reviewed window-save receipt.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 3
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-retained-lead-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf5f6579d762f3117d20ef8a90c5db3e20a98aa15e23ac8216194b159aadda98",
+    "alt": "Reload retains the saved 36-hour minimum lead time.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-windows-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e2c2d5fefccd01611ba70f9cb24542cb4d2ad0a4a862868e81755cb950725fc",
+    "alt": "Reloaded history contains one recorded policy change.",
+    "guide_features": [
+      "Review and save brand booking and notice windows"
+    ],
+    "guide_steps": {
+      "Review and save brand booking and notice windows": 0
+    },
+    "guide_phases": {
+      "Review and save brand booking and notice windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-value-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7576251e8feab1732a0913d5549d7d9de8ade37ca6995213cc123deaa0165218",
+    "alt": "The native Currency field normalizes the fictional usd draft to USD.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 1
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5a1b1790cbb23303432956ae7ac554ae1b9327d0cb30adf500b262458f7e9833",
+    "alt": "The native review targets the same intended company and fictional brand.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-changes-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "787350231beb2428cf68339601345e4166dfdabae8d86316e433706f5d81e854",
+    "alt": "The isolated proposed difference is policy Currency from PHP to USD.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 2
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-confirm-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3f83059213e05280c19f26c0d71fafb46c6ff4457f3398878490ed663976dc57",
+    "alt": "Confirm save policy submits the separately reviewed currency command.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-saved-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a5b971e61009a3cf36725ab35245f35dbe2f3500342b5d7cfd0a46105ac7e9b",
+    "alt": "Saved follows native receipt matching for the separate currency save.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 3
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-retained-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "10c24687e14b47be00c044bb6efca7bdcb4dd264816ad2f8dd30d025482d206f",
+    "alt": "Reload retains USD in the policy Currency field without a financial transfer.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-unchanged-lead-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf5f6579d762f3117d20ef8a90c5db3e20a98aa15e23ac8216194b159aadda98",
+    "alt": "The prior 36-hour minimum lead time remains after the separate currency save.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-booking-policy-currency-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/booking-policies",
+    "guide_routes": [
+      "/admin/booking-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reading and reviewing fictional brand booking policies, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e5b511ed686f9f1be3c61f40808e5f73aed0d174da93b821f05973ff17a373c3",
+    "alt": "Reloaded history retains the window and currency changes as two separate entries.",
+    "guide_features": [
+      "Review a policy-currency change while retaining booking windows"
+    ],
+    "guide_steps": {
+      "Review a policy-currency change while retaining booking windows": 0
+    },
+    "guide_phases": {
+      "Review a policy-currency change while retaining booking windows": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

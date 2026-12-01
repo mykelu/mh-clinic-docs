@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator booking-policy review
+
+- Added six exact-role Company administrator guides and thirty-five reviewed native captures: default read/reload, zero-day horizon rejection, inconsistent lead/horizon rejection, retained drafts after Keep editing, reviewed window save and separate policy-currency save.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. Its directory includes multiple brands; the native review names the intended company and brand.
+- Two reviewed updates have native receipt-matched Saved state, matched full stored commands/receipts, newer numeric revisions, fresh reads, full reloads and one then two history entries. Submission response bodies are not inspected directly. Staff confirmation is fixed and no editable reason field exists.
+- Invalid drafts and pre-submission review create no policy command. Keep editing retains the unsent windows. Validation-guide history illustrations explicitly identify the unchanged saved baseline; separate correction results are not pictured. Reads record access audits.
+- Other policies, parents/resources, grants, schedules, clinical snapshots and landing publications stay unchanged. Note/version/appointment tables remain empty. Actual booking, cancellation, service-level notice overrides, populated historical preservation, exchange rates, service-price conversion, payments and refunds are not demonstrated.
+- Mapped one source candidate and added five variants. Consolidations preserve 404 source entries across 305 checked tasks. The library has 769 checked decks and 2,912 reviewed captures; the expanded 1,566-path plan retains 797 pending Clinic candidates. Other boundaries, dirty-page exits, rejection, conflicts, unknown outcomes, replay and comparison recovery remain separate.
+- Added Persona Guide 31, the currency-code glossary entry and equipment/README/index/FAQ/register/wiki links. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- All 769 deck formats pass; the previous 763 retain content. Six complete browser walkthroughs, all 36 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,912-image gallery are checked. Every distinct new original, every final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. An enlarged brand heading was reduced and a draft-entry illustration replaced with an existing same-brand unsent field capture before publication. Some prerequisite text remains small, enlarged controls soft and occasional text spacing tight. Full originals remain available. Shared summary wording/casing, repetitive prerequisites, entry-heading illustrations and older partial UI-label formatting remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`1234e9c`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/1234e9c).
+
 ## 1 December 2026: Company administrator equipment definitions
 
 - Added six exact-role Company administrator guides and forty-two reviewed native captures: empty catalog, unsent name/tag discard, tagged creation, rename, separate optional-tag removal and unused-item deactivation.

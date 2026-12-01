@@ -94,6 +94,8 @@ The native page describes optional equipment selection and service-buffer overla
 
 Other sites, untagged creation, reactivation, duplicate-name/tag rejection, conflicting saves and retained uncertain-command recovery require separate checked workflows. Authentication setup values are omitted. These examples do not establish exhaustive Company administrator coverage.
 
+For separate reviewed configuration, see [Company Administrator Booking Policies](31-company-booking-policies.md). Saved windows and policy currency do not demonstrate appointment or financial outcomes.
+
 ## 8. Short task guides
 
 - [Read an empty equipment catalog at a physical location](../decks/persona-features/0761-company-administrator-read-an-empty-equipment-catalog-at-a-physical-location.md)
@@ -105,4 +107,4 @@ Other sites, untagged creation, reactivation, duplicate-name/tag rejection, conf
 
 ---
 
-← Previous: [Company Administrator Location Rooms](29-company-rooms.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Location Rooms](29-company-rooms.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Booking Policies](31-company-booking-policies.md) →

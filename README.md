@@ -204,6 +204,8 @@ Five Company administrator room guides check an empty catalog, unsent Cancel/reo
 
 Six Company administrator equipment guides check an empty catalog, unsent Cancel/reopen, creation with a fictional tag, rename, separate tag removal and deactivation with retained history. The selected site is pictured; configuration remains separate from real inventory and appointment reservations.
 
+Six Company administrator booking-policy guides distinguish default reads, invalid horizon and cross-field drafts, retained edits after review, reviewed window saves and a separate policy-currency save. Actual booking, cancellation and financial outcomes remain separate.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -259,6 +261,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [28 · Company Administrator Brand Locations](personas/28-company-locations.md)
 - [29 · Company Administrator Location Rooms](personas/29-company-rooms.md)
 - [30 · Company Administrator Location Equipment](personas/30-company-equipment.md)
+- [31 · Company Administrator Booking Policies](personas/31-company-booking-policies.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

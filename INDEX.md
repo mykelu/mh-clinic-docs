@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Booking Policies Route
+- `/admin/booking-policies` — Defaults, validation, retained review drafts and separately reviewed window/currency saves ([Company Administrator Booking Policies](personas/31-company-booking-policies.md)). Staff confirmation is fixed; configuration does not establish appointment or financial outcomes.
+
 ### Company Administrator Equipment Route
 - `/admin/equipment` — Empty catalog, unsent Cancel/reopen, direct tagged creation, rename, optional-tag removal and deactivation ([Company Administrator Location Equipment](personas/30-company-equipment.md)). The physical location is a prerequisite; saved configuration does not establish real inventory, booking or reservation outcomes.
 

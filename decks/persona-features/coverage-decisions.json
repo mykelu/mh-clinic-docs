@@ -6383,6 +6383,25 @@
         "variant": "review"
       },
       "reason": "The exact Company administrator has one company-wide grant and native password/MFA. The Equipment candidate maps to an empty equipment catalog at one explicitly selected fictional brand and preconfigured active physical site. Five additional tasks check unsent name/tag Cancel/reopen, direct creation with a fictional optional tag, rename retaining that tag, separate tag removal to null and unused-item deactivation retaining definition/history. One POST and three PATCHes have native receipt-matched notices, matched full stored commands/receipts, fresh directory revisions, full reloads and reopened fields. Selected Location is pictured and disabled in existing-item edits. There is no separate review confirmation or reason field. Tag removal hides the current label without deleting the active item. Parent locations/history, rooms/history, other equipment/history, grants, schedules, clinical and reservation snapshots and landing publications stay unchanged. Note/version/appointment and equipment reservation/history tables remain empty; actual inventory, bookings, reservations, overlap, active-appointment rejection and populated-history preservation are not exercised. Reads create access audits. Other sites, untagged creation, reactivation, rejected/conflicting or uncertain outcomes and recovery remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c61624aef1038de68c63",
+          "route": "/admin/booking-policies",
+          "feature": "Booking policies",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/booking-policies",
+        "feature": "Read brand booking-policy defaults and empty history",
+        "variant": "review"
+      },
+      "reason": "The Company administrator Booking policies candidate maps to one fictional brand default read/reload under one company-wide grant with native password/MFA. Five additional tasks check invalid zero-day horizon, inconsistent 49-hour/one-day draft, return from review with Keep editing retaining unsent windows, reviewed window save and separate policy-currency save. Two PUT commands have native receipt-matched Saved state, full matched stored commands/receipts, fresh numeric revisions, full reloads and two history entries. Staff confirmation is fixed; no editable change reason is present. Invalid drafts and pre-submission review create no command. The empty-history illustrations for invalid tasks explicitly show the unchanged saved baseline, not the erroneous draft or a pictured correction. Other policies, parents/resources, grants, schedules, clinical snapshots and landing publications stay unchanged. Note/version/appointment tables remain empty. No actual booking, cancellation, payment, refund, exchange rate or populated historical preservation is demonstrated. Currency USD is a fictional three-letter policy example, not supported settlement or conversion proof. Reads create access audits. Other boundaries, service-level overrides, dirty-page exits, conflicts, unknown saves, replay and comparison recovery remain separate."
     }
   ]
 }
