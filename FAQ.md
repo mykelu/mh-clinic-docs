@@ -21,7 +21,7 @@ Draft Filipino/Taglish editions of [Getting Started](GETTING_STARTED_FIL.md) and
 ## Access and security
 
 **How do staff sign in?**
-Through verified Google Workspace sign-in or invitation-based staff credentials, followed by mandatory MFA (authenticator app or passkey). See [Manual 01](manuals/01-getting-started-and-mfa.md).
+Use your offered staff sign-in method, such as verified Google Workspace, an invitation-based password or a registered passkey. Complete any verification requested for your account. [Manual 01](manuals/01-getting-started-and-mfa.md) explains when an authenticator prompt applies.
 
 **Does signing in give me access to clinic data?**
 No. An administrator must grant an explicit role for a specific company and brand. Clinicians also complete readiness steps before they can be booked.
@@ -720,6 +720,10 @@ The [two own-note reading guides](decks/04-persona-feature-library.md) show a Co
 ## Does an unavailable specialist Clinical history page mean the client or appointment is missing?
 
 No. The [specialist history-access guides](decks/04-persona-feature-library.md) show an existing client and confirmed appointment. In the captured Professional plus reviewed-specialty booking setup, without additional general clinical qualification or broad client care access, the existing **Clinical history** link opens **PAGE NOT FOUND / This page isn’t available**, including after reload. Its document and note controls are absent. Return to **My schedule**, match the known appointment and select its actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. Other qualification/care-grant combinations and chart editing/signing remain unverified in these examples.
+
+## Why did a staff authenticator link return me to My schedule?
+
+In the [checked Coach and Counselor examples](manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.
 
 ## Is authenticator setup the same as a later sign-in challenge?
 

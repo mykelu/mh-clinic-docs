@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1020 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1028 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -14281,6 +14281,118 @@
       "walkthrough_steps": "Open the reset link sent to your staff mailbox. Wait for the password reset form. | Choose a replacement password and select Save password. Read the ready message. | Return to staff sign-in, use the replacement password and complete the verification prompt for your account.",
       "persona_guide": "personas/64-coordinator-password-recovery.md",
       "deck": "decks/persona-features/1023-coordinator-save-a-replacement-staff-password-and-verify-sign-in.md"
+    },
+    {
+      "key": "staff-identity-1024",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review staff passkeys and the sign-in-again option",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Coach signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "Staff passkeys lists the account’s empty credential state and offers Sign out and verify again. The capture reviews that option without pressing it.",
+      "walkthrough_steps": "Open Staff passkeys from an existing signed-in account. Check the page heading before reviewing a device. | Check the status message. The synthetic account begins with No passkeys added yet. | Locate Sign out and verify again. This is the account’s sign-in-again option. Continue to the separate registration guide if you want to add a device.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1024-coach-review-staff-passkeys-and-the-sign-in-again-option.md"
+    },
+    {
+      "key": "staff-identity-1025",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Coach signed in with a password. The account had no additional duties or active authenticator requirement in this example. A virtual training device illustrates the web controls and result. Your phone, biometric or security key prompt may look different.",
+      "checked_expected_result": "The app reported Passkey added. You can use it on the staff sign-in page. The named entry remained after reload. This task checked registration. See the separate sign-in guides for supported sign-in variations.",
+      "walkthrough_steps": "With a fresh signed-in session, open Staff passkeys and locate Passkey label and Add a passkey. | Enter a recognizable label and select Add a passkey. Complete your device’s verification. The synthetic run uses the label Synthetic training laptop and a virtual authenticator. | Check the named credential list. Reload and verify that Synthetic training laptop remains.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1025-coach-add-a-staff-passkey-with-a-virtual-training-device.md"
+    },
+    {
+      "key": "staff-identity-1026",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Check where the generic authenticator setup link leads",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Coach signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. Accounts prompted to enroll through a different policy need their own guide.",
+      "walkthrough_steps": "Use the already signed-in account matching this example. Start from My schedule. | If you were given a generic staff authenticator setup link, open it in the same browser session. | Check the destination. This account returned to My schedule, and no enrollment form opened.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1026-coach-check-where-the-generic-authenticator-setup-link-leads.md"
+    },
+    {
+      "key": "staff-identity-1027",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Check where the generic authenticator verification link leads",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Coach signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. An authenticator challenge requested during sign-in has a separate flow.",
+      "walkthrough_steps": "Keep your existing session in the same browser. Start from My schedule. | If you were given a generic staff verification link, open it in the same browser session. | Check the destination for a prompt. This account returned to My schedule, and no code input appeared.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1027-coach-check-where-the-generic-authenticator-verification-link-leads.md"
+    },
+    {
+      "key": "staff-identity-1028",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review staff passkeys and the sign-in-again option",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Counselor signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "Staff passkeys lists the account’s empty credential state and offers Sign out and verify again. The capture reviews that option without pressing it.",
+      "walkthrough_steps": "Open Staff passkeys from an existing signed-in account. Check the page heading before reviewing a device. | Check the status message. The synthetic account begins with No passkeys added yet. | Locate Sign out and verify again. This is the account’s sign-in-again option. Continue to the separate registration guide if you want to add a device.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1028-counselor-review-staff-passkeys-and-the-sign-in-again-option.md"
+    },
+    {
+      "key": "staff-identity-1029",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a staff passkey with a virtual training device",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Counselor signed in with a password. The account had no additional duties or active authenticator requirement in this example. A virtual training device illustrates the web controls and result. Your phone, biometric or security key prompt may look different.",
+      "checked_expected_result": "The app reported Passkey added. You can use it on the staff sign-in page. The named entry remained after reload. This task checked registration. See the separate sign-in guides for supported sign-in variations.",
+      "walkthrough_steps": "With a fresh signed-in session, open Staff passkeys and locate Passkey label and Add a passkey. | Enter a recognizable label and select Add a passkey. Complete your device’s verification. The synthetic run uses the label Synthetic training laptop and a virtual authenticator. | Check the named credential list. Reload and verify that Synthetic training laptop remains.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1029-counselor-add-a-staff-passkey-with-a-virtual-training-device.md"
+    },
+    {
+      "key": "staff-identity-1030",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Check where the generic authenticator setup link leads",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Counselor signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. Accounts prompted to enroll through a different policy need their own guide.",
+      "walkthrough_steps": "Use the already signed-in account matching this example. Start from My schedule. | If you were given a generic staff authenticator setup link, open it in the same browser session. | Check the destination. This account returned to My schedule, and no enrollment form opened.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1030-counselor-check-where-the-generic-authenticator-setup-link-leads.md"
+    },
+    {
+      "key": "staff-identity-1031",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Check where the generic authenticator verification link leads",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic, brand-scoped Counselor signed in with a password. The account had no additional duties or active authenticator requirement in this example.",
+      "checked_expected_result": "The same authenticated session remained in My schedule. The screenshot shows the destination after the redirect. An authenticator challenge requested during sign-in has a separate flow.",
+      "walkthrough_steps": "Keep your existing session in the same browser. Start from My schedule. | If you were given a generic staff verification link, open it in the same browser session. | Check the destination for a prompt. This account returned to My schedule, and no code input appeared.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1031-counselor-check-where-the-generic-authenticator-verification-link-leads.md"
     }
   ]
 }

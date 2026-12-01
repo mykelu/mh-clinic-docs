@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Coach and Counselor identity and passkeys
+
+- Added eight role-specific guides and 18 reviewed images. Both generic authenticator links returned to the schedule for the tested signed-in roles. Each role registered and retained its own virtual training passkey.
+- Recorded unexplained MFA redirects, differences in passkey identity-refresh wording and the corrected FAQ statement about when MFA is required. Coverage is 1,028 of 1,762 checked paths, with 734 pending.
+
 ## 2 December 2026: Staff invitation and password recovery
 
 - Added five guides and 17 reviewed captures. The library covers 1,020 of 1,762 planned paths, with 742 Clinic candidates pending.

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 742 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 734 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -601,6 +601,36 @@
       "impact": "A reader using the same role name as the deck library could miss the invited staff captures.",
       "suggested_next_action": "Check each newly documented role in the screenshot gallery and keep timezone information in the capture caption.",
       "evidence": "CHANGELOG.md#2-december-2026-staff-invitation-and-password-recovery"
+    },
+    {
+      "id": "F-061",
+      "category": "Generic authenticator links return to the schedule without explanation",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "In separate signed-in synthetic Coach and Counselor sessions, opening either /mfa/setup or /mfa/verify returned to My schedule. The tested accounts did not require an authenticator. The browser showed no setup form, verification input or status explaining the redirect.",
+      "impact": "A person sent a generic identity link may see the schedule and wonder whether setup ran, the link expired or the account policy differs.",
+      "suggested_next_action": "Confirm whether staff should share the generic links. Make the destination explain that no setup or verification is pending when direct links redirect, or guide the person to the policy-specific entry point.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths"
+    },
+    {
+      "id": "F-062",
+      "category": "Passkey identity refresh uses the word verify for two different actions",
+      "status": "Observed · Solutions and design",
+      "priority": "Low",
+      "observed": "Staff passkeys offered Sign out and verify again to the tested Coach and Counselor accounts, whose configured policy did not require MFA. Administrator and Coordinator examples show Verify MFA again. Native passkey registration succeeded for both professional accounts using their fresh sessions. This run pictured the sign-out control without pressing it.",
+      "impact": "The two labels can imply the same authenticator step even though one explicitly ends the current session.",
+      "suggested_next_action": "Consider naming the sign-in-again option for the action it performs, and mention that it ends the current session before a new sign-in. Decide how to explain this to staff without an authenticator prompt.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths"
+    },
+    {
+      "id": "F-063",
+      "category": "The staff sign-in FAQ overstated when MFA is mandatory",
+      "status": "Resolved · Documentation",
+      "priority": "Medium",
+      "observed": "The previous FAQ described mandatory MFA after every staff sign-in. The two independently tested, brand-scoped professional accounts reached the schedule without an authenticator prompt.",
+      "impact": "Readers with valid signed-in accounts could mistake the absence of an authenticator prompt for a setup failure.",
+      "suggested_next_action": "The FAQ now asks readers to complete verification when prompted and links to the account-specific examples. Keep this wording aligned with future role requirements.",
+      "evidence": "FAQ.md#why-did-a-staff-authenticator-link-return-me-to-my-schedule"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Admin Curriculum](../training/03-admin-training-curriculum.md)
 >
-> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-01` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ## 1. Sign-In Paths
 - **Staff & Clinician Sign-In (`/sign-in` & `/staff-password`):**
@@ -62,6 +62,23 @@ Six [short visual guides](../decks/04-persona-feature-library.md) independently 
 | Remove that credential | On **Staff passkeys**, select **Remove** for the exact named entry and confirm the native request to remove the credential and end its created sessions. Check the return to **Staff sign-in**. The example then signs in with password and authenticator, reopens **Staff passkeys**, and retains **No passkeys added yet.** after reload. |
 
 Registration, sign-in and removal do not add staff permissions. In these examples, removing the only training passkey ends its passkey-created session while retaining authenticator enrollment and password plus authenticator access. The native confirmation text was checked during the run; its browser dialog is not pictured. Multiple credentials, another account/device, cancellation, lost-credential recovery, synchronization and failure outcomes remain separate tasks. Never treat the virtual training-device example as a picture of a real device or biometric prompt.
+
+### Checked Coach and Counselor identity paths
+
+The synthetic Coach and Counselor each had one brand-scoped professional grant and their own verified qualification. Each signed in with a password and reached **My schedule** under the tested policy. Opening either generic authenticator link in that session returned to **My schedule** without an identity prompt. An account with additional duties or a pending verification can follow a different path.
+
+**Staff passkeys** offered **Sign out and verify again**. Each account used its fresh session to add its own named passkey with a virtual training device, then verified that the name remained after reload. The images show the web UI. The operating-system prompt and a later sign-in or removal with that credential still need their own evidence.
+
+| Persona | Short guide |
+| :--- | :--- |
+| Coach | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1024-coach-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Coach | [Add a staff passkey with a virtual training device](../decks/persona-features/1025-coach-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Coach | [Check where the generic authenticator setup link leads](../decks/persona-features/1026-coach-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Coach | [Check where the generic authenticator verification link leads](../decks/persona-features/1027-coach-check-where-the-generic-authenticator-verification-link-leads.md) |
+| Counselor | [Review staff passkeys and the sign-in-again option](../decks/persona-features/1028-counselor-review-staff-passkeys-and-the-sign-in-again-option.md) |
+| Counselor | [Add a staff passkey with a virtual training device](../decks/persona-features/1029-counselor-add-a-staff-passkey-with-a-virtual-training-device.md) |
+| Counselor | [Check where the generic authenticator setup link leads](../decks/persona-features/1030-counselor-check-where-the-generic-authenticator-setup-link-leads.md) |
+| Counselor | [Check where the generic authenticator verification link leads](../decks/persona-features/1031-counselor-check-where-the-generic-authenticator-verification-link-leads.md) |
 
 ### Checked Company oversight viewer authentication
 
