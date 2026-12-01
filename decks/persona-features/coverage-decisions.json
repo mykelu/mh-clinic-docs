@@ -11677,6 +11677,82 @@
         "variant": "action"
       },
       "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c9dcbf71e843ecbd4a43",
+          "route": "/admin/workflows",
+          "feature": "Care pathways",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Review the Care pathways workspace",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "788d74aff502870fbe74",
+          "route": "/admin/workflows",
+          "feature": "Save draft — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a care pathway rule draft",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2a3cde90c2281bcee16f",
+          "route": "/admin/workflows",
+          "feature": "Confirm change — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Confirm validation for a care pathway rule draft",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0f024664b87e6424ebc3",
+          "route": "/admin/workflows",
+          "feature": "Test pathway match — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Test a sample booking against current care pathways",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
     }
   ]
 }

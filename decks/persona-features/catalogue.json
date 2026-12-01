@@ -64403,6 +64403,240 @@
         "Professional concern",
         "Save record disclosure or professional concern"
       ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1285",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Review the Care pathways workspace",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Care pathways",
+        "Set the brand",
+        "Find the rule and test areas"
+      ],
+      "steps": [
+        "Open Configuration and permissions and choose Care pathways.",
+        "Choose the intended brand in the scope selector.",
+        "Locate Rules for this brand and Test a pathway match."
+      ],
+      "result": "The synthetic brand’s rule list and sample tester loaded. The tester returned after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access and choose an authorized brand.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1286",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a care pathway rule draft",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start a rule draft",
+        "Set criteria and the intake variant",
+        "Save as draft"
+      ],
+      "steps": [
+        "Choose New pathway draft and give the rule a name.",
+        "Select the matching age group and intake variant, then document the reason.",
+        "Select Save draft and find the new rule in the brand list."
+      ],
+      "result": "The new synthetic rule appeared in Rules for this brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways for the brand whose rules you manage.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1287",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Confirm validation for a care pathway rule draft",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the draft",
+        "Start validation",
+        "Confirm validation"
+      ],
+      "steps": [
+        "Locate the saved rule you intend to validate.",
+        "Choose Validate draft and enter the review reason.",
+        "Select Confirm change. Check that Submit for review becomes available."
+      ],
+      "result": "The draft validation completed in the synthetic workspace and the submit action became available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open a saved care pathway draft in the authorized brand.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1288",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Submit a validated care pathway for independent review",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the validated rule",
+        "Request independent review",
+        "Confirm the submission"
+      ],
+      "steps": [
+        "Select the rule whose validation is complete.",
+        "Choose Submit for review and enter the reason for this submission.",
+        "Select Confirm change and read the independent-review message."
+      ],
+      "result": "The rule displayed Another administrator must approve this draft. The rule was available after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start with the validated rule in the brand scope.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1289",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Check the care pathway author approval boundary",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the saved rule",
+        "Read the approval message",
+        "Review the retained rule"
+      ],
+      "steps": [
+        "Locate the rule in Rules for this brand.",
+        "After submitting, read Another administrator must approve this draft.",
+        "Reload the workspace and confirm the rule remains in the brand list for review."
+      ],
+      "result": "The tested author could see the submitted draft and the independent-review message. The author’s screen had no Approve rule control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the rule in the same Company administrator account that authored it.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1290",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample booking against current care pathways",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the service",
+        "Enter the sample age",
+        "Run Test pathway match"
+      ],
+      "steps": [
+        "Select a service to evaluate in Test a pathway match.",
+        "Fill Sample age for the fictional scenario. The checked sample used 15.",
+        "Select Test pathway match and read the resulting booking requirements."
+      ],
+      "result": "The fictional sample displayed Default booking requirements and Guardian consent is required before confirmation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the authorized brand. The walkthrough uses a fictional sample.",
+      "ui_labels": [
+        "Care pathways",
+        "Rules for this brand",
+        "New pathway draft",
+        "Save draft",
+        "Validate draft",
+        "Confirm change",
+        "Submit for review",
+        "Test a pathway match",
+        "Test pathway match"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1281 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1287 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -17935,6 +17935,90 @@
       "walkthrough_steps": "Choose Record disclosure or professional concern under Tracking action. | Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation. | Select Save record disclosure or professional concern and check the on-screen confirmation.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1284-ihc-professional-record-a-professional-concern-for-an-assigned-client.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1285",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Review the Care pathways workspace",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and choose an authorized brand.",
+      "checked_expected_result": "The synthetic brand’s rule list and sample tester loaded. The tester returned after reload.",
+      "walkthrough_steps": "Open Configuration and permissions and choose Care pathways. | Choose the intended brand in the scope selector. | Locate Rules for this brand and Test a pathway match.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1285-company-administrator-review-the-care-pathways-workspace.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1286",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a care pathway rule draft",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Open Care pathways for the brand whose rules you manage.",
+      "checked_expected_result": "The new synthetic rule appeared in Rules for this brand.",
+      "walkthrough_steps": "Choose New pathway draft and give the rule a name. | Select the matching age group and intake variant, then document the reason. | Select Save draft and find the new rule in the brand list.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1286-company-administrator-save-a-care-pathway-rule-draft.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1287",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Confirm validation for a care pathway rule draft",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Open a saved care pathway draft in the authorized brand.",
+      "checked_expected_result": "The draft validation completed in the synthetic workspace and the submit action became available.",
+      "walkthrough_steps": "Locate the saved rule you intend to validate. | Choose Validate draft and enter the review reason. | Select Confirm change. Check that Submit for review becomes available.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1287-company-administrator-confirm-validation-for-a-care-pathway-rule-draft.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1288",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Submit a validated care pathway for independent review",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Start with the validated rule in the brand scope.",
+      "checked_expected_result": "The rule displayed Another administrator must approve this draft. The rule was available after reload.",
+      "walkthrough_steps": "Select the rule whose validation is complete. | Choose Submit for review and enter the reason for this submission. | Select Confirm change and read the independent-review message.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1289",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Check the care pathway author approval boundary",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Open the rule in the same Company administrator account that authored it.",
+      "checked_expected_result": "The tested author could see the submitted draft and the independent-review message. The author’s screen had no Approve rule control.",
+      "walkthrough_steps": "Locate the rule in Rules for this brand. | After submitting, read Another administrator must approve this draft. | Reload the workspace and confirm the rule remains in the brand list for review.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1289-company-administrator-check-the-care-pathway-author-approval-boundary.md"
+    },
+    {
+      "key": "company-admin-care-pathways-rules-1290",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample booking against current care pathways",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Choose the authorized brand. The walkthrough uses a fictional sample.",
+      "checked_expected_result": "The fictional sample displayed Default booking requirements and Guardian consent is required before confirmation.",
+      "walkthrough_steps": "Select a service to evaluate in Test a pathway match. | Fill Sample age for the fictional scenario. The checked sample used 15. | Select Test pathway match and read the resulting booking requirements.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1290-company-administrator-test-a-sample-booking-against-current-care-pathways.md"
     }
   ]
 }

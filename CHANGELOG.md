@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Care pathway draft and review
+
+- Added six guides for the workspace, draft, validation, independent review and sample matching.
+- Coverage is 1,287 of 1,801 checked paths, with 514 pending.
+
 ## 2 December 2026: Assigned-client disclosure and follow-up
 
 - Added twelve guides and 84 screenshots for opening the workspace and saving a professional concern in six roles.

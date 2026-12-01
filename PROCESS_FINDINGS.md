@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,281 / 1,799 checked task paths (71.2%)**, 5,775 reviewed images and 518 pending Clinic candidates. Use the [1,281-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,287 / 1,801 checked task paths (71.5%)**, 5,797 reviewed images and 514 pending Clinic candidates. Use the [1,287-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -130,6 +130,9 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
 | [F-111](#f-111) | The clinical manual overstated what the disclosure and follow-up workspace includes | Documentation corrected · Clinical Solutions and Documentation | Medium |
 | [F-112](#f-112) | One-line workflow screenshots become small in editable decks | Observed · Documentation and Design | Low |
+| [F-113](#f-113) | Care pathways uses Confirm change for both validation and submission | Observed · Solutions and Design | Low |
+| [F-114](#f-114) | Sample pathway matching still shows default rules before independent approval | Observed · Solutions and Documentation | Low |
+| [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -353,7 +356,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 518 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 514 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -917,13 +920,13 @@ Suggested next action. Verify the complete passkey sign-in and Case episodes ent
 
 **Generated summary can read awkwardly for action titles** · Observed · Engineering and documentation. Suggested priority Low.
 
-Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence.
+Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review.
 
 Reader or process impact. The summary is harder to read even when the task instructions are clear.
 
 Suggested next action. During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.
 
-[Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here).
+[Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here) · [Care pathway submission summary](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-6-continue-from-here).
 
 ### F-067
 
@@ -1469,13 +1472,49 @@ Suggested next action. Keep the tracking steps and clinic-led form and communica
 
 **One-line workflow screenshots become small in editable decks** · Observed · Documentation and Design. Suggested priority Low.
 
-Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size.
+Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result.
 
 Reader or process impact. Readers may need to zoom to check the exact validation or status wording.
 
 Suggested next action. Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.
 
-[HMO validation slide](decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message) · [Psychologist result slide](decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md#slide-5-check-the-result).
+[HMO validation slide](decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message) · [Psychologist result slide](decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md#slide-5-check-the-result) · [Care pathway submission result](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-5-check-the-result) · [Care pathway approval boundary](decks/persona-features/1289-company-administrator-check-the-care-pathway-author-approval-boundary.md#slide-3-2-read-the-approval-message).
+
+### F-113
+
+**Care pathways uses Confirm change for both validation and submission** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. The synthetic author opened Validate draft and later Submit for review. Both forms presented the same Confirm change button even though they performed different operations.
+
+Reader or process impact. The button wording alone gives the author little help confirming which action is pending.
+
+Suggested next action. Use distinct confirmation labels for validating a draft and sending it for review.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
+
+### F-114
+
+**Sample pathway matching still shows default rules before independent approval** · Observed · Solutions and Documentation. Suggested priority Low.
+
+Observed. The submitted synthetic draft required another administrator to approve it. In that brand, the sample still displayed Default booking requirements and a guardian-consent requirement.
+
+Reader or process impact. A rule author may expect the sample to use criteria entered in a draft before review is complete.
+
+Suggested next action. Explain the publication status shown by the sample tester and link to the pending rule review state.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
+
+### F-115
+
+**The selected Care pathways brand name is clipped at 1,160 pixels** · Observed · Design and Solutions. Suggested priority Medium.
+
+Observed. The selected option was CML Psychological and Well-being Services · MindWell.PH. At the tested width the control displayed only part of the company name and clipped the brand name.
+
+Reader or process impact. An administrator can have trouble confirming which brand will receive the rule change.
+
+Suggested next action. Keep the selected brand name visible and move the longer company name into supporting text.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
 
 ## 4. Record findings during every remaining walkthrough
 

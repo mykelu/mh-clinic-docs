@@ -109,6 +109,19 @@ The full attendance policy saved 65 minutes in the synthetic scope. The compact 
 
 ---
 
+### Checked care pathway draft and review
+
+These Company administrator workflows cover the brand’s rule list, a new draft, validation and independent review. The sample tester uses the booking requirements available at the time of the test.
+
+- [Review the Care pathways workspace](../decks/persona-features/1285-company-administrator-review-the-care-pathways-workspace.md)
+- [Save a care pathway rule draft](../decks/persona-features/1286-company-administrator-save-a-care-pathway-rule-draft.md)
+- [Confirm validation for a care pathway rule draft](../decks/persona-features/1287-company-administrator-confirm-validation-for-a-care-pathway-rule-draft.md)
+- [Submit a validated care pathway for independent review](../decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md)
+- [Check the care pathway author approval boundary](../decks/persona-features/1289-company-administrator-check-the-care-pathway-author-approval-boundary.md)
+- [Test a sample booking against current care pathways](../decks/persona-features/1290-company-administrator-test-a-sample-booking-against-current-care-pathways.md)
+
+[Confirm validation](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-validation-2026-12-02.png) · [Confirm submission](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-submission-2026-12-02.png) · [Independent review requirement](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-independent-review-2026-12-02.png) · [Sample default requirements](../assets/screenshots/short-guides/company-admin-care-pathways-rules-match-default-2026-12-02.png) · [Clipped selected brand](../assets/screenshots/short-guides/company-admin-care-pathways-rules-workspace-brand-2026-12-02.png).
+
 ## 2. 6-Layer Policy Resolution Hierarchy
 
 When evaluating any operational or clinical rule (such as booking lead time, telehealth eligibility, or cancellation fee), MH-Clinic resolves settings from most general to most specific:
