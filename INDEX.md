@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Brand Programs
+- `/admin/brand-programs` — Draft validation, verification reload, frozen review, acknowledged publication and retained version history ([Company Administrator Brand Programs](personas/49-company-administrator-brand-programs.md)).
+
 ### Company Administrator Assessment Publication
 - `/admin/assessments` — Original practice version publication, confirmation errors, automatic same-code replacement and retirement ([Company Administrator Assessment Publication](personas/48-company-administrator-assessment-publication.md)).
 

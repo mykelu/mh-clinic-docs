@@ -112426,5 +112426,1860 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "db3cd788d8532be3a13f2b8a3c7d1acb5e80334b703688f22ebea131f6e88e27",
+    "alt": "Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields",
+      "Correct a short program-change reason before previewing",
+      "Correct an out-of-range program request expiry before previewing",
+      "Verify current program access while retaining an unsent draft",
+      "Freeze a brand-program draft for publication review without saving",
+      "Return from a frozen program review to the unsent editable draft",
+      "Discard an unsent brand-program draft with browser reload",
+      "Publish a brand’s first reviewed Hybrid care program version",
+      "Inspect an acknowledged program publication and its retained version history",
+      "Review the current program configuration and return to the retained draft",
+      "Publish a later Direct self-pay program version after a fresh review",
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 0,
+      "Correct a short program-change reason before previewing": 0,
+      "Correct an out-of-range program request expiry before previewing": 0,
+      "Verify current program access while retaining an unsent draft": 0,
+      "Freeze a brand-program draft for publication review without saving": 0,
+      "Return from a frozen program review to the unsent editable draft": 0,
+      "Discard an unsent brand-program draft with browser reload": 0,
+      "Publish a brand’s first reviewed Hybrid care program version": 0,
+      "Inspect an acknowledged program publication and its retained version history": 0,
+      "Review the current program configuration and return to the retained draft": 0,
+      "Publish a later Direct self-pay program version after a fresh review": 0,
+      "Reload a published brand program and compare both retained versions": 0
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "entry"
+      ],
+      "Correct a short program-change reason before previewing": [
+        "entry"
+      ],
+      "Correct an out-of-range program request expiry before previewing": [
+        "entry"
+      ],
+      "Verify current program access while retaining an unsent draft": [
+        "entry"
+      ],
+      "Freeze a brand-program draft for publication review without saving": [
+        "entry"
+      ],
+      "Return from a frozen program review to the unsent editable draft": [
+        "entry"
+      ],
+      "Discard an unsent brand-program draft with browser reload": [
+        "entry"
+      ],
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "entry"
+      ],
+      "Inspect an acknowledged program publication and its retained version history": [
+        "entry"
+      ],
+      "Review the current program configuration and return to the retained draft": [
+        "entry"
+      ],
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "entry"
+      ],
+      "Reload a published brand program and compare both retained versions": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "995a76e0a958fe74df609976587c8cc2684536324245972ce6842c918b21c6b5",
+    "alt": "Demo program training identifies the intended fictional brand program card.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 1
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0f77aa165699ce1e16f5e6488d7e4c0a2c85e3ac79b935cc8e1e63149b721c3c",
+    "alt": "Direct / self-pay is the unconfigured editor’s default Template, not a published program.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 2
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d7067178780aa56b49ada8e25582bb6ecff265a8d80ff8331fcbca04aec3ede",
+    "alt": "Request expiry starts at the editor default 24 hours for the new unconfigured brand.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 3
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c54cd6e22bc4507cd9964c7c4ba8d452b081ed7dda46a023fecb8d72f71c5af",
+    "alt": "Reason for change is blank before a program publication is prepared.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 0
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "86a2a2696e2306aa76442f73c07447c5d2dfb2c37e10ec97bd8b5e6a4fc6eb9d",
+    "alt": "Preview changes is disabled while the required fictional reason is missing.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 0
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-read-history-zero-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a20418498c99d4d9a1d12483f8ec04afc8c84442da02d1ca4a14b019b85cbd0f",
+    "alt": "Version history (0) identifies the new brand’s empty program history.",
+    "guide_features": [
+      "Inspect an unconfigured brand program and its default draft fields"
+    ],
+    "guide_steps": {
+      "Inspect an unconfigured brand program and its default draft fields": 0
+    },
+    "guide_phases": {
+      "Inspect an unconfigured brand program and its default draft fields": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-reason-short-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2bf16a220c169ed886bdea6216508d576ee6ed406e424576096c8f9bc0ba1e68",
+    "alt": "Short is deliberately entered as a five-character reason below the native editor’s eight-character minimum.",
+    "guide_features": [
+      "Correct a short program-change reason before previewing"
+    ],
+    "guide_steps": {
+      "Correct a short program-change reason before previewing": 1
+    },
+    "guide_phases": {
+      "Correct a short program-change reason before previewing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-reason-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "86a2a2696e2306aa76442f73c07447c5d2dfb2c37e10ec97bd8b5e6a4fc6eb9d",
+    "alt": "Preview changes remains disabled with the short fictional reason; no request is sent.",
+    "guide_features": [
+      "Correct a short program-change reason before previewing"
+    ],
+    "guide_steps": {
+      "Correct a short program-change reason before previewing": 2
+    },
+    "guide_phases": {
+      "Correct a short program-change reason before previewing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-reason-corrected-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bc8ba8f05c2e24f8b73be44da5722ad9294e7a7607e113ea190d454eb6f6ac89",
+    "alt": "Demo hybrid program replaces the short reason and remains unsent.",
+    "guide_features": [
+      "Correct a short program-change reason before previewing"
+    ],
+    "guide_steps": {
+      "Correct a short program-change reason before previewing": 3
+    },
+    "guide_phases": {
+      "Correct a short program-change reason before previewing": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-reason-enabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "79bacbf31cb714c6ff08509ac679c9743b06bcfa99ee1e705c1a9868ebe05301",
+    "alt": "Preview changes becomes available with the corrected reason and supported default draft values.",
+    "guide_features": [
+      "Correct a short program-change reason before previewing"
+    ],
+    "guide_steps": {
+      "Correct a short program-change reason before previewing": 0
+    },
+    "guide_phases": {
+      "Correct a short program-change reason before previewing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-zero-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1fd06a1268d55841050eef0abe333f9c105f88bae650c516146c3b8f328ecda0",
+    "alt": "Expiry 0 is entered for the below-range validation exercise, without publication.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 1
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-zero-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "86a2a2696e2306aa76442f73c07447c5d2dfb2c37e10ec97bd8b5e6a4fc6eb9d",
+    "alt": "Preview changes is disabled while Request expiry is 0.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 0
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-over-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4f053affc6401573da0ea777760443207c42540556dd4ceb1b8fcf61fa0aeb99",
+    "alt": "Expiry 169 is entered for the above-range validation exercise.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 2
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-over-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "86a2a2696e2306aa76442f73c07447c5d2dfb2c37e10ec97bd8b5e6a4fc6eb9d",
+    "alt": "Preview changes remains disabled for expiry 169, beyond the supported 168-hour limit.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 0
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-corrected-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "023625c905a4493a5c25acfc42e0d9c58020d3bd7cf9c735ef81c5730badcc1a",
+    "alt": "Request expiry is corrected to the supported whole-hour value 48.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 3
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-expiry-enabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "79bacbf31cb714c6ff08509ac679c9743b06bcfa99ee1e705c1a9868ebe05301",
+    "alt": "Preview changes becomes available after the unsupported expiry is corrected.",
+    "guide_features": [
+      "Correct an out-of-range program request expiry before previewing"
+    ],
+    "guide_steps": {
+      "Correct an out-of-range program request expiry before previewing": 0
+    },
+    "guide_phases": {
+      "Correct an out-of-range program request expiry before previewing": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-before-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "Hybrid care is selected in the still-unsent draft before in-app account verification.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 0
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-before-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "023625c905a4493a5c25acfc42e0d9c58020d3bd7cf9c735ef81c5730badcc1a",
+    "alt": "The unsent program draft has expiry 48 before current-account verification.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 1
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-before-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58d5fb873b43f19cd21c9cb2cec1f14873807bbcdd68e6a5e84f69d3c6c6fd24",
+    "alt": "Demo hybrid program is the unsent reason before the in-app verification reload.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 0
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-retained-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "After Verify account and reload current programs the mounted draft retains Hybrid care.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 2
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-retained-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "527ab65da8d79f5a67af9c6dd2cdd2be4b3d8c8170ba4b9c598a0c28d940dc94",
+    "alt": "After in-app account verification the unsent expiry remains 48.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 3
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-verify-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58d5fb873b43f19cd21c9cb2cec1f14873807bbcdd68e6a5e84f69d3c6c6fd24",
+    "alt": "After in-app account verification Demo hybrid program remains in the local draft, without publication.",
+    "guide_features": [
+      "Verify current program access while retaining an unsent draft"
+    ],
+    "guide_steps": {
+      "Verify current program access while retaining an unsent draft": 0
+    },
+    "guide_phases": {
+      "Verify current program access while retaining an unsent draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e61075a3a77eca4a60a49e9e45c51c9438a8000897fd32ce4f104a37a4b604c4",
+    "alt": "Frozen reviewed request identifies the native review prepared by Preview changes.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 1
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-frozen-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8296f62a0e941e84dba709978ff4d52b4082171aacc8920d5df1f697884a34b6",
+    "alt": "The frozen review shows Hybrid care, expiry 48, base version 0, requested version 1 and Demo hybrid program before publication.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 2
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-disabled-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "922f64e05aa04cf560b694a70373d0b8ebb6b9f58e1af0cf46c4eeab89311a5a",
+    "alt": "Template is disabled while the frozen program review is open.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 3
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-disabled-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "991b1c510feeeb27abf131b631c493aa4ad10757731cc01b9431984f0d50c88a",
+    "alt": "Request expiry 48 is locked while the frozen review is open.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 0
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-disabled-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0b9be135955f6fa7d03f1f1969511d17551fd02434da0234f3ce4eee579b3b90",
+    "alt": "The fictional reason is locked during frozen review.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 0
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-publish-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f580244f49f734e2a44debdbb26ec8b6e4a56ce287b6be4db953a8f085fe7c9",
+    "alt": "Publish this version is offered separately from preparing the frozen review.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 0
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-preview-edit-offered-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e75822e69f881cc7279cc348b7f48f7f854ee95e25a320cb5e5497d8705d0655",
+    "alt": "Edit reviewed draft is the separate control for returning to local editing without publication.",
+    "guide_features": [
+      "Freeze a brand-program draft for publication review without saving"
+    ],
+    "guide_steps": {
+      "Freeze a brand-program draft for publication review without saving": 0
+    },
+    "guide_phases": {
+      "Freeze a brand-program draft for publication review without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-edit-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e75822e69f881cc7279cc348b7f48f7f854ee95e25a320cb5e5497d8705d0655",
+    "alt": "Edit reviewed draft returns from the frozen preview without sending the publication.",
+    "guide_features": [
+      "Return from a frozen program review to the unsent editable draft"
+    ],
+    "guide_steps": {
+      "Return from a frozen program review to the unsent editable draft": 1
+    },
+    "guide_phases": {
+      "Return from a frozen program review to the unsent editable draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-edit-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "After Edit reviewed draft the Hybrid care template is retained and editable again.",
+    "guide_features": [
+      "Return from a frozen program review to the unsent editable draft"
+    ],
+    "guide_steps": {
+      "Return from a frozen program review to the unsent editable draft": 2
+    },
+    "guide_phases": {
+      "Return from a frozen program review to the unsent editable draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-edit-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58d5fb873b43f19cd21c9cb2cec1f14873807bbcdd68e6a5e84f69d3c6c6fd24",
+    "alt": "The fictional reason remains editable after returning from the frozen review.",
+    "guide_features": [
+      "Return from a frozen program review to the unsent editable draft"
+    ],
+    "guide_steps": {
+      "Return from a frozen program review to the unsent editable draft": 3
+    },
+    "guide_phases": {
+      "Return from a frozen program review to the unsent editable draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-edit-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "527ab65da8d79f5a67af9c6dd2cdd2be4b3d8c8170ba4b9c598a0c28d940dc94",
+    "alt": "Expiry 48 remains in the editable local draft, with no program version created.",
+    "guide_features": [
+      "Return from a frozen program review to the unsent editable draft"
+    ],
+    "guide_steps": {
+      "Return from a frozen program review to the unsent editable draft": 0
+    },
+    "guide_phases": {
+      "Return from a frozen program review to the unsent editable draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-before-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "The unsent draft still selects Hybrid care before browser Reload.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 1
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-before-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "527ab65da8d79f5a67af9c6dd2cdd2be4b3d8c8170ba4b9c598a0c28d940dc94",
+    "alt": "The unsent expiry is 48 before accepting the browser reload.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 0
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-before-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58d5fb873b43f19cd21c9cb2cec1f14873807bbcdd68e6a5e84f69d3c6c6fd24",
+    "alt": "Demo hybrid program remains unsent before the native leave-page confirmation is accepted; that browser confirmation is not pictured.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 2
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-default-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0f77aa165699ce1e16f5e6488d7e4c0a2c85e3ac79b935cc8e1e63149b721c3c",
+    "alt": "After browser Reload discards the unsent draft, Template returns to the unconfigured Direct / self-pay default.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 3
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-default-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d7067178780aa56b49ada8e25582bb6ecff265a8d80ff8331fcbca04aec3ede",
+    "alt": "After unsent browser Reload the unconfigured editor expiry returns to 24.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 0
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-cleared-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c54cd6e22bc4507cd9964c7c4ba8d452b081ed7dda46a023fecb8d72f71c5af",
+    "alt": "After unsent browser Reload Reason for change is blank again.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 0
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-discard-history-zero-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a20418498c99d4d9a1d12483f8ec04afc8c84442da02d1ca4a14b019b85cbd0f",
+    "alt": "The unsent reload leaves Version history (0); no program revision was created.",
+    "guide_features": [
+      "Discard an unsent brand-program draft with browser reload"
+    ],
+    "guide_steps": {
+      "Discard an unsent brand-program draft with browser reload": 0
+    },
+    "guide_phases": {
+      "Discard an unsent brand-program draft with browser reload": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "Hybrid care is selected for the intended first program publication.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 1
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "527ab65da8d79f5a67af9c6dd2cdd2be4b3d8c8170ba4b9c598a0c28d940dc94",
+    "alt": "Expiry 48 is prepared for the first reviewed program version.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 0
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bc8ba8f05c2e24f8b73be44da5722ad9294e7a7607e113ea190d454eb6f6ac89",
+    "alt": "Demo hybrid program is the fictional reason for the first publication.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 0
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-frozen-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8296f62a0e941e84dba709978ff4d52b4082171aacc8920d5df1f697884a34b6",
+    "alt": "The first frozen publication review shows the exact template, expiry, reason, base 0 and requested next version 1.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 2
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f580244f49f734e2a44debdbb26ec8b6e4a56ce287b6be4db953a8f085fe7c9",
+    "alt": "Publish this version sends the exact frozen first program request for the current Company administrator.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 3
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-publish-acknowledged-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "06ed328a718a97c5b8ab4be0e7d49c89aefbe046619144673bc1988230b488d0",
+    "alt": "The server acknowledged this request is native feedback after the matching first publication receipt and authoritative readback.",
+    "guide_features": [
+      "Publish a brand’s first reviewed Hybrid care program version"
+    ],
+    "guide_steps": {
+      "Publish a brand’s first reviewed Hybrid care program version": 0
+    },
+    "guide_phases": {
+      "Publish a brand’s first reviewed Hybrid care program version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-readback-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "27124831b581e974fbd2549caa9ded96a155decc09e1fb437589bc8fa1fdfe44",
+    "alt": "Review current configuration before another change identifies the authoritative publication readback.",
+    "guide_features": [
+      "Inspect an acknowledged program publication and its retained version history"
+    ],
+    "guide_steps": {
+      "Inspect an acknowledged program publication and its retained version history": 1
+    },
+    "guide_phases": {
+      "Inspect an acknowledged program publication and its retained version history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-readback-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9a7a87d95b869f6bec00ac018ec23a850bceebf61434ccd32299c2711d68611d",
+    "alt": "The current readback states Hybrid care, expiry 48 hours and version 1.",
+    "guide_features": [
+      "Inspect an acknowledged program publication and its retained version history"
+    ],
+    "guide_steps": {
+      "Inspect an acknowledged program publication and its retained version history": 2
+    },
+    "guide_phases": {
+      "Inspect an acknowledged program publication and its retained version history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-readback-history-one-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "17283e47e08a68f49e29b7c2ae1105b59d3190ab4d678d02bb132128a5e13820",
+    "alt": "Version history (1) confirms one returned program revision after the acknowledged first publication.",
+    "guide_features": [
+      "Inspect an acknowledged program publication and its retained version history"
+    ],
+    "guide_steps": {
+      "Inspect an acknowledged program publication and its retained version history": 0
+    },
+    "guide_phases": {
+      "Inspect an acknowledged program publication and its retained version history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-readback-history-entry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e7f3f5e7d893d50013c57d6cd119b0ad132da6ac35fe61c25559f83501cc883",
+    "alt": "The first history entry shows version 1, Hybrid care, 48 hours, a native clinic date/time and Demo hybrid program.",
+    "guide_features": [
+      "Inspect an acknowledged program publication and its retained version history"
+    ],
+    "guide_steps": {
+      "Inspect an acknowledged program publication and its retained version history": 3
+    },
+    "guide_phases": {
+      "Inspect an acknowledged program publication and its retained version history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6e13c1269bf25c224b9ac22c66077f04f6dcfdba3245258099534fb417908967",
+    "alt": "The reviewed-current-configuration return control is separate from another publication.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 1
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-retained-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3c7f61fb3f3240eee80d0bd2155cdb8086d9836d583be2c97522a2cbfad2908c",
+    "alt": "After returning to the local draft Hybrid care remains selected.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 0
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-retained-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ddb373e7b307921cc66476a667062c2aafc3dd6de93a8b2698b6b564a2a7aaf9",
+    "alt": "Expiry 48 remains after current-configuration review returns to the draft.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 0
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "58d5fb873b43f19cd21c9cb2cec1f14873807bbcdd68e6a5e84f69d3c6c6fd24",
+    "alt": "Demo hybrid program is retained in the editable draft after reviewing current configuration.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 2
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-preview-required-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "79bacbf31cb714c6ff08509ac679c9743b06bcfa99ee1e705c1a9868ebe05301",
+    "alt": "Preview changes is offered again; another publication requires a new frozen review.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 3
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-return-message-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "35e3f9e4c38f458ee3109b83488a877ae1e8a9fa3cc6c512aa185b4ae13d54ee",
+    "alt": "The native message states that the retained draft needs a new preview before another publication.",
+    "guide_features": [
+      "Review the current program configuration and return to the retained draft"
+    ],
+    "guide_steps": {
+      "Review the current program configuration and return to the retained draft": 0
+    },
+    "guide_phases": {
+      "Review the current program configuration and return to the retained draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0f77aa165699ce1e16f5e6488d7e4c0a2c85e3ac79b935cc8e1e63149b721c3c",
+    "alt": "Direct / self-pay is selected for the later program draft, separate from the earlier Hybrid care version.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 1
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1dbd8bee813e34ac0d0e18395160bcacc2c1c9d67149f29031bae35b6f24c168",
+    "alt": "The later Direct / self-pay draft sets expiry 72 hours.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 0
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0310a674cd45335f26c021c367b5bc0e0763616bdb114fe813f80647abb8600f",
+    "alt": "Demo direct program is the fictional reason for the later publication.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 0
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-frozen-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "62a6584eeaa830ff7ce6b85ca87fb48bd8bd4e63a1655175334407deabd70083",
+    "alt": "The later frozen review shows Direct / self-pay, 72 hours, base version 1, requested next version 2 and the new reason.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 2
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f580244f49f734e2a44debdbb26ec8b6e4a56ce287b6be4db953a8f085fe7c9",
+    "alt": "Publish this version sends the exact reviewed later program request.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 3
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-acknowledged-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "06ed328a718a97c5b8ab4be0e7d49c89aefbe046619144673bc1988230b488d0",
+    "alt": "The server acknowledges the matching later version-2 request before the current configuration is reviewed.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 0
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-current-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "37b9c325c0a619cdd23548172c6c1032ecc7e183f01cd6f113d1b41193392199",
+    "alt": "The later readback states Direct / self-pay, expiry 72 hours and current version 2.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 0
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-second-history-two-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eebca60990b9d81868fc129f8f9034fcce9677b2c27a806ee8782e21dcf96d22",
+    "alt": "Version history (2) identifies two returned revisions after the later acknowledged publication.",
+    "guide_features": [
+      "Publish a later Direct self-pay program version after a fresh review"
+    ],
+    "guide_steps": {
+      "Publish a later Direct self-pay program version after a fresh review": 0
+    },
+    "guide_phases": {
+      "Publish a later Direct self-pay program version after a fresh review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-version-two-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "36ba6210e02712438cb7c7566be83395a33c5cee5afcbda220cf253c4f0f07c0",
+    "alt": "After full browser reload the fictional company and brand card identify Current version 2.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 1
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-template-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0f77aa165699ce1e16f5e6488d7e4c0a2c85e3ac79b935cc8e1e63149b721c3c",
+    "alt": "After full reload Direct / self-pay is loaded from the current published configuration.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 0
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-expiry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2e7c3235279d46088b160b269c1f1b1fcef0e0acb1032233b605f883be86f43",
+    "alt": "The current published expiry remains 72 hours after full reload.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 0
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-cleared-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1c54cd6e22bc4507cd9964c7c4ba8d452b081ed7dda46a023fecb8d72f71c5af",
+    "alt": "Full browser reload clears the local Reason for change while keeping published version 2.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 2
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-history-two-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d00d88a264db3b8b113cea7541b99706fa2971424a498d0017a649d5fe51905",
+    "alt": "After reload Version history (2) remains available without a third publication.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 0
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-history-newer-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2389d03ed08fb2be8c90a41c411f27f9704195b0457f6ccd49f77b801534603",
+    "alt": "The expanded history retains the newer Direct / self-pay version 2 with 72 hours and its fictional reason.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 3
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-brand-programs-retained-history-original-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/brand-programs",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator exercising synthetic brand-program draft review and publication, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8e7f3f5e7d893d50013c57d6cd119b0ad132da6ac35fe61c25559f83501cc883",
+    "alt": "The expanded history retains the original Hybrid care version 1 with 48 hours and its original fictional reason, unchanged by version 2.",
+    "guide_features": [
+      "Reload a published brand program and compare both retained versions"
+    ],
+    "guide_steps": {
+      "Reload a published brand program and compare both retained versions": 0
+    },
+    "guide_phases": {
+      "Reload a published brand program and compare both retained versions": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

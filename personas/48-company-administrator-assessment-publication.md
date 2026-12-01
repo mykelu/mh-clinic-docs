@@ -152,4 +152,4 @@ All 48 converted slides are reviewed with this open finding. Microsoft PowerPoin
 
 ---
 
-← Previous: [Psychologist Patient-Result Release](47-psychologist-patient-result-release.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Psychologist Patient-Result Release](47-psychologist-patient-result-release.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Brand Programs](49-company-administrator-brand-programs.md) →

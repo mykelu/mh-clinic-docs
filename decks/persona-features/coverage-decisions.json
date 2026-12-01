@@ -6889,6 +6889,44 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator source candidate maps to native publication or retirement of original fictional practice versions. One company-wide administrator grant, active verified same-brand Psychologist reviewer, two original scored versions and all eight exact-version review records are operator fixtures, not native professional approval creation or clinical validity/instrument-rights evidence. Unsent reloads add no writes; wrong activation confirmation returns400 and wrong retirement confirmation403 without state changes. Corrected confirmation fields are pictured still unsent. Two native publications return200; the second automatically retires prior active same-brand/code v1. Explicit current-v2 retirement returns200. Exact native request fields, response bodies, publication actor/time/review references and retained template rows match fresh current-account reads and reload. Both version rows and all review records remain stored, while retired versions are excluded from the scoped list. Other staff/identity/template/resource/policy/clinical/financial/client-assessment state is unchanged; normal session activity/read audits are separate. No complete stored-command ledger, real clinical instrument/validity/rights, client answers/assignment behavior, retry/replay/concurrent errors, other accounts or separate confirmation dialog is claimed."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "68e1e2a4ccacc619d25f",
+          "route": "/admin/brand-programs",
+          "feature": "Business rules and workflow templates",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-programs",
+        "feature": "Inspect an unconfigured brand program and its default draft fields",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator brand-program workspace and Preview changes candidates map to the checked unconfigured-brand inspection and frozen review. One native company-wide administrator account/grant, fictional company display name and new brand are operator fixtures; no program configuration/history is preseeded for this brand. Client-side short-reason and expiry0/169 guards disable preview without a request. In-app verification preserves local draft values; frozen preview/edit add no publications. Browser reload accepts a native before-unload confirmation (not pictured) and discards the unsent draft. Two native PUT200 requests publish Hybrid care expiry48/base0 and Direct/self-pay expiry72/base1 with exact actor-pinned sent fields, returned receipt fields, current pointer and retained revision rows/timestamps matching fresh current-account reads and full reload. Prior revision1 remains unchanged. Native acknowledged readback/history and return-to-draft require a fresh preview; full reload clears the local reason. All other checked staff/identity/program/template/resource/policy/clinical/financial/client-assessment/payer/sponsor state stays unchanged apart from read-access audits and normal session activity. No existing requests/appointments demonstrate snapshot migration or booking admission; no pricing/grants/invitations/clinical-approval effects, other template publications, unknown outcomes, retries/replays, conflicts, other accounts, long-history pagination or complete stored command/UUID claim. Raw IDs and authentication material are not pictured."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bbb1aff64d39194f9530",
+          "route": "/admin/brand-programs",
+          "feature": "Preview changes — Business rules and workflow templates",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/brand-programs",
+        "feature": "Freeze a brand-program draft for publication review without saving",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator brand-program workspace and Preview changes candidates map to the checked unconfigured-brand inspection and frozen review. One native company-wide administrator account/grant, fictional company display name and new brand are operator fixtures; no program configuration/history is preseeded for this brand. Client-side short-reason and expiry0/169 guards disable preview without a request. In-app verification preserves local draft values; frozen preview/edit add no publications. Browser reload accepts a native before-unload confirmation (not pictured) and discards the unsent draft. Two native PUT200 requests publish Hybrid care expiry48/base0 and Direct/self-pay expiry72/base1 with exact actor-pinned sent fields, returned receipt fields, current pointer and retained revision rows/timestamps matching fresh current-account reads and full reload. Prior revision1 remains unchanged. Native acknowledged readback/history and return-to-draft require a fresh preview; full reload clears the local reason. All other checked staff/identity/program/template/resource/policy/clinical/financial/client-assessment/payer/sponsor state stays unchanged apart from read-access audits and normal session activity. No existing requests/appointments demonstrate snapshot migration or booking admission; no pricing/grants/invitations/clinical-approval effects, other template publications, unknown outcomes, retries/replays, conflicts, other accounts, long-history pagination or complete stored command/UUID claim. Raw IDs and authentication material are not pictured."
     }
   ]
 }

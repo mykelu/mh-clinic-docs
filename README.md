@@ -240,6 +240,8 @@ Nine Psychologist guides cover explicit patient-result release: visit and attest
 
 Eight Company administrator guides cover original assessment publication and retirement: exact-version controls, unsent reloads, corrected confirmation errors, first publication, newer-version replacement and explicit retirement. Prepared fictional reviews do not establish real clinical readiness; retired cards remain stored while excluded from the refreshed list.
 
+Twelve Company administrator guides cover brand-program draft guards, in-app verification, frozen review, unsent editing/discard, two acknowledged publications and retained history. The examples distinguish defaults and local drafts from published versions; existing-request behavior and booking admission remain separate.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -313,6 +315,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [46 · Counselor and Coach Assessment Workspace Checks](personas/46-counselor-coach-assessment-workspaces.md)
 - [47 · Psychologist Patient-Result Release](personas/47-psychologist-patient-result-release.md)
 - [48 · Company Administrator Assessment Publication](personas/48-company-administrator-assessment-publication.md)
+- [49 · Company Administrator Brand Programs](personas/49-company-administrator-brand-programs.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)
