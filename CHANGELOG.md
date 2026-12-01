@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Sponsor periods and exhausted balance settings
+
+- Added four guides for calendar-year and rolling periods, coordinator review and sponsor renewal.
+- Documented the discount reset and separated labels in the program form.
+- Coverage is 1,382 of 1,855 checked paths, with 473 pending.
+
 ## 2 December 2026: Start and revise session note drafts
 
 - Added 12 guides across six roles for starting drafts in the appointment workspace and editing drafts in Clinical history.

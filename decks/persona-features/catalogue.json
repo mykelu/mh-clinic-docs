@@ -68310,6 +68310,162 @@
         "Version 1: Draft",
         "Version 2: Revised draft"
       ]
+    },
+    {
+      "key": "care-pathway-sponsor-variant-1382",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a sponsor program with a calendar-year benefit period",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the sponsor program",
+        "Calendar year",
+        "Save sponsor program"
+      ],
+      "steps": [
+        "Open the intended program or name the program you are creating.",
+        "Under Benefit period, choose Calendar year.",
+        "Confirm the program terms, enter the reason and select Save sponsor program. Reopen the program to verify the setting."
+      ],
+      "result": "The reopened program showed Calendar year. This walkthrough checked the saved setting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Benefit period",
+        "Calendar year",
+        "Rolling 12 months",
+        "When the balance reaches zero",
+        "Hold for coordinator review",
+        "Stop and request sponsor renewal",
+        "Save sponsor program"
+      ]
+    },
+    {
+      "key": "care-pathway-sponsor-variant-1383",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a sponsor program with a rolling 12-month benefit period",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the sponsor program",
+        "Rolling 12 months",
+        "Save sponsor program"
+      ],
+      "steps": [
+        "Open the intended program or name the program you are creating.",
+        "Under Benefit period, choose Rolling 12 months.",
+        "Confirm the program terms, enter the reason and select Save sponsor program. Reopen the program to verify the setting."
+      ],
+      "result": "The reopened program showed Rolling 12 months. This walkthrough checked the saved setting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Benefit period",
+        "Calendar year",
+        "Rolling 12 months",
+        "When the balance reaches zero",
+        "Hold for coordinator review",
+        "Stop and request sponsor renewal",
+        "Save sponsor program"
+      ]
+    },
+    {
+      "key": "care-pathway-sponsor-variant-1384",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a sponsor program with coordinator hold at zero balance",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the sponsor program",
+        "Hold for coordinator review",
+        "Save sponsor program"
+      ],
+      "steps": [
+        "Open the intended program or name the program you are creating.",
+        "Under When the balance reaches zero, choose Hold for coordinator review.",
+        "Confirm the program terms, enter the reason and select Save sponsor program. Reopen the program to verify the setting."
+      ],
+      "result": "The reopened program showed Hold for coordinator review. This walkthrough checked the saved setting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Benefit period",
+        "Calendar year",
+        "Rolling 12 months",
+        "When the balance reaches zero",
+        "Hold for coordinator review",
+        "Stop and request sponsor renewal",
+        "Save sponsor program"
+      ]
+    },
+    {
+      "key": "care-pathway-sponsor-variant-1385",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Set sponsor renewal for an exhausted sponsor balance",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the sponsor program",
+        "Stop and request sponsor renewal",
+        "Save sponsor program"
+      ],
+      "steps": [
+        "Open the intended program or name the program you are creating.",
+        "Under When the balance reaches zero, choose Stop and request sponsor renewal.",
+        "Confirm the program terms, enter the reason and select Save sponsor program. Reopen the program to verify the setting."
+      ],
+      "result": "The reopened program showed Stop and request sponsor renewal. This walkthrough checked the saved setting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Benefit period",
+        "Calendar year",
+        "Rolling 12 months",
+        "When the balance reaches zero",
+        "Hold for coordinator review",
+        "Stop and request sponsor renewal",
+        "Save sponsor program"
+      ]
     }
   ],
   "revised": "2 December 2026"

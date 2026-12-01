@@ -27,7 +27,7 @@
       "category": "Secondary text size",
       "status": "Open · Design/documentation",
       "priority": "Medium",
-      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA.",
+      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA. The session note draft guides also show very small version labels on slides when the source capture spans the full history width. The original images retain the labels.",
       "impact": "Readers may need to zoom to follow a step.",
       "suggested_next_action": "Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 477 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 473 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1301,6 +1301,26 @@
       "impact": "The first images could not illustrate the action reliably.",
       "suggested_next_action": "Review the screenshot pixels for each sticky control and capture the visible status region when the button alone produces a shifted crop.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts"
+    },
+    {
+      "id": "F-131",
+      "category": "Self-pay discount stays editable under two fallback settings that discard its value",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "The field said that the discount applies to the self-pay fallback. It still accepted 15 under Hold for coordinator review and Stop and request sponsor renewal. Reopening both programs showed zero. The Calendar year and Rolling 12 months examples kept 15 with Review discounted self-pay.",
+      "impact": "An administrator can enter a value that will be ignored and may expect it to remain saved.",
+      "suggested_next_action": "Consider disabling or hiding the amount when the selected fallback cannot use it. Explain when switching the fallback clears the amount.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings"
+    },
+    {
+      "id": "F-132",
+      "category": "Sponsor terms labels sit in different grid cells from their selectors",
+      "status": "Observed · Design and Engineering",
+      "priority": "Medium",
+      "observed": "At the 1,160-pixel test width, Benefit period appeared in the right column of one row and its selector at the left of the next. When the balance reaches zero appeared in the middle column and its selector appeared at the right. Native label associations still identified both controls.",
+      "impact": "An administrator reading across the form can pair a label with the wrong setting.",
+      "suggested_next_action": "Keep each label and selector in the same layout cell. Recheck the form at desktop and narrow widths and retain the native label associations.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings"
     }
   ]
 }

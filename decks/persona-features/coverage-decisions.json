@@ -12532,6 +12532,82 @@
         "variant": "action"
       },
       "reason": "The browser walkthrough starts in Clinical history and checks the role-specific location of the save action and the visible result after return or reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8502028440d9aabe0500",
+          "route": "/admin/workflows",
+          "feature": "Set a calendar-year sponsor benefit period",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a sponsor program with a calendar-year benefit period",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "61601e3caa7383bdaa53",
+          "route": "/admin/workflows",
+          "feature": "Set a rolling 12-month sponsor benefit period",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a sponsor program with a rolling 12-month benefit period",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9b66cb470f918bd384f4",
+          "route": "/admin/workflows",
+          "feature": "Set coordinator hold for an exhausted sponsor balance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a sponsor program with coordinator hold at zero balance",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ac2846c5580529c55c3f",
+          "route": "/admin/workflows",
+          "feature": "Set the block and notify HR fallback for an exhausted sponsor balance",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Set sponsor renewal for an exhausted sponsor balance",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
     }
   ]
 }

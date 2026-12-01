@@ -141,7 +141,14 @@ The administrator saved a contract-term sponsor program and an eligible paid equ
 - [Save a paid equivalent for a sponsored service](../decks/persona-features/1368-company-administrator-save-a-paid-equivalent-for-a-sponsored-service.md)
 - [Check a sponsored service with no eligible paid equivalent](../decks/persona-features/1369-company-administrator-check-a-sponsored-service-with-no-eligible-paid-equivalent.md)
 
-The calendar-year and rolling 12-month periods and the two other exhausted-balance settings have their own planned checks.
+### Checked sponsor periods and exhausted balance settings
+
+Four separate programs retained their chosen period or fallback after reopening. The Calendar year and Rolling 12 months examples reused Review discounted self-pay. The coordinator-hold and renewal examples used Contract term. The walkthroughs checked configuration and reload. Booking, balance consumption and renewal notifications are separate workflows.
+
+- [Save a sponsor program with a calendar-year benefit period](../decks/persona-features/1382-company-administrator-save-a-sponsor-program-with-a-calendar-year-benefit-period.md)
+- [Save a sponsor program with a rolling 12-month benefit period](../decks/persona-features/1383-company-administrator-save-a-sponsor-program-with-a-rolling-12-month-benefit-period.md)
+- [Save a sponsor program with coordinator hold at zero balance](../decks/persona-features/1384-company-administrator-save-a-sponsor-program-with-coordinator-hold-at-zero-balance.md)
+- [Set sponsor renewal for an exhausted sponsor balance](../decks/persona-features/1385-company-administrator-set-sponsor-renewal-for-an-exhausted-sponsor-balance.md)
 
 ### Checked Short HMO intake draft and publication
 

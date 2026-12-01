@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,378 / 1,855 checked task paths (74.3%)**, 5,975 reviewed images and 477 pending Clinic candidates. Use the [1,378-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,382 / 1,855 checked task paths (74.5%)**, 5,993 reviewed images and 473 pending Clinic candidates. Use the [1,382-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -150,6 +150,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-128](#f-128) | Empty Session notes gives no direct link to start a draft | Observed · Clinical Solutions and Design | Medium |
 | [F-129](#f-129) | Draft save controls use different wording in the appointment and Clinical history | Documented route variation · Clinical Solutions and Documentation | Low |
 | [F-130](#f-130) | The first appointment draft capture missed the sticky save button | Corrected capture · Documentation | Medium |
+| [F-131](#f-131) | Self-pay discount stays editable under two fallback settings that discard its value | Observed · Solutions and Design | Medium |
+| [F-132](#f-132) | Sponsor terms labels sit in different grid cells from their selectors | Observed · Design and Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -181,13 +183,13 @@ Evidence: [recorded guide or source](CHANGELOG.md).
 
 **Secondary text size** — Open · Design/documentation. Suggested priority: Medium.
 
-Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA.
+Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA. The session note draft guides also show very small version labels on slides when the source capture spans the full history width. The original images retain the labels.
 
 Reader or process impact: Readers may need to zoom to follow a step.
 
 Suggested next action: Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.
 
-Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation).
+Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation). [Session note draft examples](manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts).
 
 ### F-004
 
@@ -373,7 +375,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 477 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 473 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1712,6 +1714,30 @@ Reader or process impact. The first images could not illustrate the action relia
 Suggested next action. Review the screenshot pixels for each sticky control and capture the visible status region when the button alone produces a shifted crop.
 
 [Corrected appointment save image](assets/screenshots/short-guides/professional-history-session-note-drafts-visible-psychologist-create-draft-2026-12-02.png) · [Related capture finding](#f-120) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-starting-and-revising-session-note-drafts).
+
+### F-131
+
+**Self-pay discount stays editable under two fallback settings that discard its value** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. The field said that the discount applies to the self-pay fallback. It still accepted 15 under Hold for coordinator review and Stop and request sponsor renewal. Reopening both programs showed zero. The Calendar year and Rolling 12 months examples kept 15 with Review discounted self-pay.
+
+Reader or process impact. An administrator can enter a value that will be ignored and may expect it to remain saved.
+
+Suggested next action. Consider disabling or hiding the amount when the selected fallback cannot use it. Explain when switching the fallback clears the amount.
+
+[Discount before save](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-variants-reopened-hold-typed-discount-2026-12-02.png) · [Discount after reopen](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-variants-reopened-hold-retained-discount-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings).
+
+### F-132
+
+**Sponsor terms labels sit in different grid cells from their selectors** · Observed · Design and Engineering. Suggested priority Medium.
+
+Observed. At the 1,160-pixel test width, Benefit period appeared in the right column of one row and its selector at the left of the next. When the balance reaches zero appeared in the middle column and its selector appeared at the right. Native label associations still identified both controls.
+
+Reader or process impact. An administrator reading across the form can pair a label with the wrong setting.
+
+Suggested next action. Keep each label and selector in the same layout cell. Recheck the form at desktop and narrow widths and retain the native label associations.
+
+[Reopened program terms](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-variants-reopened-hold-retained-terms-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings).
 
 ## 4. Record findings during every remaining walkthrough
 
