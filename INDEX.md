@@ -67,6 +67,14 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Invited Staff Password and Invitation Entry
+
+- [Read the checked staff entry paths](personas/63-invited-staff-password-entry.md).
+
+### Front Desk Coordinator Password Setup and Recovery
+
+- [Read the checked staff entry paths](personas/64-coordinator-password-recovery.md).
+
 ### Lifestyle Medicine Intake Follow-up Availability
 
 Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).

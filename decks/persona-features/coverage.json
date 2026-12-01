@@ -23345,6 +23345,121 @@
     "exported": true
   },
   {
+    "plan_key": "16b478fba752695e99b4",
+    "id": "MHD-DCK-1019",
+    "persona": "invited-staff",
+    "persona_name": "Invited staff member",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Request a password setup link from a clinic invitation",
+    "route": "/team-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1019-invited-staff-request-a-password-setup-link-from-a-clinic-invitation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9d68bb070b13e5a20863",
+    "id": "MHD-DCK-1020",
+    "persona": "invited-staff",
+    "persona_name": "Invited staff member",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Check an unavailable team invitation with a staff password account",
+    "route": "/team-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1020-invited-staff-check-an-unavailable-team-invitation-with-a-staff-password-account.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f6cf4dbbff979314ba85",
+    "id": "MHD-DCK-1021",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Set a staff password from the setup email",
+    "route": "/staff-password",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1021-coordinator-set-a-staff-password-from-the-setup-email.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8f0521b9f22967f56a1d",
+    "id": "MHD-DCK-1022",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Request a staff password reset link",
+    "route": "/staff-password",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1022-coordinator-request-a-staff-password-reset-link.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8321a380e3950abcf89d",
+    "id": "MHD-DCK-1023",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Save a replacement staff password and verify sign-in",
+    "route": "/staff-password",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1023-coordinator-save-a-replacement-staff-password-and-verify-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -38790,31 +38905,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "390ff74c57a61b91a4b6",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Set up or reset a staff password",
-    "route": "/staff-password",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

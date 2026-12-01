@@ -125662,5 +125662,449 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-invitation-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "persona": "invited-staff",
+    "shared": false,
+    "capture_persona": "Invited staff member, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "982dfeeeb23ef1cc2a34e28efd82b6cdc5a8d4b4fd931e20332218fb2b7a9a7b",
+    "alt": "Accept your clinic team invitation heading.",
+    "guide_features": [
+      "Request a password setup link from a clinic invitation",
+      "Check an unavailable team invitation with a staff password account"
+    ],
+    "guide_steps": {
+      "Request a password setup link from a clinic invitation": 1,
+      "Check an unavailable team invitation with a staff password account": 1
+    },
+    "guide_phases": {
+      "Request a password setup link from a clinic invitation": [
+        "entry",
+        "form"
+      ],
+      "Check an unavailable team invitation with a staff password account": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-invitation-setup-link-request-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "persona": "invited-staff",
+    "shared": false,
+    "capture_persona": "Invited staff member, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f6fbf6d922f21902d3314c783bef8a0ae80e39aa74188ce67ea618a6ec505192",
+    "alt": "Set up with email and password button.",
+    "guide_features": [
+      "Request a password setup link from a clinic invitation"
+    ],
+    "guide_steps": {
+      "Request a password setup link from a clinic invitation": 2
+    },
+    "guide_phases": {
+      "Request a password setup link from a clinic invitation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-invitation-setup-link-requested-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "persona": "invited-staff",
+    "shared": false,
+    "capture_persona": "Invited staff member, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1b8f8e71252b1b852233a7104cd6fc4569994e8a9064e4e3a35fcf33ea91ae6d",
+    "alt": "Invitation confirmation explains that a setup link can be sent for an eligible invitation.",
+    "guide_features": [
+      "Request a password setup link from a clinic invitation"
+    ],
+    "guide_steps": {
+      "Request a password setup link from a clinic invitation": 3
+    },
+    "guide_phases": {
+      "Request a password setup link from a clinic invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-setup-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator invitee, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "74e987203774f93178cacecad4320a9c71f5fa5957530c789e8e791fca7d5177",
+    "alt": "Set up or reset a staff password heading when opening the setup link.",
+    "guide_features": [
+      "Set a staff password from the setup email"
+    ],
+    "guide_steps": {
+      "Set a staff password from the setup email": 1
+    },
+    "guide_phases": {
+      "Set a staff password from the setup email": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-setup-instruction-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator invitee, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "da6481c09b2ab352d1b8f4afb095a36662e3eded013538238def7fecb9ae9b42",
+    "alt": "Password setup instructions explain the required invitation email and separate access review.",
+    "guide_features": [
+      "Set a staff password from the setup email"
+    ],
+    "guide_steps": {
+      "Set a staff password from the setup email": 2
+    },
+    "guide_phases": {
+      "Set a staff password from the setup email": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-setup-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator invitee, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "351af5c510be6a1db6a89df4328b9bd261984a7d2854479d46fa0a0f254257c6",
+    "alt": "Save password button on the first setup form.",
+    "guide_features": [
+      "Set a staff password from the setup email"
+    ],
+    "guide_steps": {
+      "Set a staff password from the setup email": 3
+    },
+    "guide_phases": {
+      "Set a staff password from the setup email": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-setup-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator invitee, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7ed658d24a1e0a2ef34110e8fc7634c851ccf17b34c7be03b7b903f09cf5c33e",
+    "alt": "The first password setup displays the ready message and explains that verification or access review still applies.",
+    "guide_features": [
+      "Set a staff password from the setup email"
+    ],
+    "guide_steps": {
+      "Set a staff password from the setup email": 0
+    },
+    "guide_phases": {
+      "Set a staff password from the setup email": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-invitation-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "persona": "invited-staff",
+    "shared": false,
+    "capture_persona": "Invited staff member, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b6b9ada740651d54e0a7ba1ed30dbca79c789fa9bf555d85b8f04d66ec7f2d45",
+    "alt": "Review invitation scope button after sign-in.",
+    "guide_features": [
+      "Check an unavailable team invitation with a staff password account"
+    ],
+    "guide_steps": {
+      "Check an unavailable team invitation with a staff password account": 2
+    },
+    "guide_phases": {
+      "Check an unavailable team invitation with a staff password account": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-invitation-password-scope-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "persona": "invited-staff",
+    "shared": false,
+    "capture_persona": "Invited staff member, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d3c27183c6cd9a020cc4a16b75bd8216837fc8151fa9bfe072a1972db4e25bb6",
+    "alt": "The unavailable invitation message directs the reader to the exact invited Google account or a new invitation.",
+    "guide_features": [
+      "Check an unavailable team invitation with a staff password account"
+    ],
+    "guide_steps": {
+      "Check an unavailable team invitation with a staff password account": 3
+    },
+    "guide_phases": {
+      "Check an unavailable team invitation with a staff password account": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "59111357f7fb0113b7bd619ff7778846779183fa53d0c28bd11a4528e60829d7",
+    "alt": "Forgot your staff password link in staff sign-in.",
+    "guide_features": [
+      "Request a staff password reset link"
+    ],
+    "guide_steps": {
+      "Request a staff password reset link": 1
+    },
+    "guide_phases": {
+      "Request a staff password reset link": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact",
+    "guide_routes": [
+      "/staff-password"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-link-request-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b5c888c3e7de0f8fd5c90d77ec74791e11d2a01c34cadb803e589c9a80fc8e83",
+    "alt": "Request reset link button.",
+    "guide_features": [
+      "Request a staff password reset link"
+    ],
+    "guide_steps": {
+      "Request a staff password reset link": 2
+    },
+    "guide_phases": {
+      "Request a staff password reset link": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-link-requested-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d1c0423938b55ab6bcac9c5269152963c04d9c38ca588059a2fc1be58fc21a1",
+    "alt": "Generic reset confirmation describes eligible delivery and where to check for the link.",
+    "guide_features": [
+      "Request a staff password reset link"
+    ],
+    "guide_steps": {
+      "Request a staff password reset link": 3
+    },
+    "guide_phases": {
+      "Request a staff password reset link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "74e987203774f93178cacecad4320a9c71f5fa5957530c789e8e791fca7d5177",
+    "alt": "Set up or reset a staff password heading when opening the reset link.",
+    "guide_features": [
+      "Save a replacement staff password and verify sign-in"
+    ],
+    "guide_steps": {
+      "Save a replacement staff password and verify sign-in": 1
+    },
+    "guide_phases": {
+      "Save a replacement staff password and verify sign-in": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-instruction-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "35656f73a22b2c261be01b6483f769679d1b52c369c365f56a77097ff013b8b6",
+    "alt": "The reset form asks for a new staff password.",
+    "guide_features": [
+      "Save a replacement staff password and verify sign-in"
+    ],
+    "guide_steps": {
+      "Save a replacement staff password and verify sign-in": 0
+    },
+    "guide_phases": {
+      "Save a replacement staff password and verify sign-in": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "792de8729b2049bbff8018c446d02580b3dd682b986e598c733ed40ecc8e2c75",
+    "alt": "Save password button on the reset form.",
+    "guide_features": [
+      "Save a replacement staff password and verify sign-in"
+    ],
+    "guide_steps": {
+      "Save a replacement staff password and verify sign-in": 2
+    },
+    "guide_phases": {
+      "Save a replacement staff password and verify sign-in": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff-password",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7ed658d24a1e0a2ef34110e8fc7634c851ccf17b34c7be03b7b903f09cf5c33e",
+    "alt": "The reset page displays the ready message before returning to sign-in.",
+    "guide_features": [
+      "Save a replacement staff password and verify sign-in"
+    ],
+    "guide_steps": {
+      "Save a replacement staff password and verify sign-in": 0
+    },
+    "guide_phases": {
+      "Save a replacement staff password and verify sign-in": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-staff-entry-reset-mfa-challenge-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "persona": "coordinator",
+    "shared": false,
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c4caf3c05846a5e9556baa01a83e3379cd68ee949db05404d639be3a28eecb4b",
+    "alt": "Verify code button in the sign-in challenge after the password reset.",
+    "guide_features": [
+      "Save a replacement staff password and verify sign-in"
+    ],
+    "guide_steps": {
+      "Save a replacement staff password and verify sign-in": 3
+    },
+    "guide_phases": {
+      "Save a replacement staff password and verify sign-in": [
+        "action"
+      ]
+    },
+    "layout": "compact",
+    "guide_routes": [
+      "/staff-password"
+    ]
   }
 ]

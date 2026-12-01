@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,015 / 1,758 checked task paths (57.7%)**, 4,387 reviewed images and 743 pending Clinic candidates. Use the [1,015-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,020 / 1,762 checked task paths (57.9%)**, 4,404 reviewed images and 742 pending Clinic candidates. Use the [1,020-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -76,6 +76,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-056](#f-056) | Lifestyle medicine booking has no general intake follow-up entry | Observed · Solutions decision requested | Medium |
 | [F-057](#f-057) | Pending institutional visits have no session-notes link | Observed · Solutions and design | Low |
 | [F-058](#f-058) | Capture dates crossed midnight in Philippine Time | Resolved for the identified captures · Documentation | Low |
+| [F-059](#f-059) | Password setup and team invitation review have different prerequisites | Observed · Solutions and design | Medium |
+| [F-060](#f-060) | Invited staff captures lacked a standard gallery filter | Resolved · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -299,7 +301,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 743 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 742 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -774,6 +776,30 @@ Reader or process impact. A reader comparing walkthrough evidence with the relea
 Suggested next action. Derive future capture labels from the capture timestamp in the timezone named in the caption.
 
 [Evidence](CHANGELOG.md#2-december-2026-intake-screenshot-date-reconciliation).
+
+### F-059
+
+**Password setup and team invitation review have different prerequisites** · Observed · Solutions and design. Suggested priority Medium.
+
+Observed. The clinic team invitation offered email and password setup. The synthetic recipient verified the invited mailbox, saved a password and completed required verification. Review invitation scope then returned an unavailable message that referred to an exact invited Google account or a new invitation. The password-only account had no staff grant and no acceptance action.
+
+Reader or process impact. A new user can complete the password setup and still be unsure how to continue staff access review. A saved password and a reviewed invitation are separate results.
+
+Suggested next action. Clarify which invitation steps support a password-only account. Explain the next access-review step for that account and when to use an invited Google identity or a separate professional invitation.
+
+[Evidence](personas/63-invited-staff-password-entry.md#3-scope-of-the-evidence).
+
+### F-060
+
+**Invited staff captures lacked a standard gallery filter** · Resolved · Documentation. Suggested priority Low.
+
+Observed. The first gallery export used the capture provenance label Invited staff member, Philippine Time as the filter value. The catalogue had no separate persona entry. Adding the invited staff role label made its captures available under Invited staff member.
+
+Reader or process impact. A reader using the same role name as the deck library could miss the invited staff captures.
+
+Suggested next action. Check each newly documented role in the screenshot gallery and keep timezone information in the capture caption.
+
+[Evidence](CHANGELOG.md#2-december-2026-staff-invitation-and-password-recovery).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Staff invitation and password recovery
+
+- Added five guides and 17 reviewed captures. The library covers 1,020 of 1,762 planned paths, with 742 Clinic candidates pending.
+- Checked delivery to the invited synthetic mailbox and verified the first password setup. The password-only account saw an unavailable result when it tried to review the invitation scope. The verified Google-account acceptance path remains pending. See [Identity prerequisites for invitation review](PROCESS_FINDINGS.md#f-059).
+- Checked the reset for an account with coordinator access supplied by the QA fixture. The replacement password and enrolled authenticator worked. The former password and session no longer worked.
+- Corrected the screenshot gallery filter to use **Invited staff member**. Both staff role filters passed on mobile. See [Invited staff gallery filter](PROCESS_FINDINGS.md#f-060).
+- GCP checked 1,020 guides across four formats, the 1,015 earlier guides for stable content, 4,404 screenshot hashes and all five new browser walkthroughs. The findings register links 60 findings and 1,020 task observations.
+- Reviewed all 30 converted slide previews and checked the embedded images in the editable PowerPoint, printable PDF and converted PDF. The private mailbox, password fields and verification values are outside the published captures. Visual verification in Microsoft PowerPoint remains open.
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/60760486a6d72949bb86e446687655a42c1f65cc).
+
 ## 2 December 2026: Intake screenshot date reconciliation
 
 - Matched 90 earlier screenshot records to their source image hashes and timestamps. Corrected 61 captions across 17 guides and the screenshot gallery to 2 December in Philippine Time. See [Capture dates](PROCESS_FINDINGS.md#f-058).

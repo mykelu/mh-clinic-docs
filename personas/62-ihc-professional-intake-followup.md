@@ -132,4 +132,4 @@ The signed-in institutional counselor held the Counselor qualification in the se
 
 ---
 
-← Previous: [Lifestyle Medicine Intake Follow-up Availability](61-lifestyle-medicine-physician-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Lifestyle Medicine Intake Follow-up Availability](61-lifestyle-medicine-physician-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Invited Staff Password and Invitation Entry](63-invited-staff-password-entry.md) →

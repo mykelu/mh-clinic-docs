@@ -175,6 +175,11 @@
       "Branch administrator",
       "personas/16-branch-configuration.md",
       "your existing explicitly granted branch"
+    ],
+    "invited-staff": [
+      "Invited staff member",
+      "personas/63-invited-staff-password-entry.md",
+      "the exact invited account and clinic team invitation"
     ]
   },
   "decks": [
@@ -55031,6 +55036,196 @@
         "My schedule",
         "Client clinical history",
         "No assigned client relationships yet."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-entry-1019",
+      "persona": "invited-staff",
+      "persona_name": "Invited staff member",
+      "manual": "personas/63-invited-staff-password-entry.md",
+      "scope": "the exact invited synthetic account and staff invitation",
+      "application": "Clinic",
+      "route": "/team-invitation",
+      "feature": "Request a password setup link from a clinic invitation",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the staff invitation",
+        "Choose email and password",
+        "Check the request confirmation"
+      ],
+      "steps": [
+        "Open the original clinic team invitation. Check that it is addressed to your invited account.",
+        "Select Set up with email and password.",
+        "Read the confirmation and check the invited email inbox. Open the password setup link when it arrives."
+      ],
+      "result": "The browser acknowledged the request. A separate link arrived in the synthetic invited mailbox.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the original invitation and the clinic’s password sign-in option. The email contents are outside the captured area.",
+      "ui_labels": [
+        "Set up with email and password",
+        "Review invitation scope",
+        "Save password",
+        "Forgot your staff password?",
+        "Request reset link",
+        "Verify code",
+        "Set up or reset a staff password",
+        "Your staff password is ready."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-entry-1020",
+      "persona": "invited-staff",
+      "persona_name": "Invited staff member",
+      "manual": "personas/63-invited-staff-password-entry.md",
+      "scope": "the exact invited synthetic account and staff invitation",
+      "application": "Clinic",
+      "route": "/team-invitation",
+      "feature": "Check an unavailable team invitation with a staff password account",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Sign in with the invited account",
+        "Check the invitation scope",
+        "Read the next step"
+      ],
+      "steps": [
+        "After password setup and required verification, open the original clinic team invitation while signed in.",
+        "Select Review invitation scope and read the result.",
+        "If the screen says the invitation is unavailable, check whether the clinic invited a verified Google account or ask for a new invitation."
+      ],
+      "result": "The checked password-only account saw the unavailable result. The invitation intent did not get recorded and the account had no staff grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the same invited email. This guide covers the password setup account before staff access review.",
+      "ui_labels": [
+        "Set up with email and password",
+        "Review invitation scope",
+        "Save password",
+        "Forgot your staff password?",
+        "Request reset link",
+        "Verify code",
+        "Set up or reset a staff password",
+        "Your staff password is ready."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-entry-1021",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/64-coordinator-password-recovery.md",
+      "scope": "the synthetic coordinator account and its issued password link",
+      "application": "Clinic",
+      "route": "/staff-password",
+      "feature": "Set a staff password from the setup email",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the setup page",
+        "Enter the required fields",
+        "Save and return to sign-in"
+      ],
+      "steps": [
+        "Open the password setup link issued to the invited mailbox and check the staff password heading.",
+        "Enter your name and choose a new password that meets the form requirements.",
+        "Select Save password and wait for the ready message before returning to staff sign-in."
+      ],
+      "result": "The ready message confirms the password was saved. Any required verification or access review still applies.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start with the setup link for your exact invited mailbox. The pictures show the form instructions and controls. Identity and password values are omitted.",
+      "ui_labels": [
+        "Set up with email and password",
+        "Review invitation scope",
+        "Save password",
+        "Forgot your staff password?",
+        "Request reset link",
+        "Verify code",
+        "Set up or reset a staff password",
+        "Your staff password is ready."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-entry-1022",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/64-coordinator-password-recovery.md",
+      "scope": "the synthetic coordinator account and its issued password link",
+      "application": "Clinic",
+      "route": "/staff-password",
+      "feature": "Request a staff password reset link",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open staff password recovery",
+        "Request the reset link",
+        "Check the inbox"
+      ],
+      "steps": [
+        "From staff sign-in, select Forgot your staff password?",
+        "Enter the staff email and select Request reset link.",
+        "Read the request message and check the inbox and spam folder. If you still need help, contact your clinic administrator."
+      ],
+      "result": "The confirmation describes when a link can be sent. A matching reset link arrived for the eligible synthetic account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your own staff email. The confirmation text and the delivery of the private email are separate steps.",
+      "ui_labels": [
+        "Set up with email and password",
+        "Review invitation scope",
+        "Save password",
+        "Forgot your staff password?",
+        "Request reset link",
+        "Verify code",
+        "Set up or reset a staff password",
+        "Your staff password is ready."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "staff-entry-1023",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/64-coordinator-password-recovery.md",
+      "scope": "the synthetic coordinator account and its issued password link",
+      "application": "Clinic",
+      "route": "/staff-password",
+      "feature": "Save a replacement staff password and verify sign-in",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the reset link",
+        "Save the replacement",
+        "Complete identity verification"
+      ],
+      "steps": [
+        "Open the reset link sent to your staff mailbox. Wait for the password reset form.",
+        "Choose a replacement password and select Save password. Read the ready message.",
+        "Return to staff sign-in, use the replacement password and complete the verification prompt for your account."
+      ],
+      "result": "The synthetic account signed in using the replacement password and its enrolled authenticator. The old password failed and the earlier session was revoked in the check.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start with the reset link for an existing staff account. The private mailbox, credentials and verification code are outside the captured area.",
+      "ui_labels": [
+        "Set up with email and password",
+        "Review invitation scope",
+        "Save password",
+        "Forgot your staff password?",
+        "Request reset link",
+        "Verify code",
+        "Set up or reset a staff password",
+        "Your staff password is ready."
       ]
     }
   ],

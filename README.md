@@ -335,6 +335,8 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [60 · Psychiatrist Intake Follow-up in Session Notes](personas/60-psychiatrist-intake-followup.md)
 - [61 · Lifestyle Medicine Intake Follow-up Availability](personas/61-lifestyle-medicine-physician-intake-followup.md)
 - [62 · Institutional Counselor Intake Follow-up](personas/62-ihc-professional-intake-followup.md)
+- [63 · Invited Staff Password and Invitation Entry](personas/63-invited-staff-password-entry.md)
+- [64 · Front Desk Coordinator Password Setup and Recovery](personas/64-coordinator-password-recovery.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

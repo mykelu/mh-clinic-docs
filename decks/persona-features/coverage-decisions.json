@@ -7402,6 +7402,25 @@
         "variant": "review"
       },
       "reason": "Native institutional counselor Clinical history is read-only for intake. The matching confirmed appointment contains the composer."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "390ff74c57a61b91a4b6",
+          "route": "/staff-password",
+          "feature": "Set up or reset a staff password",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff-password",
+        "feature": "Set a staff password from the setup email",
+        "variant": "action"
+      },
+      "reason": "The single inventory entry covers first setup and reset, which use different private links and outcomes. This target is the checked first setup. Separate guides cover requesting a reset and signing in with the replacement."
     }
   ]
 }

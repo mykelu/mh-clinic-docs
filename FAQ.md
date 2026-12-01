@@ -1049,6 +1049,10 @@ The checked [Counselor and Coach examples](personas/46-counselor-coach-assessmen
 
 The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](personas/53-company-administrator-institutional-workplan-registers.md).
 
+## How do staff set up or reset a password?
+
+Use the private setup or reset link sent to the invited or staff mailbox. Password setup and staff access review have separate results. [Invited staff guide](personas/63-invited-staff-password-entry.md) · [Coordinator guide](personas/64-coordinator-password-recovery.md).
+
 ## Where should a Lifestyle medicine physician check intake follow-up?
 
 Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).
@@ -1091,7 +1095,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1,015 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1,020 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
 
 ## Does Review plan save a membership or grant benefits?
 

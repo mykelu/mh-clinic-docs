@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 743 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 742 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -581,6 +581,26 @@
       "impact": "A reader comparing walkthrough evidence with the release record can attribute a screenshot to the wrong local date.",
       "suggested_next_action": "Derive future capture labels from the capture timestamp in the timezone named in the caption.",
       "evidence": "CHANGELOG.md#2-december-2026-intake-screenshot-date-reconciliation"
+    },
+    {
+      "id": "F-059",
+      "category": "Password setup and team invitation review have different prerequisites",
+      "status": "Observed · Solutions and design",
+      "priority": "Medium",
+      "observed": "The clinic team invitation offered email and password setup. The synthetic recipient verified the invited mailbox, saved a password and completed required verification. Review invitation scope then returned an unavailable message that referred to an exact invited Google account or a new invitation. The password-only account had no staff grant and no acceptance action.",
+      "impact": "A new user can complete the password setup and still be unsure how to continue staff access review. A saved password and a reviewed invitation are separate results.",
+      "suggested_next_action": "Clarify which invitation steps support a password-only account. Explain the next access-review step for that account and when to use an invited Google identity or a separate professional invitation.",
+      "evidence": "personas/63-invited-staff-password-entry.md#3-scope-of-the-evidence"
+    },
+    {
+      "id": "F-060",
+      "category": "Invited staff captures lacked a standard gallery filter",
+      "status": "Resolved · Documentation",
+      "priority": "Low",
+      "observed": "The first gallery export used the capture provenance label Invited staff member, Philippine Time as the filter value. The catalogue had no separate persona entry. Adding the invited staff role label made its captures available under Invited staff member.",
+      "impact": "A reader using the same role name as the deck library could miss the invited staff captures.",
+      "suggested_next_action": "Check each newly documented role in the screenshot gallery and keep timezone information in the capture caption.",
+      "evidence": "CHANGELOG.md#2-december-2026-staff-invitation-and-password-recovery"
     }
   ]
 }
