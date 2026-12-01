@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Participation outcomes and recovery
+
+- Added 24 guides and eleven reviewed captures for three additional participation outcomes and missing-context recovery across six roles.
+- Coverage is 1,327 of 1,831 checked paths, with 504 pending.
+
 ## 2 December 2026: Clinical review acceptance and participation
 
 - Added twelve guides and nine reviewed shared captures for six independently checked roles.

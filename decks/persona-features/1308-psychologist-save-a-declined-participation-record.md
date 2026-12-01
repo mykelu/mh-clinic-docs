@@ -1,0 +1,79 @@
+# Save a declined participation record — Psychologist
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
+>
+> **Doc ID:** `MHD-DCK-1308` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 2 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/follow-up` · **Path:** action
+
+[HTML presentation](formats/1308-psychologist-save-a-declined-participation-record.html) · [PDF](formats/1308-psychologist-save-a-declined-participation-record.pdf) · [PowerPoint](formats/1308-psychologist-save-a-declined-participation-record.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Save a declined participation record
+
+Use this short guide as psychologist.
+
+Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.
+
+![Declined to participate](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-choice-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 2: 1. Select Declined to participate
+
+Open **Safety planning discussion** and choose **Declined to participate** from **Client participation**.
+
+![Declined to participate](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-choice-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 3: 2. Record the relevant context
+
+Complete the discussion or attempt time and the required **Barriers or context** field.
+
+![Participation form with Declined to participate and the context completed](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-context-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 4: 3. Save and check the participation history
+
+Select **Save participation record** and read **Discussion recorded in the clinical history.**
+
+![Discussion recorded in the clinical history.](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 5: Check the result
+
+The synthetic record showed **Declined to participate** in **Participation history** after reload.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Declined to participate](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-history-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 6: Continue from here
+
+You have followed save a declined participation record in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Declined to participate](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-choice-2026-12-02.png)
+
+*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/03-clinical-workflows-and-prescribing.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md) →

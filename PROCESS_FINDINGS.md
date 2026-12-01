@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,303 / 1,831 checked task paths (71.2%)**, 5,826 reviewed images and 528 pending Clinic candidates. Use the [1,303-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,327 / 1,831 checked task paths (72.5%)**, 5,837 reviewed images and 504 pending Clinic candidates. Use the [1,327-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -137,7 +137,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
 | [F-116](#f-116) | A confirmed specialty booking can leave disclosure and follow-up unavailable | Observed · Clinical Solutions and Design | Medium |
 | [F-117](#f-117) | Clinical review acceptance controls and discussion availability | Observed · Clinical Solutions and Design | Medium |
-| [F-118](#f-118) | Participation outcomes and missing-context recovery need separate examples | Open verification · Clinical Solutions and Documentation | Medium |
+| [F-118](#f-118) | Participation outcomes and missing-context recovery have separate examples | Verified for six roles · Clinical Solutions and Documentation | Medium |
+| [F-119](#f-119) | Participation context becomes required without a visible required marker | Observed · Clinical Solutions and Design | Medium |
+| [F-120](#f-120) | One capture showed a participation row in place of the save confirmation | Excluded from the checked decks · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -361,7 +363,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 528 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 504 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1547,15 +1549,39 @@ Suggested next action. Link the designation notice to the acceptance action and 
 
 ### F-118
 
-**Participation outcomes and missing-context recovery need separate examples** · Open verification · Clinical Solutions and Documentation. Suggested priority Medium.
+**Participation outcomes and missing-context recovery have separate examples** · Verified for six roles · Clinical Solutions and Documentation. Suggested priority Medium.
 
-Observed. The completed-discussion outcome saved and persisted for six roles. The editor defines separate partial, declined and client-unavailable outcomes. Its requirements make Barriers or context mandatory for these additional outcomes.
+Observed. The six completed-discussion guides established the first outcome. The later walkthroughs verified partial, declined and client-unavailable records and the required context check for each role.
 
-Reader or process impact. The completed example gives no evidence of the different prerequisites or recovery for the additional choices.
+Reader or process impact. Each guide now identifies the outcome and its prerequisite. The recovery guide shows how to correct the empty context field.
 
-Suggested next action. Capture each outcome, the missing-context message and the saved history after correction for the checked roles.
+Suggested next action. Use the documented outcome and recovery guides during handoff and use the linked form finding to improve the prerequisite cue.
 
-[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation).
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
+
+### F-119
+
+**Participation context becomes required without a visible required marker** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. In all six checked roles, selecting partial participation, declined or client unavailable made Barriers or context required. The visible field label stayed the same. With the field empty, the browser blocked submission before it sent a save request.
+
+Reader or process impact. A reviewer can discover that context is required only after trying to save.
+
+Suggested next action. Mark the field required when the selected outcome needs context and show an inline message when it is empty.
+
+[Required context after the blocked save](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-missing-context-2026-12-02.png) · [Corrected partial participation form](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-context-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
+
+### F-120
+
+**One capture showed a participation row in place of the save confirmation** · Excluded from the checked decks · Documentation. Suggested priority Low.
+
+Observed. The psychologist’s partial-outcome image contained Partially participated even though the capture receipt identified the confirmation message. The independently checked history and other correctly pictured confirmation captures were available.
+
+Reader or process impact. A capture receipt alone would have let an incorrectly labeled image appear in the guide.
+
+Suggested next action. Keep visual comparison in the capture review and check the confirmation after the form finishes updating.
+
+[Reviewed confirmation](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png) · [Retained partial outcome](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-history-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -168887,5 +168887,306 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-missing-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5144dbda918942ea437010f0d68e344305a078451c9023b3b063edab93dc55e",
+    "alt": "Participation form with no text in Barriers or context",
+    "guide_features": [
+      "Correct missing context before saving a participation record"
+    ],
+    "guide_steps": {
+      "Correct missing context before saving a participation record": 1
+    },
+    "guide_phases": {
+      "Correct missing context before saving a participation record": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bc27c69aec87b6c4e1d14e57290d1490158f1304924f0ba00a7f47bb760c14e",
+    "alt": "Partially participated",
+    "guide_features": [
+      "Save a partial discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a partial discussion participation record": 1
+    },
+    "guide_phases": {
+      "Save a partial discussion participation record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "204e82d4f8a4093ad72ad00f8df56c6159589d159cdf25d49bf7bdef462c1d72",
+    "alt": "Participation form with Partially participated and the context completed",
+    "guide_features": [
+      "Save a partial discussion participation record",
+      "Correct missing context before saving a participation record"
+    ],
+    "guide_steps": {
+      "Save a partial discussion participation record": 2,
+      "Correct missing context before saving a participation record": 2
+    },
+    "guide_phases": {
+      "Save a partial discussion participation record": [
+        "form"
+      ],
+      "Correct missing context before saving a participation record": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b8063ae906ea5233fdb3953aba026be7e50791bc5044913c1dfdc66d1684457",
+    "alt": "Partially participated",
+    "guide_features": [
+      "Save a partial discussion participation record",
+      "Correct missing context before saving a participation record"
+    ],
+    "guide_steps": {
+      "Save a partial discussion participation record": 0,
+      "Correct missing context before saving a participation record": 0
+    },
+    "guide_phases": {
+      "Save a partial discussion participation record": [
+        "result"
+      ],
+      "Correct missing context before saving a participation record": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cadf2e49843ce01a6231ca6030f9a0c57e88e4dc06582e6848de844d31e3f210",
+    "alt": "Declined to participate",
+    "guide_features": [
+      "Save a declined participation record"
+    ],
+    "guide_steps": {
+      "Save a declined participation record": 1
+    },
+    "guide_phases": {
+      "Save a declined participation record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2ee2e5c014a6fed49cd94b14ba907b6bba9164bdead86fa82b6af53f07e3b0f6",
+    "alt": "Participation form with Declined to participate and the context completed",
+    "guide_features": [
+      "Save a declined participation record"
+    ],
+    "guide_steps": {
+      "Save a declined participation record": 2
+    },
+    "guide_phases": {
+      "Save a declined participation record": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-declined-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9d5faf3e0849456509a268847dfbc759db3eb2c24609a592277abdb64668132",
+    "alt": "Declined to participate",
+    "guide_features": [
+      "Save a declined participation record"
+    ],
+    "guide_steps": {
+      "Save a declined participation record": 0
+    },
+    "guide_phases": {
+      "Save a declined participation record": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-unavailable-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "af36e595bec9ec8edd2df0bfac09f612dd45a00ea49e2ddb54648c681c70c6c5",
+    "alt": "Client was unavailable",
+    "guide_features": [
+      "Record that the client was unavailable for the discussion"
+    ],
+    "guide_steps": {
+      "Record that the client was unavailable for the discussion": 1
+    },
+    "guide_phases": {
+      "Record that the client was unavailable for the discussion": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-unavailable-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9ffe96b1ce4e2b40704b182a2a8d6fcaed5f62febc05b751e8fdd8009691fc50",
+    "alt": "Participation form with Client was unavailable and the context completed",
+    "guide_features": [
+      "Record that the client was unavailable for the discussion"
+    ],
+    "guide_steps": {
+      "Record that the client was unavailable for the discussion": 2
+    },
+    "guide_phases": {
+      "Record that the client was unavailable for the discussion": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-unavailable-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "97f32388459a34a82406e0ce8500cf02a09fbb8ac9cf7e4d95ea5f7d77068509",
+    "alt": "Client was unavailable",
+    "guide_features": [
+      "Record that the client was unavailable for the discussion"
+    ],
+    "guide_steps": {
+      "Record that the client was unavailable for the discussion": 0
+    },
+    "guide_phases": {
+      "Record that the client was unavailable for the discussion": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "coach",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4851522dba322cb4f6632623103a9268371b41df649f0914df6993a9017c964f",
+    "alt": "Discussion recorded in the clinical history.",
+    "guide_features": [
+      "Save a partial discussion participation record",
+      "Save a declined participation record",
+      "Record that the client was unavailable for the discussion",
+      "Correct missing context before saving a participation record"
+    ],
+    "guide_steps": {
+      "Save a partial discussion participation record": 3,
+      "Save a declined participation record": 3,
+      "Record that the client was unavailable for the discussion": 3,
+      "Correct missing context before saving a participation record": 3
+    },
+    "guide_phases": {
+      "Save a partial discussion participation record": [
+        "action"
+      ],
+      "Save a declined participation record": [
+        "action"
+      ],
+      "Record that the client was unavailable for the discussion": [
+        "action"
+      ],
+      "Correct missing context before saving a participation record": [
+        "action"
+      ]
+    },
+    "layout": "wide"
   }
 ]
