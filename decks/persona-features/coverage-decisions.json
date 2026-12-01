@@ -11411,6 +11411,44 @@
         "variant": "action"
       },
       "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "04c40d52cd4f29c13fb8",
+          "route": "/staff/reports/hmo-loa-conversion",
+          "feature": "Originally LOA-backed confirmations",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/hmo-loa-conversion",
+        "feature": "Review the HMO confirmations report filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4d176313fe89f10d1e4a",
+          "route": "/staff/reports/hmo-loa-conversion",
+          "feature": "Run report — Originally LOA-backed confirmations",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/hmo-loa-conversion",
+        "feature": "Run the HMO confirmations report for one month",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
     }
   ]
 }

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 532 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 530 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1081,6 +1081,26 @@
       "impact": "The year can read as part of the label instead of a separate editable control.",
       "suggested_next_action": "Separate the label from the year input with spacing and a visible input boundary.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
+    },
+    {
+      "id": "F-109",
+      "category": "The HMO confirmations link opens a generic unavailable page without an active contract",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "The synthetic Company administrator saw Originally LOA-backed confirmations in HMO consultation follow-up. With zero active contracts in scope, the link opened This page isn’t available. The same account could open the report after adding a synthetic active contract.",
+      "impact": "The link looks actionable, while the destination gives no contract prerequisite or next step.",
+      "suggested_next_action": "Show the contract prerequisite next to the link or provide an explicit unavailable-contract state in the report workspace.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths"
+    },
+    {
+      "id": "F-110",
+      "category": "The HMO report validates the date range and contract with one message",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "A three-month range triggered Choose an HMO contract and up to two closed Manila months even though an active contract was selected. The report query was sent only after shortening the range to two months.",
+      "impact": "A reader may reselect a valid contract while trying to identify which field needs correcting.",
+      "suggested_next_action": "Identify the date range that exceeds two months and place its correction next to the month inputs.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths"
     }
   ]
 }

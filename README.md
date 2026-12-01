@@ -17,7 +17,7 @@ Staff standard operating procedures live in the internal operator documentation.
 ---
 
 
-[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up. The library has checked **1,264 / 1,796** planned task paths.
+[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up. The library has checked **1,269 / 1,799** planned task paths.
 ## Contents
 
 - [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish draft)](GETTING_STARTED_FIL.md)

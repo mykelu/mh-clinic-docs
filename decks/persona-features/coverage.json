@@ -29072,6 +29072,121 @@
     "exported": true
   },
   {
+    "plan_key": "b44b5814fd83eec21c45",
+    "id": "MHD-DCK-1268",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Reports and oversight",
+    "feature": "Review the HMO confirmations report filters",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 15,
+    "file": "decks/persona-features/1268-company-administrator-review-the-hmo-confirmations-report-filters.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3070588a82e9ad6f4877",
+    "id": "MHD-DCK-1269",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Reports and oversight",
+    "feature": "Run the HMO confirmations report for one month",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 15,
+    "file": "decks/persona-features/1269-company-administrator-run-the-hmo-confirmations-report-for-one-month.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b6f2a6514361c07675ea",
+    "id": "MHD-DCK-1270",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Reporting and analytics",
+    "feature": "Run the HMO confirmations report for two months",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 15,
+    "file": "decks/persona-features/1270-company-administrator-run-the-hmo-confirmations-report-for-two-months.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3c9cf33e6a0976c7d391",
+    "id": "MHD-DCK-1271",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Reporting and analytics",
+    "feature": "Correct an HMO report period longer than two months",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 15,
+    "file": "decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "55841607d104c741fb9f",
+    "id": "MHD-DCK-1272",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Reporting and analytics",
+    "feature": "Recognize the HMO report with no available contract",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 15,
+    "file": "decks/persona-features/1272-company-administrator-recognize-the-hmo-report-with-no-available-contract.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -39990,58 +40105,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "04c40d52cd4f29c13fb8",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Originally LOA-backed confirmations",
-    "route": "/staff/reports/hmo-loa-conversion",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4d176313fe89f10d1e4a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Reports and oversight",
-    "feature": "Run report — Originally LOA-backed confirmations",
-    "route": "/staff/reports/hmo-loa-conversion",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

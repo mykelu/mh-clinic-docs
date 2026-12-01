@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,264 / 1,796 checked task paths (70.4%)**, 5,676 reviewed images and 532 pending Clinic candidates. Use the [1,264-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,269 / 1,799 checked task paths (70.5%)**, 5,691 reviewed images and 530 pending Clinic candidates. Use the [1,269-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -126,6 +126,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-106](#f-106) | R21 replaces both result tables with a single small-cohort privacy notice | Documentation corrected · Documentation | Low |
 | [F-107](#f-107) | Report Studio had four distinct download paths missing from the task library | Documentation corrected · Documentation | Low |
 | [F-108](#f-108) | The completed year label and its editable value visually run together | Observed · Design | Low |
+| [F-109](#f-109) | The HMO confirmations link opens a generic unavailable page without an active contract | Observed · Engineering and Solutions | Medium |
+| [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -349,7 +351,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 532 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 530 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1424,6 +1426,30 @@ Reader or process impact. The year can read as part of the label instead of a se
 Suggested next action. Separate the label from the year input with spacing and a visible input boundary.
 
 [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports).
+
+### F-109
+
+**The HMO confirmations link opens a generic unavailable page without an active contract** · Observed · Engineering and Solutions. Suggested priority Medium.
+
+Observed. The synthetic Company administrator saw Originally LOA-backed confirmations in HMO consultation follow-up. With zero active contracts in scope, the link opened This page isn’t available. The same account could open the report after adding a synthetic active contract.
+
+Reader or process impact. The link looks actionable, while the destination gives no contract prerequisite or next step.
+
+Suggested next action. Show the contract prerequisite next to the link or provide an explicit unavailable-contract state in the report workspace.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths).
+
+### F-110
+
+**The HMO report validates the date range and contract with one message** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. A three-month range triggered Choose an HMO contract and up to two closed Manila months even though an active contract was selected. The report query was sent only after shortening the range to two months.
+
+Reader or process impact. A reader may reselect a valid contract while trying to identify which field needs correcting.
+
+Suggested next action. Identify the date range that exceeds two months and place its correction next to the month inputs.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths).
 
 ## 4. Record findings during every remaining walkthrough
 

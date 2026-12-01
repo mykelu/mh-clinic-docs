@@ -111,6 +111,18 @@ After opening a saved appointment recipe, select Preview report before choosing 
 
 [CSV confirmation](../assets/screenshots/short-guides/company-admin-report-studio-downloads-studio-receipt-csv-2026-12-02.png) · [Excel confirmation](../assets/screenshots/short-guides/company-admin-report-studio-downloads-studio-receipt-xlsx-2026-12-02.png) · [PDF confirmation](../assets/screenshots/short-guides/company-admin-report-studio-downloads-studio-receipt-pdf-2026-12-02.png) · [PowerPoint confirmation](../assets/screenshots/short-guides/company-admin-report-studio-downloads-studio-receipt-pptx-2026-12-02.png).
 
+### Checked HMO LOA confirmation report paths
+
+The Company administrator guides show the contract prerequisite, one and two closed Manila months, and how to shorten a three-month range. Both evidence columns were withheld in the synthetic results. The report uses the original reviewed authorization. Use HMO consultation follow-up for amended coverage.
+
+- [Review the HMO confirmations report filters](../decks/persona-features/1268-company-administrator-review-the-hmo-confirmations-report-filters.md)
+- [Run the HMO confirmations report for one month](../decks/persona-features/1269-company-administrator-run-the-hmo-confirmations-report-for-one-month.md)
+- [Run the HMO confirmations report for two months](../decks/persona-features/1270-company-administrator-run-the-hmo-confirmations-report-for-two-months.md)
+- [Correct an HMO report period longer than two months](../decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md)
+- [Recognize the HMO report with no available contract](../decks/persona-features/1272-company-administrator-recognize-the-hmo-report-with-no-available-contract.md)
+
+[Report link](../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png) · [No-contract result](../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-unavailable-2026-12-02.png) · [Contract selector](../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-contract-2026-12-02.png) · [Date validation](../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-period-error-2026-12-02.png) · [Two-month recovery](../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-reloaded-2026-12-02.png).
+
 ### Executive & Operations (`/staff/reports` & `/admin/configuration/consultation-retention`)
 | Code | Report | Route |
 | :--- | :--- | :--- |

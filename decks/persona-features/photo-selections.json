@@ -163968,5 +163968,725 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "45f2d1f5d73060bb340f6dd5a311c0a96d32490980918aaee6d1034c96422ddb",
+    "alt": "Originally LOA-backed confirmations",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 1,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 1
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "entry"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "entry"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "entry"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "entry"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 2
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "687c29136db9fa5fdc0d4c08a032f8f4397f867f4e9bb2c34af4fecd739c24fa",
+    "alt": "Originally LOA-backed confirmations",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-contract-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b3e9698fae4a608cdf982f38bda6e4c7195cf61e32c2a3be83731c91f2ccc9c3",
+    "alt": "Synthetic QA training payer · MindWell.PH",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 2,
+      "Run the HMO confirmations report for one month": 1,
+      "Run the HMO confirmations report for two months": 1,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 3
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "form"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28f8210ddbf1ca00e89b3708fc7bdce6ba3b2a7f900514d3138e8c626168d55d",
+    "alt": "Start month",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 2,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "form"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-end-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6977cb368427ddbb38799e646aa1da8fd8a6533ad83bd6e1b57d4a20c57a083a",
+    "alt": "End month",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 3,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "action"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a633f3d767444ffde5db341ac90e083e75345d35e63327f128f049db3ac85f8c",
+    "alt": "Run report",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 3,
+      "Run the HMO confirmations report for two months": 3,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "action"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "action"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8742458a2b9e485121d6fa28b0544b7e58bdef84e5ded00d79fb9bb8a7e1b6d7",
+    "alt": "Synthetic QA training payer · MindWell.PH",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "result"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-definition-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4c70a7388c22a0cc072d693ba6a29e6cd14749578a5213db906d325657ea664d",
+    "alt": "The report uses the original reviewed LOA. If the appointment moved, check the amended coverage in HMO consultation follow-up. Counts appear when both groups meet the privacy minimum.",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-single-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dfe049785170a3438de378ffef0cb469a3b427af30a3467a22a792629c9a51f",
+    "alt": "2026-11 Withheld for privacy Withheld for privacy",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "result"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-invalid-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b09d11762befd0925f366216d2aec0ec8f5df8dd11ed0af6a750f1a02d27087d",
+    "alt": "Start month",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 1,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-period-error-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "884f96b43e028c7c0d615d827e924abd1c32a4d84bbb0aa14672bd154495483b",
+    "alt": "Choose an HMO contract and up to two closed Manila months.",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 2,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "form"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-correct-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae97e6034df7046d9c8f2887868216b5a3171f8c75532f5cdd73c6926d5d0cf5",
+    "alt": "Start month",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 2,
+      "Correct an HMO report period longer than two months": 3,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "form"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "action"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-two-month-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8aef01fbe0ac11e559f38a06031769f045d89dc6def002998798eeddfe495f3a",
+    "alt": "2026-10 Withheld for privacy Withheld for privacy 2026-11 Withheld for privacy Withheld for privacy",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "result"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "detail"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/reports/hmo-loa-conversion",
+    "guide_routes": [
+      "/staff/reports/hmo-loa-conversion"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic role workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8aef01fbe0ac11e559f38a06031769f045d89dc6def002998798eeddfe495f3a",
+    "alt": "2026-10 Withheld for privacy Withheld for privacy 2026-11 Withheld for privacy Withheld for privacy",
+    "guide_features": [
+      "Review the HMO confirmations report filters",
+      "Run the HMO confirmations report for one month",
+      "Run the HMO confirmations report for two months",
+      "Correct an HMO report period longer than two months",
+      "Recognize the HMO report with no available contract"
+    ],
+    "guide_steps": {
+      "Review the HMO confirmations report filters": 0,
+      "Run the HMO confirmations report for one month": 0,
+      "Run the HMO confirmations report for two months": 0,
+      "Correct an HMO report period longer than two months": 0,
+      "Recognize the HMO report with no available contract": 0
+    },
+    "guide_phases": {
+      "Review the HMO confirmations report filters": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for one month": [
+        "detail"
+      ],
+      "Run the HMO confirmations report for two months": [
+        "detail"
+      ],
+      "Correct an HMO report period longer than two months": [
+        "result"
+      ],
+      "Recognize the HMO report with no available contract": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: HMO LOA confirmation report
+
+- Added five guides and 15 screenshots for contract availability, one- and two-month report runs and date correction.
+- Coverage is 1,269 of 1,799 checked paths, with 530 pending.
+
 ## 2 December 2026: Report Studio downloads
 
 - Added four guides and 22 screenshots for the separate CSV, Excel, PDF and PowerPoint downloads.

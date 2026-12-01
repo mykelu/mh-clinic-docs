@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1264 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1269 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -17697,6 +17697,76 @@
       "walkthrough_steps": "Select Preview report and wait for the table to load. | Review the date, status and any Withheld for privacy cells in the preview. | Select Download PowerPoint below the preview table. Confirm the file in your browser downloads.",
       "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
       "deck": "decks/persona-features/1267-company-administrator-download-a-report-studio-preview-as-powerpoint.md"
+    },
+    {
+      "key": "company-admin-hmo-report-1268",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/reports/hmo-loa-conversion",
+      "feature": "Review the HMO confirmations report filters",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and choose an active HMO contract in your authorized scope.",
+      "checked_expected_result": "The selected synthetic contract and both period controls were available.",
+      "walkthrough_steps": "From HMO consultation follow-up, choose Originally LOA-backed confirmations. | Use the payer and brand label to choose the intended contract. | Choose up to two closed Manila months using Start month and End month.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1268-company-administrator-review-the-hmo-confirmations-report-filters.md"
+    },
+    {
+      "key": "company-admin-hmo-report-1269",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/reports/hmo-loa-conversion",
+      "feature": "Run the HMO confirmations report for one month",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and choose an active HMO contract in your authorized scope.",
+      "checked_expected_result": "The result contained one confirmation-month row. Verified served and No verified served evidence both read Withheld for privacy.",
+      "walkthrough_steps": "Choose the active contract for the report. | Set Start month and End month to the same completed Manila month. | Read both evidence columns for that month.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1269-company-administrator-run-the-hmo-confirmations-report-for-one-month.md"
+    },
+    {
+      "key": "company-admin-hmo-report-1270",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/reports/hmo-loa-conversion",
+      "feature": "Run the HMO confirmations report for two months",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and choose an active HMO contract in your authorized scope.",
+      "checked_expected_result": "Both month rows displayed Withheld for privacy in the two evidence columns. The same rows returned after reload and rerun.",
+      "walkthrough_steps": "Use the contract whose confirmations you are reviewing. | Set Start month to the earlier month and End month to the next month. | Check that both confirmation months appear in the result.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1270-company-administrator-run-the-hmo-confirmations-report-for-two-months.md"
+    },
+    {
+      "key": "company-admin-hmo-report-1271",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/reports/hmo-loa-conversion",
+      "feature": "Correct an HMO report period longer than two months",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and choose an active HMO contract in your authorized scope.",
+      "checked_expected_result": "The three-month range did not send a report query. Shortening it to two months returned both privacy-withheld rows.",
+      "walkthrough_steps": "Compare Start month with End month. The training example covered three closed months. | Select Run report and read the message about contract and period requirements. | Keep the same contract, select up to two closed months and choose Run report again.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md"
+    },
+    {
+      "key": "company-admin-hmo-report-1272",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/reports/hmo-loa-conversion",
+      "feature": "Recognize the HMO report with no available contract",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The synthetic Company administrator started with zero active HMO contracts in scope.",
+      "checked_expected_result": "The link led to the unavailable page before an active contract existed. The same administrator could open the report after the synthetic contract was added.",
+      "walkthrough_steps": "Open HMO consultation follow-up and locate Originally LOA-backed confirmations. | The report link opened This page isn’t available for the synthetic account. | Check whether an active contract is available for the intended brand. The comparison image shows the contract selector after setup.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1272-company-administrator-recognize-the-hmo-report-with-no-available-contract.md"
     }
   ]
 }
