@@ -11753,6 +11753,82 @@
         "variant": "action"
       },
       "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bfb347b2f0f1bd6ea27f",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Check disclosure and follow-up access for a scheduled client",
+        "variant": "review"
+      },
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e00b6c3d543b866ba157",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Check disclosure and follow-up access for a scheduled client",
+        "variant": "review"
+      },
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cf36867568e3527071a0",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Check disclosure and follow-up access for a scheduled client",
+        "variant": "review"
+      },
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3386d356c5b8ad5f856b",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Check disclosure and follow-up access for a scheduled client",
+        "variant": "review"
+      },
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
     }
   ]
 }

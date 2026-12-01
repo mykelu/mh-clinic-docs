@@ -131,6 +131,17 @@ These six professional roles opened a synthetic assigned client and saved a fict
 
 [Tracking scope](../assets/screenshots/short-guides/professional-client-follow-up-psychologist-tracking-scope-2026-12-02.png) · [Save confirmation](../assets/screenshots/short-guides/professional-client-follow-up-psychologist-saved-2026-12-02.png) · [Retained episode state](../assets/screenshots/short-guides/professional-client-follow-up-persisted-psychologist-owner-unassigned-2026-12-02.png).
 
+### Checked specialty disclosure and follow-up availability
+
+Four specialty accounts had a confirmed synthetic appointment. The general follow-up workflow requires an eligible care relationship. The checked assigned-client directory showed no care relationship in all four role sessions. The known synthetic follow-up link opened This page isn’t available in the same signed-in session.
+
+- [Medical acupuncturist](../decks/persona-features/1291-acupuncturist-check-disclosure-and-follow-up-access-for-a-scheduled-client.md)
+- [Registered nutritionist-dietitian](../decks/persona-features/1292-dietitian-check-disclosure-and-follow-up-access-for-a-scheduled-client.md)
+- [Neurologist](../decks/persona-features/1293-neurologist-check-disclosure-and-follow-up-access-for-a-scheduled-client.md)
+- [Lifestyle medicine physician](../decks/persona-features/1294-lifestyle-medicine-physician-check-disclosure-and-follow-up-access-for-a-scheduled-client.md)
+
+[Confirmed schedule row](../assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-acupuncturist-confirmed-schedule-2026-12-02.png) · [Assigned clients result](../assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-directory-empty-2026-12-02.png) · [Unavailable follow-up result](../assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-unavailable-2026-12-02.png).
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

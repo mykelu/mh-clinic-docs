@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Specialty follow-up availability
+
+- Added four guides and 20 screenshots showing the verified follow-up boundary for specialty accounts.
+- Added a sortable CSV with all 116 process and capture findings, evidence paths and suggested follow-up.
+- Coverage is 1,291 of 1,801 checked paths, with 510 pending.
+
 ## 2 December 2026: Care pathway draft and review
 
 - Added six guides for the workspace, draft, validation, independent review and sample matching.

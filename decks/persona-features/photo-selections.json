@@ -168092,5 +168092,569 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-directory-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f4b391d5c6e29100971524182446abe42882c1fe834812257de173685d021cfb",
+    "alt": "Client clinical history",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-directory-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e688f2dc64c5c876320fdfa88c484199c74d8120367328e447080403aeef0437",
+    "alt": "No assigned client relationships yet.",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 2
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3084dbd91cb89ae55c3220273d4bbce28b7388ab5c186e0c618a8ea67875256c",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 3
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-acupuncturist-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "edb4e5ab325d43e8d187d4abba8930ac210fa583d33c186f17a37a9e5b0c5bb3",
+    "alt": "Dec 5, 2026, 6:20 AM to Dec 5, 2026, 7:05 AM · Asia/Manila Synthetic clinical session client 174e40d0 Acupuncture chart Synthetic consultation review MindWell.PH Online Teleconsult Confirmed",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 1
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-dietitian-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-dietitian-directory-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f4b391d5c6e29100971524182446abe42882c1fe834812257de173685d021cfb",
+    "alt": "Client clinical history",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-dietitian-directory-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e688f2dc64c5c876320fdfa88c484199c74d8120367328e447080403aeef0437",
+    "alt": "No assigned client relationships yet.",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 2
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-dietitian-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3084dbd91cb89ae55c3220273d4bbce28b7388ab5c186e0c618a8ea67875256c",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 3
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-dietitian-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5eb804563227883b0d1644af046e4fba3c80bfc6edbde00305b57e2011b9c51",
+    "alt": "Dec 5, 2026, 6:20 AM to Dec 5, 2026, 7:05 AM · Asia/Manila Synthetic clinical session client d77030e6 Nutrition chart Synthetic consultation review MindWell.PH Online Teleconsult Confirmed",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 1
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-neurologist-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-neurologist-directory-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f4b391d5c6e29100971524182446abe42882c1fe834812257de173685d021cfb",
+    "alt": "Client clinical history",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-neurologist-directory-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e688f2dc64c5c876320fdfa88c484199c74d8120367328e447080403aeef0437",
+    "alt": "No assigned client relationships yet.",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 2
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-neurologist-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3084dbd91cb89ae55c3220273d4bbce28b7388ab5c186e0c618a8ea67875256c",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 3
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-neurologist-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "78fc5eff289a475efcb67a76e8fead5cb9a55b5f8536137d546b1107353d3c6a",
+    "alt": "Dec 5, 2026, 6:20 AM to Dec 5, 2026, 7:05 AM · Asia/Manila Synthetic clinical session client 2635b767 Neurological exam Synthetic consultation review MindWell.PH Online Teleconsult Confirmed",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 1
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-lifestyle-medicine-physician-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-lifestyle-medicine-physician-directory-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f4b391d5c6e29100971524182446abe42882c1fe834812257de173685d021cfb",
+    "alt": "Client clinical history",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 0
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-lifestyle-medicine-physician-directory-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e688f2dc64c5c876320fdfa88c484199c74d8120367328e447080403aeef0437",
+    "alt": "No assigned client relationships yet.",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 2
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-lifestyle-medicine-physician-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3084dbd91cb89ae55c3220273d4bbce28b7388ab5c186e0c618a8ea67875256c",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 3
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty professional in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "773665f489423391dd62788a249aff33df72beb9b14ec1187c946414792a6527",
+    "alt": "Dec 5, 2026, 6:20 AM to Dec 5, 2026, 7:05 AM · Asia/Manila Synthetic clinical session client 1aa18d0f Synthetic consultation review MindWell.PH Online Teleconsult Confirmed",
+    "guide_features": [
+      "Check disclosure and follow-up access for a scheduled client"
+    ],
+    "guide_steps": {
+      "Check disclosure and follow-up access for a scheduled client": 1
+    },
+    "guide_phases": {
+      "Check disclosure and follow-up access for a scheduled client": [
+        "form"
+      ]
+    },
+    "layout": "wide"
   }
 ]

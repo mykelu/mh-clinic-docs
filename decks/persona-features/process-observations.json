@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1287 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1291 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -18019,6 +18019,62 @@
       "walkthrough_steps": "Select a service to evaluate in Test a pathway match. | Fill Sample age for the fictional scenario. The checked sample used 15. | Select Test pathway match and read the resulting booking requirements.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1290-company-administrator-test-a-sample-booking-against-current-care-pathways.md"
+    },
+    {
+      "key": "specialty-follow-up-availability-1291",
+      "persona": "Medical acupuncturist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "variant": "review",
+      "observation_type": "Verified role-specific availability boundary",
+      "recorded_context_and_limits": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "checked_expected_result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "walkthrough_steps": "From My schedule, confirm the booking and select Assigned clients. | The tested professional account showed No assigned client relationships yet. | If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1291-acupuncturist-check-disclosure-and-follow-up-access-for-a-scheduled-client.md"
+    },
+    {
+      "key": "specialty-follow-up-availability-1292",
+      "persona": "Registered nutritionist-dietitian",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "variant": "review",
+      "observation_type": "Verified role-specific availability boundary",
+      "recorded_context_and_limits": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "checked_expected_result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "walkthrough_steps": "From My schedule, confirm the booking and select Assigned clients. | The tested professional account showed No assigned client relationships yet. | If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1292-dietitian-check-disclosure-and-follow-up-access-for-a-scheduled-client.md"
+    },
+    {
+      "key": "specialty-follow-up-availability-1293",
+      "persona": "Neurologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "variant": "review",
+      "observation_type": "Verified role-specific availability boundary",
+      "recorded_context_and_limits": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "checked_expected_result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "walkthrough_steps": "From My schedule, confirm the booking and select Assigned clients. | The tested professional account showed No assigned client relationships yet. | If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1293-neurologist-check-disclosure-and-follow-up-access-for-a-scheduled-client.md"
+    },
+    {
+      "key": "specialty-follow-up-availability-1294",
+      "persona": "Lifestyle medicine physician",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "variant": "review",
+      "observation_type": "Verified role-specific availability boundary",
+      "recorded_context_and_limits": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "checked_expected_result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "walkthrough_steps": "From My schedule, confirm the booking and select Assigned clients. | The tested professional account showed No assigned client relationships yet. | If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1294-lifestyle-medicine-physician-check-disclosure-and-follow-up-access-for-a-scheduled-client.md"
     }
   ]
 }

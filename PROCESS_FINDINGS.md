@@ -8,13 +8,15 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,287 / 1,801 checked task paths (71.5%)**, 5,797 reviewed images and 514 pending Clinic candidates. Use the [1,287-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,291 / 1,801 checked task paths (71.7%)**, 5,817 reviewed images and 510 pending Clinic candidates. Use the [1,291-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
 This is a continuing register, not the requested final official Elephant-Goldfish review. Earlier capture notes are still being reconciled for additional actionable findings; absence from this table does not establish that a flow is sound. No real client data, private infrastructure, authentication material or internal execution logs belong here.
 
 ## 2. Triage overview
+
+The [findings CSV](decks/persona-features/process-findings.csv) contains every finding and its suggested priority, impact, next action and evidence path. Paths in the CSV are relative to the repository root.
 
 | ID | Topic | Current status | Suggested priority |
 | :--- | :--- | :--- | :--- |
@@ -133,6 +135,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-113](#f-113) | Care pathways uses Confirm change for both validation and submission | Observed · Solutions and Design | Low |
 | [F-114](#f-114) | Sample pathway matching still shows default rules before independent approval | Observed · Solutions and Documentation | Low |
 | [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
+| [F-116](#f-116) | A confirmed specialty booking can leave disclosure and follow-up unavailable | Observed · Clinical Solutions and Design | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -356,7 +359,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 514 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1472,13 +1475,13 @@ Suggested next action. Keep the tracking steps and clinic-led form and communica
 
 **One-line workflow screenshots become small in editable decks** · Observed · Documentation and Design. Suggested priority Low.
 
-Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result.
+Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result. The empty Assigned clients notice occupies 0.166 inches on slide 3 of each specialty follow-up guide.
 
 Reader or process impact. Readers may need to zoom to check the exact validation or status wording.
 
 Suggested next action. Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.
 
-[HMO validation slide](decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message) · [Psychologist result slide](decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md#slide-5-check-the-result) · [Care pathway submission result](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-5-check-the-result) · [Care pathway approval boundary](decks/persona-features/1289-company-administrator-check-the-care-pathway-author-approval-boundary.md#slide-3-2-read-the-approval-message).
+[HMO validation slide](decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message) · [Psychologist result slide](decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md#slide-5-check-the-result) · [Care pathway submission result](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-5-check-the-result) · [Care pathway approval boundary](decks/persona-features/1289-company-administrator-check-the-care-pathway-author-approval-boundary.md#slide-3-2-read-the-approval-message) · [Specialty directory slide](decks/persona-features/1291-acupuncturist-check-disclosure-and-follow-up-access-for-a-scheduled-client.md#slide-3-2-review-client-clinical-history).
 
 ### F-113
 
@@ -1515,6 +1518,18 @@ Reader or process impact. An administrator can have trouble confirming which bra
 Suggested next action. Keep the selected brand name visible and move the longer company name into supporting text.
 
 [Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
+
+### F-116
+
+**A confirmed specialty booking can leave disclosure and follow-up unavailable** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. The Medical acupuncturist, Registered nutritionist-dietitian, Neurologist and Lifestyle medicine physician each had a verified confirmed booking. The checked assigned-client directory showed no care relationship in all four role sessions. The known synthetic follow-up link opened This page isn’t available in the same signed-in session.
+
+Reader or process impact. A professional who sees an assigned appointment may need guidance on where to record follow-up within their role.
+
+Suggested next action. Explain which care relationship enables the general workflow and identify the intended route for specialty follow-up.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability).
 
 ## 4. Record findings during every remaining walkthrough
 

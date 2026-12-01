@@ -64637,6 +64637,146 @@
         "Test a pathway match",
         "Test pathway match"
       ]
+    },
+    {
+      "key": "specialty-follow-up-availability-1291",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check My schedule and open Assigned clients",
+        "Review Client clinical history",
+        "Recognize the follow-up availability message"
+      ],
+      "steps": [
+        "From My schedule, confirm the booking and select Assigned clients.",
+        "The tested professional account showed No assigned client relationships yet.",
+        "If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available."
+      ],
+      "result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "ui_labels": [
+        "Assigned clients",
+        "My schedule",
+        "Client clinical history",
+        "No assigned client relationships yet.",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "key": "specialty-follow-up-availability-1292",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check My schedule and open Assigned clients",
+        "Review Client clinical history",
+        "Recognize the follow-up availability message"
+      ],
+      "steps": [
+        "From My schedule, confirm the booking and select Assigned clients.",
+        "The tested professional account showed No assigned client relationships yet.",
+        "If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available."
+      ],
+      "result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "ui_labels": [
+        "Assigned clients",
+        "My schedule",
+        "Client clinical history",
+        "No assigned client relationships yet.",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "key": "specialty-follow-up-availability-1293",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check My schedule and open Assigned clients",
+        "Review Client clinical history",
+        "Recognize the follow-up availability message"
+      ],
+      "steps": [
+        "From My schedule, confirm the booking and select Assigned clients.",
+        "The tested professional account showed No assigned client relationships yet.",
+        "If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available."
+      ],
+      "result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "ui_labels": [
+        "Assigned clients",
+        "My schedule",
+        "Client clinical history",
+        "No assigned client relationships yet.",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "key": "specialty-follow-up-availability-1294",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Check disclosure and follow-up access for a scheduled client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check My schedule and open Assigned clients",
+        "Review Client clinical history",
+        "Recognize the follow-up availability message"
+      ],
+      "steps": [
+        "From My schedule, confirm the booking and select Assigned clients.",
+        "The tested professional account showed No assigned client relationships yet.",
+        "If an existing follow-up link is unavailable, check which care pathway applies to this specialty. The checked synthetic link showed This page isn’t available."
+      ],
+      "result": "The same synthetic account had a confirmed appointment and no general care relationship. Assigned clients was empty and the known follow-up URL showed This page isn’t available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the professional account assigned to the confirmed appointment. The walkthrough follows the availability of the general disclosure and follow-up workspace.",
+      "ui_labels": [
+        "Assigned clients",
+        "My schedule",
+        "Client clinical history",
+        "No assigned client relationships yet.",
+        "This page isn’t available"
+      ]
     }
   ],
   "revised": "2 December 2026"

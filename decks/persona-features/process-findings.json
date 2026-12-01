@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 514 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1117,7 +1117,7 @@
       "category": "One-line workflow screenshots become small in editable decks",
       "status": "Observed · Documentation and Design",
       "priority": "Low",
-      "observed": "The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result.",
+      "observed": "The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result. The empty Assigned clients notice occupies 0.166 inches on slide 3 of each specialty follow-up guide.",
       "impact": "Readers may need to zoom to check the exact validation or status wording.",
       "suggested_next_action": "Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.",
       "evidence": "decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message"
@@ -1151,6 +1151,16 @@
       "impact": "An administrator can have trouble confirming which brand will receive the rule change.",
       "suggested_next_action": "Keep the selected brand name visible and move the longer company name into supporting text.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review"
+    },
+    {
+      "id": "F-116",
+      "category": "A confirmed specialty booking can leave disclosure and follow-up unavailable",
+      "status": "Observed · Clinical Solutions and Design",
+      "priority": "Medium",
+      "observed": "The Medical acupuncturist, Registered nutritionist-dietitian, Neurologist and Lifestyle medicine physician each had a verified confirmed booking. The checked assigned-client directory showed no care relationship in all four role sessions. The known synthetic follow-up link opened This page isn’t available in the same signed-in session.",
+      "impact": "A professional who sees an assigned appointment may need guidance on where to record follow-up within their role.",
+      "suggested_next_action": "Explain which care relationship enables the general workflow and identify the intended route for specialty follow-up.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability"
     }
   ]
 }
