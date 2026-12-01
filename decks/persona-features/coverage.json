@@ -30797,6 +30797,420 @@
     "exported": true
   },
   {
+    "plan_key": "6e09e021138fca330e80",
+    "id": "MHD-DCK-1343",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1343-psychologist-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ca7c3655f6349341919e",
+    "id": "MHD-DCK-1344",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1344-psychologist-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d35b0a52c68b53bcf789",
+    "id": "MHD-DCK-1345",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1345-psychologist-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7fe34ec8f9923270900e",
+    "id": "MHD-DCK-1346",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1346-psychotherapist-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b3728456412d33d78e74",
+    "id": "MHD-DCK-1347",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1347-psychotherapist-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bc6753bfd054ebfe14dc",
+    "id": "MHD-DCK-1348",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1348-psychotherapist-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bbd24480c46ca5e05192",
+    "id": "MHD-DCK-1349",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1349-psychiatrist-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "42e63840c67f01f827c4",
+    "id": "MHD-DCK-1350",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1350-psychiatrist-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0a8c74ee8364bb675a15",
+    "id": "MHD-DCK-1351",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1351-psychiatrist-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "db25c2943c89acb4e33e",
+    "id": "MHD-DCK-1352",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1352-counselor-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4627204f8b7e0eb25d30",
+    "id": "MHD-DCK-1353",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1353-counselor-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "715d2c53fc8b8980bc97",
+    "id": "MHD-DCK-1354",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1354-counselor-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f087ac8a170b6ebf1e7a",
+    "id": "MHD-DCK-1355",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1355-coach-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cb309d68e189e0fd9b2d",
+    "id": "MHD-DCK-1356",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1356-coach-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f8a845037a8bb3f4fc0f",
+    "id": "MHD-DCK-1357",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1357-coach-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "33d208f1897e5c692b70",
+    "id": "MHD-DCK-1358",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Disclosure and follow-up from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1358-ihc-professional-open-disclosure-and-follow-up-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8b2a9e319d080e0400e5",
+    "id": "MHD-DCK-1359",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a professional concern from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1359-ihc-professional-record-a-professional-concern-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "42ebd5bb218bea549ab4",
+    "id": "MHD-DCK-1360",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save completed discussion participation from Clinical history",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1360-ihc-professional-save-completed-discussion-participation-from-clinical-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37092,81 +37506,6 @@
     "exported": false
   },
   {
-    "plan_key": "f39ff6728a814f9be640",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c127a75bea8de7d33139",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a73b3abbf579ad27945b",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "b0e3dbb943d182b07908",
     "id": null,
     "persona": "psychiatrist",
@@ -37363,222 +37702,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ccf6e8c628c36b0091e8",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fe97b4771befbacc6296",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "54760e35f5d23a47473b",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7d2a50c15d2bb0a7beb6",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fe0546e36ec2929cb06b",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ea772ed29e363f3e6345",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4d960382d1a9af6fb483",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c0f4a8ca0adf86cce2e1",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",
@@ -41777,31 +41900,6 @@
     "exported": false
   },
   {
-    "plan_key": "224714a468030f181ce1",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "cc19f056267853932704",
     "id": null,
     "persona": "psychotherapist",
@@ -41836,60 +41934,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "23fa9faa663d566bbdfb",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7f9c5ed72833a8250761",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",
@@ -42547,60 +42591,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fd16ed9651c59dc98ecd",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9caee4d652a5c45e376b",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",

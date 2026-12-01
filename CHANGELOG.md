@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Disclosure and participation from Clinical history
+
+- Added 18 guides for the embedded workspace and two checked tracking actions across six roles.
+- Coverage is 1,357 of 1,844 checked paths, with 487 pending.
+
 ## 2 December 2026: R21 reportable and suppressed results
 
 - Added two guides and ten reviewed captures for reportable reintegration and suppressed hardship milestones.

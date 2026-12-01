@@ -66723,6 +66723,744 @@
         "Completed Manila year",
         "Suppressed"
       ]
+    },
+    {
+      "key": "history-follow-up-participation-1343",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1344",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1345",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1346",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1347",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1348",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1349",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1350",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1351",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1352",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1353",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1354",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1355",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1356",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1357",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1358",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Open Disclosure and follow-up from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open the client’s Clinical history",
+        "Use the Disclosure and follow-up link"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Select the assigned client’s name.",
+        "In Clinical history, select Disclosure and follow-up to move to the section on the same page."
+      ],
+      "result": "The disclosure tracking section opened for the synthetic client. This new client’s list was empty before any concern was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1359",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a professional concern from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Enter the concern details",
+        "Save the concern"
+      ],
+      "steps": [
+        "In the Disclosure and follow-up section, choose Record disclosure or professional concern.",
+        "Select Professional concern as the source and complete the required review timing and summary.",
+        "Select Save record disclosure or professional concern and check the new episode."
+      ],
+      "result": "The new episode appeared as awaiting review and remained after reloading Clinical history. Clinical review responsibility was still unassigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized assigned client. In the synthetic example, the same client record contains both Clinical history and the disclosure section.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "history-follow-up-participation-1360",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save completed discussion participation from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Record the discussion time and outcome",
+        "Save participation record"
+      ],
+      "steps": [
+        "In the disclosure section, expand Safety planning discussion for the accepted episode.",
+        "Enter the discussion time in Manila time and choose Participated in the discussion.",
+        "Select Save participation record, then reopen the discussion to verify the saved outcome."
+      ],
+      "result": "After reloading Clinical history and reopening the disclosure section, Participation history showed Participated in the discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Clinical history for an assigned client after a designated reviewer has accepted responsibility for the intended episode.",
+      "ui_labels": [
+        "Assigned clients",
+        "Clinical history",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Record disclosure or professional concern",
+        "Professional concern",
+        "Save record disclosure or professional concern",
+        "Safety planning discussion",
+        "Participated in the discussion",
+        "Save participation record",
+        "Participation history"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 503 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 487 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1241,6 +1241,16 @@
       "impact": "Readers may have trouble identifying the milestone or seeing why one table contains a count while the other table masks its counts.",
       "suggested_next_action": "Use readable milestone labels, separate the status and count columns visually, and add a short privacy explanation next to the suppressed table.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results"
+    },
+    {
+      "id": "F-125",
+      "category": "Clinical history offers both an on-page follow-up link and a separate follow-up page",
+      "status": "Documented route variation · Clinical Solutions and Documentation",
+      "priority": "Low",
+      "observed": "Clinical history displayed Disclosure and follow-up in its section navigation and Open disclosure and follow-up without loading the full history above it. Six roles used the section link in Clinical history to save a concern and view a retained participation record.",
+      "impact": "People who learn one entry route may need help recognizing the other route and locating the same tracking controls.",
+      "suggested_next_action": "Show both entry routes in training, using the visible link wording and the destination in each guide.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history"
     }
   ]
 }

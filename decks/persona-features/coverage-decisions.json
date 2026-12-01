@@ -11962,6 +11962,310 @@
         "variant": "action"
       },
       "reason": "This checked publication applies to Short HMO intake. Draft retention, the missing confirmation recovery and other form types have separate paths."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c127a75bea8de7d33139",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Disclosure and follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fe97b4771befbacc6296",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ea772ed29e363f3e6345",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "224714a468030f181ce1",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Disclosure and follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "23fa9faa663d566bbdfb",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f9c5ed72833a8250761",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f39ff6728a814f9be640",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Disclosure and follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ccf6e8c628c36b0091e8",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fe0546e36ec2929cb06b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "54760e35f5d23a47473b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4d960382d1a9af6fb483",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fd16ed9651c59dc98ecd",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9caee4d652a5c45e376b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a73b3abbf579ad27945b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Disclosure and follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7d2a50c15d2bb0a7beb6",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a professional concern from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c0f4a8ca0adf86cce2e1",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save completed discussion participation from Clinical history",
+        "variant": "action"
+      },
+      "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
     }
   ]
 }

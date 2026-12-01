@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,339 / 1,842 checked task paths (72.7%)**, 5,879 reviewed images and 503 pending Clinic candidates. Use the [1,339-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,357 / 1,844 checked task paths (73.6%)**, 5,905 reviewed images and 487 pending Clinic candidates. Use the [1,357-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -144,6 +144,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-122](#f-122) | Missing intake publication confirmation also calls out the title and reason | Observed · Solutions and Design | Low |
 | [F-123](#f-123) | Full intake can publish with a single name question | Observed · Clinical Solutions and Design | Medium |
 | [F-124](#f-124) | R21 labels make partial milestone suppression hard to read | Observed · Design and Solutions | Medium |
+| [F-125](#f-125) | Clinical history offers both an on-page follow-up link and a separate follow-up page | Documented route variation · Clinical Solutions and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -367,7 +368,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 503 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 487 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1634,6 +1635,18 @@ Reader or process impact. Readers may have trouble identifying the milestone or 
 Suggested next action. Use readable milestone labels, separate the status and count columns visually, and add a short privacy explanation next to the suppressed table.
 
 [Reportable reintegration row](assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-reloaded-2026-12-02.png) · [Suppressed milestone table](assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-milestone-result-2026-12-02.png) · [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results).
+
+### F-125
+
+**Clinical history offers both an on-page follow-up link and a separate follow-up page** · Documented route variation · Clinical Solutions and Documentation. Suggested priority Low.
+
+Observed. Clinical history displayed Disclosure and follow-up in its section navigation and Open disclosure and follow-up without loading the full history above it. Six roles used the section link in Clinical history to save a concern and view a retained participation record.
+
+Reader or process impact. People who learn one entry route may need help recognizing the other route and locating the same tracking controls.
+
+Suggested next action. Show both entry routes in training, using the visible link wording and the destination in each guide.
+
+[On-page section link](assets/screenshots/short-guides/professional-history-follow-up-participation-shared-history-navigation-2026-12-02.png) · [Standalone page link](assets/screenshots/short-guides/professional-history-follow-up-participation-shared-direct-link-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history).
 
 ## 4. Record findings during every remaining walkthrough
 

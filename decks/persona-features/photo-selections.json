@@ -170378,5 +170378,733 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 1
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "878f6b374e80ae84de79b633671ef8e2ec901a3e479252eeaacbbcfe3f9430a5",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 0
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-history-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb6c658fcbec580e0320e0d9cfd238e3bc638e7030b45e348dca9d54e452b013",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 3
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 0
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-direct-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5bd5ca32e0f2bc91cb4f7caed7b56f39d5f5f53aaaa7984546908b4ab157984d",
+    "alt": "Open disclosure and follow-up without loading the full history",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 0
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5a232800e8e81afdc1cde2052b7d2ac5f51fcf8ffbd203fcc2010e6dfa0eaf1b",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 1
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e21a8fe7fa9c67c5da2f5b95673310dcaa1ee97545c4fa4bddb1625d5229f0fb",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 2
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 3
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b61afcc8c5038cb4b93be88b3cfc2ccb9a3a1af1de9e13c5f679e526e0327bff",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-discussion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "04ceb58a79bcc19145d584ca7dfee7190ef9de3711011bd95d96908bc561b890",
+    "alt": "Safety planning discussion",
+    "guide_features": [
+      "Save completed discussion participation from Clinical history"
+    ],
+    "guide_steps": {
+      "Save completed discussion participation from Clinical history": 1
+    },
+    "guide_phases": {
+      "Save completed discussion participation from Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-participated-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38fa11611dba7b6279dca8941e50ef180c19f46649b8ca0694fcb2e3ddb523c5",
+    "alt": "Participated in the discussion",
+    "guide_features": [
+      "Save completed discussion participation from Clinical history"
+    ],
+    "guide_steps": {
+      "Save completed discussion participation from Clinical history": 2
+    },
+    "guide_phases": {
+      "Save completed discussion participation from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-save-participation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6314ff935798b9f7e89bd5c463a65f056d5c79900798804a4af70578f7fb6ce6",
+    "alt": "Save participation record",
+    "guide_features": [
+      "Save completed discussion participation from Clinical history"
+    ],
+    "guide_steps": {
+      "Save completed discussion participation from Clinical history": 3
+    },
+    "guide_phases": {
+      "Save completed discussion participation from Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-designation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e45adff729157aa95679312771f3d2138dc24518cbd0bfb7787eee7d3362985b",
+    "alt": "Active clinical reviewer designation recorded. Explicit acceptance is still required for each episode.",
+    "guide_features": [
+      "Save completed discussion participation from Clinical history"
+    ],
+    "guide_steps": {
+      "Save completed discussion participation from Clinical history": 0
+    },
+    "guide_phases": {
+      "Save completed discussion participation from Clinical history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-shared-reloaded-discussion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f023b698b53a3cab34eeac7d9d6c8cc59ffb8defec630731f0ae6ea6c72d631",
+    "alt": "Participated in the discussion",
+    "guide_features": [
+      "Save completed discussion participation from Clinical history"
+    ],
+    "guide_steps": {
+      "Save completed discussion participation from Clinical history": 0
+    },
+    "guide_phases": {
+      "Save completed discussion participation from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychologist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "947bb915e2b43ed3b12618cb189f63871d3966922be91cca2a4352185bf63d57",
+    "alt": "Synthetic follow-up learner 1",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychologist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "50e91a5e9a8dc05a4a26857332e13093ea6c7de38fd452faf934b7e8d741b5a5",
+    "alt": "Episode #1 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ffe991bfb5c5160466833b6b527d5337877bdb8155ba3d5d7628f90d0ca5d9c5",
+    "alt": "Synthetic follow-up learner 2",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "012f8cdb1cd4a7fa366b68195205c16440a0ddb898820b981730066c9efff351",
+    "alt": "Episode #2 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychiatrist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87728f6fa1d634ea257402eccf1688d92bb548634e786e09eb2ef7c72e25a5c1",
+    "alt": "Synthetic follow-up learner 3",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-psychiatrist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb30dd7136ef5a402fc258a1011f554177a092bfb62e5507e699026ea7d93d01",
+    "alt": "Episode #3 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-counselor-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dbb6060cfb536063fce2396366af583eaf6010f26cc271310724275f07be5e35",
+    "alt": "Synthetic follow-up learner 4",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-counselor-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "76d8b19af7a828995a910c0b86dc9324f6e7f208645e8dfbe5005f4759d3a37c",
+    "alt": "Episode #4 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-coach-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c3ebff98a24d09febaef8dcfb1ea12032c1809ec6aa85e8bd42c013e359ef0d7",
+    "alt": "Synthetic follow-up learner 5",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-coach-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "999fd023967db1016bd84d8e2545df1c73f1515b9fb46da6b76db577483120f9",
+    "alt": "Episode #5 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-ihc-professional-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "78bd689875ef6a8d855f84f9cc8f7782421d1b3dd2fe230f1d5a488ecb4963b7",
+    "alt": "Synthetic follow-up learner 6",
+    "guide_features": [
+      "Open Disclosure and follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Open Disclosure and follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Open Disclosure and follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-history-follow-up-participation-ihc-professional-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "synthetic professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "421bd7f5de24fef2f3e78bd83678b1fa09eb43f451dfe9da254a57caf8c3778b",
+    "alt": "Episode #6 · awaiting review",
+    "guide_features": [
+      "Record a professional concern from Clinical history"
+    ],
+    "guide_steps": {
+      "Record a professional concern from Clinical history": 0
+    },
+    "guide_phases": {
+      "Record a professional concern from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
