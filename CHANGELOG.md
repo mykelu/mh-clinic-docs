@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Specialty consultation queue states
+
+- Added four role-specific guides and 33 reviewed synthetic captures. Three unsigned chart cases showed disabled attestation. The Lifestyle medicine physician queue showed zero scoped appointments in the tested setup.
+- Logged separate findings for the implicit chart prerequisite and missing queue entries. Coverage is 1,078 of 1,766 paths, with 688 pending.
+
 ## 2 December 2026: Consultation queue by professional scope
 
 - Added 1 role-specific queue guides and 7 synthetic captures. The separate institutional run reproduced the timestamp clipping.

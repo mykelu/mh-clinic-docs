@@ -38,6 +38,20 @@ Check the selected visit details for the full date and time. Long client and ser
 
 - [Institutional counselor](../decks/persona-features/1077-ihc-professional-review-ended-and-upcoming-consultations-before-attestation.md)
 
+### Checked specialty consultation queue states
+
+Medical acupuncturist, Registered nutritionist-dietitian, and Neurologist examples showed the ended visit first. Each visit displayed a specialty chart link and a disabled **Attest consultation served** button. The fixture verified that the ended visit had no signed chart. The generic qualification note described who could attest. The queue did not give a chart-specific reason. [Disabled control](../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-attest-unavailable-2026-12-02.png) · [Nutrition chart link](../assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-open-specialty-chart-2026-12-02.png) · [Qualification text](../assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-general-qualification-copy-2026-12-02.png).
+
+- [Medical acupuncturist](../decks/persona-features/1078-acupuncturist-review-attestation-availability-with-an-unsigned-chart.md)
+- [Registered nutritionist-dietitian](../decks/persona-features/1079-dietitian-review-attestation-availability-with-an-unsigned-chart.md)
+- [Neurologist](../decks/persona-features/1080-neurologist-review-attestation-availability-with-an-unsigned-chart.md)
+
+The Lifestyle medicine physician example showed **0 of 0 scoped appointments** before and after reload. The synthetic fixture verified two assigned, confirmed visits in the same brand and window. This guide records the discrepancy. [Queue count](../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-count-2026-12-02.png) · [After reload](../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-after-reload-2026-12-02.png).
+
+- [Lifestyle medicine physician](../decks/persona-features/1081-lifestyle-medicine-physician-review-an-empty-consultation-queue.md)
+
+[Process findings](../PROCESS_FINDINGS.md#f-070).
+
 ### Reviewing a note draft conflict
 
 ![Current appointment note showing a draft conflict and a disabled Save current changes button](../assets/screenshots/soap-draft-conflict.png)

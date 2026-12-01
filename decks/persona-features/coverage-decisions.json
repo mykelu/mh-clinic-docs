@@ -8371,6 +8371,82 @@
         "variant": "review"
       },
       "reason": "Native role-specific queue review verified ended and upcoming visits, reload order, and unchanged encounter records."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cad2c51936bf45d0525a",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review attestation availability with an unsigned chart",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review confirmed the observed state. The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0c1a739f8cb993e4a2f9",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review attestation availability with an unsigned chart",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review confirmed the observed state. The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1ae6ea414f5de4abae17",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review attestation availability with an unsigned chart",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review confirmed the observed state. The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "28c965a9fa588e4e732c",
+          "route": "/professional/encounters",
+          "feature": "Consultations to attest",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review an empty consultation queue",
+        "variant": "review"
+      },
+      "reason": "Native role-specific queue review confirmed the observed state. The queue stayed empty after reload. QA separately confirmed two assigned visits in the fixture. The mismatch is recorded for investigation."
     }
   ]
 }

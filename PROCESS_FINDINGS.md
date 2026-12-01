@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,074 / 1,766 checked task paths (60.8%)**, 4,601 reviewed images and 692 pending Clinic candidates. Use the [1,074-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,078 / 1,766 checked task paths (61.0%)**, 4,634 reviewed images and 688 pending Clinic candidates. Use the [1,078-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -87,6 +87,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-067](#f-067) | Authenticator requirements differ between professional accounts | Observed · Solutions and documentation | Medium |
 | [F-068](#f-068) | Supplementary screenshot appeared next to an unrelated step | Corrected in the Institutional counselor guide · Documentation | Medium |
 | [F-069](#f-069) | Long appointment labels hide the visit time in the selector | Observed · Design and Solutions | Medium |
+| [F-070](#f-070) | Disabled attestation leaves the chart prerequisite implicit | Observed · Engineering, Solutions and Design | Medium |
+| [F-071](#f-071) | Lifestyle medicine queue omits two assigned synthetic visits | Observed · Engineering and Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -310,7 +312,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 692 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 688 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -917,6 +919,30 @@ Reader or process impact. A user looking at the selector alone could mistake one
 Suggested next action. Keep the appointment date and time visible in long labels or beside the selector. Verify keyboard and narrow-screen behavior. The guide points users to the full timestamp in the selected visit details.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-consultation-queue-review).
+
+### F-070
+
+**Disabled attestation leaves the chart prerequisite implicit** · Observed · Engineering, Solutions and Design. Suggested priority Medium.
+
+Observed. Three assigned specialty professionals could see an ended, confirmed visit and its specialty chart link. Attest consultation served was disabled. The general qualification text explained who can attest, while the screen gave no visit-specific reason that its specialty chart still needed to be finalized.
+
+Reader or process impact. The professional may recheck their role or appointment time without knowing which prerequisite to resolve.
+
+Suggested next action. Show a reason next to disabled attestation and connect it to the relevant chart. Check unsigned, signed, upcoming and superseded appointment states while preserving the completion guard.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states).
+
+### F-071
+
+**Lifestyle medicine queue omits two assigned synthetic visits** · Observed · Engineering and Solutions. Suggested priority Medium.
+
+Observed. The Lifestyle medicine physician queue showed zero scoped appointments before and after reload. The disposable fixture separately verified two confirmed appointments assigned in the same brand and within the window, one ended and one upcoming.
+
+Reader or process impact. In this case the physician could not locate either assigned appointment for encounter review. The empty-state copy did not explain the difference between assigned visits and queue scope.
+
+Suggested next action. Confirm whether reviewed Lifestyle medicine appointments belong in this queue. Compare schedule, queue and direct lookup rules for the same brand and role. If the scope is intentional, explain where to review those visits.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states).
 
 ## 4. Record findings during every remaining walkthrough
 

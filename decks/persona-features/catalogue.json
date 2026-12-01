@@ -57410,6 +57410,145 @@
         "Current outcome: not recorded",
         "Attest consultation served"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1078",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review attestation availability with an unsigned chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consultation queue",
+        "Locate the specialty chart link",
+        "Check attestation availability"
+      ],
+      "steps": [
+        "Open Consultations to attest. The ended visit appears before the upcoming visit in this example.",
+        "Select the ended visit. Confirm its date and Current outcome: not recorded. Locate Open acupuncture chart.",
+        "Check Attest consultation served. It is disabled while this visit lacks a signed chart. Compare the upcoming visit and reload the queue."
+      ],
+      "result": "The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic professional has an ended and an upcoming assigned visit. The ended visit has no signed specialty chart.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Appointment",
+        "Current outcome: not recorded",
+        "Open acupuncture chart",
+        "Attest consultation served"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1079",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review attestation availability with an unsigned chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consultation queue",
+        "Locate the specialty chart link",
+        "Check attestation availability"
+      ],
+      "steps": [
+        "Open Consultations to attest. The ended visit appears before the upcoming visit in this example.",
+        "Select the ended visit. Confirm its date and Current outcome: not recorded. Locate Open nutrition chart.",
+        "Check Attest consultation served. It is disabled while this visit lacks a signed chart. Compare the upcoming visit and reload the queue."
+      ],
+      "result": "The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic professional has an ended and an upcoming assigned visit. The ended visit has no signed specialty chart.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Appointment",
+        "Current outcome: not recorded",
+        "Open nutrition chart",
+        "Attest consultation served"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1080",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review attestation availability with an unsigned chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consultation queue",
+        "Locate the specialty chart link",
+        "Check attestation availability"
+      ],
+      "steps": [
+        "Open Consultations to attest. The ended visit appears before the upcoming visit in this example.",
+        "Select the ended visit. Confirm its date and Current outcome: not recorded. Locate Open neurological exam.",
+        "Check Attest consultation served. It is disabled while this visit lacks a signed chart. Compare the upcoming visit and reload the queue."
+      ],
+      "result": "The ended visit returned after reload and attestation stayed disabled. QA checked the unsigned state without changing either visit or recording an outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic professional has an ended and an upcoming assigned visit. The ended visit has no signed specialty chart.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Appointment",
+        "Current outcome: not recorded",
+        "Open neurological exam",
+        "Attest consultation served"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "encounter-queue-1081",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your own professional account and assigned brand",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review an empty consultation queue",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consultation queue",
+        "Read the empty queue details",
+        "Reload and check the same scope"
+      ],
+      "steps": [
+        "Open Consultations to attest and confirm the active professional workspace.",
+        "Read Showing 0 of 0 scoped appointments and No appointments are visible within this scope/window. The count describes what the queue can display.",
+        "Reload to check whether the queue still shows no appointments. Use Back to My schedule to review the schedule separately."
+      ],
+      "result": "The queue stayed empty after reload. QA separately confirmed two assigned visits in the fixture. The mismatch is recorded for investigation.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic Lifestyle medicine physician had two assigned, confirmed visits in the same brand, one ended and one upcoming. This guide shows the empty queue observed in QA.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Showing 0 of 0 scoped appointments",
+        "No appointments are visible within this scope/window.",
+        "Back to My schedule"
+      ]
     }
   ],
   "revised": "2 December 2026"

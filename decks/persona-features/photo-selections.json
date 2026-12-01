@@ -131637,5 +131637,929 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "594e2127e9ceffbf00c687a05de423a19d561faf6e2f8b2594b4f0cc02a94e2c",
+    "alt": "Consultations to attest heading.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-order-explained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "934271291e8ff25f6b00d615d9b44e69161f756f375ec37bcf0f5edc27c44087",
+    "alt": "The queue explains how ended visits awaiting attestation are ordered.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 1
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-default-ended-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d30bdf322e89198ef79ca5cd7dacdaf3b3cb87178c1b1a96720a5a9728f1ecdd",
+    "alt": "The Appointment selector starts on the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-not-recorded-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "db01035730dda785c03dc83e9d90f15b39236f8e50eeb0e67b9b71326bb3b2ec",
+    "alt": "The ended visit is confirmed and has no recorded outcome.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-open-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee7d312131eae321e047a08f691a2108165ed367ce60a8b04b096507da166ebc",
+    "alt": "Open acupuncture chart on the ended appointment.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 2
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-attest-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served is disabled for the ended visit with an unsigned chart.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 3
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-general-qualification-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "16618a9e1d15ffe2b252dbfee28e5037d9c434fb3853af62dab5d36863c7e763",
+    "alt": "Inline explanation describes qualified assignment and correction authority.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-review-upcoming-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc0a2f5e473a30a84aa11eb20430149a279de5393ee59702d817257ad0d64a95",
+    "alt": "The Appointment selector after choosing the upcoming visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served remains disabled after reopening the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "594e2127e9ceffbf00c687a05de423a19d561faf6e2f8b2594b4f0cc02a94e2c",
+    "alt": "Consultations to attest heading.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-order-explained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "934271291e8ff25f6b00d615d9b44e69161f756f375ec37bcf0f5edc27c44087",
+    "alt": "The queue explains how ended visits awaiting attestation are ordered.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 1
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-default-ended-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b55c3a6e7dffe0f9e16a062667cf16c808463ef64b21af64f522701d83859512",
+    "alt": "The Appointment selector starts on the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-not-recorded-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "db01035730dda785c03dc83e9d90f15b39236f8e50eeb0e67b9b71326bb3b2ec",
+    "alt": "The ended visit is confirmed and has no recorded outcome.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-open-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd894dabf84ef1db4392bc95aab2b660dace90530115532796793f7874fd0e84",
+    "alt": "Open nutrition chart on the ended appointment.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 2
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-attest-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served is disabled for the ended visit with an unsigned chart.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 3
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-general-qualification-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "16618a9e1d15ffe2b252dbfee28e5037d9c434fb3853af62dab5d36863c7e763",
+    "alt": "Inline explanation describes qualified assignment and correction authority.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-review-upcoming-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b332a2c62f10f0ca5491ce008ca7086eda0c3c1de9a1e7af12902debafbf9885",
+    "alt": "The Appointment selector after choosing the upcoming visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-dietitian-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served remains disabled after reopening the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "594e2127e9ceffbf00c687a05de423a19d561faf6e2f8b2594b4f0cc02a94e2c",
+    "alt": "Consultations to attest heading.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-order-explained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "934271291e8ff25f6b00d615d9b44e69161f756f375ec37bcf0f5edc27c44087",
+    "alt": "The queue explains how ended visits awaiting attestation are ordered.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 1
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-default-ended-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "31f6d1ba05e919644e98a0b099f71e7de19b11d85c2bcd3db4feb0d27c56b191",
+    "alt": "The Appointment selector starts on the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-not-recorded-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "db01035730dda785c03dc83e9d90f15b39236f8e50eeb0e67b9b71326bb3b2ec",
+    "alt": "The ended visit is confirmed and has no recorded outcome.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-open-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9c4741f8bd8f8e3acece4c2d1a5c4f926f9017cc1f4a93189c7a9082ab18cb6",
+    "alt": "Open neurological exam on the ended appointment.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 2
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-attest-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served is disabled for the ended visit with an unsigned chart.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 3
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-general-qualification-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "16618a9e1d15ffe2b252dbfee28e5037d9c434fb3853af62dab5d36863c7e763",
+    "alt": "Inline explanation describes qualified assignment and correction authority.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-review-upcoming-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a4b7595166a9033492cca1b878bdb11463b7abae12ec13b8ee7900c212a2021",
+    "alt": "The Appointment selector after choosing the upcoming visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-neurologist-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca2bc2c4b25fb8b789c40af92fdfe998fccf1fd36c11b7ba3f643c0e5b817d81",
+    "alt": "Attest consultation served remains disabled after reopening the ended visit.",
+    "guide_features": [
+      "Review attestation availability with an unsigned chart"
+    ],
+    "guide_steps": {
+      "Review attestation availability with an unsigned chart": 0
+    },
+    "guide_phases": {
+      "Review attestation availability with an unsigned chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "594e2127e9ceffbf00c687a05de423a19d561faf6e2f8b2594b4f0cc02a94e2c",
+    "alt": "Consultations to attest heading.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 0
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-order-explained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "934271291e8ff25f6b00d615d9b44e69161f756f375ec37bcf0f5edc27c44087",
+    "alt": "Generic instructions explain that ended visits awaiting attestation appear first.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 0
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-count-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d6ec35fa4345ed4c71a4dc031d2068dc3ddf93675f6083a46deaade2fe67879",
+    "alt": "The queue shows zero scoped appointments.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 1
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-state-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d04df325c7e4c729b5898a755db393715e47abc51d8feb360672f1452aae6b38",
+    "alt": "No appointments are visible within this scope/window.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 2
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-back-to-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1a95843b265f4eb86258e2d2f26ce58ecc58ed735b27bc44440aa13cce06c02",
+    "alt": "Back to My schedule link on the consultation queue.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 3
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with assigned synthetic visits, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d04df325c7e4c729b5898a755db393715e47abc51d8feb360672f1452aae6b38",
+    "alt": "The empty queue remains after reload.",
+    "guide_features": [
+      "Review an empty consultation queue"
+    ],
+    "guide_steps": {
+      "Review an empty consultation queue": 0
+    },
+    "guide_phases": {
+      "Review an empty consultation queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
