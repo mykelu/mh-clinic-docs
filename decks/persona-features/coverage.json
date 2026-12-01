@@ -25461,6 +25461,98 @@
     "exported": true
   },
   {
+    "plan_key": "fa00f6dec79cc22e3d22",
+    "id": "MHD-DCK-1111",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check assessment score report access for an assigned specialty visit",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1111-acupuncturist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d8be9e15cee39b7fbec3",
+    "id": "MHD-DCK-1112",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check assessment score report access for an assigned specialty visit",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1112-dietitian-check-assessment-score-report-access-for-an-assigned-specialty-visit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9f3956dacb97b88ee0e2",
+    "id": "MHD-DCK-1113",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check assessment score report access for an assigned specialty visit",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8866a3bb0681c3f92dc7",
+    "id": "MHD-DCK-1114",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check assessment score report access for an assigned specialty visit",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -31616,81 +31708,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7f1241d9fd959776a613",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4b0d81dbcb5560039918",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "df6cdfa5e0283a328ad9",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -41849,31 +41866,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5ec344713165d4d7e611",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

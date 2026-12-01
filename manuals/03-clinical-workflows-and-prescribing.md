@@ -153,6 +153,15 @@ The tested Counselor, Coach, and Institutional counselor roles saw Assessment sc
 - Institutional counselor · [Find the assessment score change report after an eligible review](../decks/persona-features/1109-ihc-professional-find-the-assessment-score-change-report-after-an-eligible-review.md)
 - Institutional counselor · [Run a closed-month assessment score report with privacy withholding](../decks/persona-features/1110-ihc-professional-run-a-closed-month-assessment-score-report-with-privacy-withholding.md)
 
+#### Checked specialty assignment report availability
+
+Four specialty training roles opened Reviews and drafts for their assigned visit. Without an eligible reviewed assessment, the link was absent and the direct report page showed This page isn’t available. Running the report for these roles remains pending. [Workspace context](../assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-reviews-workspace-context-2026-12-02.png) · [Unavailable page](../assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-report-unavailable-2026-12-02.png).
+
+- Medical acupuncturist · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1111-acupuncturist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
+- Registered nutritionist-dietitian · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1112-dietitian-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
+- Neurologist · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
+- Lifestyle medicine physician · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md)
+
 ### Checked appointment certificate draft
 
 The supervised synthetic Psychotherapist saw Consultation certificates after the assigned visit was recorded as served. The completed form produced a saved revision 1. Reloading and opening that revision recovered the fictional title and text. The draft stayed unsigned and unshared. [Encounter before service was recorded](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png) · [Completed fictional form](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png) · [Reopened revision](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png).

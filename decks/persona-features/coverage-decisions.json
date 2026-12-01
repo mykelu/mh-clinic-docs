@@ -8903,6 +8903,82 @@
         "variant": "action"
       },
       "reason": "The native role-specific walkthrough records the exact current-care eligibility and the closed-month privacy-withheld result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "df6cdfa5e0283a328ad9",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check assessment score report access for an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The native role verified Reviews and drafts access and the report-specific unavailable state for the assigned specialty visit. The separate report query candidate remains pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4b0d81dbcb5560039918",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check assessment score report access for an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The native role verified Reviews and drafts access and the report-specific unavailable state for the assigned specialty visit. The separate report query candidate remains pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f1241d9fd959776a613",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check assessment score report access for an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The native role verified Reviews and drafts access and the report-specific unavailable state for the assigned specialty visit. The separate report query candidate remains pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ec344713165d4d7e611",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Assessment score changes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check assessment score report access for an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The native role verified Reviews and drafts access and the report-specific unavailable state for the assigned specialty visit. The separate report query candidate remains pending."
     }
   ]
 }

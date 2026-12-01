@@ -58557,6 +58557,138 @@
         "Paired assessment scores",
         "Withheld for privacy"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1111",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for the report entry",
+        "Check the unavailable page and return"
+      ],
+      "steps": [
+        "Open Reviews and drafts from the professional workspace.",
+        "Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit.",
+        "The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work."
+      ],
+      "result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1112",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for the report entry",
+        "Check the unavailable page and return"
+      ],
+      "steps": [
+        "Open Reviews and drafts from the professional workspace.",
+        "Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit.",
+        "The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work."
+      ],
+      "result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1113",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for the report entry",
+        "Check the unavailable page and return"
+      ],
+      "steps": [
+        "Open Reviews and drafts from the professional workspace.",
+        "Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit.",
+        "The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work."
+      ],
+      "result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1114",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for the report entry",
+        "Check the unavailable page and return"
+      ],
+      "steps": [
+        "Open Reviews and drafts from the professional workspace.",
+        "Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit.",
+        "The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work."
+      ],
+      "result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "This page isn’t available"
+      ]
     }
   ],
   "revised": "2 December 2026"

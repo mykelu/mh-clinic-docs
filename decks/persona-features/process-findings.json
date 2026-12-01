@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 664 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 660 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -811,6 +811,16 @@
       "impact": "A reviewer may read the privacy status as an empty result or a failed report.",
       "suggested_next_action": "Consider a brief privacy note explaining that results below the applicable cohort threshold are withheld. Keep exact low counts and individual client data concealed.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles"
+    },
+    {
+      "id": "F-082",
+      "category": "The specialty report opens a generic unavailable page",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "The synthetic Medical acupuncturist, Registered nutritionist-dietitian, Neurologist, and Lifestyle medicine physician could open Reviews and drafts. With no eligible reviewed assessment in the tested scopes, the report link was absent. The direct report page displayed This page isn’t available.",
+      "impact": "A clinician following a saved report link cannot tell which workflow prerequisite is missing.",
+      "suggested_next_action": "Consider a scope-appropriate return link or a neutral explanation of how report eligibility works. Keep other client and role scopes private.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-assignment-report-availability"
     }
   ]
 }

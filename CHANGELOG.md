@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Assessment score report availability for specialty visits
+
+- Added four report availability guides with 20 reviewed synthetic screenshots. The guides capture Reviews and drafts and the generic unavailable page in the same role scope.
+- Coverage is 1,111 of 1,771 checked paths, with 660 pending.
+
 ## 2 December 2026: Assessment score report in additional roles
 
 - Added 6 guides and 27 reviewed synthetic screenshots for Counselor, Coach, and Institutional counselor. The guides show how reviewed current-care eligibility changes the report entry and how privacy withholding appears for a closed month.

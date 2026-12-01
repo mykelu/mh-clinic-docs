@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1107 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1111 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15499,6 +15499,62 @@
       "walkthrough_steps": "Open Assessment score changes in Reviews and drafts. | Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example. | Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1110-ihc-professional-run-a-closed-month-assessment-score-report-with-privacy-withholding.md"
+    },
+    {
+      "key": "professional-paired-score-1111",
+      "persona": "Medical acupuncturist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "checked_expected_result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "walkthrough_steps": "Open Reviews and drafts from the professional workspace. | Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit. | The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1111-acupuncturist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "professional-paired-score-1112",
+      "persona": "Registered nutritionist-dietitian",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "checked_expected_result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "walkthrough_steps": "Open Reviews and drafts from the professional workspace. | Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit. | The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1112-dietitian-check-assessment-score-report-access-for-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "professional-paired-score-1113",
+      "persona": "Neurologist",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "checked_expected_result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "walkthrough_steps": "Open Reviews and drafts from the professional workspace. | Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit. | The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "professional-paired-score-1114",
+      "persona": "Lifestyle medicine physician",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check assessment score report access for an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic visit is assigned to the tested professional. The fixture has no reviewed assessment that establishes report eligibility.",
+      "checked_expected_result": "Reviews and drafts stayed available. The report entry was absent and the direct page showed a generic unavailable message.",
+      "walkthrough_steps": "Open Reviews and drafts from the professional workspace. | Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit. | The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md"
     }
   ]
 }

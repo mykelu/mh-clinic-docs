@@ -137226,5 +137226,565 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts opens for the assigned synthetic role.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-reviews-workspace-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "205144ab254c577ae846373aa67f16fc202ffdead3c29e8446c0bb4cc55af605",
+    "alt": "The workspace introduction describes review work for clients in your care.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-reviews-workspace-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38f94663fad67df90fcea9d3cf41697c24c454be4e1e7357dec5feb8ba0f2d82",
+    "alt": "The worklist begins below the introduction, where the report link did not appear.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-report-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "Opening the direct report page shows This page isn’t available.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-acupuncturist-reviews-workspace-returned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "capture_persona": "Medical acupuncturist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts remains available after returning from the report page.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-dietitian-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts opens for the assigned synthetic role.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-dietitian-reviews-workspace-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "205144ab254c577ae846373aa67f16fc202ffdead3c29e8446c0bb4cc55af605",
+    "alt": "The workspace introduction describes review work for clients in your care.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-dietitian-reviews-workspace-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38f94663fad67df90fcea9d3cf41697c24c454be4e1e7357dec5feb8ba0f2d82",
+    "alt": "The worklist begins below the introduction, where the report link did not appear.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-dietitian-report-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "Opening the direct report page shows This page isn’t available.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-dietitian-reviews-workspace-returned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "capture_persona": "Registered nutritionist-dietitian with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts remains available after returning from the report page.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-neurologist-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts opens for the assigned synthetic role.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-neurologist-reviews-workspace-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "205144ab254c577ae846373aa67f16fc202ffdead3c29e8446c0bb4cc55af605",
+    "alt": "The workspace introduction describes review work for clients in your care.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-neurologist-reviews-workspace-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38f94663fad67df90fcea9d3cf41697c24c454be4e1e7357dec5feb8ba0f2d82",
+    "alt": "The worklist begins below the introduction, where the report link did not appear.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-neurologist-report-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "Opening the direct report page shows This page isn’t available.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-neurologist-reviews-workspace-returned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "capture_persona": "Neurologist with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts remains available after returning from the report page.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-lifestyle-medicine-physician-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts opens for the assigned synthetic role.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-lifestyle-medicine-physician-reviews-workspace-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "205144ab254c577ae846373aa67f16fc202ffdead3c29e8446c0bb4cc55af605",
+    "alt": "The workspace introduction describes review work for clients in your care.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-lifestyle-medicine-physician-reviews-workspace-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "38f94663fad67df90fcea9d3cf41697c24c454be4e1e7357dec5feb8ba0f2d82",
+    "alt": "The worklist begins below the introduction, where the report link did not appear.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-lifestyle-medicine-physician-report-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "Opening the direct report page shows This page isn’t available.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 0
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-boundaries-lifestyle-medicine-physician-reviews-workspace-returned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic assessment scope, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts remains available after returning from the report page.",
+    "guide_features": [
+      "Check assessment score report access for an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check assessment score report access for an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check assessment score report access for an assigned specialty visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

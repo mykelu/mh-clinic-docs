@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,107 / 1,771 checked task paths (62.5%)**, 4,799 reviewed images and 664 pending Clinic candidates. Use the [1,107-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,111 / 1,771 checked task paths (62.7%)**, 4,819 reviewed images and 660 pending Clinic candidates. Use the [1,111-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -99,6 +99,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-079](#f-079) | Certificate draft capture assumed the signing confirmation was already open | Resolved in the identified QA capture · Engineering and Documentation | Low |
 | [F-080](#f-080) | The report link appears only after an eligible review | Observed · Solutions and Design | Low |
 | [F-081](#f-081) | A privacy-withheld result gives little guidance on what to do next | Observed · Solutions and Design | Low |
+| [F-082](#f-082) | The specialty report opens a generic unavailable page | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -322,7 +323,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 664 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 660 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1073,6 +1074,18 @@ Reader or process impact. A reviewer may read the privacy status as an empty res
 Suggested next action. Consider a brief privacy note explaining that results below the applicable cohort threshold are withheld. Keep exact low counts and individual client data concealed.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles).
+
+### F-082
+
+**The specialty report opens a generic unavailable page** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. The synthetic Medical acupuncturist, Registered nutritionist-dietitian, Neurologist, and Lifestyle medicine physician could open Reviews and drafts. With no eligible reviewed assessment in the tested scopes, the report link was absent. The direct report page displayed This page isn’t available.
+
+Reader or process impact. A clinician following a saved report link cannot tell which workflow prerequisite is missing.
+
+Suggested next action. Consider a scope-appropriate return link or a neutral explanation of how report eligibility works. Keep other client and role scopes private.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-assignment-report-availability).
 
 ## 4. Record findings during every remaining walkthrough
 
