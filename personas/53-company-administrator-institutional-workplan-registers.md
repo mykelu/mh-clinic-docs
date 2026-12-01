@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Short Deck Library](../decks/04-persona-feature-library.md) · [Process findings](../PROCESS_FINDINGS.md)
 >
-> **Doc ID:** `MHD-PER-52` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-53` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
 
 Open **Institutional workplan** at `/admin/ihc-workplan`. Choose **Demo workplan registers** and the intended **Workplan year**. The example uses one fictional company-wide administrator, a historical in-house policy and one completed training event. These are synthetic training fixtures. The three evidence registers start with no saved evidence revisions.
 
@@ -134,6 +134,8 @@ The checked field intervention spans midnight and stays assigned by its Manila e
 
 The exercise checks ten native saves, matching receipts, scoped readbacks, retained history and full reload. D5, D8 and D9 remain **Withheld for privacy**. Attendance evidence is blank in this walkthrough. More paths remain for attendance codes, qualifying released counts, different office types, duplicate reporting slots, uncertain saves and policy rejection. Actual external delivery and reporting take place outside these examples.
 
+Use these alternate synthetic entry views to locate the [field intervention action](../assets/screenshots/short-guides/company-workplan-print-field-register-context-2026-12-01.png) and the [report submission action](../assets/screenshots/short-guides/company-workplan-print-monthly-register-context-2026-12-01.png).
+
 ## 12. Short task guides
 
 - [Record a completed field intervention in the workplan](../decks/persona-features/0949-company-administrator-record-a-completed-field-intervention-in-the-workplan.md)
@@ -149,4 +151,4 @@ The exercise checks ten native saves, matching receipts, scoped readbacks, retai
 
 ---
 
-← Previous: [Company Administrator Institutional Workplan](52-company-administrator-institutional-workplan.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Institutional Workplan](52-company-administrator-institutional-workplan.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Institutional Workplan Print](54-company-administrator-institutional-workplan-print.md) →

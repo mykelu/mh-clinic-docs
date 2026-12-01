@@ -345,12 +345,52 @@
     {
       "id": "F-035",
       "category": "Workplan register entry controls pictured without surrounding context",
-      "status": "Open capture follow-up · Documentation",
+      "status": "Resolved for the two entry guides · Documentation",
       "priority": "Low",
       "observed": "The entry slides for the first field intervention and monthly report use heading-only images. The quarterly guide shows the report action as a separate close-up. The field intervention entry action has no dedicated image in this batch.",
       "impact": "A reader can identify the register by its heading but may still need help locating the action within the full workplan page.",
-      "suggested_next_action": "Capture a wider register view that includes its heading and entry action. Tie the brand and workplan year to the entry view when the synthetic scope is visible.",
+      "suggested_next_action": "Both guides now show the register heading and entry button together. The illustrations use a separate synthetic brand. Use the guide text to confirm the intended brand and year before entering a record.",
       "evidence": "personas/53-company-administrator-institutional-workplan-registers.md#1-record-a-completed-field-intervention-in-the-workplan"
+    },
+    {
+      "id": "F-036",
+      "category": "Duplicate persona guide document ID",
+      "status": "Resolved · Documentation",
+      "priority": "Medium",
+      "observed": "Persona Guide 53 initially carried MHD-PER-52 in its header. Its register row already assigned MHD-PER-53.",
+      "impact": "Duplicate document IDs make the reference ambiguous during review and indexing.",
+      "suggested_next_action": "Corrected the header to MHD-PER-53. The two persona guide IDs and their exact register paths now match.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md"
+    },
+    {
+      "id": "F-037",
+      "category": "Printed report retains the preview title",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Both checked browser-generated A4 PDFs retain Quantitative workplan preview in the heading.",
+      "impact": "A person receiving the printout may interpret it as a draft and ask whether it represents the saved workplan.",
+      "suggested_next_action": "Decide whether the print heading should identify a saved workplan and retain its brand, year and timestamp.",
+      "evidence": "personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence"
+    },
+    {
+      "id": "F-038",
+      "category": "Browser print destination and paper choices",
+      "status": "Open capture limitation · Documentation",
+      "priority": "Low",
+      "observed": "The app action invokes browser printing. The synthetic checks include the app control, print-media view and two emitted A4 PDFs. The browser’s printer or destination picker remains uncaptured.",
+      "impact": "Someone learning where to choose a printer or file will see an app example and the result without the browser control in between.",
+      "suggested_next_action": "Capture the actual chooser on a supported browser before adding browser-specific selection steps. Label the specific browser and paper size.",
+      "evidence": "personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence"
+    },
+    {
+      "id": "F-039",
+      "category": "Wrapped status labels in the A4 workplan printout",
+      "status": "Observed · Design decision requested",
+      "priority": "Low",
+      "observed": "In the checked A4 output, the Actual column wraps Withheld for privacy and Not started across lines. All nine labels remain present in each PDF.",
+      "impact": "Dense rows take more effort to scan when comparing the current and future years.",
+      "suggested_next_action": "Review the printable column widths and row spacing at the intended paper sizes. Preserve all labels and row associations if the layout changes.",
+      "evidence": "personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence"
     }
   ]
 }

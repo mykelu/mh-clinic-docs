@@ -118159,11 +118159,11 @@
       "Record a completed field intervention in the workplan"
     ],
     "guide_steps": {
-      "Record a completed field intervention in the workplan": 1
+      "Record a completed field intervention in the workplan": 0
     },
     "guide_phases": {
       "Record a completed field intervention in the workplan": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -118534,11 +118534,11 @@
       "Record a submitted monthly report in its Manila submission year"
     ],
     "guide_steps": {
-      "Record a submitted monthly report in its Manila submission year": 1
+      "Record a submitted monthly report in its Manila submission year": 0
     },
     "guide_phases": {
       "Record a submitted monthly report in its Manila submission year": [
-        "form"
+        "detail"
       ]
     },
     "layout": "wide"
@@ -119364,6 +119364,306 @@
     "guide_phases": {
       "Void a workshop designation and retain the workshop record": [
         "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-current-restored-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "635b27f010e5fa213f517bb8183d53e7df92cad18a5697a46a2156d453ba01a7",
+    "alt": "Current-year D1 target still shows the unsent 41 after closing the print preview.",
+    "guide_features": [
+      "Print the saved current-year institutional workplan"
+    ],
+    "guide_steps": {
+      "Print the saved current-year institutional workplan": 0
+    },
+    "guide_phases": {
+      "Print the saved current-year institutional workplan": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-current-preview-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea7811453b328dbdbc6d41d81ea1046deb6cbe5e79629a2f8da9d34c7ad6cc9c",
+    "alt": "Preview quantitative workplan button in the current-year workspace.",
+    "guide_features": [
+      "Print the saved current-year institutional workplan"
+    ],
+    "guide_steps": {
+      "Print the saved current-year institutional workplan": 1
+    },
+    "guide_phases": {
+      "Print the saved current-year institutional workplan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-current-dialog-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "20feee4f573caef4300833cfcee0aa2cc5394cd898ee1f6c1a34d616201c023e",
+    "alt": "Current-year quantitative preview with saved targets and the print action.",
+    "guide_features": [
+      "Print the saved current-year institutional workplan"
+    ],
+    "guide_steps": {
+      "Print the saved current-year institutional workplan": 2
+    },
+    "guide_phases": {
+      "Print the saved current-year institutional workplan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-current-print-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da2bc7f6c35eae00d507de3ff9722cbcabbfa99f017e6eaed0ad593ac477e37c",
+    "alt": "Print workplan button for the checked current-year preview.",
+    "guide_features": [
+      "Print the saved current-year institutional workplan"
+    ],
+    "guide_steps": {
+      "Print the saved current-year institutional workplan": 3
+    },
+    "guide_phases": {
+      "Print the saved current-year institutional workplan": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-current-print-view-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eb63d6871832b36b3813839c751aa5c9811a63ae2bb5a74a51954200c12679e7",
+    "alt": "Current-year browser print-media view shows nine rows, two saved targets and withheld annual actuals.",
+    "guide_features": [
+      "Print the saved current-year institutional workplan"
+    ],
+    "guide_steps": {
+      "Print the saved current-year institutional workplan": 0
+    },
+    "guide_phases": {
+      "Print the saved current-year institutional workplan": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-future-preview-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea7811453b328dbdbc6d41d81ea1046deb6cbe5e79629a2f8da9d34c7ad6cc9c",
+    "alt": "Preview quantitative workplan button in the future-year workspace.",
+    "guide_features": [
+      "Print a future-year institutional workplan before it starts"
+    ],
+    "guide_steps": {
+      "Print a future-year institutional workplan before it starts": 0
+    },
+    "guide_phases": {
+      "Print a future-year institutional workplan before it starts": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-future-year-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "49ab06133b845a610626e4ef671fef89552113798f98b9e7ccfc2f9d4176a9dd",
+    "alt": "Fictional brand and future workplan year above the future-year workspace.",
+    "guide_features": [
+      "Print a future-year institutional workplan before it starts"
+    ],
+    "guide_steps": {
+      "Print a future-year institutional workplan before it starts": 1
+    },
+    "guide_phases": {
+      "Print a future-year institutional workplan before it starts": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-future-dialog-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d5e8d28a33c8369a80a219ded80ce57e92e7776c4e52d9f69aaed6badc6cc87",
+    "alt": "Future-year quantitative preview shows no targets and Not started for all nine actuals.",
+    "guide_features": [
+      "Print a future-year institutional workplan before it starts"
+    ],
+    "guide_steps": {
+      "Print a future-year institutional workplan before it starts": 2
+    },
+    "guide_phases": {
+      "Print a future-year institutional workplan before it starts": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-future-print-control-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da2bc7f6c35eae00d507de3ff9722cbcabbfa99f017e6eaed0ad593ac477e37c",
+    "alt": "Print workplan button for the checked future-year preview.",
+    "guide_features": [
+      "Print a future-year institutional workplan before it starts"
+    ],
+    "guide_steps": {
+      "Print a future-year institutional workplan before it starts": 3
+    },
+    "guide_phases": {
+      "Print a future-year institutional workplan before it starts": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-future-print-view-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dfe8f3c035a93be11f3f44092e7abbd2f08b2ad3715e08781965168474c37424",
+    "alt": "Future-year browser print-media view shows nine rows with No target and Not started.",
+    "guide_features": [
+      "Print a future-year institutional workplan before it starts"
+    ],
+    "guide_steps": {
+      "Print a future-year institutional workplan before it starts": 0
+    },
+    "guide_phases": {
+      "Print a future-year institutional workplan before it starts": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-field-register-context-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4fdad65dc3b053789d465adcc9cd40a9ad61678ce5266d116435cd2849aab22c",
+    "alt": "Field intervention register heading and the Record field intervention button in the same view.",
+    "guide_features": [
+      "Record a completed field intervention in the workplan"
+    ],
+    "guide_steps": {
+      "Record a completed field intervention in the workplan": 1
+    },
+    "guide_phases": {
+      "Record a completed field intervention in the workplan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-workplan-print-monthly-register-context-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6bd7dddba77e6461a515b343d43646ee7c1d8c01c18f530011cd404c667b8874",
+    "alt": "Report submission register heading and the Record report submission button in the same view.",
+    "guide_features": [
+      "Record a submitted monthly report in its Manila submission year"
+    ],
+    "guide_steps": {
+      "Record a submitted monthly report in its Manila submission year": 1
+    },
+    "guide_phases": {
+      "Record a submitted monthly report in its Manila submission year": [
+        "form"
       ]
     },
     "layout": "wide"

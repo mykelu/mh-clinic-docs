@@ -28,7 +28,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 Choose the intended **Institutional brand** and the year the report was submitted in Manila. Select **Record report submission**.
 
-![Report submission register heading.](../../assets/screenshots/short-guides/company-workplan-registers-reportmonthly-heading-2026-12-01.png)
+![Report submission register heading and the Record report submission button in the same view.](../../assets/screenshots/short-guides/company-workplan-print-monthly-register-context-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 

@@ -28,7 +28,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 Choose the intended **Institutional brand** and **Workplan year**. In **Field intervention register**, select **Record field intervention**.
 
-![Field intervention register heading opens the completed intervention walkthrough.](../../assets/screenshots/short-guides/company-workplan-registers-fieldrecord-heading-2026-12-01.png)
+![Field intervention register heading and the Record field intervention button in the same view.](../../assets/screenshots/short-guides/company-workplan-print-field-register-context-2026-12-01.png)
 
 *Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
 

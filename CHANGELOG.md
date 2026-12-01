@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Institutional workplan print
+
+- Added current-year and future-year print guides and 12 reviewed captures. Verified two synthetic browser-generated A4 PDFs against their exact workplan scopes and saved target states.
+- Added wider register entry images to two earlier guides and corrected the duplicate document ID on Persona Guide 53. The library covers 957 of 1,717 planned paths and includes 4,163 reviewed captures.
+- GCP checked 957 guides across all four formats, the four changed browser guides and the searchable gallery. The other 953 previous guides retain their content. The findings register has 39 entries and linked observations for all 957 guides.
+- Reviewed all 24 LibreOffice slide previews. The converted images still omit some persona labels and captions. Dense tables and enlarged controls remain harder to read at slide scale. The editable slide titles passed, and the gallery links to full-size images. See [Export rendering](PROCESS_FINDINGS.md#f-001) and [Secondary text size](PROCESS_FINDINGS.md#f-003).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/45bd72440fbaead08acee2c8d83bfa8b20bf66ba).
+
 ## 1 December 2026: Process findings reconciliation
 
 - Added six observations from the brand profile preview, theme editor, location and room editors, and workplan register walkthroughs. These entries cover the omitted contact email, the accessible contrast sample, locked record scope, the restored report card, and the register entry screenshots that still need wider context.

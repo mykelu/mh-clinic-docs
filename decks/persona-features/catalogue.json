@@ -51772,6 +51772,88 @@
         "Revise",
         "Withheld for privacy"
       ]
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-workplan-print-current",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/54-company-administrator-institutional-workplan-print.md",
+      "scope": "the selected fictional institutional brand and Manila year",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan",
+      "feature": "Print the saved current-year institutional workplan",
+      "area": "Administration: institutional workplan print",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the quantitative preview",
+        "Check brand, year and saved values",
+        "Select Print workplan"
+      ],
+      "steps": [
+        "Choose the intended Institutional brand and Workplan year. Select Preview quantitative workplan.",
+        "Check the brand, year, Manila timestamp and Annual target column. This example shows 37 for D1 and 9 for D9, with the actuals marked Withheld for privacy.",
+        "Select Print workplan. Check the report in your browser’s print interface. Close preview when you return to the workplan."
+      ],
+      "result": "The checked print output contains nine rows, the saved targets and the privacy states. The browser-generated report omits the editor and registers. Closing the preview returns to the unsent edit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Sign in with a Company administrator account and choose the fictional Demo workplan print brand. The example keeps 41 as an unsent edit and prints the saved value of 37 for D1.",
+      "ui_labels": [
+        "Institutional workplan",
+        "Institutional brand",
+        "Workplan year",
+        "Preview quantitative workplan",
+        "Print workplan",
+        "Close preview",
+        "View year",
+        "Withheld for privacy",
+        "No target",
+        "Not started",
+        "Annual target"
+      ]
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-workplan-print-future",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/54-company-administrator-institutional-workplan-print.md",
+      "scope": "the selected fictional institutional brand and Manila year",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan",
+      "feature": "Print a future-year institutional workplan before it starts",
+      "area": "Administration: institutional workplan print",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Switch to the intended future year",
+        "Check the future-year preview",
+        "Select Print workplan"
+      ],
+      "steps": [
+        "Choose the intended Institutional brand. Enter the future Workplan year and select View year. Check the brand and year shown.",
+        "Select Preview quantitative workplan. Check the Manila timestamp and Annual target column. In this example all nine rows show No target and Not started.",
+        "Select Print workplan and check the future year and actual states in the print interface. Close preview when you return."
+      ],
+      "result": "The checked print output shows nine future-year rows with No target and Not started. The exercise saves no new target for the future year.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Sign in with a Company administrator account and choose the fictional Demo workplan print brand. The fictional future year has no saved targets. The earlier workplan remains available in its own year.",
+      "ui_labels": [
+        "Institutional workplan",
+        "Institutional brand",
+        "Workplan year",
+        "Preview quantitative workplan",
+        "Print workplan",
+        "Close preview",
+        "View year",
+        "Withheld for privacy",
+        "No target",
+        "Not started",
+        "Annual target"
+      ]
     }
   ],
   "revised": "1 December 2026"

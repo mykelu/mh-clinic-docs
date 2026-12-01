@@ -21747,7 +21747,7 @@
     "content_review": "checked",
     "screenshot_status": "screenshots-complete",
     "missing_phases": [],
-    "photo_count": 7,
+    "photo_count": 8,
     "file": "decks/persona-features/0949-company-administrator-record-a-completed-field-intervention-in-the-workplan.md",
     "formats": [
       "md",
@@ -21816,7 +21816,7 @@
     "content_review": "checked",
     "screenshot_status": "screenshots-complete",
     "missing_phases": [],
-    "photo_count": 7,
+    "photo_count": 8,
     "file": "decks/persona-features/0952-company-administrator-record-a-submitted-monthly-report-in-its-manila-submission-year.md",
     "formats": [
       "md",
@@ -21956,6 +21956,52 @@
     "missing_phases": [],
     "photo_count": 5,
     "file": "decks/persona-features/0958-company-administrator-void-a-workshop-designation-and-retain-the-workshop-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b4adf6fb56ff1e015dc1",
+    "id": "MHD-DCK-959",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan print",
+    "feature": "Print the saved current-year institutional workplan",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0959-company-administrator-print-the-saved-current-year-institutional-workplan.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "62e236df0587f312072a",
+    "id": "MHD-DCK-960",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: institutional workplan print",
+    "feature": "Print a future-year institutional workplan before it starts",
+    "route": "/admin/ihc-workplan",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0960-company-administrator-print-a-future-year-institutional-workplan-before-it-starts.md",
     "formats": [
       "md",
       "html",

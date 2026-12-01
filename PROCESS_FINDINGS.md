@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **955 / 1,715 checked task paths (55.7%)**, 4,151 reviewed images and 760 pending Clinic candidates. Use the [955-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **957 / 1,717 checked task paths (55.7%)**, 4,163 reviewed images and 760 pending Clinic candidates. Use the [957-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -52,7 +52,11 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-032](#f-032) | Existing location locked to its brand | Observed · Solutions decision requested | Medium |
 | [F-033](#f-033) | Existing room locked to its physical location | Observed · Solutions decision requested | Medium |
 | [F-034](#f-034) | Restored submission card still says Correction | Observed · Solutions decision requested | Medium |
-| [F-035](#f-035) | Workplan register entry controls pictured without surrounding context | Open capture follow-up · Documentation | Low |
+| [F-035](#f-035) | Workplan register entry controls pictured without surrounding context | Resolved for the two entry guides · Documentation | Low |
+| [F-036](#f-036) | Duplicate persona guide document ID | Resolved · Documentation | Medium |
+| [F-037](#f-037) | Printed report retains the preview title | Observed · Solutions decision requested | Medium |
+| [F-038](#f-038) | Browser print destination and paper choices | Open capture limitation · Documentation | Low |
+| [F-039](#f-039) | Wrapped status labels in the A4 workplan printout | Observed · Design decision requested | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -466,15 +470,63 @@ Suggested next action. Clarify what the card label describes. Consider adding a 
 
 ### F-035
 
-**Workplan register entry controls pictured without surrounding context** · Open capture follow-up · Documentation. Suggested priority Low.
+**Workplan register entry controls pictured without surrounding context** · Resolved for the two entry guides · Documentation. Suggested priority Low.
 
 Observed. The entry slides for the first field intervention and monthly report use heading-only images. The quarterly guide shows the report action as a separate close-up. The field intervention entry action has no dedicated image in this batch.
 
 Reader or process impact. A reader can identify the register by its heading but may still need help locating the action within the full workplan page.
 
-Suggested next action. Capture a wider register view that includes its heading and entry action. Tie the brand and workplan year to the entry view when the synthetic scope is visible.
+Suggested next action. Both guides now show the register heading and entry button together. The illustrations use a separate synthetic brand. Use the guide text to confirm the intended brand and year before entering a record.
 
 [Evidence](personas/53-company-administrator-institutional-workplan-registers.md#1-record-a-completed-field-intervention-in-the-workplan).
+
+### F-036
+
+**Duplicate persona guide document ID** · Resolved · Documentation. Suggested priority Medium.
+
+Observed. Persona Guide 53 initially carried MHD-PER-52 in its header. Its register row already assigned MHD-PER-53.
+
+Reader or process impact. Duplicate document IDs make the reference ambiguous during review and indexing.
+
+Suggested next action. Corrected the header to MHD-PER-53. The two persona guide IDs and their exact register paths now match.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md).
+
+### F-037
+
+**Printed report retains the preview title** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. Both checked browser-generated A4 PDFs retain Quantitative workplan preview in the heading.
+
+Reader or process impact. A person receiving the printout may interpret it as a draft and ask whether it represents the saved workplan.
+
+Suggested next action. Decide whether the print heading should identify a saved workplan and retain its brand, year and timestamp.
+
+[Evidence](personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence).
+
+### F-038
+
+**Browser print destination and paper choices** · Open capture limitation · Documentation. Suggested priority Low.
+
+Observed. The app action invokes browser printing. The synthetic checks include the app control, print-media view and two emitted A4 PDFs. The browser’s printer or destination picker remains uncaptured.
+
+Reader or process impact. Someone learning where to choose a printer or file will see an app example and the result without the browser control in between.
+
+Suggested next action. Capture the actual chooser on a supported browser before adding browser-specific selection steps. Label the specific browser and paper size.
+
+[Evidence](personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence).
+
+### F-039
+
+**Wrapped status labels in the A4 workplan printout** · Observed · Design decision requested. Suggested priority Low.
+
+Observed. In the checked A4 output, the Actual column wraps Withheld for privacy and Not started across lines. All nine labels remain present in each PDF.
+
+Reader or process impact. Dense rows take more effort to scan when comparing the current and future years.
+
+Suggested next action. Review the printable column widths and row spacing at the intended paper sizes. Preserve all labels and row associations if the layout changes.
+
+[Evidence](personas/54-company-administrator-institutional-workplan-print.md#3-scope-of-the-evidence).
 
 ## 4. Record findings during every remaining walkthrough
 

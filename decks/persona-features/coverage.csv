@@ -954,6 +954,8 @@ id,persona_name,application,area,feature,route,variant,screenshot_status,missing
 "MHD-DCK-956","Company administrator","Clinic","Administration: institutional workplan evidence registers","Record a submitted quarterly report for an already closed quarter","/admin/ihc-workplan","action","screenshots-complete","","true"
 "MHD-DCK-957","Company administrator","Clinic","Administration: institutional workplan evidence registers","Designate a completed workshop without attendance evidence","/admin/ihc-workplan","action","screenshots-complete","","true"
 "MHD-DCK-958","Company administrator","Clinic","Administration: institutional workplan evidence registers","Void a workshop designation and retain the workshop record","/admin/ihc-workplan","action","screenshots-complete","","true"
+"MHD-DCK-959","Company administrator","Clinic","Administration: institutional workplan print","Print the saved current-year institutional workplan","/admin/ihc-workplan","action","screenshots-complete","","true"
+"MHD-DCK-960","Company administrator","Clinic","Administration: institutional workplan print","Print a future-year institutional workplan before it starts","/admin/ihc-workplan","action","screenshots-complete","","true"
 "","Company administrator","Clinic","Administration and configuration","Background jobs","/admin/background-jobs","review","capture-pending","entry","false"
 "","Company administrator","Clinic","Administration and configuration","Brand launch wizard","/admin/brands/new-wizard","review","capture-pending","entry","false"
 "","Company administrator","Clinic","Administration and configuration","Publish brand setup — Brand launch wizard","/admin/brands/new-wizard","action","capture-pending","entry; form; result","false"
