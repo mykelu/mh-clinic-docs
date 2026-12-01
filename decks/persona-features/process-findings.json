@@ -1061,6 +1061,26 @@
       "impact": "A reader comparing the result with a guide for a reportable cohort may look for tables that the privacy rule hides.",
       "suggested_next_action": "Keep the privacy notice walkthrough beside the general report guide and add the reportable-cohort walkthrough when synthetic evidence is available.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
+    },
+    {
+      "id": "F-107",
+      "category": "Report Studio had four distinct download paths missing from the task library",
+      "status": "Documentation corrected · Documentation",
+      "priority": "Low",
+      "observed": "A saved report preview offered CSV, Excel, PDF and PowerPoint downloads. Each completed on GCP, preserved the synthetic report rows and kept all withheld counts blank.",
+      "impact": "Readers could follow the original preview walkthrough without knowing which file types were available or how to verify the downloaded result.",
+      "suggested_next_action": "Keep one walkthrough per download format and include the expected file name and privacy behavior.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads"
+    },
+    {
+      "id": "F-108",
+      "category": "The completed year label and its editable value visually run together",
+      "status": "Observed · Design",
+      "priority": "Low",
+      "observed": "On the R15 and R21 institutional report forms at 1,160 pixels, Completed Manila year and the selected value appear together without a visible gap.",
+      "impact": "The year can read as part of the label instead of a separate editable control.",
+      "suggested_next_action": "Separate the label from the year input with spacing and a visible input boundary.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
     }
   ]
 }

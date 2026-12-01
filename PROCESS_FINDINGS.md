@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,260 / 1,792 checked task paths (70.3%)**, 5,654 reviewed images and 532 pending Clinic candidates. Use the [1,260-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,264 / 1,796 checked task paths (70.4%)**, 5,676 reviewed images and 532 pending Clinic candidates. Use the [1,264-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -124,6 +124,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-104](#f-104) | The R15 matrix uses a technical privacy term for withheld counts | Observed · Design and Documentation | Low |
 | [F-105](#f-105) | The R19 menu and page describe the feedback measure differently | Observed · Solutions and Documentation | Low |
 | [F-106](#f-106) | R21 replaces both result tables with a single small-cohort privacy notice | Documentation corrected · Documentation | Low |
+| [F-107](#f-107) | Report Studio had four distinct download paths missing from the task library | Documentation corrected · Documentation | Low |
+| [F-108](#f-108) | The completed year label and its editable value visually run together | Observed · Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -1396,6 +1398,30 @@ Observed. After a successful R21 query for an eligible synthetic brand, the page
 Reader or process impact. A reader comparing the result with a guide for a reportable cohort may look for tables that the privacy rule hides.
 
 Suggested next action. Keep the privacy notice walkthrough beside the general report guide and add the reportable-cohort walkthrough when synthetic evidence is available.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports).
+
+### F-107
+
+**Report Studio had four distinct download paths missing from the task library** · Documentation corrected · Documentation. Suggested priority Low.
+
+Observed. A saved report preview offered CSV, Excel, PDF and PowerPoint downloads. Each completed on GCP, preserved the synthetic report rows and kept all withheld counts blank.
+
+Reader or process impact. Readers could follow the original preview walkthrough without knowing which file types were available or how to verify the downloaded result.
+
+Suggested next action. Keep one walkthrough per download format and include the expected file name and privacy behavior.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-report-studio-downloads).
+
+### F-108
+
+**The completed year label and its editable value visually run together** · Observed · Design. Suggested priority Low.
+
+Observed. On the R15 and R21 institutional report forms at 1,160 pixels, Completed Manila year and the selected value appear together without a visible gap.
+
+Reader or process impact. The year can read as part of the label instead of a separate editable control.
+
+Suggested next action. Separate the label from the year input with spacing and a visible input boundary.
 
 [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports).
 

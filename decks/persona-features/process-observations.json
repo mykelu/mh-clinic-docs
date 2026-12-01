@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1260 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1264 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -17641,6 +17641,62 @@
       "walkthrough_steps": "Use the selected brand whose annual result you intend to review. | Confirm Completed Manila year and select Load report. | When the cohort is too small, the report shows the suppression notice.",
       "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
       "deck": "decks/persona-features/1263-company-administrator-read-the-r21-small-cohort-privacy-notice.md"
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1264",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as CSV",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "checked_expected_result": "Report Studio displayed CSV download started. The browser downloaded appointment-report.csv and the file preserved the previewed rows with blank counts for the withheld values.",
+      "walkthrough_steps": "Select Preview report and wait for the table to load. | Review the date, status and any Withheld for privacy cells in the preview. | Select Download CSV below the preview table. Confirm the file in your browser downloads.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1264-company-administrator-download-a-report-studio-preview-as-csv.md"
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1265",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as Excel",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "checked_expected_result": "Report Studio displayed Excel download started. The browser downloaded appointment-report.xlsx and the file preserved the previewed rows with blank counts for the withheld values.",
+      "walkthrough_steps": "Select Preview report and wait for the table to load. | Review the date, status and any Withheld for privacy cells in the preview. | Select Download Excel below the preview table. Confirm the file in your browser downloads.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1265-company-administrator-download-a-report-studio-preview-as-excel.md"
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1266",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as PDF",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "checked_expected_result": "Report Studio displayed PDF download started. The browser downloaded appointment-report.pdf and the file preserved the previewed rows with blank counts for the withheld values.",
+      "walkthrough_steps": "Select Preview report and wait for the table to load. | Review the date, status and any Withheld for privacy cells in the preview. | Select Download PDF below the preview table. Confirm the file in your browser downloads.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1266-company-administrator-download-a-report-studio-preview-as-pdf.md"
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1267",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as PowerPoint",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "checked_expected_result": "Report Studio displayed PowerPoint download started. The browser downloaded appointment-report.pptx and the file preserved the previewed rows with blank counts for the withheld values.",
+      "walkthrough_steps": "Select Preview report and wait for the table to load. | Review the date, status and any Withheld for privacy cells in the preview. | Select Download PowerPoint below the preview table. Confirm the file in your browser downloads.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1267-company-administrator-download-a-report-studio-preview-as-powerpoint.md"
     }
   ]
 }

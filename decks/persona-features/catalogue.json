@@ -63658,6 +63658,146 @@
         "R21 workplace accommodation & return-to-work summary",
         "Load report"
       ]
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1264",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as CSV",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the report preview",
+        "Check the previewed values",
+        "Choose Download CSV"
+      ],
+      "steps": [
+        "Select Preview report and wait for the table to load.",
+        "Review the date, status and any Withheld for privacy cells in the preview.",
+        "Select Download CSV below the preview table. Confirm the file in your browser downloads."
+      ],
+      "result": "Report Studio displayed CSV download started. The browser downloaded appointment-report.csv and the file preserved the previewed rows with blank counts for the withheld values.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Withheld for privacy",
+        "Download CSV"
+      ]
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1265",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as Excel",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the report preview",
+        "Check the previewed values",
+        "Choose Download Excel"
+      ],
+      "steps": [
+        "Select Preview report and wait for the table to load.",
+        "Review the date, status and any Withheld for privacy cells in the preview.",
+        "Select Download Excel below the preview table. Confirm the file in your browser downloads."
+      ],
+      "result": "Report Studio displayed Excel download started. The browser downloaded appointment-report.xlsx and the file preserved the previewed rows with blank counts for the withheld values.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Withheld for privacy",
+        "Download Excel"
+      ]
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1266",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as PDF",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the report preview",
+        "Check the previewed values",
+        "Choose Download PDF"
+      ],
+      "steps": [
+        "Select Preview report and wait for the table to load.",
+        "Review the date, status and any Withheld for privacy cells in the preview.",
+        "Select Download PDF below the preview table. Confirm the file in your browser downloads."
+      ],
+      "result": "Report Studio displayed PDF download started. The browser downloaded appointment-report.pdf and the file preserved the previewed rows with blank counts for the withheld values.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Withheld for privacy",
+        "Download PDF"
+      ]
+    },
+    {
+      "key": "company-admin-report-studio-downloads-1267",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Download a Report Studio preview as PowerPoint",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the report preview",
+        "Check the previewed values",
+        "Choose Download PowerPoint"
+      ],
+      "steps": [
+        "Select Preview report and wait for the table to load.",
+        "Review the date, status and any Withheld for privacy cells in the preview.",
+        "Select Download PowerPoint below the preview table. Confirm the file in your browser downloads."
+      ],
+      "result": "Report Studio displayed PowerPoint download started. The browser downloaded appointment-report.pptx and the file preserved the previewed rows with blank counts for the withheld values.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized reporting brand and open a saved appointment report recipe.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Withheld for privacy",
+        "Download PowerPoint"
+      ]
     }
   ],
   "revised": "2 December 2026"

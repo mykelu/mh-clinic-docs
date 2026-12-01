@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Report Studio downloads
+
+- Added four guides and 22 screenshots for the separate CSV, Excel, PDF and PowerPoint downloads.
+- Coverage is 1,264 of 1,796 checked paths, with 532 pending.
+
 ## 2 December 2026: Institutional workplan reports
 
 - Added 16 guides and 83 screenshots, including the R17 reporting-month change and R21 small-cohort privacy outcome.
