@@ -99673,5 +99673,1125 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b60b2f57676a17a87e4d611f37b6e6094babe8739a50f2524b3f0405ff48a7c0",
+    "alt": "Staff read-access audit is the Company administrator viewer for covered read metadata.",
+    "guide_features": [
+      "Read metadata for covered staff directory access",
+      "View a selected company’s latest audit history",
+      "Read an older audit page and keep its entries when reloading",
+      "Return from older audit entries to the latest company page",
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0,
+      "View a selected company’s latest audit history": 0,
+      "Read an older audit page and keep its entries when reloading": 0,
+      "Return from older audit entries to the latest company page": 0,
+      "Read an audit-log-view event without treating its count as clients": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "entry"
+      ],
+      "View a selected company’s latest audit history": [
+        "entry"
+      ],
+      "Read an older audit page and keep its entries when reloading": [
+        "entry"
+      ],
+      "Return from older audit entries to the latest company page": [
+        "entry"
+      ],
+      "Read an audit-log-view event without treating its count as clients": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-intro-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cf4e819fa2fffcced078e201021229268518d18ef127ce29f24b288459eb0bbb",
+    "alt": "The native introduction identifies metadata-only records for covered operational screens and says clinical content is not shown here.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-company-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "84b0b5bb1f18ecc6d331fcba5221c1cec51e30d621fb2bbe1f6e0658f4888b75",
+    "alt": "Company identifies the existing allowed scope before the administrator interprets its read metadata.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 1
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d16e51450dad68f0ddf786577e307f1baf092f298c8630ab91f6d19f509175fa",
+    "alt": "View audit history loads the selected company’s current metadata page through the native form.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b8d805d19ef64abb65a400e6613c6f81bb1d8d3dab82fb96b65ca9aa5fc8e14b",
+    "alt": "Recent staff reads identifies the bounded metadata results section.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0fd8d5bde0622b9edd249104e15507cc50328792bf8bcc7f56a4c9dd44b3d378",
+    "alt": "The initial newest page reads 50 shown in the prepared dataset; this is a page-entry count, not clients or all recorded events.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-older-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d99f42a3d4deedc490bea484f49abd9ddfb9d8f1ff2e6539363c51c166215cb1",
+    "alt": "Older entries opens earlier metadata while retaining the selected company.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-0-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7d90edcc93cbb85b1f1c22ee8feb5168816c9821009cea421707de6684950169",
+    "alt": "The native When heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "93838976d45003cf282440d6119bb3f9cc1faaca79f0ce1a3420cfc571489f7c",
+    "alt": "The native Actor ID heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3ab758b372b666228c62968868423ddd26054a83bbd013e7adaf41d50fd5ecdb",
+    "alt": "The native Scope heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6481c2f2e7bc49ba2e7b59da3c21b78afaaaab0582ab1cc0c7df360f266687d3",
+    "alt": "The native Read type heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3403459614b5dccf1ffa4108d081b39c440c689a71d7e765985a5bdbe6ae51a3",
+    "alt": "The native Subject ID heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-header-5-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c6800855616827797ec51fda05c8b4b7c30d93ad1733e586c30a2f7569fa3050",
+    "alt": "The native Records / period heading identifies one metadata column in the audit viewer.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-when-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6ddacfa97d3dd26edc47867d9a6b854128f8a0e3966d6a0a69be6ce294ac717",
+    "alt": "The covered directory read’s actual event date and minute are displayed in Philippine Time.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-actor-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6a4324944f35fff29cc82f1cb2799d84631bc468ebde9d2f56d2871a9596f531",
+    "alt": "The Actor ID column displays the friendly synthetic name Synthetic audit learner for this covered directory read.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 2
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe29e094b82aa1a0adddc7edfdfe4d6fc38d70c03ccfe6aa10291ce3bf0a7186",
+    "alt": "The covered directory read’s Scope names the same selected company.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fbb3e19a6f8c2af34fcbccaadfafb3d09be42bc5c6235fb219b0396f9a3e9388",
+    "alt": "The covered directory read is labeled admin staff access in the native Read type column.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 3
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-subject-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b884fc5c66edced41915f0b8f2dfd3d4a917e8b81f23296a519689479fa7bf1a",
+    "alt": "Subject ID is an em dash for this company-level directory read; no clinical subject identifier is pictured.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-read-source-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c3a0aaafbf05ffa3e8363d6114412bf8f92eae4f5d51f7d08903b74296effb6",
+    "alt": "Records / period is 3 for this prior directory read, counting returned directory objects rather than clients.",
+    "guide_features": [
+      "Read metadata for covered staff directory access"
+    ],
+    "guide_steps": {
+      "Read metadata for covered staff directory access": 0
+    },
+    "guide_phases": {
+      "Read metadata for covered staff directory access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-view-company-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "84b0b5bb1f18ecc6d331fcba5221c1cec51e30d621fb2bbe1f6e0658f4888b75",
+    "alt": "The existing allowed Company option is selected before requesting its latest history; a second company is not exercised.",
+    "guide_features": [
+      "View a selected company’s latest audit history"
+    ],
+    "guide_steps": {
+      "View a selected company’s latest audit history": 1
+    },
+    "guide_phases": {
+      "View a selected company’s latest audit history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-view-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d16e51450dad68f0ddf786577e307f1baf092f298c8630ab91f6d19f509175fa",
+    "alt": "View audit history explicitly applies the selected allowed company and requests its newest page.",
+    "guide_features": [
+      "View a selected company’s latest audit history"
+    ],
+    "guide_steps": {
+      "View a selected company’s latest audit history": 2
+    },
+    "guide_phases": {
+      "View a selected company’s latest audit history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-view-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0fd8d5bde0622b9edd249104e15507cc50328792bf8bcc7f56a4c9dd44b3d378",
+    "alt": "The applied company form displays 50 shown on the newest metadata page.",
+    "guide_features": [
+      "View a selected company’s latest audit history"
+    ],
+    "guide_steps": {
+      "View a selected company’s latest audit history": 0
+    },
+    "guide_phases": {
+      "View a selected company’s latest audit history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-view-first-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bd26c8fd1506be305b2fe03581cbfd5bea32af45f32022be6fdc60e4fdf712a",
+    "alt": "An earlier audit viewer read now appears as audit log view on the newest page.",
+    "guide_features": [
+      "View a selected company’s latest audit history"
+    ],
+    "guide_steps": {
+      "View a selected company’s latest audit history": 3
+    },
+    "guide_phases": {
+      "View a selected company’s latest audit history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d99f42a3d4deedc490bea484f49abd9ddfb9d8f1ff2e6539363c51c166215cb1",
+    "alt": "The native Older entries link opens the earlier page for the same company.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 1
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d71dc7d713536237d496bf9b6377f4b494710420165259107f016dc9e9837f0",
+    "alt": "The older prepared page reads 15 shown and is terminal without a further Older entries link; the absent control is checked separately.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-when-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ab4ee3cd2b763ce84a3742416b8e49cefc41a8f742ba35dfefc692974f1d7907",
+    "alt": "The covered directory read’s actual event date and minute are displayed in Philippine Time.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-actor-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1ea1823d2b2e5faef4e8cfe1e4d3cf64992996bde0b827a7e5c0766fd0a7118e",
+    "alt": "The Actor ID column displays the friendly synthetic name Synthetic audit learner for this covered directory read.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e52e54f8932cd78fcdd9afa8b7f1101693e1fb1ed92360078bac3b710429198",
+    "alt": "The covered directory read’s Scope names the same selected company.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 3
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0efe23b993a5e42fd52e6263452cc8958649f0036cfaa0fd0931637f7f9c6637",
+    "alt": "The covered directory read is labeled admin staff access in the native Read type column.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 2
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-subject-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e0c4b0f60ca3e755622bd63420358b2086bfd7a17ac1fc7d16d45d2092461d1b",
+    "alt": "Subject ID is an em dash for this company-level directory read; no clinical subject identifier is pictured.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-source-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1bedb4cbadf170c1e5e0f4d41b3599b748345da8adfc712d1c0b41b5e4dc491",
+    "alt": "Records / period is 3 for this prior directory read, counting returned directory objects rather than clients.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-refresh-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d71dc7d713536237d496bf9b6377f4b494710420165259107f016dc9e9837f0",
+    "alt": "Reloading the same older page retains 15 shown and exactly the same earlier record identities and visible values.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-older-refresh-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0efe23b993a5e42fd52e6263452cc8958649f0036cfaa0fd0931637f7f9c6637",
+    "alt": "After reloading the retained older cursor, the same covered source read type remains admin staff access.",
+    "guide_features": [
+      "Read an older audit page and keep its entries when reloading"
+    ],
+    "guide_steps": {
+      "Read an older audit page and keep its entries when reloading": 0
+    },
+    "guide_phases": {
+      "Read an older audit page and keep its entries when reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-return-company-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "84b0b5bb1f18ecc6d331fcba5221c1cec51e30d621fb2bbe1f6e0658f4888b75",
+    "alt": "The intended Company stays selected on the older page before resetting to the latest entries.",
+    "guide_features": [
+      "Return from older audit entries to the latest company page"
+    ],
+    "guide_steps": {
+      "Return from older audit entries to the latest company page": 1
+    },
+    "guide_phases": {
+      "Return from older audit entries to the latest company page": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-return-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d16e51450dad68f0ddf786577e307f1baf092f298c8630ab91f6d19f509175fa",
+    "alt": "Submitting View audit history from the older page resets its earlier-page cursor.",
+    "guide_features": [
+      "Return from older audit entries to the latest company page"
+    ],
+    "guide_steps": {
+      "Return from older audit entries to the latest company page": 2
+    },
+    "guide_phases": {
+      "Return from older audit entries to the latest company page": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-return-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0fd8d5bde0622b9edd249104e15507cc50328792bf8bcc7f56a4c9dd44b3d378",
+    "alt": "The company form returns to the newest page with 50 shown in this example.",
+    "guide_features": [
+      "Return from older audit entries to the latest company page"
+    ],
+    "guide_steps": {
+      "Return from older audit entries to the latest company page": 0
+    },
+    "guide_phases": {
+      "Return from older audit entries to the latest company page": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-return-first-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bd26c8fd1506be305b2fe03581cbfd5bea32af45f32022be6fdc60e4fdf712a",
+    "alt": "The newest page includes audit log view metadata from earlier viewer activity.",
+    "guide_features": [
+      "Return from older audit entries to the latest company page"
+    ],
+    "guide_steps": {
+      "Return from older audit entries to the latest company page": 3
+    },
+    "guide_phases": {
+      "Return from older audit entries to the latest company page": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-return-self-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be77059f2f8ece422f24139274c38c8a6f525d4ba740ad15e2a296c3a71fe223",
+    "alt": "This earlier audit-view entry’s Records / period counts metadata rows returned by that earlier read, separately from the current page badge.",
+    "guide_features": [
+      "Return from older audit entries to the latest company page"
+    ],
+    "guide_steps": {
+      "Return from older audit entries to the latest company page": 0
+    },
+    "guide_phases": {
+      "Return from older audit entries to the latest company page": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-before-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0fd8d5bde0622b9edd249104e15507cc50328792bf8bcc7f56a4c9dd44b3d378",
+    "alt": "The newest page badge reads 50 shown before another viewer read.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 1
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-view-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d16e51450dad68f0ddf786577e307f1baf092f298c8630ab91f6d19f509175fa",
+    "alt": "View audit history requests another company-scoped page; the viewer records metadata for its own read.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 2
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-kind-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4bd26c8fd1506be305b2fe03581cbfd5bea32af45f32022be6fdc60e4fdf712a",
+    "alt": "A checked earlier viewer entry has Read type audit log view.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 3
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d536587f584a33dcf98a8c0678cb6b19f412fb230c49b1dc5e95dfc9c1387a32",
+    "alt": "The earlier newest-page audit-view entry records 50 returned metadata rows; this is not a client or care count.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 0
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-actor-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6a4324944f35fff29cc82f1cb2799d84631bc468ebde9d2f56d2871a9596f531",
+    "alt": "Synthetic audit learner is the friendly actor name on the checked earlier audit-view entry.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 0
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-read-audit-self-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/audit",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe29e094b82aa1a0adddc7edfdfe4d6fc38d70c03ccfe6aa10291ce3bf0a7186",
+    "alt": "The checked earlier audit-view entry retains the selected company scope.",
+    "guide_features": [
+      "Read an audit-log-view event without treating its count as clients"
+    ],
+    "guide_steps": {
+      "Read an audit-log-view event without treating its count as clients": 0
+    },
+    "guide_phases": {
+      "Read an audit-log-view event without treating its count as clients": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

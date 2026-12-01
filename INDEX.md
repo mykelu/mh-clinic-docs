@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Read-Access Audit Route
+- `/admin/audit` — Company-scoped covered-read metadata, bounded latest/older pages, return navigation and viewer self-auditing ([Company Administrator Read-Access Audit](personas/39-company-administrator-read-audit.md)). Row counts and page badges describe metadata rather than clients.
+
 ### Company Administrator Branch Access Route
 - `/admin/branch-administrators` — Reviewed brand-scoped grants, selective revocation, reactivation, unsent review/discard, history and revalidation ([Company Administrator Branch Access](personas/38-company-administrator-branch-access.md)). A historical receipt alone does not establish current authority.
 

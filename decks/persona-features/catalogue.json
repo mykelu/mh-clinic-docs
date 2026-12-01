@@ -44985,6 +44985,246 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-read-audit-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/39-company-administrator-read-audit.md",
+      "scope": "your existing verified Company administrator authority for the selected company and its covered synthetic read metadata",
+      "application": "Clinic",
+      "route": "/admin/audit",
+      "feature": "Read metadata for covered staff directory access",
+      "area": "Administration: covered read-access metadata and audit pagination",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the audit and confirm the company",
+        "Check the actor and company scope",
+        "Read the covered read type and metadata count"
+      ],
+      "steps": [
+        "Open Staff read-access audit with your existing Company administrator account and verified multi-factor authentication. Confirm Company before interpreting Recent staff reads.",
+        "In this synthetic example the Actor ID column shows the friendly name Synthetic audit learner. Check that Scope names the selected company. When uses the actual event time in Philippine Time.",
+        "Read admin staff access under Read type for the prior covered directory activity. Subject ID is an em dash in these company-level examples. Records / period counts the directory objects returned by that read, not clients or delivered care."
+      ],
+      "result": "The native metadata matches the checked actor, company, covered directory read type and its returned-object count. The viewer displays no clinical content.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional account, its administrator grant and prior covered read activity are prepared for this example. The audit viewer adds read-audit metadata of its own. The account and its existing Company administrator grant are operator setup. The prior activity consists of 55 genuine actor-pinned directory reads prepared for this example; it does not create accounts, access grants, patients or clinical records. The Actor ID heading can show a friendly name when available.",
+      "ui_labels": [
+        "Staff read-access audit",
+        "Company",
+        "Recent staff reads",
+        "View audit history",
+        "Older entries →",
+        "Actor ID",
+        "Read type",
+        "Subject ID",
+        "Records / period",
+        "When",
+        "Scope",
+        "admin staff access",
+        "audit log view",
+        "50 shown"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-read-audit-view",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/39-company-administrator-read-audit.md",
+      "scope": "your existing verified Company administrator authority for the selected company and its covered synthetic read metadata",
+      "application": "Clinic",
+      "route": "/admin/audit",
+      "feature": "View a selected company’s latest audit history",
+      "area": "Administration: covered read-access metadata and audit pagination",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the allowed company selection",
+        "Apply View audit history",
+        "Read the bounded newest page"
+      ],
+      "steps": [
+        "In Company select the existing allowed company. The checked account has one company-wide administrator grant; selecting this option does not demonstrate a change between different companies.",
+        "Select View audit history. The native form loads the selected company’s latest metadata page.",
+        "Read 50 shown in this prepared example. The newest page can now include audit log view from an earlier viewer read. The page badge is the number of entries currently shown, not every event in the company or a client total."
+      ],
+      "result": "The selected company’s newest page displays 50 metadata entries and keeps the original verified administrator scope. Viewing the page records an audit entry of its own.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional account, its administrator grant and prior covered read activity are prepared for this example. The audit viewer adds read-audit metadata of its own. This is a read, not an access grant or clinical write. Audit metadata changes are expected. Other-company selection, empty-company history, denied access, malformed filters and errors are separate scenarios.",
+      "ui_labels": [
+        "Staff read-access audit",
+        "Company",
+        "Recent staff reads",
+        "View audit history",
+        "Older entries →",
+        "Actor ID",
+        "Read type",
+        "Subject ID",
+        "Records / period",
+        "When",
+        "Scope",
+        "admin staff access",
+        "audit log view",
+        "50 shown"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-read-audit-older",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/39-company-administrator-read-audit.md",
+      "scope": "your existing verified Company administrator authority for the selected company and its covered synthetic read metadata",
+      "application": "Clinic",
+      "route": "/admin/audit",
+      "feature": "Read an older audit page and keep its entries when reloading",
+      "area": "Administration: covered read-access metadata and audit pagination",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the native older-page link",
+        "Read the older covered metadata",
+        "Check the same company and reload the bounded page"
+      ],
+      "steps": [
+        "From the prepared 50-entry page select Older entries →. This keeps the selected company and loads an earlier bounded page.",
+        "Read the older admin staff access example. The actor and scope still belong to the checked fictional directory activity. The smaller shown count describes this page, not an overall event or client total.",
+        "Check the company Scope, then use your browser’s Reload on the current older page. The page keeps the same earlier entries and count. Reading and reloading still add newer audit metadata outside this older page."
+      ],
+      "result": "The checked older page has fewer than 50 entries and is terminal, with no further Older entries link. Reload retains its earlier entries, visible values and shown count.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional account, its administrator grant and prior covered read activity are prepared for this example. The audit viewer adds read-audit metadata of its own. The page has no end-of-history confirmation banner. The smaller count and absence of another older link are checked for this prepared dataset. The browser’s standard Reload is used; no in-app reload control is implied. New viewer audit entries do not shift this retained older page.",
+      "ui_labels": [
+        "Staff read-access audit",
+        "Company",
+        "Recent staff reads",
+        "View audit history",
+        "Older entries →",
+        "Actor ID",
+        "Read type",
+        "Subject ID",
+        "Records / period",
+        "When",
+        "Scope",
+        "admin staff access",
+        "audit log view",
+        "50 shown"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-read-audit-return",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/39-company-administrator-read-audit.md",
+      "scope": "your existing verified Company administrator authority for the selected company and its covered synthetic read metadata",
+      "application": "Clinic",
+      "route": "/admin/audit",
+      "feature": "Return from older audit entries to the latest company page",
+      "area": "Administration: covered read-access metadata and audit pagination",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Keep the intended company on the older page",
+        "Submit the company form again",
+        "Read the newest metadata and page count"
+      ],
+      "steps": [
+        "On the older page confirm the selected Company. Use the company form to request the newest entries for that same allowed scope.",
+        "Select View audit history. Submitting the form opens the latest entries for the selected company.",
+        "Read the latest page, including an audit log view entry for earlier viewer activity. The current badge returns to 50 shown in this example. A row’s Records / period describes that earlier read, separately from the current page badge."
+      ],
+      "result": "The company form returns to the newest 50-entry page and leaves the older page while retaining the same company and verified account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional account, its administrator grant and prior covered read activity are prepared for this example. The audit viewer adds read-audit metadata of its own. This return path creates audit metadata for the new viewer read. It does not change staff roles, policy, business data or clinical records. Switching to another company is not exercised.",
+      "ui_labels": [
+        "Staff read-access audit",
+        "Company",
+        "Recent staff reads",
+        "View audit history",
+        "Older entries →",
+        "Actor ID",
+        "Read type",
+        "Subject ID",
+        "Records / period",
+        "When",
+        "Scope",
+        "admin staff access",
+        "audit log view",
+        "50 shown"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-read-audit-self",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/39-company-administrator-read-audit.md",
+      "scope": "your existing verified Company administrator authority for the selected company and its covered synthetic read metadata",
+      "application": "Clinic",
+      "route": "/admin/audit",
+      "feature": "Read an audit-log-view event without treating its count as clients",
+      "area": "Administration: covered read-access metadata and audit pagination",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Note the newest-page shown count",
+        "View the company history again",
+        "Identify the earlier audit-view entry"
+      ],
+      "steps": [
+        "On the newest page read 50 shown. This is the number of metadata entries returned on that page in this prepared example.",
+        "Select View audit history again. The viewer records its own read after assembling a page, so a later view can include metadata from an earlier viewer read.",
+        "Find an earlier audit log view entry for Synthetic audit learner in the selected company. Its Records / period value is 50 for an earlier newest-page read. It is not a count of patients or completed care."
+      ],
+      "result": "The checked audit log view entry records the 50 metadata rows returned by an earlier newest-page read. Audit viewing is itself audited, while the underlying staff, business and clinical snapshots remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional account, its administrator grant and prior covered read activity are prepared for this example. The audit viewer adds read-audit metadata of its own. The pictured entry is an earlier checked viewer read, not a claim that every visible click produces exactly one record or that it is the newest request. Native navigation can prepare additional metadata reads. The new viewer audit is recorded after the page is assembled and appears on a later read; all database metadata is therefore not claimed unchanged.",
+      "ui_labels": [
+        "Staff read-access audit",
+        "Company",
+        "Recent staff reads",
+        "View audit history",
+        "Older entries →",
+        "Actor ID",
+        "Read type",
+        "Subject ID",
+        "Records / period",
+        "When",
+        "Scope",
+        "admin staff access",
+        "audit log view",
+        "50 shown"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

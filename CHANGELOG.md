@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator read-access audit
+
+- Added five Company administrator tasks and 44 reviewed native captures for covered-read metadata, the latest company page, older-page navigation and reload, return to newest entries and viewer self-auditing.
+- The exact actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification. Account and grant are operator setup. Prior activity is 55 genuine signed-in directory reads, with a returned-object count of 3; no role, patient or clinical creation is illustrated.
+- Visible metadata matches independent actor/company-scoped records and actual Philippine Time labels. The newest page shows 50 and the terminal older page shows 15. Reload retains the same earlier identities, cell values and count. The Company form returns to latest entries.
+- The viewer records audit log view metadata after assembling its page; later reads display an earlier viewer entry. The checked run has six viewer-read events, without a universal one-event-per-visible-click claim. Returned directory objects and audit metadata counts are not clients or completed care.
+- Business/clinical/staff/identity/policy/resource snapshots stay unchanged, while expected audit metadata changes. Other-company/empty/denied/malformed/error scenarios, populated clinical subjects and report date ranges remain separate examples. Standard browser Reload is used; no in-app reload or end-of-history banner is implied.
+- Two raw candidates map to the checked read and native View tasks. The expanded 1,625-path plan has 838 checked decks, 3,431 reviewed captures and 787 pending Clinic candidates; consolidations preserve 414 source entries across 315 checked tasks. These examples do not establish exhaustive read or compliance coverage.
+- All 838 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 833 retain content. Five complete HTML/PDF flows pass browser checks, with no broken screenshots, copy overflow or footer overlap. All 30 LibreOffice slide previews, the mobile gallery and all 29 distinct new native pixel groups have manual review; hashes/privacy sidecars match all 44 originals. The 3,431-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Known shared-format limits remain: small secondary text, enlarged soft controls and single values, tight long headings, awkward summary grammar and a reused heading image on summary slides. Full-size originals remain available; no central renderer correction is claimed.
+- Added Persona Guide 39, linked the branch-access guide and updated README/index/FAQ/register/wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors are updated in commit `ceceb53211063696b16383eafc097e848fa91c42`.
+
 ## 1 December 2026: Company administrator branch access
 
 - Added nine Company administrator tasks and 51 reviewed native captures for directory reads, unsent grant/revocation reviews, accepted selection discard, a two-brand grant, selective revocation, reactivation, retained history and settled revalidation.

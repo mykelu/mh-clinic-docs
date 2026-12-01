@@ -1029,6 +1029,10 @@ No. The [checked care-gap summary examples](personas/37-case-manager-care-gap-su
 
 No. The [checked branch-access tasks](personas/38-company-administrator-branch-access.md) show that **Cancel unsent review** closes the review and retains the checkboxes without recording a grant. Accepting the separate native reload-discard confirmation clears them. Reviewed grants and revocations require explicit confirmation; check the current directory as well as the historical receipt.
 
+## Does a read-audit count of 50 mean 50 clients?
+
+No. In the [checked read-audit examples](personas/39-company-administrator-read-audit.md), **50 shown** is the current page size and an **audit log view** row can record 50 metadata entries returned by an earlier viewer read. The source directory example counts 3 returned objects. Viewing the audit creates metadata of its own; staff, business and clinical snapshots remain unchanged.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

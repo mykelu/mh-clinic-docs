@@ -19159,6 +19159,121 @@
     "exported": true
   },
   {
+    "plan_key": "8fee84be901cb176f847",
+    "id": "MHD-DCK-837",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "feature": "Read metadata for covered staff directory access",
+    "route": "/admin/audit",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 19,
+    "file": "decks/persona-features/0837-company-administrator-read-metadata-for-covered-staff-directory-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "808adcc6e60cd7bacde0",
+    "id": "MHD-DCK-838",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "feature": "View a selected company’s latest audit history",
+    "route": "/admin/audit",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0838-company-administrator-view-a-selected-company-s-latest-audit-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2ead386b721a7d0b3be9",
+    "id": "MHD-DCK-839",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "feature": "Read an older audit page and keep its entries when reloading",
+    "route": "/admin/audit",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0839-company-administrator-read-an-older-audit-page-and-keep-its-entries-when-reloading.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "200dae3f5b2a2c8771df",
+    "id": "MHD-DCK-840",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "feature": "Return from older audit entries to the latest company page",
+    "route": "/admin/audit",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/0840-company-administrator-return-from-older-audit-entries-to-the-latest-company-page.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "39eee40e81aa2d8a3897",
+    "id": "MHD-DCK-841",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "feature": "Read an audit-log-view event without treating its count as clients",
+    "route": "/admin/audit",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/0841-company-administrator-read-an-audit-log-view-event-without-treating-its-count-as-clients.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -19300,58 +19415,6 @@
     "area": "Administration and configuration",
     "feature": "Publish and activate — Assessment versions",
     "route": "/admin/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0c45eafe96e9914c1cb6",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Staff read-access audit",
-    "route": "/admin/audit",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "77db986cb265ac14468c",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "View audit history — Staff read-access audit",
-    "route": "/admin/audit",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

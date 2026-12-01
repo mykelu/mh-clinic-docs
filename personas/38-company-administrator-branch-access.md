@@ -138,6 +138,8 @@ Target sign-in and the target’s own configuration workspace are not exercised.
 
 One raw Company administrator directory candidate maps to the checked read task. The remaining eight tasks are distinct operational variants, not evidence that unrelated source candidates are complete. The whole-repository official Elephant-Goldfish review remains after coverage completion.
 
+The separate [Company Administrator Read-Access Audit](39-company-administrator-read-audit.md) guide explains metadata for covered directory reads and how the viewer records its own read.
+
 ## 11. Short task guides
 
 - [Read a known staff member’s unassigned branch-administrator brands](../decks/persona-features/0828-company-administrator-read-a-known-staff-member-s-unassigned-branch-administrator-brands.md)

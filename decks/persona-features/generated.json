@@ -8328,5 +8328,55 @@
     "area": "Administration: reviewed branch-administrator access",
     "photo_count": 6,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-837",
+    "name": "0837-company-administrator-read-metadata-for-covered-staff-directory-access",
+    "persona": "company-administrator",
+    "feature": "Read metadata for covered staff directory access",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "photo_count": 19,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-838",
+    "name": "0838-company-administrator-view-a-selected-company-s-latest-audit-history",
+    "persona": "company-administrator",
+    "feature": "View a selected company’s latest audit history",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-839",
+    "name": "0839-company-administrator-read-an-older-audit-page-and-keep-its-entries-when-reloading",
+    "persona": "company-administrator",
+    "feature": "Read an older audit page and keep its entries when reloading",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "photo_count": 11,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-840",
+    "name": "0840-company-administrator-return-from-older-audit-entries-to-the-latest-company-page",
+    "persona": "company-administrator",
+    "feature": "Return from older audit entries to the latest company page",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-841",
+    "name": "0841-company-administrator-read-an-audit-log-view-event-without-treating-its-count-as-clients",
+    "persona": "company-administrator",
+    "feature": "Read an audit-log-view event without treating its count as clients",
+    "application": "Clinic",
+    "area": "Administration: covered read-access metadata and audit pagination",
+    "photo_count": 7,
+    "slide_count": 6
   }
 ]
