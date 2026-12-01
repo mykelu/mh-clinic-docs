@@ -8580,6 +8580,44 @@
         "variant": "review"
       },
       "reason": "Native GCP exact-role lookup verified the guided review state. The preview labelled the fictional text as a client report. Subjective and Objective stayed unchanged. Clearing the uninserted entry removed the preview. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "86e48780d4abf6cb2738",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Review guided MSE in a brand where the form is disabled",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. Session notes opened and the guided form stayed in preview. The app said ordinary SOAP documentation remained available. No note was saved."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c9f20556491f7a0794e7",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Review MSE narrative — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Check session note access for a confirmed Lifestyle medicine visit",
+        "variant": "review"
+      },
+      "reason": "Native GCP exact-role lookup verified the guided review state. The confirmed visit appeared in My schedule. The notes link opened an unavailable page. This case did not reach guided MSE or a note editor."
     }
   ]
 }

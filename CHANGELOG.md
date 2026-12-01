@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional and Lifestyle MSE contexts
+
+- Added two role-specific guides and nine reviewed synthetic captures. The Institutional counselor saw an MSE brand preview. The Lifestyle medicine physician saw an unavailable general notes page for the confirmed visit.
+- Coverage is 1,089 of 1,768 checked paths, with 679 pending.
+
 ## 2 December 2026: Guided MSE narrative review
 
 - Added five role-specific guides and 38 reviewed synthetic captures. Three roles previewed and cleared unsaved narrative text. Coach and Counselor verified the preview-only practice-type limit.

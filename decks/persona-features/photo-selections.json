@@ -134284,5 +134284,257 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7729d3e1a0dbf9397d59db5286c31762fc925d8c1b082dbcdc73b1f706d9db2f",
+    "alt": "My schedule heading before entering IHC Today.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 0
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-institutional-open-notes-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/ihc",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2c2bf225e98bdb7fcb9cd3a2a168ecec243da9adeac811bc1358392ef908bc3a",
+    "alt": "Open session notes on the confirmed institutional visit.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 1
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-notes-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b05988590c4cbcc8443961a23ac383e30442406c388e7e102c23db59cca8001b",
+    "alt": "Session notes opens for the confirmed institutional visit.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 0
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-disclosure-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa04c049ad77c1712760637e5ffe342db302bcbf94afcfa82717859eadf3daeb",
+    "alt": "Mental Status Examination disclosure in the note workspace.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 2
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-review-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "35f951c190f082371ce9d326b6150c1c02895df806b8a9576ab0d0d068d6e59a",
+    "alt": "Review MSE narrative is disabled in preview.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 0
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-preview-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1bfeaeb9cff441daf99d09c4161d3e99ef55f6d5405267996a4be71c947423a",
+    "alt": "The preview says the brand has not enabled the guided form and ordinary SOAP remains available.",
+    "guide_features": [
+      "Review guided MSE in a brand where the form is disabled"
+    ],
+    "guide_steps": {
+      "Review guided MSE in a brand where the form is disabled": 3
+    },
+    "guide_phases": {
+      "Review guided MSE in a brand where the form is disabled": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7729d3e1a0dbf9397d59db5286c31762fc925d8c1b082dbcdc73b1f706d9db2f",
+    "alt": "My schedule heading for the assigned synthetic physician.",
+    "guide_features": [
+      "Check session note access for a confirmed Lifestyle medicine visit"
+    ],
+    "guide_steps": {
+      "Check session note access for a confirmed Lifestyle medicine visit": 1
+    },
+    "guide_phases": {
+      "Check session note access for a confirmed Lifestyle medicine visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-specialty-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2606ac4377f1e46a6c4e35f5ba8bc62e549a412cd0f93b942a779c4e85244136",
+    "alt": "The synthetic confirmed appointment appears under a demo service label and has no Session notes link.",
+    "guide_features": [
+      "Check session note access for a confirmed Lifestyle medicine visit"
+    ],
+    "guide_steps": {
+      "Check session note access for a confirmed Lifestyle medicine visit": 2
+    },
+    "guide_phases": {
+      "Check session note access for a confirmed Lifestyle medicine visit": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-notes-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "capture_persona": "Lifestyle medicine physician with a synthetic appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "The direct appointment notes page shows This page isn’t available.",
+    "guide_features": [
+      "Check session note access for a confirmed Lifestyle medicine visit"
+    ],
+    "guide_steps": {
+      "Check session note access for a confirmed Lifestyle medicine visit": 3
+    },
+    "guide_phases": {
+      "Check session note access for a confirmed Lifestyle medicine visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

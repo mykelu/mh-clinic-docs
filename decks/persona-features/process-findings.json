@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 681 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 679 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -761,6 +761,16 @@
       "impact": "The domain link helps users find the error. The correction still requires them to decide whether the missing piece is status, source or text.",
       "suggested_next_action": "Name the missing field in the validation links when the reason is known. Check separate empty source, missing text and retained-text states.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review"
+    },
+    {
+      "id": "F-077",
+      "category": "A confirmed Lifestyle medicine visit has no accessible general session note",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "My schedule listed the confirmed synthetic Lifestyle medicine visit without a Session notes link. Opening the direct appointment notes URL in the same active session showed This page isn’t available. The guided MSE panel could not be reached from this path.",
+      "impact": "The clinician can see the appointment and still have no guidance on the intended route for a session note.",
+      "suggested_next_action": "Confirm the supported documentation route for reviewed Lifestyle medicine visits. If general Session notes is outside the scope, explain the available alternative in the appointment workspace and fix the candidate inventory.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts"
     }
   ]
 }

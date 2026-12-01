@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,087 / 1,768 checked task paths (61.5%)**, 4,695 reviewed images and 681 pending Clinic candidates. Use the [1,087-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,089 / 1,768 checked task paths (61.6%)**, 4,704 reviewed images and 679 pending Clinic candidates. Use the [1,089-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -94,6 +94,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-074](#f-074) | Direct encounter links offer generic sign-in guidance for a scoped visit | Observed · Engineering and Design | Medium |
 | [F-075](#f-075) | MSE panel summary gives the same setup hint for a practice restriction | Observed · Solutions and Design | Medium |
 | [F-076](#f-076) | MSE validation identifies the domain and leaves the missing field implicit | Observed · Design and Documentation | Low |
+| [F-077](#f-077) | A confirmed Lifestyle medicine visit has no accessible general session note | Observed · Engineering and Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -317,7 +318,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 681 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 679 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1008,6 +1009,18 @@ Reader or process impact. The domain link helps users find the error. The correc
 Suggested next action. Name the missing field in the validation links when the reason is known. Check separate empty source, missing text and retained-text states.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-guided-mse-narrative-review).
+
+### F-077
+
+**A confirmed Lifestyle medicine visit has no accessible general session note** · Observed · Engineering and Solutions. Suggested priority Medium.
+
+Observed. My schedule listed the confirmed synthetic Lifestyle medicine visit without a Session notes link. Opening the direct appointment notes URL in the same active session showed This page isn’t available. The guided MSE panel could not be reached from this path.
+
+Reader or process impact. The clinician can see the appointment and still have no guidance on the intended route for a session note.
+
+Suggested next action. Confirm the supported documentation route for reviewed Lifestyle medicine visits. If general Session notes is outside the scope, explain the available alternative in the appointment workspace and fix the candidate inventory.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-institutional-and-lifestyle-mse-contexts).
 
 ## 4. Record findings during every remaining walkthrough
 

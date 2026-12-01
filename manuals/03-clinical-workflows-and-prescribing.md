@@ -95,6 +95,18 @@ Coach and Counselor in that brand saw preview-only wording because their practic
 
 [Process findings](../PROCESS_FINDINGS.md#f-075).
 
+### Checked institutional and Lifestyle MSE contexts
+
+The Institutional counselor opened Session notes from a confirmed visit in IHC Today. The MSE preview said the brand had not enabled the form. The review control stayed disabled and the panel said ordinary SOAP remained available. [Brand preview](../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-preview-status-2026-12-02.png).
+
+- [Institutional counselor](../decks/persona-features/1091-ihc-professional-review-guided-mse-in-a-brand-where-the-form-is-disabled.md)
+
+The Lifestyle medicine physician saw the confirmed visit on My schedule without a Session notes link. The direct appointment notes URL showed an unavailable page in the same signed-in session. [Confirmed visit](../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-specialty-confirmed-schedule-2026-12-02.png) · [Appointment notes result](../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-notes-unavailable-2026-12-02.png).
+
+- [Lifestyle medicine physician](../decks/persona-features/1092-lifestyle-medicine-physician-check-session-note-access-for-a-confirmed-lifestyle-medicine-vi.md)
+
+[Process finding](../PROCESS_FINDINGS.md#f-077).
+
 ## 3. Suicide & Safety Risk Protocol (`WP-22`)
 - Embedded **`C-SSRS`** screening + **6-step Stanley-Brown Safety Plan** (`Warning Signs`, `Internal Coping`, `Social/Distraction`, `People Who Can Help`, `Professionals/Crisis Lines`, `Making Environment Safe`).
 - Author-only safety follow-up episodes (`/professional/safety-followup`) track SLA timers (`R06`) and closed-loop **"Referral Out"** handoffs.
