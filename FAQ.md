@@ -993,6 +993,18 @@ The [checked failed-follow-up and resume tasks](personas/33-company-cancellation
 
 The [checked tracking views](personas/33-company-cancellation-cases.md) retain completed cases in **All approved actions**. The heading counts all approved cases, while the selected view filters the visible list.
 
+## Does allowing a staff domain create an account or grant access?
+
+The [checked domain-eligibility tasks](personas/34-company-staff-domain-eligibility.md) save a rule for a selected company and role. Authentication-provider configuration, account creation, explicit staff grants and clinical qualifications remain separate.
+
+## Does Reload policy clear every unsent field?
+
+The [checked unsent-draft example](personas/34-company-staff-domain-eligibility.md) retains all draft fields when the confirmation is declined. Accepting clears the reason but retains the unsaved domain and allowance; a separate full-page reload restores the blank initial editor.
+
+## Can the same domain have different Coordinator and Professional eligibility?
+
+The [checked separate-role example](personas/34-company-staff-domain-eligibility.md) retains Coordinator as not eligible at version 2 while Professional is eligible at version 1. Saving or reading one rule does not overwrite the other.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

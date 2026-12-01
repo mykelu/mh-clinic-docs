@@ -18124,6 +18124,167 @@
     "exported": true
   },
   {
+    "plan_key": "3e3d85a5355ff56743a2",
+    "id": "MHD-DCK-792",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Read company staff-domain eligibility without changing a rule",
+    "route": "/admin/company-staff-domains",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0792-company-administrator-read-company-staff-domain-eligibility-without-changing-a-rule.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a922b06bf00de6569f11",
+    "id": "MHD-DCK-793",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Keep or clear an unsent staff-domain change reason",
+    "route": "/admin/company-staff-domains",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/0793-company-administrator-keep-or-clear-an-unsent-staff-domain-change-reason.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b36b98844ea7fa703d35",
+    "id": "MHD-DCK-794",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Check an invalid staff domain before saving a rule",
+    "route": "/admin/company-staff-domains",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/0794-company-administrator-check-an-invalid-staff-domain-before-saving-a-rule.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "109780fabea94e7c7c93",
+    "id": "MHD-DCK-795",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Allow a fictional domain for explicit Coordinator grants",
+    "route": "/admin/company-staff-domains",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0795-company-administrator-allow-a-fictional-domain-for-explicit-coordinator-grants.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "482ab578240b41b94e11",
+    "id": "MHD-DCK-796",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Disable an unused fictional Coordinator domain rule",
+    "route": "/admin/company-staff-domains",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/0796-company-administrator-disable-an-unused-fictional-coordinator-domain-rule.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d52b7c2ba2020f82279a",
+    "id": "MHD-DCK-797",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Allow a separate Professional rule for the same fictional domain",
+    "route": "/admin/company-staff-domains",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/0797-company-administrator-allow-a-separate-professional-rule-for-the-same-fictional-domain.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f0a5acd577a5a508ecd7",
+    "id": "MHD-DCK-798",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Company administration: staff-domain eligibility",
+    "feature": "Read separate Coordinator and Professional domain rules without saving",
+    "route": "/admin/company-staff-domains",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/0798-company-administrator-read-separate-coordinator-and-professional-domain-rules-without-saving.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4c59a1a62d1b69be901f",
     "id": null,
     "persona": "company-administrator",
@@ -18553,58 +18714,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cc34f67516f01d488960",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Company staff domains",
-    "route": "/admin/company-staff-domains",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "213ccd4a76e90ce6e64d",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save policy version — Company staff domains",
-    "route": "/admin/company-staff-domains",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

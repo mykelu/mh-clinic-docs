@@ -90133,5 +90133,1641 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bde804a25368658faa2b21455f152808d17d27749f27ec9231ca4d4e40cec7c7",
+    "alt": "Company staff domains is the entry point for company-wide staff eligibility rules.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule",
+      "Keep or clear an unsent staff-domain change reason",
+      "Check an invalid staff domain before saving a rule",
+      "Allow a fictional domain for explicit Coordinator grants",
+      "Disable an unused fictional Coordinator domain rule",
+      "Allow a separate Professional rule for the same fictional domain",
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 0,
+      "Keep or clear an unsent staff-domain change reason": 0,
+      "Check an invalid staff domain before saving a rule": 0,
+      "Allow a fictional domain for explicit Coordinator grants": 0,
+      "Disable an unused fictional Coordinator domain rule": 0,
+      "Allow a separate Professional rule for the same fictional domain": 0,
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "entry"
+      ],
+      "Keep or clear an unsent staff-domain change reason": [
+        "entry"
+      ],
+      "Check an invalid staff domain before saving a rule": [
+        "entry"
+      ],
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "entry"
+      ],
+      "Disable an unused fictional Coordinator domain rule": [
+        "entry"
+      ],
+      "Allow a separate Professional rule for the same fictional domain": [
+        "entry"
+      ],
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-company-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ddcc135842af6bdad619ef568e252d185e1ae8cfddf6aee884a7163ae7c2a2fc",
+    "alt": "The Company selector identifies the one company in the fictional administrator’s grant.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule",
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 1,
+      "Allow a fictional domain for explicit Coordinator grants": 1
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "form"
+      ],
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dd96f02278ac8dd5eb57abd871c8ea18ecbbec6759558cb90b91f429bec14ca8",
+    "alt": "The initial Exact email domain field is blank; this does not represent a saved new rule.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 0
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "baf14e72ef5fe45cff48571ff05524a8d55ea0bec2142b628a3668a1e5a98062",
+    "alt": "The initial unsaved editor selects Coordinator.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 2
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-new-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45ccfca4efc2167013eef8cf7e6a46264d52005b9b57949cee41ff4f44984471",
+    "alt": "New rule · version 0 identifies an unsaved rule editor, not an empty company catalog.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 0
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-allow-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0167bb67e7d6300780c9d2ceb4da9fb8bb726a686d35cdb9794c9322c3bd9006",
+    "alt": "The initial draft allowance is checked without saving an eligibility rule.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 0
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "699046f1b623fee5a12e9343d66ee466b4c84e8e954cba7e92d5efd170c8dd35",
+    "alt": "Reload policy reads the current company rules without a save when no unsent fields exist.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 3
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-read-retained-new-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45ccfca4efc2167013eef8cf7e6a46264d52005b9b57949cee41ff4f44984471",
+    "alt": "The editor remains New rule · version 0 after the read-only policy reload.",
+    "guide_features": [
+      "Read company staff-domain eligibility without changing a rule"
+    ],
+    "guide_steps": {
+      "Read company staff-domain eligibility without changing a rule": 0
+    },
+    "guide_phases": {
+      "Read company staff-domain eligibility without changing a rule": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e6a10d02d4201d8d9763a1b420e05ab8d0818a61c0d2f0d51a3af229d3eb0e52",
+    "alt": "example.test is entered as a fictional unsent domain.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 1
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce18d93de0d76f04ad2ba0128310855d533f170c299c5f5325af6bba465e8839",
+    "alt": "Demo draft is the fictional unsent change reason.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 0
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-reload-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "699046f1b623fee5a12e9343d66ee466b4c84e8e954cba7e92d5efd170c8dd35",
+    "alt": "Reload policy opens a native discard confirmation for the unsent fields; the dialog itself is not pictured.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 0
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-retained-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc2c44b7c443153d3c9ba4f2db07b820a04ccfa34872f83bca9c3ddc87481287",
+    "alt": "Declining the native discard confirmation retains Demo draft.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 2
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-cleared-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "107fd0d2fae14c2ce96a489102710181cf421b8ec8e4ec3bc44d93b2f1095361",
+    "alt": "Accepting the policy reload confirmation clears Change reason without saving a rule.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 3
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-retained-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e6a10d02d4201d8d9763a1b420e05ab8d0818a61c0d2f0d51a3af229d3eb0e52",
+    "alt": "The policy reload retains example.test in the unsaved editor even after its reason clears.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 0
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-draft-unsaved-new-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "45ccfca4efc2167013eef8cf7e6a46264d52005b9b57949cee41ff4f44984471",
+    "alt": "The retained domain still has no saved rule after the unsent policy reload.",
+    "guide_features": [
+      "Keep or clear an unsent staff-domain change reason"
+    ],
+    "guide_steps": {
+      "Keep or clear an unsent staff-domain change reason": 0
+    },
+    "guide_phases": {
+      "Keep or clear an unsent staff-domain change reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-invalid-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "82adb67562b6a1fe2faf0504fde5cb6b39fbdb321c73f79cb5a87ba2a87ebf10",
+    "alt": "invalid intentionally lacks the dotted exact-domain format.",
+    "guide_features": [
+      "Check an invalid staff domain before saving a rule"
+    ],
+    "guide_steps": {
+      "Check an invalid staff domain before saving a rule": 1
+    },
+    "guide_phases": {
+      "Check an invalid staff domain before saving a rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-invalid-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5bef56d8970f8afc9d0d9ef2be7719878f088d1e6fb8c942a0f3fab22ad57bad",
+    "alt": "Demo invalid is entered before checking local domain validation.",
+    "guide_features": [
+      "Check an invalid staff domain before saving a rule"
+    ],
+    "guide_steps": {
+      "Check an invalid staff domain before saving a rule": 2
+    },
+    "guide_phases": {
+      "Check an invalid staff domain before saving a rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-invalid-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c57d9d0e30151dbac8c0fab31d9d388aed0babd7f79ecc52b4a8278a57aec59",
+    "alt": "Native validation asks for an exact domain and a 5–500 character reason before any policy submission.",
+    "guide_features": [
+      "Check an invalid staff domain before saving a rule"
+    ],
+    "guide_steps": {
+      "Check an invalid staff domain before saving a rule": 3
+    },
+    "guide_phases": {
+      "Check an invalid staff domain before saving a rule": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-invalid-unsaved-new-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4dde75faabc21e74b910a193d449a3d118b70dd85d32d1b06965187ab6f36183",
+    "alt": "Local validation leaves the editor at version 0 without a stored rule or history.",
+    "guide_features": [
+      "Check an invalid staff domain before saving a rule"
+    ],
+    "guide_steps": {
+      "Check an invalid staff domain before saving a rule": 0
+    },
+    "guide_phases": {
+      "Check an invalid staff domain before saving a rule": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bb4ae0be852245bce46597d5c151d3ea9fdbea11b3b8337f1ecca90702c167aa",
+    "alt": "example.test is the fictional domain selected for a new Coordinator rule.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f4535fd4f3f10999330285afe5ec1112b9bb23023b8625ffb63f1cbdbcd8d6ef",
+    "alt": "Coordinator is selected for the new role-specific eligibility rule.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 2
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-allowed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9c3b0bac40e0e087e21668f1c0321a6dd5ec4a6bd8acdccadfca0023b99a5e42",
+    "alt": "The fictional Coordinator allowance is checked before the save.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52ea26071362614d35e3b62f14c3cca38c4f13c5ccf16e7d783e7d36b115a49e",
+    "alt": "Demo allow is the explicit fictional reason for this role-specific eligibility save.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "46b31a9c9ae6766fb01ab3a4f25cf72035e37a388c532230409f7d39d5a8d816",
+    "alt": "Save policy version directly submits the fictional coordinator rule and reason.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9925d3eb8e19d77a8717b429910e730ebdbb8a79c2cd542c2e7cc15b654871d5",
+    "alt": "The native verified-receipt notice says domain eligibility is recorded and no user, role or clinical access was granted.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 3
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-card-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dcd14211e34a3981ae4e409feac9062eaccebf2c602f5bb3fad5bc66d11c1e6a",
+    "alt": "The saved card identifies example.test · coordinator.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants",
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0,
+      "Disable an unused fictional Coordinator domain rule": 1
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ],
+      "Disable an unused fictional Coordinator domain rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0d55a203cf91b4ded66b74febdb5628e97449515ae3085466ccb73386cefe53",
+    "alt": "Eligible for explicit grants at version 1 with zero active assignments is the saved coordinator state.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "34e0f14046ddbb80c0116132d04af9551b025066ec92b0d23f140f7e436d5265",
+    "alt": "The fictional coordinator rule retains 1 reasoned history entry with a synthetic actor and Philippine Time.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-allow-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2bfd45829545b462829a6ef53d62e259d24feda342d317fec43b53d3877ce45e",
+    "alt": "Full-page reload retains eligible coordinator version 1 and zero active assignments.",
+    "guide_features": [
+      "Allow a fictional domain for explicit Coordinator grants"
+    ],
+    "guide_steps": {
+      "Allow a fictional domain for explicit Coordinator grants": 0
+    },
+    "guide_phases": {
+      "Allow a fictional domain for explicit Coordinator grants": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-edit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "57b5fafd30cddf8ba1eff138d40317f50312d66eb0a7015f6d7d8cccf1b12047",
+    "alt": "Edit this rule loads the saved example.test Coordinator rule without submitting a change.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-loaded-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "baf14e72ef5fe45cff48571ff05524a8d55ea0bec2142b628a3668a1e5a98062",
+    "alt": "The loaded rule identifies Coordinator before its unused allowance is changed.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-allowed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d8ff49f794c3d2d71a654ef25eb0bcc271751fbfb2f94c0d765dd2cdadcbc16e",
+    "alt": "The allowance is unchecked in a local draft for the fictional zero-assignment Coordinator rule.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 2
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3119cb7d061b393c59a2c2bf601ef339cdf3eef0511b76f8e5023b95766c0558",
+    "alt": "Demo deny is the explicit fictional reason for this role-specific eligibility save.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6efa7a41ce5494e6869ead1770f7998813bf445a8b1a8a94817b6df07a1b5634",
+    "alt": "Save policy version directly submits the fictional coordinator rule and reason.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9925d3eb8e19d77a8717b429910e730ebdbb8a79c2cd542c2e7cc15b654871d5",
+    "alt": "The native verified-receipt notice says domain eligibility is recorded and no user, role or clinical access was granted.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 3
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-card-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dcd14211e34a3981ae4e409feac9062eaccebf2c602f5bb3fad5bc66d11c1e6a",
+    "alt": "The saved card identifies example.test · coordinator.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d495de9b862961e3df11550be3525c500a2abe8e21a7f4ab5efea38799febe52",
+    "alt": "Not eligible at version 2 with zero active assignments is the saved coordinator state.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f72352e6dd54ad9f5448d96afcdd25af62c939142b600af30a636d52a5f1fe11",
+    "alt": "The fictional coordinator rule retains 2 reasoned history entries with a synthetic actor and Philippine Time.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-deny-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b0d2d6f67d078810fac33b616c4006c4441e857a5926cb497853a01c5349431",
+    "alt": "Full-page reload retains not eligible coordinator version 2 and zero active assignments.",
+    "guide_features": [
+      "Disable an unused fictional Coordinator domain rule"
+    ],
+    "guide_steps": {
+      "Disable an unused fictional Coordinator domain rule": 0
+    },
+    "guide_phases": {
+      "Disable an unused fictional Coordinator domain rule": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-domain-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e8314f5639d9fb341c3168053867e8692a30c85862a5013c693563a9be71eec",
+    "alt": "The same fictional example.test domain is entered for a separate Professional rule.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 1
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cad0a7a57f837d078046d15167289e4859d4f8c1f1485d543908b82cf06c5cf9",
+    "alt": "Professional is selected independently from the existing Coordinator rule.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 2
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-allowed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a01fa2292a7b3b930c7de904c735d71558345bacdfbbfdde1a950bc4505efee",
+    "alt": "The fictional Professional allowance is checked in the new role-specific draft.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "983d90aff1432563518c4542541bc4b8c83d46207dcbb9a306297fc7c989f30f",
+    "alt": "Demo professional is the explicit fictional reason for this role-specific eligibility save.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6efa7a41ce5494e6869ead1770f7998813bf445a8b1a8a94817b6df07a1b5634",
+    "alt": "Save policy version directly submits the fictional professional rule and reason.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9925d3eb8e19d77a8717b429910e730ebdbb8a79c2cd542c2e7cc15b654871d5",
+    "alt": "The native verified-receipt notice says domain eligibility is recorded and no user, role or clinical access was granted.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 3
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-card-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6befc069f0d45ba1a451fa8728593e64685c0c9d7862f7edadffce67ad8d7816",
+    "alt": "The saved card identifies example.test · professional.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2bfd45829545b462829a6ef53d62e259d24feda342d317fec43b53d3877ce45e",
+    "alt": "Eligible for explicit grants at version 1 with zero active assignments is the saved professional state.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a443549c2b3659098718a812976c345f4b516f9c26ca8e72f8af8eb550709b86",
+    "alt": "The fictional professional rule retains 1 reasoned history entry with a synthetic actor and Philippine Time.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-professional-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0d55a203cf91b4ded66b74febdb5628e97449515ae3085466ccb73386cefe53",
+    "alt": "Full-page reload retains eligible professional version 1 and zero active assignments.",
+    "guide_features": [
+      "Allow a separate Professional rule for the same fictional domain"
+    ],
+    "guide_steps": {
+      "Allow a separate Professional rule for the same fictional domain": 0
+    },
+    "guide_phases": {
+      "Allow a separate Professional rule for the same fictional domain": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-coordinator-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "baf14e72ef5fe45cff48571ff05524a8d55ea0bec2142b628a3668a1e5a98062",
+    "alt": "Edit this rule loads Coordinator from its saved rule card.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 1
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-coordinator-allowed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6254ad7929d51f74b0b611e2bda59bbe40f1199f64397da20c1156ff5d63ae9f",
+    "alt": "The saved Coordinator rule loads an unchecked allowance without a new save.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 2
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-coordinator-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a56f7ea85933cc49a68fbbda9f993da996b2b2fba9ef31a3af9580533ebbcd87",
+    "alt": "The loaded Coordinator rule remains version 2 with zero active assignments.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-professional-role-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c5d2e03b81c8be09f8dd43c1c127dde56ad2d06b50ca4b07fba9108f4f49fe64",
+    "alt": "Edit this rule loads Professional from its separate saved card.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 3
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-professional-allowed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0167bb67e7d6300780c9d2ceb4da9fb8bb726a686d35cdb9794c9322c3bd9006",
+    "alt": "The saved Professional rule loads a checked allowance without a new save.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-professional-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "235d9bcd329a96cdb71074f9ecca65babb957b0a9762f230cc45980f80fe0e4c",
+    "alt": "The loaded Professional rule remains version 1 with zero active assignments.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-retained-coordinator-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b0d2d6f67d078810fac33b616c4006c4441e857a5926cb497853a01c5349431",
+    "alt": "The Coordinator rule remains Not eligible at version 2 during the read-only comparison.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-staff-domains-independence-retained-professional-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/company-staff-domains",
+    "guide_routes": [
+      "/admin/company-staff-domains"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional domain and role eligibility, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0d55a203cf91b4ded66b74febdb5628e97449515ae3085466ccb73386cefe53",
+    "alt": "The separate Professional rule remains Eligible for explicit grants at version 1 during the read-only comparison.",
+    "guide_features": [
+      "Read separate Coordinator and Professional domain rules without saving"
+    ],
+    "guide_steps": {
+      "Read separate Coordinator and Professional domain rules without saving": 0
+    },
+    "guide_phases": {
+      "Read separate Coordinator and Professional domain rules without saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

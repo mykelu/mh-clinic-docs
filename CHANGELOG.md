@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator staff-domain eligibility
+
+- Added seven exact-role Company administrator guides and 57 reviewed native captures: scoped read/reload, unsent reload confirmation choices, invalid-domain validation, Coordinator eligibility creation/unused disabling, a separate Professional rule and read-only comparisons.
+- The fictional actor has one company-wide grant, native password/authenticator verification and no clinical qualification. Other company rules remain present. The example.test domain starts unconfigured and all its assignment counts stay zero.
+- Three direct submissions have matched complete stored commands, receipts and reasoned histories, source-client verified notices, independent current-account reads and full reloads. No separate review confirmation is present and submission response bodies are not inspected directly. Raw actor identifiers and command documents are not pictured.
+- Coordinator is eligible at version 1, then not eligible at version 2 with both history entries retained. Professional is independently eligible at version 1 while Coordinator stays unchanged. Read-only Edit this rule comparisons create no additional save.
+- Declining the unsent reload confirmation retains the draft; accepting clears only the reason while retaining domain/allowance. A separate full-page reload restores the blank editor. Native confirmation choices are checked but the browser dialog itself is not pictured. One invalid-domain example creates no policy submission. Reads record access audits; normal signed-in session activity continues separately.
+- Other domains/history, identities, grants, privileged eligibility, resources and operational/clinical/financial snapshots remain unchanged. Appointment/note/version/case/payment fixtures remain empty. Eligibility does not configure authentication or create users, roles, qualifications or clinical access. Active-assignment disabling, reserved domains, other validation boundaries, rejected/conflicting and unknown/replayed commands remain separate.
+- Mapped two source candidates and added five variants. Consolidations preserve 409 source entries across 310 checked tasks. The expanded 1,587-path plan has 795 checked decks, 3,120 reviewed captures and 792 pending Clinic candidates. Completing raw source candidates does not imply exhaustive outcome coverage.
+- All 795 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 788 retain content. Seven HTML/PDF flows have browser checks, all 42 LibreOffice slide previews have manual review, and the 3,120-image gallery passes search/filter/original-link/mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Small secondary entry prerequisites, occasional tight numbered-heading spacing, shared cosmetic UI-label matching, summary-template wording and entry-state summary-image reuse remain recorded for the final review. No central renderer fix is claimed.
+- Added Persona Guide 34, linked its predecessor and updated README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Wiki navigation, library entry and FAQ were pushed in wiki commit `ccab00b20bf65909549f06100943054134c09526`.
+
 ## 1 December 2026: Company administrator cancellation financial cases
 
 - Added twelve exact-role Company administrator guides and 102 reviewed native captures. Distinct tasks cover pending reads, an unsent decision draft, no-refund/refund decisions, positive and explicit-zero external-total funding reviews, external evidence, failed follow-up, resume, reconciliation, zero-action closure and read-only filters/refresh.

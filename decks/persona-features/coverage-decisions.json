@@ -6459,6 +6459,44 @@
         "variant": "action"
       },
       "reason": "The exact pending Company administrator source candidate maps to the native Record a positive verified external-total funding review task. Twelve distinct case tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Three cancelled appointments and pending cases are preconfigured operator fixtures, not native appointment creation/cancellation. Three plain case decisions have matched stored rows/history; two funding and five execution commands have matched normalized V2 payloads, receipts, verified native notices, fresh reads and full reloads. Read/draft/filter/refresh create no financial submission. Positive external-total funding retains PHP 50 cap; external evidence, failed follow-up, resume and reconciliation retain one PHP 50 action. A separate explicit zero-total review permits a zero-amount no-external-action-due closure, distinct from a no-refund decision. Original appointments, cancellation details, clinical/operational/policy snapshots, grants and manual payments remain unchanged during financial actions. All evidence and attestations are fictional manual records; actual bank/provider settlement or money transfer is not demonstrated. Recorded-receipts funding, HMO, stale/discrepant/conflicting evidence and unknown-command replay remain separate. Raw source-candidate completion does not imply exhaustive outcome coverage."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc34f67516f01d488960",
+          "route": "/admin/company-staff-domains",
+          "feature": "Company staff domains",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/company-staff-domains",
+        "feature": "Read company staff-domain eligibility without changing a rule",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator source candidate maps to the native Read company staff-domain eligibility without changing a rule task. Seven distinct tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Other existing domain rules remain present and unchanged. The fictional example.test domain starts unconfigured. The unsent reload example checks declining confirmation retains the reason, accepting clears only the reason while retaining domain/allowance, and a separate full-page reload restores the blank editor. The native browser confirmation itself is not pictured. Invalid domain input creates no domain-policy submission. Three direct Save policy version commands have full matched stored commands/receipts/history, native verified-receipt notices, independent current-account reads and full reloads. Coordinator is allowed at v1 then disabled unused at v2; a separate Professional rule is allowed at v1 without changing Coordinator. All target active assignment counts stay zero. Read-only Edit this rule comparisons create no save. Other domains, identities, grants, privileged eligibility, resources/policies and clinical/financial snapshots stay unchanged; appointment/note/version/case/payment fixtures remain empty. Eligibility does not configure authentication or create users, roles, qualifications or clinical access. Active-assignment disable rejection, reserved-domain rules, conflicts and unknown/replayed commands remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "213ccd4a76e90ce6e64d",
+          "route": "/admin/company-staff-domains",
+          "feature": "Save policy version — Company staff domains",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/company-staff-domains",
+        "feature": "Allow a fictional domain for explicit Coordinator grants",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator source candidate maps to the native Allow a fictional domain for explicit Coordinator grants task. Seven distinct tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Other existing domain rules remain present and unchanged. The fictional example.test domain starts unconfigured. The unsent reload example checks declining confirmation retains the reason, accepting clears only the reason while retaining domain/allowance, and a separate full-page reload restores the blank editor. The native browser confirmation itself is not pictured. Invalid domain input creates no domain-policy submission. Three direct Save policy version commands have full matched stored commands/receipts/history, native verified-receipt notices, independent current-account reads and full reloads. Coordinator is allowed at v1 then disabled unused at v2; a separate Professional rule is allowed at v1 without changing Coordinator. All target active assignment counts stay zero. Read-only Edit this rule comparisons create no save. Other domains, identities, grants, privileged eligibility, resources/policies and clinical/financial snapshots stay unchanged; appointment/note/version/case/payment fixtures remain empty. Eligibility does not configure authentication or create users, roles, qualifications or clinical access. Active-assignment disable rejection, reserved-domain rules, conflicts and unknown/replayed commands remain separate."
     }
   ]
 }

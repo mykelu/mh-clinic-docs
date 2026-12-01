@@ -170,6 +170,8 @@ Appointments, cancellation details, clients, services, clinical notes/versions, 
 
 The recorded-receipts funding source, other billing modes including health maintenance organization cases, stale/discrepant funding, rejected or conflicting decisions, unknown-save recovery, original-command replay and changed funding after closure need separate checked examples. These twelve tasks do not establish exhaustive Company administrator coverage.
 
+For a separate administrator feature, use [Company Administrator Staff-Domain Eligibility](34-company-staff-domain-eligibility.md). Those tasks configure eligibility for later explicit grants; they do not create staff or clinical access.
+
 ## 14. Short task guides
 
 - [Read pending cancellation financial cases](../decks/persona-features/0780-company-administrator-read-pending-cancellation-financial-cases.md)
@@ -187,4 +189,4 @@ The recorded-receipts funding source, other billing modes including health maint
 
 ---
 
-← Previous: [Company Administrator Cancellation Policies](32-company-cancellation-policies.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Cancellation Policies](32-company-cancellation-policies.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Staff-Domain Eligibility](34-company-staff-domain-eligibility.md) →

@@ -42469,6 +42469,363 @@
         "PHP"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Read company staff-domain eligibility without changing a rule",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the intended company",
+        "Read the blank rule editor and selected role",
+        "Reload the current policy without submitting"
+      ],
+      "steps": [
+        "Open Company staff domains with your verified Company administrator account. Confirm the intended Company. This example account has one company-wide grant, so only its company appears.",
+        "Read Exact email domain, Eligible role and Allow this domain for the selected role. The blank editor initially selects Coordinator with the allowance checked and New rule · version 0. These are draft defaults, not a saved new rule. Other existing company rules remain in the catalog.",
+        "With no unsent fields, select Reload policy. The current policy reloads and the editor remains a new version-0 draft. No Save policy version submission occurs. Reads create access-audit entries."
+      ],
+      "result": "The intended company remains selected. No rule for the fictional example.test domain exists yet; the other existing rules are unchanged. Reading eligibility does not grant staff or clinical access.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. Domain eligibility controls which verified accounts may be selected for a separate explicit grant. It does not configure an authentication provider, create a user or assign a role.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Keep or clear an unsent staff-domain change reason",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional unsent domain and reason",
+        "Decline discarding the draft",
+        "Accept the reload confirmation and inspect retained fields"
+      ],
+      "steps": [
+        "Enter example.test under Exact email domain and Demo draft under Change reason. Keep Coordinator selected and the allowance checked. This is an unsent local draft.",
+        "Select Reload policy and decline its discard confirmation. The local Demo draft reason and example.test domain remain. No policy submission occurs.",
+        "Select Reload policy again and accept its discard confirmation. The current policy reloads and Change reason clears, but example.test and the checked allowance remain in the editor. New rule · version 0 still means no saved rule."
+      ],
+      "result": "Declining the confirmation keeps the draft. Accepting clears its reason while retaining the unsaved domain and allowance; it does not save a rule. A separate full-page reload restores the blank initial editor in the checked example.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. The native confirmation choices are checked, but the browser dialog itself is not pictured. Reload policy does not clear every field. Uncertain-save recovery and retrying an original command are separate workflows.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-invalid",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Check an invalid staff domain before saving a rule",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter an invalid domain example",
+        "Add a fictional change reason",
+        "Select Save policy version and read validation"
+      ],
+      "steps": [
+        "Start from the blank editor for the intended Company. Enter invalid under Exact email domain. This intentionally omits the dotted domain format and is not a valid eligibility rule.",
+        "Keep Coordinator selected and enter Demo invalid under Change reason. Adding a reason does not make an invalid domain acceptable.",
+        "Select Save policy version. Read the native validation asking for an exact domain and a 5–500 character reason. The editor remains New rule · version 0, with no policy submission, stored rule, command receipt or history entry."
+      ],
+      "result": "The invalid value is rejected locally before a policy submission. The fictional domain remains unconfigured and the other existing rules stay unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. This checks one invalid-domain input, not every validation boundary, reserved-domain rule, access rejection, conflict or uncertain-save outcome.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-allow",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Allow a fictional domain for explicit Coordinator grants",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the intended company and new domain",
+        "Choose Coordinator and review the allowance",
+        "Record a reason, save and reload the rule"
+      ],
+      "steps": [
+        "Confirm the intended Company. Enter example.test under Exact email domain and read New rule · version 0. This fictional domain has no saved rule or active assignment in this company.",
+        "Choose Coordinator under Eligible role and keep Allow this domain for the selected role checked. Eligibility is a prerequisite for a separate explicit grant; it does not create that grant.",
+        "Enter Demo allow under Change reason and select Save policy version. Read Domain eligibility recorded. No user, role or clinical access was granted. Reload the page and find example.test · coordinator under Current company rules."
+      ],
+      "result": "The fictional Coordinator rule retains Eligible for explicit grants · v1 · 0 active assignments, with one reasoned history entry. Its stored command and receipt match the intended company, domain, role, allowance and version.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. This is a direct save with no separate review confirmation. No user, staff assignment, qualification, authentication-provider setting or clinical access is created.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-deny",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Disable an unused fictional Coordinator domain rule",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Load the intended saved Coordinator rule",
+        "Uncheck its allowance after checking usage",
+        "Record the reason and save the next version"
+      ],
+      "steps": [
+        "Find example.test · coordinator under Current company rules. Confirm Eligible for explicit grants · v1 · 0 active assignments, then select its Edit this rule button. Check that the editor identifies example.test and Coordinator.",
+        "With this fictional rule still showing zero active assignments, uncheck Allow this domain for the selected role. This initially changes only the local draft.",
+        "Enter Demo deny under Change reason and select Save policy version. Read the recorded notice, then reload the page and find the same Coordinator rule. It now reads Not eligible · v2 · 0 active assignments."
+      ],
+      "result": "The unused fictional Coordinator rule retains version 2 with both reasoned history entries. Its previous allowed value is retained in history. No staff assignment is revoked or created.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. Only a rule with zero active assignments is exercised here. Disabling a domain that still has active assignments requires a separate checked rejection and access-management workflow.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-professional",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Allow a separate Professional rule for the same fictional domain",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the same fictional domain in a new draft",
+        "Choose Professional and review its allowance",
+        "Save the separate role rule and compare retained states"
+      ],
+      "steps": [
+        "After the page reload, enter example.test under Exact email domain for the intended Company. The existing Coordinator rule is Not eligible at version 2; it is not the Professional rule.",
+        "Choose Professional under Eligible role. The selected role has New rule · version 0. Keep Allow this domain for the selected role checked and enter Demo professional under Change reason.",
+        "Select Save policy version and read the recorded notice. Reload and find example.test · professional. Check Eligible for explicit grants · v1 · 0 active assignments and its single history entry. The Coordinator rule remains Not eligible at version 2."
+      ],
+      "result": "The company retains two separate role-specific rules for example.test: Professional allowed at version 1 and Coordinator not eligible at version 2. Saving one role does not overwrite the other.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. Professional eligibility does not create a staff grant, qualification, prescription authority or clinical access. Actual user selection and explicit grants are separate workflows.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-staff-domains-independence",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/34-company-staff-domain-eligibility.md",
+      "scope": "your existing company-wide administrator grant, targeting fictional example.test eligibility for separate Coordinator and Professional grants",
+      "application": "Clinic",
+      "route": "/admin/company-staff-domains",
+      "feature": "Read separate Coordinator and Professional domain rules without saving",
+      "area": "Company administration: staff-domain eligibility",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Load the saved Coordinator rule",
+        "Inspect its retained allowance and version",
+        "Load the Professional rule and compare its state"
+      ],
+      "steps": [
+        "Find example.test · coordinator and select its Edit this rule button. Check Exact email domain and Eligible role so you know which saved rule is loaded.",
+        "Read the unchecked Allow this domain for the selected role and Rule v2 · 0 active assignments. Loading the saved rule does not submit a policy change.",
+        "Select Edit this rule on example.test · professional. Its editor loads Professional with the allowance checked and Rule v1 · 0 active assignments. Do not select Save policy version during this comparison."
+      ],
+      "result": "The same fictional domain retains separate role rules: Coordinator not eligible at version 2 and Professional eligible at version 1. Reading or loading them leaves all three saved history entries and command receipts unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA) and one company-wide grant. The domain example.test is fictional. Eligibility is separate from authentication-provider configuration, user creation and explicit staff or clinical grants. Use each card’s Edit this rule button to load its saved allowance. Merely choosing another role is not a save, and this read-only example does not exercise an access grant or an uncertain command.",
+      "ui_labels": [
+        "Company staff domains",
+        "Company",
+        "Exact email domain",
+        "Eligible role",
+        "Coordinator",
+        "Professional",
+        "Allow this domain for the selected role",
+        "Change reason",
+        "Save policy version",
+        "Reload policy",
+        "Edit this rule",
+        "Current company rules",
+        "New rule · version 0",
+        "Rule v1 · 0 active assignments",
+        "Rule v2 · 0 active assignments",
+        "Eligible for explicit grants",
+        "Not eligible"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"
