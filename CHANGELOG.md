@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator branch access
+
+- Added nine Company administrator tasks and 51 reviewed native captures for directory reads, unsent grant/revocation reviews, accepted selection discard, a two-brand grant, selective revocation, reactivation, retained history and settled revalidation.
+- The exact actor has one active company-wide administrator grant, native password/authenticator verification and no clinical qualification. Two fictional active brands, the target identity and its existing Alpha Coordinator relationship are operator setup. Other visible directory brands remain unselected.
+- Three explicitly reviewed and confirmed native commands have complete stored command documents and receipts matching sent fields. The native verified-receipt notice and fresh current-account directory reads match each outcome, retained after full reload. Historical receipts alone do not establish current authority; raw identifiers and direct response bodies are not pictured or inspected.
+- The initial command grants Alpha and Beta, revocation removes Alpha while retaining Beta, and a new Alpha grant reactivates the retained assignment. Four history events remain: two grants, one revocation and one reactivation. The underlying Coordinator grant stays unchanged. History markers are retained record identifiers, not an assumed sequential task counter.
+- Unsent review cancellation retains selected checkboxes. Accepting the checked native reload-discard prompt clears them without recording access; the dialog itself is not pictured. Cancelled revocation, directory reload and settled revalidation create no new access commands. Session activity and read-audit entries are classified separately.
+- Other staff, identities, policies/resources/configuration and clinical/financial snapshots stay unchanged. Target sign-in/configuration editing, other eligibility boundaries, archived brands, denied/changed-account requests, conflicts, unknown outcomes, command replay and older-history pagination remain separate scenarios.
+- One raw directory candidate maps to the read task. The expanded 1,622-path plan has 833 checked decks, 3,387 reviewed captures and 789 pending Clinic candidates; consolidations preserve 412 source entries across 313 checked tasks. These tasks do not establish exhaustive branch-administrator coverage.
+- All 833 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 824 retain content. Nine complete HTML/PDF flows pass browser checks. All 54 LibreOffice slide previews have visual review: 20 exactly match already reviewed pixels and the remaining 34 are reviewed individually. The mobile gallery and all 29 distinct new native pixel groups are reviewed; all 51 original hashes/privacy sidecars match. The 3,387-image gallery passes target, search/filter, keyboard and mobile checks.
+- Control and verified-result illustrations are aligned with the final steps. Known shared-format limits remain: small secondary text, enlarged soft controls, tight long headings, awkward summary grammar and a reused heading image on summary slides. Full-size originals remain available; no central renderer correction is claimed.
+- Added Persona Guide 38 and updated README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Wiki front doors are updated in commit `54391182e9e5a9a93d47bab0b32aed69559889f6`.
+
 ## 1 December 2026: Case manager care-gap summary
 
 - Added ten read-only Case manager guides and 76 reviewed native captures: empty and reported cohorts, held counts, small/complementary withholding, repeated episodes for one client, closed exclusion, refresh and scoped navigation.

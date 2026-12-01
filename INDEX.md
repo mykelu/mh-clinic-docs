@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Branch Access Route
+- `/admin/branch-administrators` — Reviewed brand-scoped grants, selective revocation, reactivation, unsent review/discard, history and revalidation ([Company Administrator Branch Access](personas/38-company-administrator-branch-access.md)). A historical receipt alone does not establish current authority.
+
 ### Case Manager Care-Gap Summary Route
 - `/case-manager/episodes/care-gap` — Selected assigned-brand active episode matrix, cohort withholding, reported counts, refresh and return navigation ([Case Manager Care-Gap Summary](personas/37-case-manager-care-gap-summary.md)). Withheld is not zero; these examples do not perform clinical care or episode changes.
 

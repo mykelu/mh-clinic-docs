@@ -6535,6 +6535,25 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator source candidate maps to the native Grant operational case-management access to existing brand staff task. Seven distinct tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Two fictional brands and a verified active brand Coordinator staff grant are operator fixtures, not native brand/staff creation. Reads check unassigned and empty rosters with full reload and explicit reselection. Switching brands clears the unsent target/reason without a confirmation or save. Five spaces trigger the native inline trimmed-reason error without an assignment submission. Three direct native grant/revoke/restore commands have matched sent fields, reasoned recorded revisions and canonical command digests, source-client verified-receipt notices, fresh current-account reads and full reloads. These append-only assignment events retain a digest, not a complete command-JSON ledger. Native status is current Assigned/Revoked; no expanded revision history is pictured. Underlying staff grants, other brands/assignments, identities, resources/policies and clinical/financial snapshots remain unchanged. Appointment/note/version/financial-case/payment/operational-episode tables remain empty. Target sign-in, operational episodes and clinical-note access are not demonstrated. Inactive staff, other validation boundaries, access rejections, conflicts and unknown-command replay remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6a27130bfde78e108d71",
+          "route": "/admin/branch-administrators",
+          "feature": "Branch administrator access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/branch-administrators",
+        "feature": "Read a known staff member’s unassigned branch-administrator brands",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator source review maps to the checked native directory-read task. Nine distinct tasks use an existing company-wide administrator grant, native password/MFA and no clinical qualification. Two brands, accounts and the target’s underlying Coordinator grant are operator fixtures. Unsent selection/review cancellation makes no access change and retains checkboxes; accepted native reload-discard clears them without a command. Three reviewed native commands grant Alpha and Beta, revoke Alpha while preserving Beta, then reactivate Alpha. Complete stored commands and receipts match sent fields and current directory reads, with full reloads. Four retained staff-access events record two grants, one revocation and one reactivation. History fences are retained history identifiers, not an assumed sequential task counter. Historical receipts alone do not prove current authority. Other staff roles, identities, policies/resources and clinical/financial snapshots remain unchanged. Read auditing and signed-in activity are classified separately. Target workspace/configuration editing, archived brands, access denial, conflicts, unknown outcomes and command replay are not exercised."
     }
   ]
 }

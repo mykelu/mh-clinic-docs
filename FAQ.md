@@ -1025,6 +1025,10 @@ No. The [checked Case manager examples](personas/36-case-manager-operational-epi
 
 No. The [checked care-gap summary examples](personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Displayed numbers count active operational episodes that passed the distinct-client privacy gate. Held episodes are included; Closed episodes are excluded. Refresh and brand navigation read existing data without saving an episode. These are synthetic operational examples, not clinical recommendations or completed care.
 
+## Does cancelling a branch-administrator review clear the selected brands?
+
+No. The [checked branch-access tasks](personas/38-company-administrator-branch-access.md) show that **Cancel unsent review** closes the review and retains the checkboxes without recording a grant. Accepting the separate native reload-discard confirmation clears them. Reviewed grants and revocations require explicit confirmation; check the current directory as well as the historical receipt.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

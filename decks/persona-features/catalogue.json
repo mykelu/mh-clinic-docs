@@ -44535,6 +44535,456 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Read a known staff member’s unassigned branch-administrator brands",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open branch administrator access",
+        "Find the fictional colleague",
+        "Check the unselected brands after reload"
+      ],
+      "steps": [
+        "Open Branch administrator access with your existing Company administrator account and verified multi-factor authentication. The fictional colleague and two active brands are preconfigured operator setup.",
+        "Find Synthetic branch colleague under Grant branch administrator access. Read Branch administrator brands for Demo branch Alpha and Demo branch Beta. An unchecked brand is a possible next selection, not an existing grant.",
+        "With neither brand selected, Review branch administrator grant is disabled. Reload and check that both choices remain unselected. No access change is submitted."
+      ],
+      "result": "The verified staff colleague has no branch-administrator assignment in the two example brands. Reading the directory and reloading create no grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. The target already has a separate active Coordinator grant in Alpha. This example does not create the account, underlying staff relationship or domain eligibility, and does not test the target’s own workspace.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Cancel an unsent branch-administrator grant review while retaining selections",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the two intended brands",
+        "Open the unsent grant review",
+        "Cancel the review and check the choices"
+      ],
+      "steps": [
+        "Under Synthetic branch colleague select Demo branch Alpha and Demo branch Beta. Check the account and brand names before opening a review.",
+        "Select Review branch administrator grant. The Review branch administrator grant heading and Confirm reviewed branch administrator change identify the review step. Opening this review alone does not record a grant.",
+        "Select Cancel unsent review. The review closes and the two brand checkboxes remain selected. These are unsent choices: current access remains unchanged."
+      ],
+      "result": "Cancelling the review creates no access command or history event. It retains both checkbox choices so you can reconsider them.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. Cancel unsent review does not clear the selected brands. The separate reload-and-discard task shows how to clear them. Raw account and command identifiers in the review are not pictured.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-discard",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Discard unsent branch-administrator brand selections by reloading",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start with unsent selected brands",
+        "Reload and accept the native discard prompt",
+        "Check the cleared brand choices"
+      ],
+      "steps": [
+        "Start with Alpha and Beta still selected after cancelling the unsent grant review. The colleague has no recorded branch-administrator grant in either brand.",
+        "Select Reload current branch administrator access. The native confirmation asks to discard unsent branch administrator selections and reload current access. Accept it. The confirmation choice is checked but its dialog is not pictured.",
+        "Check that the two brand checkboxes are now clear. The current directory still has no branch-administrator assignment for this colleague in either example brand."
+      ],
+      "result": "Reloading with the discard confirmation clears the unsent selections without creating a command or history event.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. This is the accepted discard path, not dismissal of the dialog, a pending-command retry, or revocation of existing access.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-grant",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Confirm branch-administrator access for two fictional brands",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select Alpha and Beta for the known colleague",
+        "Review and explicitly confirm the grant",
+        "Check current access and reload"
+      ],
+      "steps": [
+        "Under Synthetic branch colleague select Demo branch Alpha and Demo branch Beta, then select Review branch administrator grant. The account and active brands are existing operator fixtures.",
+        "Review the intended grant. Select Confirm reviewed branch administrator change only when the account, two brands and reviewed history match your intention.",
+        "Read the notice that the command receipt is verified and the current directory matches its outcome. Check that Branch administrator brand access lists Alpha and Beta. Acknowledge the readback, then reload and check both brands again."
+      ],
+      "result": "One reviewed grant command records two brand assignments. Its complete stored command and receipt match the sent fields, and fresh directory reads and full reload retain both brands.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. This does not create Company administrator authority, clinical-note access or a case-management designation for the target. The recipient workspace and configuration editing are not exercised in this task.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-revoke-cancel",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Cancel a reviewed branch-administrator revocation without changing access",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the Alpha revocation review",
+        "Read the unsent revoke review",
+        "Cancel and check both current brands"
+      ],
+      "steps": [
+        "In the colleague’s current Branch administrator brand access select Review revocation for Demo branch Alpha. Beta is a separate current assignment.",
+        "Read Review branch administrator revoke. This is an unsent review, not an already recorded revocation.",
+        "Select Cancel unsent review. Check that the current access still lists both Alpha and Beta. No new command or history event is recorded."
+      ],
+      "result": "Cancelling the Alpha revocation review retains the colleague’s existing assignments in both brands.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. The later revoke task explicitly confirms a new command. Cancelling this review does not undo the earlier two-brand grant.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-revoke",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Revoke one branch-administrator brand while retaining another",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Review the Alpha assignment to revoke",
+        "Explicitly confirm the selected revocation",
+        "Check that Beta remains after reload"
+      ],
+      "steps": [
+        "In Synthetic branch colleague’s current access select Review revocation for Demo branch Alpha. Confirm which brand this one-brand action concerns.",
+        "Read Review branch administrator revoke, then select Confirm reviewed branch administrator change for Alpha.",
+        "Read the verified-receipt/current-directory notice. Check that Branch administrator brand access now lists Beta alone. Acknowledge the readback, reload and check that Beta remains."
+      ],
+      "result": "The reviewed command revokes Alpha and retains Beta. The stored command and receipt, fresh current access and full reload match the one-brand outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. Revocation retains history and the underlying Coordinator grant. It is not account deletion, company-wide revocation, deletion of configuration, or proof that another target session was exercised.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-restore",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Reactivate a revoked branch-administrator brand without duplicating retained access",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the revoked Alpha brand",
+        "Review and confirm the new grant",
+        "Check both brands and retained history"
+      ],
+      "steps": [
+        "Under Grant branch administrator access find Synthetic branch colleague. Select Alpha. Beta is already assigned and its checked checkbox is disabled; it is not an additional selected grant.",
+        "Select Review branch administrator grant, then Confirm reviewed branch administrator change after reviewing Alpha. This is a new intentional command after the earlier revocation.",
+        "Read the verified-receipt/current-directory notice and check that Alpha and Beta are listed. Acknowledge the readback, reload and check both again. Recent history retains the earlier grant and revocation plus the reactivation."
+      ],
+      "result": "A new one-brand grant reactivates the retained Alpha assignment. Beta remains active, and no duplicate Beta history event is added.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. This is reactivation after revocation, not replay of the original two-brand command. History contains four events: two grants, one revocation and one reactivation.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-history",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Read retained branch-administrator grant, revocation and reactivation history",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open recent access history",
+        "Read the latest reactivation and earlier revocation",
+        "Distinguish history from current authority"
+      ],
+      "steps": [
+        "After the checked grant, selective revocation and restoration, expand Recent branch administrator access history. Find the four entries for Synthetic branch colleague.",
+        "Read Branch administrator role reactivated, the earlier Branch administrator role revoked and the two original Branch administrator role granted entries. The illustrations show event labels; private account details are not pictured.",
+        "Use the current Branch administrator brand access list to check present assignments. A past grant or a historical receipt alone does not prove current authority."
+      ],
+      "result": "Four retained events record the two-brand grant, Alpha revocation and Alpha reactivation. Current access separately retains both brands.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. The example does not test older-history pagination, archived-brand revocation, former staff, conflicts, unknown outcomes or command replay.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-branch-access-revalidate",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/38-company-administrator-branch-access.md",
+      "scope": "your existing Company administrator authority and the known colleague in two preconfigured fictional brands",
+      "application": "Clinic",
+      "route": "/admin/branch-administrators",
+      "feature": "Revalidate the original administrator and reload current branch access",
+      "area": "Administration: reviewed branch-administrator access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose account revalidation",
+        "Read the current-directory revalidation notice",
+        "Reload and check the retained two-brand access"
+      ],
+      "steps": [
+        "From the settled directory select Revalidate original signed-in account. Use the same original Company administrator account with its verified session.",
+        "Read The original signed-in administrator and current directory were revalidated. This is a directory check, not a new access grant or another authentication enrollment.",
+        "Check Alpha and Beta in the colleague’s current access. Reload the page and check both brands again. No additional access command or history event is created."
+      ],
+      "result": "The original administrator and current directory are revalidated; full reload retains the existing two-brand access without another access write.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use your existing Company administrator account with verified multi-factor authentication (MFA). The fictional colleague, underlying Coordinator staff relationship and two active brands are operator setup. Review selections alone do not change access. This settled-state example does not exercise changed identities, lost access, unknown-command recovery, rejected requests or the target’s own workspace.",
+      "ui_labels": [
+        "Branch administrator access",
+        "Branch administrator brands",
+        "Grant branch administrator access",
+        "Review branch administrator grant",
+        "Confirm reviewed branch administrator change",
+        "Cancel unsent review",
+        "Branch administrator brand access",
+        "Review revocation",
+        "Review branch administrator revoke",
+        "Reload current branch administrator access",
+        "Acknowledge readback and review another change",
+        "Revalidate original signed-in account",
+        "Recent branch administrator access history",
+        "Branch administrator role granted",
+        "Branch administrator role revoked",
+        "Branch administrator role reactivated"
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

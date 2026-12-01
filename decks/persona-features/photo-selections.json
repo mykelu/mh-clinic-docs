@@ -98348,5 +98348,1330 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "519d9890909dea9048df8339e2be06767c2a315e4b605ac0adf476e58a29b22a",
+    "alt": "Branch administrator access is the Company administrator directory for reviewed brand-scoped assignments.",
+    "guide_features": [
+      "Read a known staff member’s unassigned branch-administrator brands",
+      "Cancel an unsent branch-administrator grant review while retaining selections",
+      "Discard unsent branch-administrator brand selections by reloading",
+      "Confirm branch-administrator access for two fictional brands",
+      "Cancel a reviewed branch-administrator revocation without changing access",
+      "Revoke one branch-administrator brand while retaining another",
+      "Reactivate a revoked branch-administrator brand without duplicating retained access",
+      "Read retained branch-administrator grant, revocation and reactivation history",
+      "Revalidate the original administrator and reload current branch access"
+    ],
+    "guide_steps": {
+      "Read a known staff member’s unassigned branch-administrator brands": 0,
+      "Cancel an unsent branch-administrator grant review while retaining selections": 0,
+      "Discard unsent branch-administrator brand selections by reloading": 0,
+      "Confirm branch-administrator access for two fictional brands": 0,
+      "Cancel a reviewed branch-administrator revocation without changing access": 0,
+      "Revoke one branch-administrator brand while retaining another": 0,
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0,
+      "Read retained branch-administrator grant, revocation and reactivation history": 0,
+      "Revalidate the original administrator and reload current branch access": 0
+    },
+    "guide_phases": {
+      "Read a known staff member’s unassigned branch-administrator brands": [
+        "entry"
+      ],
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "entry"
+      ],
+      "Discard unsent branch-administrator brand selections by reloading": [
+        "entry"
+      ],
+      "Confirm branch-administrator access for two fictional brands": [
+        "entry"
+      ],
+      "Cancel a reviewed branch-administrator revocation without changing access": [
+        "entry"
+      ],
+      "Revoke one branch-administrator brand while retaining another": [
+        "entry"
+      ],
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "entry"
+      ],
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "entry"
+      ],
+      "Revalidate the original administrator and reload current branch access": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-read-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "caf00a6d7409c26015628cf7a4a0fc81e524650ba9f4da8ac60cfea6b53482ec",
+    "alt": "Synthetic branch colleague is the existing fictional staff target before any branch-administrator grant.",
+    "guide_features": [
+      "Read a known staff member’s unassigned branch-administrator brands"
+    ],
+    "guide_steps": {
+      "Read a known staff member’s unassigned branch-administrator brands": 1
+    },
+    "guide_phases": {
+      "Read a known staff member’s unassigned branch-administrator brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-read-unchecked-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2988dabe126864bc3b7dc0592f2e9185edd3ce2816d46f18f24576aa19cacfb5",
+    "alt": "The native brand choices are initially unchecked for the known fictional colleague.",
+    "guide_features": [
+      "Read a known staff member’s unassigned branch-administrator brands"
+    ],
+    "guide_steps": {
+      "Read a known staff member’s unassigned branch-administrator brands": 2
+    },
+    "guide_phases": {
+      "Read a known staff member’s unassigned branch-administrator brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-read-disabled-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dfc1735ccd93a798d7ce0234bf8039dee8a93b384ef9f58bff113bf724bca5df",
+    "alt": "Review branch administrator grant is disabled before a brand is selected.",
+    "guide_features": [
+      "Read a known staff member’s unassigned branch-administrator brands"
+    ],
+    "guide_steps": {
+      "Read a known staff member’s unassigned branch-administrator brands": 3
+    },
+    "guide_phases": {
+      "Read a known staff member’s unassigned branch-administrator brands": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-read-reloaded-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2988dabe126864bc3b7dc0592f2e9185edd3ce2816d46f18f24576aa19cacfb5",
+    "alt": "Reload retains the unselected brand choices without a recorded branch-administrator grant.",
+    "guide_features": [
+      "Read a known staff member’s unassigned branch-administrator brands"
+    ],
+    "guide_steps": {
+      "Read a known staff member’s unassigned branch-administrator brands": 0
+    },
+    "guide_phases": {
+      "Read a known staff member’s unassigned branch-administrator brands": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83702c0bc3f869220d501e30693f406f654a56e886d440402b245c3369fb1768",
+    "alt": "Alpha and Beta are selected as unsent choices before the grant review.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 1
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-review-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "80a78760b9bf804cd528c44bbabe9ba25ee8045ed3686a9ade50ca46c1aa56c5",
+    "alt": "Review branch administrator grant opens a local review without submitting an access command.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "717165a4091b353c5905a1894d55f73744ad2d8b52daba66b8cfa8a9751ce92b",
+    "alt": "The unsent review is explicitly labeled Review branch administrator grant; private identifiers are outside this close-up.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 2
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-confirm-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6083bb2d9e268d232132d8966103a7ab832140bbbe93f2e5a3d7115d76ab628",
+    "alt": "Confirm reviewed branch administrator change is the separate submission control and is not selected in the unsent example.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-cancel-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f3df31ce8a8eb48ba4556610533b6f48422d2fb00607c7c2be5ab8d4610ebe9c",
+    "alt": "Cancel unsent review closes the review without recording access.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 3
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-draft-retained-selections-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "833704f19cca56f36fec20cc37a789f9af31e7c4269c17515c2a39d7932b4083",
+    "alt": "Both brand choices remain selected after the unsent review is cancelled; they are not recorded assignments.",
+    "guide_features": [
+      "Cancel an unsent branch-administrator grant review while retaining selections"
+    ],
+    "guide_steps": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent branch-administrator grant review while retaining selections": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-discard-selected-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "833704f19cca56f36fec20cc37a789f9af31e7c4269c17515c2a39d7932b4083",
+    "alt": "The two unsent brand selections remain before accepting the native reload discard prompt.",
+    "guide_features": [
+      "Discard unsent branch-administrator brand selections by reloading"
+    ],
+    "guide_steps": {
+      "Discard unsent branch-administrator brand selections by reloading": 1
+    },
+    "guide_phases": {
+      "Discard unsent branch-administrator brand selections by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-discard-reload-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "63b7567f61cfb11911bc1186c7c86f9934833ea96b1fb2fcb7834c16f5564ec0",
+    "alt": "Reload current branch administrator access starts the native discard confirmation for the unsent selections.",
+    "guide_features": [
+      "Discard unsent branch-administrator brand selections by reloading"
+    ],
+    "guide_steps": {
+      "Discard unsent branch-administrator brand selections by reloading": 2
+    },
+    "guide_phases": {
+      "Discard unsent branch-administrator brand selections by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-discard-cleared-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2988dabe126864bc3b7dc0592f2e9185edd3ce2816d46f18f24576aa19cacfb5",
+    "alt": "After accepting the checked native discard prompt, the brand choices are cleared; the dialog itself is not pictured.",
+    "guide_features": [
+      "Discard unsent branch-administrator brand selections by reloading"
+    ],
+    "guide_steps": {
+      "Discard unsent branch-administrator brand selections by reloading": 3
+    },
+    "guide_phases": {
+      "Discard unsent branch-administrator brand selections by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-discard-disabled-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dfc1735ccd93a798d7ce0234bf8039dee8a93b384ef9f58bff113bf724bca5df",
+    "alt": "The grant review button is disabled again after reload clears the unsent brand selections.",
+    "guide_features": [
+      "Discard unsent branch-administrator brand selections by reloading"
+    ],
+    "guide_steps": {
+      "Discard unsent branch-administrator brand selections by reloading": 0
+    },
+    "guide_phases": {
+      "Discard unsent branch-administrator brand selections by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83702c0bc3f869220d501e30693f406f654a56e886d440402b245c3369fb1768",
+    "alt": "Alpha and Beta are selected for the first two-brand grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 1
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-review-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "80a78760b9bf804cd528c44bbabe9ba25ee8045ed3686a9ade50ca46c1aa56c5",
+    "alt": "Review branch administrator grant opens the review for Alpha and Beta.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 0
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "717165a4091b353c5905a1894d55f73744ad2d8b52daba66b8cfa8a9751ce92b",
+    "alt": "Review branch administrator grant identifies the unsent two-brand grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 0
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-confirm-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6083bb2d9e268d232132d8966103a7ab832140bbbe93f2e5a3d7115d76ab628",
+    "alt": "Confirm reviewed branch administrator change submits the reviewed Alpha and Beta grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 2
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66b38f25e6cf6fc481861a670836fcd92a50084220e587db076d476119fb3b4c",
+    "alt": "The native notice verifies the command receipt and confirms that the current directory matches its outcome after the first two-brand grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 3
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-current-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05839f30e00dda4278263e818919b8a975a4e9ec27cf312d3d781efc3878ed8b",
+    "alt": "The current brand-access list shows Alpha and Beta after the first two-brand grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 0
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-acknowledge-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05ee900ef2c28c0ff673dd3f43841954c6b2dec9cc794159d3d65ae57057dc82",
+    "alt": "Acknowledge readback and review another change returns the settled recorded command to the idle directory.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 0
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-grant-reloaded-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d32899a96c960421d84b19a94719df0cbc35367e422b9432d577324bdbbd5a22",
+    "alt": "Full-page reload retains Alpha and Beta after the first two-brand grant.",
+    "guide_features": [
+      "Confirm branch-administrator access for two fictional brands"
+    ],
+    "guide_steps": {
+      "Confirm branch-administrator access for two fictional brands": 0
+    },
+    "guide_phases": {
+      "Confirm branch-administrator access for two fictional brands": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-cancel-review-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d4e99a3f033e7d655ab4d89af5fdb2378b2e67243c7456043c38a4b55ee1344d",
+    "alt": "Review revocation is the Alpha-specific entry from the colleague’s current access.",
+    "guide_features": [
+      "Cancel a reviewed branch-administrator revocation without changing access"
+    ],
+    "guide_steps": {
+      "Cancel a reviewed branch-administrator revocation without changing access": 1
+    },
+    "guide_phases": {
+      "Cancel a reviewed branch-administrator revocation without changing access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-cancel-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "34e71deffa38d09b3084ebc37cbb9af4683cc133b61699a5f9a329e2e61dc736",
+    "alt": "Review branch administrator revoke identifies the unsent Alpha revocation review.",
+    "guide_features": [
+      "Cancel a reviewed branch-administrator revocation without changing access"
+    ],
+    "guide_steps": {
+      "Cancel a reviewed branch-administrator revocation without changing access": 2
+    },
+    "guide_phases": {
+      "Cancel a reviewed branch-administrator revocation without changing access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-cancel-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f3df31ce8a8eb48ba4556610533b6f48422d2fb00607c7c2be5ab8d4610ebe9c",
+    "alt": "Cancel unsent review leaves the existing Alpha assignment unchanged.",
+    "guide_features": [
+      "Cancel a reviewed branch-administrator revocation without changing access"
+    ],
+    "guide_steps": {
+      "Cancel a reviewed branch-administrator revocation without changing access": 3
+    },
+    "guide_phases": {
+      "Cancel a reviewed branch-administrator revocation without changing access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-cancel-retained-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d32899a96c960421d84b19a94719df0cbc35367e422b9432d577324bdbbd5a22",
+    "alt": "Current branch-administrator access retains Alpha and Beta after cancelling the Alpha revocation review.",
+    "guide_features": [
+      "Cancel a reviewed branch-administrator revocation without changing access"
+    ],
+    "guide_steps": {
+      "Cancel a reviewed branch-administrator revocation without changing access": 0
+    },
+    "guide_phases": {
+      "Cancel a reviewed branch-administrator revocation without changing access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "34e71deffa38d09b3084ebc37cbb9af4683cc133b61699a5f9a329e2e61dc736",
+    "alt": "Review branch administrator revoke is the review for the new selective Alpha revocation command.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 1
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-confirm-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6083bb2d9e268d232132d8966103a7ab832140bbbe93f2e5a3d7115d76ab628",
+    "alt": "Confirm reviewed branch administrator change explicitly submits the reviewed Alpha revocation.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 2
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66b38f25e6cf6fc481861a670836fcd92a50084220e587db076d476119fb3b4c",
+    "alt": "The native notice verifies the command receipt and confirms that the current directory matches its outcome after the selective Alpha revocation.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 3
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-current-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c0f8a396ad7c3822b5a9df1b846d4b1a6286617e96a8b2e7497c2d5c128ad9a7",
+    "alt": "The current brand-access list shows Beta alone after the selective Alpha revocation.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 0
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-acknowledge-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05ee900ef2c28c0ff673dd3f43841954c6b2dec9cc794159d3d65ae57057dc82",
+    "alt": "Acknowledge readback and review another change returns the settled recorded command to the idle directory.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 0
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revoke-reloaded-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "005c8b084cbc5eb2f52cb8c45b7115fa75c74b7fac85a47f6acb462d08140f99",
+    "alt": "Full-page reload retains Beta alone after the selective Alpha revocation.",
+    "guide_features": [
+      "Revoke one branch-administrator brand while retaining another"
+    ],
+    "guide_steps": {
+      "Revoke one branch-administrator brand while retaining another": 0
+    },
+    "guide_phases": {
+      "Revoke one branch-administrator brand while retaining another": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "414a16abeba01c1ce45185750f63bc5f763e808b9ad89ad4a9e88307a8aad3f1",
+    "alt": "Alpha is selected for reactivation while Beta remains checked, disabled and already assigned.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 1
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-review-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73897d12abf42e68c58ba3c0f91d05739971ca0f1fe9c8fb6b20e2438d42c94b",
+    "alt": "Review branch administrator grant opens the review for Alpha only; Beta is already assigned.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-review-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "717165a4091b353c5905a1894d55f73744ad2d8b52daba66b8cfa8a9751ce92b",
+    "alt": "Review branch administrator grant identifies the unsent Alpha reactivation review.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-confirm-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6083bb2d9e268d232132d8966103a7ab832140bbbe93f2e5a3d7115d76ab628",
+    "alt": "Confirm reviewed branch administrator change submits the reviewed new Alpha grant after revocation.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 2
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66b38f25e6cf6fc481861a670836fcd92a50084220e587db076d476119fb3b4c",
+    "alt": "The native notice verifies the command receipt and confirms that the current directory matches its outcome after the new Alpha reactivation.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access",
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 3,
+      "Read retained branch-administrator grant, revocation and reactivation history": 3
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "action"
+      ],
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-current-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05839f30e00dda4278263e818919b8a975a4e9ec27cf312d3d781efc3878ed8b",
+    "alt": "The current brand-access list shows Alpha and Beta after the new Alpha reactivation.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-acknowledge-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "05ee900ef2c28c0ff673dd3f43841954c6b2dec9cc794159d3d65ae57057dc82",
+    "alt": "Acknowledge readback and review another change returns the settled recorded command to the idle directory.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-restore-reloaded-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d32899a96c960421d84b19a94719df0cbc35367e422b9432d577324bdbbd5a22",
+    "alt": "Full-page reload retains Alpha and Beta after the new Alpha reactivation.",
+    "guide_features": [
+      "Reactivate a revoked branch-administrator brand without duplicating retained access"
+    ],
+    "guide_steps": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": 0
+    },
+    "guide_phases": {
+      "Reactivate a revoked branch-administrator brand without duplicating retained access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-history-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "56932fb1004a7291b24decf4777c8aa63f1fadf6bc7a8a9642eed6d682a62621",
+    "alt": "Recent branch administrator access history is the native expandable history control.",
+    "guide_features": [
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Read retained branch-administrator grant, revocation and reactivation history": 1
+    },
+    "guide_phases": {
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-history-entry-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f090e5506da78dc92d4c6af863439bae1312c4f3688d4f77e310526bdddf3ee6",
+    "alt": "The latest target history label reads Branch administrator role reactivated for the restored Alpha assignment.",
+    "guide_features": [
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Read retained branch-administrator grant, revocation and reactivation history": 2
+    },
+    "guide_phases": {
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-history-entry-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8993b2e4b67ab7760e1fd102eb1bb8c414361ab24e62dbd81fb33b9ad6ab35ca",
+    "alt": "The retained earlier target event reads Branch administrator role revoked.",
+    "guide_features": [
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Read retained branch-administrator grant, revocation and reactivation history": 0
+    },
+    "guide_phases": {
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-history-entry-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5aae397e97183b65cb1c38dfc1fd66802d8c829b9fceed5f3fab90b85a7c9f44",
+    "alt": "An original target history entry reads Branch administrator role granted.",
+    "guide_features": [
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Read retained branch-administrator grant, revocation and reactivation history": 0
+    },
+    "guide_phases": {
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-history-entry-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5aae397e97183b65cb1c38dfc1fd66802d8c829b9fceed5f3fab90b85a7c9f44",
+    "alt": "The second original target history entry also reads Branch administrator role granted; the initial command granted two brands.",
+    "guide_features": [
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Read retained branch-administrator grant, revocation and reactivation history": 0
+    },
+    "guide_phases": {
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revalidate-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "04ffa614456f8902b12d849ed7c18c40787569d435b9aa6004272cade914bd25",
+    "alt": "Revalidate original signed-in account starts the settled-state account and directory check.",
+    "guide_features": [
+      "Revalidate the original administrator and reload current branch access"
+    ],
+    "guide_steps": {
+      "Revalidate the original administrator and reload current branch access": 1
+    },
+    "guide_phases": {
+      "Revalidate the original administrator and reload current branch access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revalidate-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14b882c3acee9261b9bd69f3ec9e73fa438b300a37edd2cca447163d3a607f03",
+    "alt": "The native notice says the original signed-in administrator and current directory were revalidated.",
+    "guide_features": [
+      "Revalidate the original administrator and reload current branch access"
+    ],
+    "guide_steps": {
+      "Revalidate the original administrator and reload current branch access": 2
+    },
+    "guide_phases": {
+      "Revalidate the original administrator and reload current branch access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revalidate-current-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e55fb1ef8d32b2015e899598e94e22922b1fec34ab90645b6c965ba6bcaff250",
+    "alt": "The colleague’s current branch-administrator access lists Alpha and Beta after the settled revalidation.",
+    "guide_features": [
+      "Revalidate the original administrator and reload current branch access",
+      "Read retained branch-administrator grant, revocation and reactivation history"
+    ],
+    "guide_steps": {
+      "Revalidate the original administrator and reload current branch access": 0,
+      "Read retained branch-administrator grant, revocation and reactivation history": 0
+    },
+    "guide_phases": {
+      "Revalidate the original administrator and reload current branch access": [
+        "detail"
+      ],
+      "Read retained branch-administrator grant, revocation and reactivation history": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revalidate-reload-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b98cebd96fd2b3a84b92917270716b65426bec22680db7c41022f5fe077cd8bf",
+    "alt": "Reload current branch administrator access performs a fresh directory read without a new access change.",
+    "guide_features": [
+      "Revalidate the original administrator and reload current branch access"
+    ],
+    "guide_steps": {
+      "Revalidate the original administrator and reload current branch access": 3
+    },
+    "guide_phases": {
+      "Revalidate the original administrator and reload current branch access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-branch-access-revalidate-reloaded-brands-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/branch-administrators",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d32899a96c960421d84b19a94719df0cbc35367e422b9432d577324bdbbd5a22",
+    "alt": "Full-page reload retains Alpha and Beta after settled account revalidation.",
+    "guide_features": [
+      "Revalidate the original administrator and reload current branch access"
+    ],
+    "guide_steps": {
+      "Revalidate the original administrator and reload current branch access": 0
+    },
+    "guide_phases": {
+      "Revalidate the original administrator and reload current branch access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
