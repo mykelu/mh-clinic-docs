@@ -17,7 +17,7 @@
       "category": "Repeated-image preview",
       "status": "Open root cause · Engineering",
       "priority": "High",
-      "observed": "Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established.",
+      "observed": "Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established. In Counselor deck 981, an initial converted raster omitted the Clinical history image on slide 2. The editable deck and both PDFs contain the image. A second raster renderer showed it.",
       "impact": "A technically valid presentation relationship does not establish a visible result.",
       "suggested_next_action": "Test repeated identical pixels as well as repeated paths, and verify all result slides after a shared fix. Preserve the difference between an illustration and actual after-state evidence.",
       "evidence": "CHANGELOG.md"
@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 755 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 753 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -457,7 +457,7 @@
       "category": "Intake follow-up inventory lists an action under Clinical history",
       "status": "Observed · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer.",
+      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history.",
       "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
       "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
       "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
@@ -467,7 +467,7 @@
       "category": "Inserting follow-up leaves the appointment draft unsaved",
       "status": "Observed · Design decision requested",
       "priority": "Medium",
-      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved.",
+      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording.",
       "impact": "A Coach can complete the insertion and leave before storing the draft.",
       "suggested_next_action": "Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.",
       "evidence": "assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png"
@@ -508,7 +508,7 @@
       "status": "Open QA investigation · Engineering",
       "priority": "Medium",
       "observed": "Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.",
-      "impact": "The full four-source sequence lacks one uninterrupted browser check. The individual source guides use checks from separate exercises.",
+      "impact": "The Coach sequence still lacks one uninterrupted browser check. The Counselor sequence completed in one run with temporary browser storage held in memory.",
       "suggested_next_action": "Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.",
       "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
     },
@@ -527,10 +527,20 @@
       "category": "Full page reload stalls after a confirmed synthetic save",
       "status": "Open QA investigation · Engineering",
       "priority": "Medium",
-      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending.",
+      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open.",
       "impact": "The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.",
       "suggested_next_action": "Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.",
       "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+    },
+    {
+      "id": "F-054",
+      "category": "Preliminary sign-in capture interrupts Counselor QA",
+      "status": "Observed · Capture harness follow-up",
+      "priority": "Low",
+      "observed": "Two synthetic runs stopped during preliminary staff setup after producing a mobile sign-in capture. A focused run omitted the two preliminary sign-in images, passed native sign-in and MFA, then recorded a browser crash at the assigned appointment. Two later runs passed with temporary browser storage held in memory.",
+      "impact": "A capture-stage failure can delay documentation of the Counselor workflow. The two incomplete runs do not establish a sign-in defect in ordinary use.",
+      "suggested_next_action": "Collect the exact screenshot or browser error in a dedicated QA capture run. Keep sign-in evidence separate from intake flow captures.",
+      "evidence": "personas/57-counselor-intake-followup.md#9-scope-of-the-evidence"
     }
   ]
 }

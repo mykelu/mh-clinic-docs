@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **971 / 1,726 checked task paths (56.3%)**, 4,231 reviewed images and 755 pending Clinic candidates. Use the [971-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **979 / 1,732 checked task paths (56.5%)**, 4,260 reviewed images and 753 pending Clinic candidates. Use the [979-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -71,6 +71,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-051](#f-051) | Intermittent note workspace stalls in GCP captures | Open QA investigation · Engineering | Medium |
 | [F-052](#f-052) | Sticky save bar overlaps early close-up captures | Observed · Capture and design review | Low |
 | [F-053](#f-053) | Full page reload stalls after a confirmed synthetic save | Open QA investigation · Engineering | Medium |
+| [F-054](#f-054) | Preliminary sign-in capture interrupts Counselor QA | Observed · Capture harness follow-up | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -90,7 +91,7 @@ Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-
 
 **Repeated-image preview** — Open root cause · Engineering. Suggested priority: High.
 
-Observed: Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established.
+Observed: Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established. In Counselor deck 981, an initial converted raster omitted the Clinical history image on slide 2. The editable deck and both PDFs contain the image. A second raster renderer showed it.
 
 Reader or process impact: A technically valid presentation relationship does not establish a visible result.
 
@@ -294,7 +295,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 755 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 753 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -618,7 +619,7 @@ Suggested next action. Use singular and plural status text for the staged count.
 
 **Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
 
-Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer.
+Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history.
 
 Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
 
@@ -630,7 +631,7 @@ Suggested next action. Keep the inventory route-specific. Consider clearer instr
 
 **Inserting follow-up leaves the appointment draft unsaved** · Observed · Design decision requested. Suggested priority Medium.
 
-Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved.
+Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording.
 
 Reader or process impact. A Coach can complete the insertion and leave before storing the draft.
 
@@ -680,7 +681,7 @@ Suggested next action. Capture opening and cancelling the desktop picker with a 
 
 Observed. Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.
 
-Reader or process impact. The full four-source sequence lacks one uninterrupted browser check. The individual source guides use checks from separate exercises.
+Reader or process impact. The Coach sequence still lacks one uninterrupted browser check. The Counselor sequence completed in one run with temporary browser storage held in memory.
 
 Suggested next action. Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.
 
@@ -702,13 +703,25 @@ Suggested next action. Check focused source and clear controls at the affected v
 
 **Full page reload stalls after a confirmed synthetic save** · Open QA investigation · Engineering. Suggested priority Medium.
 
-Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending.
+Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open.
 
 Reader or process impact. The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.
 
 Suggested next action. Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.
 
 [Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+
+### F-054
+
+**Preliminary sign-in capture interrupts Counselor QA** · Observed · Capture harness follow-up. Suggested priority Low.
+
+Observed. Two synthetic runs stopped during preliminary staff setup after producing a mobile sign-in capture. A focused run omitted the two preliminary sign-in images, passed native sign-in and MFA, then recorded a browser crash at the assigned appointment. Two later runs passed with temporary browser storage held in memory.
+
+Reader or process impact. A capture-stage failure can delay documentation of the Counselor workflow. The two incomplete runs do not establish a sign-in defect in ordinary use.
+
+Suggested next action. Collect the exact screenshot or browser error in a dedicated QA capture run. Keep sign-in evidence separate from intake flow captures.
+
+[Evidence](personas/57-counselor-intake-followup.md#9-scope-of-the-evidence).
 
 ## 4. Record findings during every remaining walkthrough
 

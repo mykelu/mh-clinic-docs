@@ -110,4 +110,4 @@ Earlier GCP capture runs stalled while opening or using the note editor. In one 
 
 ---
 
-← Previous: [Company Administrator Institutional Roster and Training Evidence](55-company-administrator-institutional-roster-training.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Institutional Roster and Training Evidence](55-company-administrator-institutional-roster-training.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Counselor Intake Follow-up in Session Notes](57-counselor-intake-followup.md) →

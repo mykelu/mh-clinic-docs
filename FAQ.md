@@ -1049,6 +1049,10 @@ The checked [Counselor and Coach examples](personas/46-counselor-coach-assessmen
 
 The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](personas/53-company-administrator-institutional-workplan-registers.md).
 
+## Where can a Counselor add intake follow-up?
+
+Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Counselor walkthroughs](personas/57-counselor-intake-followup.md).
+
 ## Where can a Coach add intake follow-up?
 
 Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** provides the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Coach walkthroughs](personas/56-coach-intake-followup.md).
@@ -1067,7 +1071,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 971 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 979 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
 
 ## Does Review plan save a membership or grant benefits?
 

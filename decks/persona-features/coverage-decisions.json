@@ -7174,6 +7174,44 @@
         "variant": "review"
       },
       "reason": "The generated inventory listed the action under Clinical history. Native Coach verification found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "66e736bddf594fab74bf",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Add a client report from intake follow-up to Subjective",
+        "variant": "action"
+      },
+      "reason": "The appointment action is checked with all four sources. This target shows the client report path, and the sibling task guides distinguish other sources, clearing and saving."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ccdcf0c61e6002da8ab",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find where to add intake follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The generated inventory listed the action under Clinical history. Native Counselor verification found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
     }
   ]
 }

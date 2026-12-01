@@ -121429,5 +121429,786 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-client-destination-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f2c906f4135c3745b73c6ee9029c177fc81c35012d27f4e17b39019cf548f17b",
+    "alt": "Destination hint identifies Subjective in the current appointment SOAP draft.",
+    "guide_features": [
+      "Add a client report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a client report from intake follow-up to Subjective": 0
+    },
+    "guide_phases": {
+      "Add a client report from intake follow-up to Subjective": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-third-destination-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f2c906f4135c3745b73c6ee9029c177fc81c35012d27f4e17b39019cf548f17b",
+    "alt": "Destination hint identifies Subjective in the current appointment SOAP draft.",
+    "guide_features": [
+      "Add a third-party report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a third-party report from intake follow-up to Subjective": 0
+    },
+    "guide_phases": {
+      "Add a third-party report from intake follow-up to Subjective": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-observe-destination-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6e379fce04deb907ac46deeb291e6043ec70f7bd5eee6451f6df6c130eb05fc0",
+    "alt": "Destination hint identifies Objective in the current appointment SOAP draft.",
+    "guide_features": [
+      "Add an observation from intake follow-up to Objective"
+    ],
+    "guide_steps": {
+      "Add an observation from intake follow-up to Objective": 0
+    },
+    "guide_phases": {
+      "Add an observation from intake follow-up to Objective": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-interpret-destination-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9596c4100f5c6aac61b383f0248a6497ef8ee952963b8ef8e44abed77f8d4258",
+    "alt": "Destination hint identifies Assessment in the current appointment SOAP draft.",
+    "guide_features": [
+      "Add an interpretation from intake follow-up to Assessment"
+    ],
+    "guide_steps": {
+      "Add an interpretation from intake follow-up to Assessment": 0
+    },
+    "guide_phases": {
+      "Add an interpretation from intake follow-up to Assessment": [
+        "detail",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-clear-result-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d4b0ac14e8d453c0287d643dd622a48b03f0b17d1bcbd3dd4e21bd633ec97ce",
+    "alt": "Clear confirmation says saved notes and client submissions were unchanged.",
+    "guide_features": [
+      "Clear an uninserted intake follow-up and keep the current draft"
+    ],
+    "guide_steps": {
+      "Clear an uninserted intake follow-up and keep the current draft": 0
+    },
+    "guide_phases": {
+      "Clear an uninserted intake follow-up and keep the current draft": [
+        "result",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-appointment-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "01ee142c88488d9900a75f562d1db3b04d1408111bd3cb3a70e7cc0d3ddbb849",
+    "alt": "Session notes page heading for the selected appointment.",
+    "guide_features": [
+      "Save an appointment draft after adding and reviewing intake follow-up",
+      "Reopen an appointment and check the saved intake follow-up"
+    ],
+    "guide_steps": {
+      "Save an appointment draft after adding and reviewing intake follow-up": 0,
+      "Reopen an appointment and check the saved intake follow-up": 2
+    },
+    "guide_phases": {
+      "Save an appointment draft after adding and reviewing intake follow-up": [
+        "detail",
+        "entry"
+      ],
+      "Reopen an appointment and check the saved intake follow-up": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-history-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "12bab504078808c8e8bc946c2da3c918bd84b4a1714050e4b96ab0211c587015",
+    "alt": "Clinical history page heading.",
+    "guide_features": [
+      "Find where to add intake follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Find where to add intake follow-up from Clinical history": 1
+    },
+    "guide_phases": {
+      "Find where to add intake follow-up from Clinical history": [
+        "form",
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-reopen-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "66a40d55af8c54f07ebe98232282e06b594a97c92231cb0940da3c1f9d31d37d",
+    "alt": "The reloaded appointment shows saved draft version 1 and no local changes.",
+    "guide_features": [
+      "Reopen an appointment and check the saved intake follow-up"
+    ],
+    "guide_steps": {
+      "Reopen an appointment and check the saved intake follow-up": 0
+    },
+    "guide_phases": {
+      "Reopen an appointment and check the saved intake follow-up": [
+        "result",
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-appointment-question-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "032e8a1895be67c41c47d23a6ed5209da10889e68b993ba4bf421ba50bc9fc1c",
+    "alt": "Use this question for follow-up button in the appointment intake reference.",
+    "guide_features": [
+      "Add a client report from intake follow-up to Subjective",
+      "Add a third-party report from intake follow-up to Subjective",
+      "Add an observation from intake follow-up to Objective",
+      "Add an interpretation from intake follow-up to Assessment"
+    ],
+    "guide_steps": {
+      "Add a client report from intake follow-up to Subjective": 1,
+      "Add a third-party report from intake follow-up to Subjective": 1,
+      "Add an observation from intake follow-up to Objective": 1,
+      "Add an interpretation from intake follow-up to Assessment": 1
+    },
+    "guide_phases": {
+      "Add a client report from intake follow-up to Subjective": [
+        "form"
+      ],
+      "Add a third-party report from intake follow-up to Subjective": [
+        "form"
+      ],
+      "Add an observation from intake follow-up to Objective": [
+        "form"
+      ],
+      "Add an interpretation from intake follow-up to Assessment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-clear-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a7d25390576388d9e177b5e3e21ffac06b93f67e574a908c87342a361ef1ac62",
+    "alt": "Save bar asks the Counselor to add the pending follow-up to SOAP or clear it before saving.",
+    "guide_features": [
+      "Clear an uninserted intake follow-up and keep the current draft"
+    ],
+    "guide_steps": {
+      "Clear an uninserted intake follow-up and keep the current draft": 1
+    },
+    "guide_phases": {
+      "Clear an uninserted intake follow-up and keep the current draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-clear-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "67b73ab38f137cd92ff0344516ba33aff129019f6d8006efb111a1ccff6714dc",
+    "alt": "Clear uninserted follow-up action.",
+    "guide_features": [
+      "Clear an uninserted intake follow-up and keep the current draft"
+    ],
+    "guide_steps": {
+      "Clear an uninserted intake follow-up and keep the current draft": 3
+    },
+    "guide_phases": {
+      "Clear an uninserted intake follow-up and keep the current draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-client-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da35323aa1592816492557f7a2ca16ce99b1c9b776d8aff1261dab5414d0d214",
+    "alt": "Information source picker shows Client reported during this session.",
+    "guide_features": [
+      "Add a client report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a client report from intake follow-up to Subjective": 2
+    },
+    "guide_phases": {
+      "Add a client report from intake follow-up to Subjective": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-client-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2533f4d7c525f0c66f8a3c86dd7c290624e699819335fb06445106d20012eb49",
+    "alt": "Review subjective draft appears after adding the follow-up to the local draft.",
+    "guide_features": [
+      "Add a client report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a client report from intake follow-up to Subjective": 0
+    },
+    "guide_phases": {
+      "Add a client report from intake follow-up to Subjective": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-third-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "334683d52096bd8f582d7a065b7086f391a4c2864fd0282363205acde405af95",
+    "alt": "Information source picker shows Third-party report.",
+    "guide_features": [
+      "Add a third-party report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a third-party report from intake follow-up to Subjective": 2
+    },
+    "guide_phases": {
+      "Add a third-party report from intake follow-up to Subjective": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-third-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2533f4d7c525f0c66f8a3c86dd7c290624e699819335fb06445106d20012eb49",
+    "alt": "Review subjective draft appears after adding the follow-up to the local draft.",
+    "guide_features": [
+      "Add a third-party report from intake follow-up to Subjective"
+    ],
+    "guide_steps": {
+      "Add a third-party report from intake follow-up to Subjective": 0
+    },
+    "guide_phases": {
+      "Add a third-party report from intake follow-up to Subjective": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-observe-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "42e918b94f372b380948e0a830ade4e60834f518f72e2a8f19abb0c010521e70",
+    "alt": "Information source picker shows Professional observation.",
+    "guide_features": [
+      "Add an observation from intake follow-up to Objective"
+    ],
+    "guide_steps": {
+      "Add an observation from intake follow-up to Objective": 2
+    },
+    "guide_phases": {
+      "Add an observation from intake follow-up to Objective": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-observe-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0f1f0992288faca543b8780432fdcbd5765a36957bb83eb6992e29851bc1e995",
+    "alt": "Review objective draft appears after adding the follow-up to the local draft.",
+    "guide_features": [
+      "Add an observation from intake follow-up to Objective"
+    ],
+    "guide_steps": {
+      "Add an observation from intake follow-up to Objective": 0
+    },
+    "guide_phases": {
+      "Add an observation from intake follow-up to Objective": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-interpret-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1dc87c1a01c0af3fcc124aca3db9c61a3681abefee69a066ed4e9953b65ca669",
+    "alt": "Information source picker shows Professional interpretation.",
+    "guide_features": [
+      "Add an interpretation from intake follow-up to Assessment"
+    ],
+    "guide_steps": {
+      "Add an interpretation from intake follow-up to Assessment": 2
+    },
+    "guide_phases": {
+      "Add an interpretation from intake follow-up to Assessment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-interpret-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c14e0d8a924b2eaa61e45ca9ad454bb64de76421af517dcfc2b3245018568cf",
+    "alt": "Review assessment draft appears after adding the follow-up to the local draft.",
+    "guide_features": [
+      "Add an interpretation from intake follow-up to Assessment",
+      "Save an appointment draft after adding and reviewing intake follow-up"
+    ],
+    "guide_steps": {
+      "Add an interpretation from intake follow-up to Assessment": 0,
+      "Save an appointment draft after adding and reviewing intake follow-up": 1
+    },
+    "guide_phases": {
+      "Add an interpretation from intake follow-up to Assessment": [
+        "result"
+      ],
+      "Save an appointment draft after adding and reviewing intake follow-up": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-save-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c69e24bb95568d97d25c7f3fa937cc7b5f389a384fa58296022aeac422dc404b",
+    "alt": "Save current draft in the appointment note workspace.",
+    "guide_features": [
+      "Save an appointment draft after adding and reviewing intake follow-up"
+    ],
+    "guide_steps": {
+      "Save an appointment draft after adding and reviewing intake follow-up": 2
+    },
+    "guide_phases": {
+      "Save an appointment draft after adding and reviewing intake follow-up": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-save-result-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d7f9983c5d35caaa3d6099cf07a2722cc14d0ec79c59b6552b15aee073f56c07",
+    "alt": "Saved confirmation in the appointment note workspace.",
+    "guide_features": [
+      "Save an appointment draft after adding and reviewing intake follow-up",
+      "Reopen an appointment and check the saved intake follow-up"
+    ],
+    "guide_steps": {
+      "Save an appointment draft after adding and reviewing intake follow-up": 3,
+      "Reopen an appointment and check the saved intake follow-up": 1
+    },
+    "guide_phases": {
+      "Save an appointment draft after adding and reviewing intake follow-up": [
+        "action"
+      ],
+      "Reopen an appointment and check the saved intake follow-up": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-save-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "110f7421ec934709e4b13894c90abd346bcb0a762350803c8a38b57aac192488",
+    "alt": "Version 1: Draft in the appointment note workspace.",
+    "guide_features": [
+      "Save an appointment draft after adding and reviewing intake follow-up"
+    ],
+    "guide_steps": {
+      "Save an appointment draft after adding and reviewing intake follow-up": 0
+    },
+    "guide_phases": {
+      "Save an appointment draft after adding and reviewing intake follow-up": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-history-intake-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7379819a954f65673cdd3517cb739996acb493b1e266f51aa1b88effb7272f92",
+    "alt": "Intake jump link in Clinical history.",
+    "guide_features": [
+      "Find where to add intake follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Find where to add intake follow-up from Clinical history": 0
+    },
+    "guide_phases": {
+      "Find where to add intake follow-up from Clinical history": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-history-read-only-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cc2134123ca40b35f8f2e05d4ebb19be6cdef0edeab6bfb04b4b89b0344c0c76",
+    "alt": "Client intake history says the records are read-only and previous answers are preserved.",
+    "guide_features": [
+      "Find where to add intake follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Find where to add intake follow-up from Clinical history": 2
+    },
+    "guide_phases": {
+      "Find where to add intake follow-up from Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-composer-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a72fe5dc92071af1019d63bd3e5cd7410083c8cbc8eccdbea42efadc000c9f1a",
+    "alt": "Professional intake follow-up heading in Session notes.",
+    "guide_features": [
+      "Find where to add intake follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Find where to add intake follow-up from Clinical history": 0
+    },
+    "guide_phases": {
+      "Find where to add intake follow-up from Clinical history": [
+        "result"
+      ]
+    },
+    "layout": "compact",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ]
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-clear-add-disabled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0916610d96c74823716a63454f676c1818cd5d9ff4f2d71789890a5af92d9b28",
+    "alt": "Add follow-up to SOAP draft is disabled while the information source is absent.",
+    "guide_features": [
+      "Clear an uninserted intake follow-up and keep the current draft"
+    ],
+    "guide_steps": {
+      "Clear an uninserted intake follow-up and keep the current draft": 2
+    },
+    "guide_phases": {
+      "Clear an uninserted intake follow-up and keep the current draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-insert-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "96bcedc614084fedef52db355017b2a977657cf52c7a26959c30b5fcd03df801",
+    "alt": "Add follow-up to SOAP draft is ready after a source and follow-up wording are entered.",
+    "guide_features": [
+      "Add a client report from intake follow-up to Subjective",
+      "Add a third-party report from intake follow-up to Subjective",
+      "Add an observation from intake follow-up to Objective",
+      "Add an interpretation from intake follow-up to Assessment"
+    ],
+    "guide_steps": {
+      "Add a client report from intake follow-up to Subjective": 3,
+      "Add a third-party report from intake follow-up to Subjective": 3,
+      "Add an observation from intake follow-up to Objective": 3,
+      "Add an interpretation from intake follow-up to Assessment": 3
+    },
+    "guide_phases": {
+      "Add a client report from intake follow-up to Subjective": [
+        "action"
+      ],
+      "Add a third-party report from intake follow-up to Subjective": [
+        "action"
+      ],
+      "Add an observation from intake follow-up to Objective": [
+        "action"
+      ],
+      "Add an interpretation from intake follow-up to Assessment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-reopen-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "635b042960d57fe823585682ae66de6f110423c0fdcf4ccb854d7ad7fe017136",
+    "alt": "Version 1: Draft is visible after a full page reload.",
+    "guide_features": [
+      "Reopen an appointment and check the saved intake follow-up"
+    ],
+    "guide_steps": {
+      "Reopen an appointment and check the saved intake follow-up": 3
+    },
+    "guide_phases": {
+      "Reopen an appointment and check the saved intake follow-up": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-intake-followup-history-notes-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9735d9a92e9c2da156bd8f86287b8507285a6440be7ef6e45eee159a166165d9",
+    "alt": "Session notes jump link inside Clinical history.",
+    "guide_features": [
+      "Find where to add intake follow-up from Clinical history"
+    ],
+    "guide_steps": {
+      "Find where to add intake follow-up from Clinical history": 3
+    },
+    "guide_phases": {
+      "Find where to add intake follow-up from Clinical history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
   }
 ]

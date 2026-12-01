@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Counselor intake follow-up
+
+- Added eight task guides and 29 reviewed captures. The synthetic GCP exercise checked four source choices, clearing unsaved follow-up, saving and reopening an appointment draft and the boundary of read-only intake in **Clinical history**.
+- Mapped two Counselor source entries. The library covers 979 of 1,732 planned paths, with 4,260 reviewed captures and 753 pending Clinic candidates.
+- A separate read after saving found all four sourced follow-ups and the earlier SOAP text. A second run verified the same draft wording and version after a full browser reload. The original intake submission stayed unchanged.
+- The findings register has 54 entries and links to 979 observations. This update records early capture interruptions and adds Counselor evidence for the Clinical history, save and reload findings.
+- GCP checked all 979 guides in four formats, the 971 earlier guides for stable content, all 4,260 image hashes, the eight new browser guides and the mobile screenshot gallery.
+- Reviewed 48 LibreOffice slide previews. The first preview of deck 981 slide 2 omitted the Clinical history image. The editable PowerPoint and both PDFs contain the image, and an alternate renderer displayed it. Some initial previews omit persona labels, captions or individual characters, and tight control crops can appear enlarged. Visual checks in Microsoft PowerPoint remain open. See [Export rendering](PROCESS_FINDINGS.md#f-001), [Repeated-image preview](PROCESS_FINDINGS.md#f-002) and [Enlarged controls](PROCESS_FINDINGS.md#f-004).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/5c3eae8c274274c9458be02d52514043ad726f7e).
+
 ## 1 December 2026: Coach intake follow-up
 
 - Added seven task guides and 31 reviewed captures. The synthetic GCP exercise checked four source choices, clearing unsaved follow-up, saving an appointment draft and the boundary of read-only intake in **Clinical history**.
