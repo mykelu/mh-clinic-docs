@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1337 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1339 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -18719,6 +18719,34 @@
       "walkthrough_steps": "For the tested Full intake, publishing with no question selected showed Select at least one intake question before publishing. | Choose at least one question required for the intended intake. | Review the reason and PUBLISH confirmation. Choose Publish intake version and check Published version.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1340-company-administrator-select-a-question-before-publishing-an-intake-version.md"
+    },
+    {
+      "key": "r21-reportable-privacy-1341",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Read a reportable R21 reintegration result",
+      "variant": "review",
+      "observation_type": "Verified institutional report outcome",
+      "recorded_context_and_limits": "Use an authorized institutional brand and a completed Manila year. This example uses a fictional cohort.",
+      "checked_expected_result": "For this synthetic brand and year, the unspecified Reintegration Status row showed a reported count of six. The result returned after reload and a fresh report run.",
+      "walkthrough_steps": "In Institutional workplan, select R21 workplace accommodation & RTW summary. | Select an eligible brand and enter the completed Manila year. | Select Load report and find Reintegration Status.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1341-company-administrator-read-a-reportable-r21-reintegration-result.md"
+    },
+    {
+      "key": "r21-reportable-privacy-1342",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Read suppressed hardship milestones in a reportable R21 result",
+      "variant": "review",
+      "observation_type": "Verified institutional report outcome",
+      "recorded_context_and_limits": "Use an authorized institutional brand and a completed Manila year. This example uses a fictional cohort.",
+      "checked_expected_result": "The checked result showed four hardship milestones with Suppressed count cells, alongside a reportable reintegration row.",
+      "walkthrough_steps": "In Institutional workplan, select R21 workplace accommodation & RTW summary. | Choose the eligible brand and completed Manila year, then select Load report. | Find Hardship Assignment Milestones. Read the privacy status and the count cells for each milestone.",
+      "persona_guide": "manuals/06-reporting-and-analytics-guide.md",
+      "deck": "decks/persona-features/1342-company-administrator-read-suppressed-hardship-milestones-in-a-reportable-r21-result.md"
     }
   ]
 }

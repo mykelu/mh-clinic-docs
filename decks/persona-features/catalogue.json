@@ -66651,6 +66651,78 @@
         "Returning client check-in",
         "Teen intake"
       ]
+    },
+    {
+      "key": "r21-reportable-privacy-1341",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Read a reportable R21 reintegration result",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the R21 report",
+        "Set the report scope",
+        "Load the reintegration result"
+      ],
+      "steps": [
+        "In Institutional workplan, select R21 workplace accommodation & RTW summary.",
+        "Select an eligible brand and enter the completed Manila year.",
+        "Select Load report and find Reintegration Status."
+      ],
+      "result": "For this synthetic brand and year, the unspecified Reintegration Status row showed a reported count of six. The result returned after reload and a fresh report run.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized institutional brand and a completed Manila year. This example uses a fictional cohort.",
+      "ui_labels": [
+        "R21 workplace accommodation & RTW summary",
+        "Load report",
+        "Reintegration Status",
+        "Hardship Assignment Milestones",
+        "Completed Manila year",
+        "Suppressed"
+      ]
+    },
+    {
+      "key": "r21-reportable-privacy-1342",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Read suppressed hardship milestones in a reportable R21 result",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the R21 report",
+        "Set the report scope",
+        "Inspect the hardship table"
+      ],
+      "steps": [
+        "In Institutional workplan, select R21 workplace accommodation & RTW summary.",
+        "Choose the eligible brand and completed Manila year, then select Load report.",
+        "Find Hardship Assignment Milestones. Read the privacy status and the count cells for each milestone."
+      ],
+      "result": "The checked result showed four hardship milestones with Suppressed count cells, alongside a reportable reintegration row.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized institutional brand and a completed Manila year. This example uses a fictional cohort.",
+      "ui_labels": [
+        "R21 workplace accommodation & RTW summary",
+        "Load report",
+        "Reintegration Status",
+        "Hardship Assignment Milestones",
+        "Completed Manila year",
+        "Suppressed"
+      ]
     }
   ],
   "revised": "2 December 2026"

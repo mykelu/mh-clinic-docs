@@ -170073,5 +170073,310 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4e873e63ab62572d85deea275d5bc2003f39919ac2ce2a0e3d8b2d05b6914f73",
+    "alt": "R21 workplace accommodation & RTW summary",
+    "guide_features": [
+      "Read a reportable R21 reintegration result",
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 1,
+      "Read suppressed hardship milestones in a reportable R21 result": 1
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "entry"
+      ],
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3ec816d4654694f7a8c0c7f0b10571ef4a4fd8335937fbe63e541206837c831",
+    "alt": "R21 workplace accommodation & return-to-work summary",
+    "guide_features": [
+      "Read a reportable R21 reintegration result",
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 0,
+      "Read suppressed hardship milestones in a reportable R21 result": 0
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "detail"
+      ],
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-brand-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a85879d9582c13c3ff4e76b5ff921f2e670cfa9dd4396c40797253652f57da5c",
+    "alt": "Synthetic institutional reporting brand",
+    "guide_features": [
+      "Read a reportable R21 reintegration result",
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 0,
+      "Read suppressed hardship milestones in a reportable R21 result": 0
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "detail"
+      ],
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-period-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a265a896230d49db0bfd2dc82049786fb5b36031b64f13d6d17d16ac46796f63",
+    "alt": "Completed Manila year",
+    "guide_features": [
+      "Read a reportable R21 reintegration result",
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 2,
+      "Read suppressed hardship milestones in a reportable R21 result": 2
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "form"
+      ],
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bb445d957fd9f0fa8a3a3280a1dfb81f18f8cae2eaefa4dd33e64462df454939",
+    "alt": "Load report",
+    "guide_features": [
+      "Read a reportable R21 reintegration result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 3
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-context-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "830a9fc1de71ebc3c127bea6e559d63e9c47a1df024381b2631adb73101f67a1",
+    "alt": "Report context: Synthetic institutional reporting brand · 2025",
+    "guide_features": [
+      "Read a reportable R21 reintegration result",
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 0,
+      "Read suppressed hardship milestones in a reportable R21 result": 0
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "detail"
+      ],
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "84e97dbdc33e42f1102d9ff9c8e65fb4922b81658a6e1897a1e962ba39e8bb3e",
+    "alt": "Reintegration Status",
+    "guide_features": [
+      "Read a reportable R21 reintegration result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 0
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ec1f99d94d032a89932a514918739a7ff5691aa6ac514ba8e5022463b75a8e7",
+    "alt": "Reintegration row with unspecified status and a reported synthetic count of six",
+    "guide_features": [
+      "Read a reportable R21 reintegration result"
+    ],
+    "guide_steps": {
+      "Read a reportable R21 reintegration result": 0
+    },
+    "guide_phases": {
+      "Read a reportable R21 reintegration result": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-milestones-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8479567d4d35423286b2925d28b6f5d55adac81ad309ebba7388e3c6525c192c",
+    "alt": "Hardship Assignment Milestones",
+    "guide_features": [
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read suppressed hardship milestones in a reportable R21 result": 3
+    },
+    "guide_phases": {
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-milestone-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-workplan/rtw",
+    "guide_routes": [
+      "/admin/ihc-workplan/rtw"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "077349953d9a57ca75c9d82c272d615c76892f5beb1382d9c415cfa7e1a468a8",
+    "alt": "Four hardship milestone rows with suppressed counts",
+    "guide_features": [
+      "Read suppressed hardship milestones in a reportable R21 result"
+    ],
+    "guide_steps": {
+      "Read suppressed hardship milestones in a reportable R21 result": 0
+    },
+    "guide_phases": {
+      "Read suppressed hardship milestones in a reportable R21 result": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

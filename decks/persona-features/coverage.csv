@@ -1336,6 +1336,8 @@ id,persona_name,application,area,feature,route,variant,screenshot_status,missing
 "MHD-DCK-1338","Company administrator","Clinic","Administration and configuration","Save a draft for Teen intake","/admin/workflows","action","screenshots-complete","","true"
 "MHD-DCK-1339","Company administrator","Clinic","Administration and configuration","Publish Teen intake","/admin/workflows","action","screenshots-complete","","true"
 "MHD-DCK-1340","Company administrator","Clinic","Administration and configuration","Select a question before publishing an intake version","/admin/workflows","action","screenshots-complete","","true"
+"MHD-DCK-1341","Company administrator","Clinic","Reports and oversight","Read a reportable R21 reintegration result","/admin/ihc-workplan/rtw","review","screenshots-complete","","true"
+"MHD-DCK-1342","Company administrator","Clinic","Reports and oversight","Read suppressed hardship milestones in a reportable R21 result","/admin/ihc-workplan/rtw","review","screenshots-complete","","true"
 "","Company administrator","Clinic","Administration and configuration","Publish brand setup — Brand launch wizard","/admin/brands/new-wizard","action","capture-pending","entry; form; result","false"
 "","Company administrator","Clinic","Administration and configuration","Review company oversight grants","/admin/company-oversight","review","capture-pending","entry","false"
 "","Company administrator","Clinic","Administration and configuration","Download encrypted trust pack — Compliance exports","/admin/compliance-exports","action","capture-pending","entry; form; result","false"

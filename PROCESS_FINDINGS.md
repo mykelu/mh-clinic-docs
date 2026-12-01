@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,337 / 1,840 checked task paths (72.7%)**, 5,869 reviewed images and 503 pending Clinic candidates. Use the [1,337-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,339 / 1,842 checked task paths (72.7%)**, 5,879 reviewed images and 503 pending Clinic candidates. Use the [1,339-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -143,6 +143,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-121](#f-121) | Care pathways has different review steps for rules and intake versions | Observed · Solutions and Design | Medium |
 | [F-122](#f-122) | Missing intake publication confirmation also calls out the title and reason | Observed · Solutions and Design | Low |
 | [F-123](#f-123) | Full intake can publish with a single name question | Observed · Clinical Solutions and Design | Medium |
+| [F-124](#f-124) | R21 labels make partial milestone suppression hard to read | Observed · Design and Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -1414,7 +1415,7 @@ Observed. After a successful R21 query for an eligible synthetic brand, the page
 
 Reader or process impact. A reader comparing the result with a guide for a reportable cohort may look for tables that the privacy rule hides.
 
-Suggested next action. Keep the privacy notice walkthrough beside the general report guide and add the reportable-cohort walkthrough when synthetic evidence is available.
+Suggested next action. Keep the small-cohort notice and the checked reportable-cohort examples together in the reporting manual.
 
 [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports).
 
@@ -1621,6 +1622,18 @@ Reader or process impact. The Full intake label may suggest particular required 
 Suggested next action. Confirm whether the named Full intake type should require a minimum set of questions or show the selected question count at publication.
 
 [No-question message](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-empty-questions-2026-12-02.png) · [Selected name question](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-corrected-question-2026-12-02.png) · [Retained Full intake version](assets/screenshots/short-guides/company-admin-care-pathways-intake-variants-full-retained-published-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery).
+
+### F-124
+
+**R21 labels make partial milestone suppression hard to read** · Observed · Design and Solutions. Suggested priority Medium.
+
+Observed. The checked R21 report displayed a reportable reintegration row. Its hardship milestone table showed raw identifiers such as pre_travel_briefing and adjacent values suppressed and Suppressed in the status and count columns.
+
+Reader or process impact. Readers may have trouble identifying the milestone or seeing why one table contains a count while the other table masks its counts.
+
+Suggested next action. Use readable milestone labels, separate the status and count columns visually, and add a short privacy explanation next to the suppressed table.
+
+[Reportable reintegration row](assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-reloaded-2026-12-02.png) · [Suppressed milestone table](assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-milestone-result-2026-12-02.png) · [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results).
 
 ## 4. Record findings during every remaining walkthrough
 

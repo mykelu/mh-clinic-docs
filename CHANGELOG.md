@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: R21 reportable and suppressed results
+
+- Added two guides and ten reviewed captures for reportable reintegration and suppressed hardship milestones.
+- Coverage is 1,339 of 1,842 checked paths, with 503 pending.
+
 ## 2 December 2026: Other intake types and question recovery
 
 - Added seven guides and 18 reviewed captures for the three remaining intake types and missing-question recovery.

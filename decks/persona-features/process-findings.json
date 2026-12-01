@@ -1059,7 +1059,7 @@
       "priority": "Low",
       "observed": "After a successful R21 query for an eligible synthetic brand, the page said categories and counts were unavailable to protect small cohorts. Both result tables were absent after each run.",
       "impact": "A reader comparing the result with a guide for a reportable cohort may look for tables that the privacy rule hides.",
-      "suggested_next_action": "Keep the privacy notice walkthrough beside the general report guide and add the reportable-cohort walkthrough when synthetic evidence is available.",
+      "suggested_next_action": "Keep the small-cohort notice and the checked reportable-cohort examples together in the reporting manual.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
     },
     {
@@ -1231,6 +1231,16 @@
       "impact": "The Full intake label may suggest particular required sections even when the published form contains a single question.",
       "suggested_next_action": "Confirm whether the named Full intake type should require a minimum set of questions or show the selected question count at publication.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-other-intake-types-and-question-recovery"
+    },
+    {
+      "id": "F-124",
+      "category": "R21 labels make partial milestone suppression hard to read",
+      "status": "Observed · Design and Solutions",
+      "priority": "Medium",
+      "observed": "The checked R21 report displayed a reportable reintegration row. Its hardship milestone table showed raw identifiers such as pre_travel_briefing and adjacent values suppressed and Suppressed in the status and count columns.",
+      "impact": "Readers may have trouble identifying the milestone or seeing why one table contains a count while the other table masks its counts.",
+      "suggested_next_action": "Use readable milestone labels, separate the status and count columns visually, and add a short privacy explanation next to the suppressed table.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-r21-reportable-and-suppressed-results"
     }
   ]
 }

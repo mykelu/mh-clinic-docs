@@ -100,6 +100,15 @@ These Company administrator guides use an eligible synthetic institutional brand
 
 The R15 matrix used a technical privacy label, and the R19 navigation and page wording differed. The completed year label and value ran together in the tested annual forms. [R21 year control](../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-period-2026-12-02.png). The R16 and R17 details showed suppressed totals, and the R21 result replaced both tables with a small-cohort notice. The R16 and R17 column labels also ran together, as recorded in [F-101](../PROCESS_FINDINGS.md#f-101). [R15 privacy wording](../assets/screenshots/short-guides/company-admin-institutional-reports-r15-result-2026-12-02.png) · [R16 column spacing](../assets/screenshots/short-guides/company-admin-institutional-reports-r16-headers-2026-12-02.png) · [R17 column spacing](../assets/screenshots/short-guides/company-admin-institutional-reports-r17-headers-2026-12-02.png) · [R19 menu](../assets/screenshots/short-guides/company-admin-institutional-reports-r19-menu-2026-12-02.png) · [R19 heading](../assets/screenshots/short-guides/company-admin-institutional-reports-r19-heading-2026-12-02.png) · [R21 privacy notice](../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-result-2026-12-02.png).
 
+### Checked R21 reportable and suppressed results
+
+The R21 example for a reportable synthetic cohort showed a reintegration count and suppressed all four hardship milestone counts. The separate small-cohort walkthrough shows the report-level notice.
+
+- [Read a reportable R21 reintegration result](../decks/persona-features/1341-company-administrator-read-a-reportable-r21-reintegration-result.md)
+- [Read suppressed hardship milestones in a reportable R21 result](../decks/persona-features/1342-company-administrator-read-suppressed-hardship-milestones-in-a-reportable-r21-result.md)
+
+[Reintegration result](../assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-reloaded-2026-12-02.png) · [Hardship milestone result](../assets/screenshots/short-guides/company-admin-r21-reportable-in-house-r21-milestone-result-2026-12-02.png).
+
 ### Checked Report Studio downloads
 
 After opening a saved appointment recipe, select Preview report before choosing a download. The synthetic GCP replay confirmed all four browser downloads and matched each file with the same previewed month and appointment statuses. Each format kept the withheld count cells blank.
