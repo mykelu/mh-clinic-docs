@@ -216,6 +216,8 @@ Seven Company administrator case-management assignment guides check unassigned/e
 
 Twelve Case manager operational episode guides cover empty reads, search, unsent/invalid reasons, four tier openings, hold/reopen/close changes and queue filtering/refresh. Existing staff access and a separate case-management assignment are required; the examples are not clinical recommendations or completed follow-up care.
 
+Ten Case manager care-gap summary guides cover eligible reported counts, withheld small and complementary cohorts, repeated-client episodes, closed exclusion, refresh and scoped navigation. All examples are read-only synthetic fixtures. Withheld for privacy is not zero, and reported values count active episodes rather than unique clients.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -277,6 +279,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [34 · Company Administrator Staff-Domain Eligibility](personas/34-company-staff-domain-eligibility.md)
 - [35 · Company Administrator Case-Management Assignments](personas/35-company-case-management-assignments.md)
 - [36 · Case Manager Operational Episodes](personas/36-case-manager-operational-episodes.md)
+- [37 · Case Manager Care-Gap Summary](personas/37-case-manager-care-gap-summary.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

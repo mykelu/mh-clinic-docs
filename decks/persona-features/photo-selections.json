@@ -95789,5 +95789,2564 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0c210819021def36f42b38b076d9d1ade36ff8b58838ccd64d51b2933ceaf28",
+    "alt": "Care-gap summary is the native Case manager aggregate workspace.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "entry"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "entry"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "entry"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "entry"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "entry"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "entry"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "entry"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "entry"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "entry"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-entry-episode-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "29ac94886ae23ec3690ed2b6f7d343ed3a9b9cd61d55dfc84c9b7b780c73a46a",
+    "alt": "Case episodes is the native assigned-brand operational queue used to enter the care-gap summary.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-entry-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a0e0e67997525575f037ac30e0b3ac89f1031b1063daeba2fdce4391b7e4d1c",
+    "alt": "The assigned Demo A empty caseload brand is selected before opening its summary.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-entry-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "The known empty fictional episode fixture has no recorded episodes in its named queue.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-entry-summary-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c62769e77cc053ee95e02c8c2436eaa8e899fed4ccd4b50e7f525718442e7d5",
+    "alt": "Care-gap summary opens the active aggregate for the selected assigned brand.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 1
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-privacy-note-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "74657e1307c8a91f8e42d837fd3bb561b0e5bf361f832e7d6897714f4183de0e",
+    "alt": "The native note says counts show active episodes, a follow-up state is withheld when a populated tier has fewer than five distinct clients, and empty cells also show Withheld for privacy.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 2,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 2,
+      "Read complementary-tier suppression while a separate held state remains reported": 2,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 3,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "form"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "form"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "form"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "action"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-caption-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d440e132412e0c2998cf9f2b733e24ff4c6f2d4889c0b1179aa1a40390e88375",
+    "alt": "The native caption identifies Case episodes by tier and follow-up state.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-headers-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b4e7ce5573286f066f33e1a7749eaa71daf67555edfe073594921443407b23c4",
+    "alt": "The fixed matrix has Acuity tier, Upcoming, Due now, Overdue and On hold headings, without a Closed column.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 2,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 2,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 3,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "form"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "form"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "action"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-refresh-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e59d9d446177f93c84c72463db5dd57ab3d98fd5ec25754804bfcadf62afdcce",
+    "alt": "Refresh summary reloads a scoped read rather than saving an operational episode.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-back-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5b67a5dc6ba1cb8602491bf6fb265c092764349ba784206ac35dcf1ba6eb3ab8",
+    "alt": "The native return link points back to Case episodes with the selected brand retained.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-common-clock-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "38e8fcceabc58d77cc47d87e12902172f79a233df024cd9e7af06784ace224c7",
+    "alt": "The report shows its actual observed date and minute in Manila time.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Read a withheld small cohort without inferring its client count",
+      "Read complementary-tier suppression while a separate held state remains reported",
+      "Distinguish repeated episodes from distinct clients in the privacy gate",
+      "Read closed episode fixtures separately from the active care-gap summary",
+      "Refresh a care-gap summary and check its observed time without an episode save",
+      "Apply an assigned-brand selection before interpreting a care-gap report",
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0,
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0,
+      "Read a withheld small cohort without inferring its client count": 0,
+      "Read complementary-tier suppression while a separate held state remains reported": 0,
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0,
+      "Read closed episode fixtures separately from the active care-gap summary": 0,
+      "Refresh a care-gap summary and check its observed time without an episode save": 0,
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0,
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ],
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ],
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ],
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ],
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ],
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ],
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ],
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a0e0e67997525575f037ac30e0b3ac89f1031b1063daeba2fdce4391b7e4d1c",
+    "alt": "The native Brand form identifies Demo A empty caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "639eed7af3e3f47e99442468213574d29715b89c0ad5c1adb8225ca05e9ea548",
+    "alt": "The native scope sentence identifies Demo A empty caseload for the active episode summary.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 3
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73bcd5bb7113e3267df21f0cfbc694043ae685149716e6fda1b519f4cd155e03",
+    "alt": "The complete fixed sixteen-cell matrix for Demo A empty caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo A empty caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The native Tier 2 row for Demo A empty caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "65a78dbc6a14ddc7c93c38752ee6c6fa117dc90650f7ba03166ed8d30f74cdae",
+    "alt": "The native Tier 3 row for Demo A empty caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-empty-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo A empty caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero"
+    ],
+    "guide_steps": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": 0
+    },
+    "guide_phases": {
+      "Read an empty fictional care-gap summary without interpreting withheld cells as zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a11c115303020d941a11ff43e2ae5c35a2ce4af06c76cdfc1aebbab787f408d",
+    "alt": "The native Brand form identifies Demo B reported caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 1,
+      "Read a reported On hold count in the active care-gap projection": 0
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "form"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9e2acabd7fee4056cf408fcc9ddd90ea27146fbad2eb25d90f2f86d0368e5166",
+    "alt": "The native scope sentence identifies Demo B reported caseload for the active episode summary.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection",
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 1,
+      "Refresh a care-gap summary and check its observed time without an episode save": 1
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "form"
+      ],
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c377dcdad1eb51bd6d1ca9bc229bb11242d1e360cfc93dd35dec47bc2bbe84b8",
+    "alt": "The complete fixed sixteen-cell matrix for Demo B reported caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "result"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo B reported caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f00e881db8bd0c0cf84f10393f8fba2c895a687608a36689985a8d9b4428fead",
+    "alt": "The native Tier 2 row for Demo B reported caseload reads Upcoming: 5; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 3,
+      "Read a reported On hold count in the active care-gap projection": 0
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "action"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea5a77239d723959ae24f98bcf8afe41bcae4a9380b691b55288e8dfbbbe3259",
+    "alt": "The native Tier 3 row for Demo B reported caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: 5.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 3
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-reported-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo B reported caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a reported Upcoming episode count that meets the cohort minimum",
+      "Read a reported On hold count in the active care-gap projection"
+    ],
+    "guide_steps": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": 0,
+      "Read a reported On hold count in the active care-gap projection": 0
+    },
+    "guide_phases": {
+      "Read a reported Upcoming episode count that meets the cohort minimum": [
+        "detail"
+      ],
+      "Read a reported On hold count in the active care-gap projection": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4939b1189975ea2c173b42b1f672e13e1b0379e2e1c693bd9371fadc7f561924",
+    "alt": "The native Brand form identifies Demo C small caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 1
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a21efb3d8e22ec89ebc52720bc3685a32260591d051d368d3526249db228432e",
+    "alt": "The native scope sentence identifies Demo C small caseload for the active episode summary.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 0
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73bcd5bb7113e3267df21f0cfbc694043ae685149716e6fda1b519f4cd155e03",
+    "alt": "The complete fixed sixteen-cell matrix for Demo C small caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 0
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo C small caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 3
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The native Tier 2 row for Demo C small caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 0
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "65a78dbc6a14ddc7c93c38752ee6c6fa117dc90650f7ba03166ed8d30f74cdae",
+    "alt": "The native Tier 3 row for Demo C small caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 0
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-small-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo C small caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read a withheld small cohort without inferring its client count"
+    ],
+    "guide_steps": {
+      "Read a withheld small cohort without inferring its client count": 0
+    },
+    "guide_phases": {
+      "Read a withheld small cohort without inferring its client count": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "00020c563e8c2413e15ed040b25867ab8f285d7d9b05dd53fe966e89fec765e6",
+    "alt": "The native Brand form identifies Demo D guarded caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 1
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ee70f7a9bca17686b44386110f6926d53397f913bfdbf873e65c48eee53dc2b7",
+    "alt": "The native scope sentence identifies Demo D guarded caseload for the active episode summary.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 0
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bdc5710ccee99ea08fd7a71c7f6da8b63f338e242cadf301577b321225ed1a1e",
+    "alt": "The complete fixed sixteen-cell matrix for Demo D guarded caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 0
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo D guarded caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 0
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The native Tier 2 row for Demo D guarded caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 3
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ea5a77239d723959ae24f98bcf8afe41bcae4a9380b691b55288e8dfbbbe3259",
+    "alt": "The native Tier 3 row for Demo D guarded caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: 5.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 0
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-guarded-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo D guarded caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read complementary-tier suppression while a separate held state remains reported"
+    ],
+    "guide_steps": {
+      "Read complementary-tier suppression while a separate held state remains reported": 0
+    },
+    "guide_phases": {
+      "Read complementary-tier suppression while a separate held state remains reported": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-episode-all-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ed797fd152ea71d53448a7d49b67e7558cc21cd08253bfe46011c84caa9fd953",
+    "alt": "All episodes (5) is the named queue count for the known single-client synthetic fixture; matching names alone do not establish identity.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 1
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1e3ad23fd86e940521e1d680b6ebfc779a7e7de1658a8531edeeadc8cd0700f",
+    "alt": "Demo repeated client is the known preconfigured fictional identity reused by five episode fixtures.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-summary-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c62769e77cc053ee95e02c8c2436eaa8e899fed4ccd4b50e7f525718442e7d5",
+    "alt": "Care-gap summary opens the same repeated-client fixture brand’s privacy-protected aggregate.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 2
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e7d97c73d811aed8d61afe116762ae76c5002d16d4c6c7d6925ef9d6fce0af1",
+    "alt": "The native Brand form identifies Demo E repeated caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "07c476a6cdf4fbfb919d0050adae3532fd95c2de8918c1dbc6c0f6b7246881d8",
+    "alt": "The native scope sentence identifies Demo E repeated caseload for the active episode summary.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73bcd5bb7113e3267df21f0cfbc694043ae685149716e6fda1b519f4cd155e03",
+    "alt": "The complete fixed sixteen-cell matrix for Demo E repeated caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo E repeated caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The native Tier 2 row for Demo E repeated caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "65a78dbc6a14ddc7c93c38752ee6c6fa117dc90650f7ba03166ed8d30f74cdae",
+    "alt": "The native Tier 3 row for Demo E repeated caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-repeat-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo E repeated caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Distinguish repeated episodes from distinct clients in the privacy gate"
+    ],
+    "guide_steps": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": 0
+    },
+    "guide_phases": {
+      "Distinguish repeated episodes from distinct clients in the privacy gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-episode-filter-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "932d3f234924ac66ec06f86e9d56f2cff1f9b57a92064b49bba1a1dc6ccdf44b",
+    "alt": "Closed (5) selects the five existing closed fictional episode fixtures in the named queue.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 1
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-episode-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1bcfe2950a10cd866ce05ca138f6750aa4571c02427dbf004697b9725ae4a8a5",
+    "alt": "The existing fictional closed episode reads Tier 4 · Closed.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-no-review-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ebb390671e10092c60f59bec60b78ae9e046d79a8c6f007f2132a3c4a1f7025f",
+    "alt": "The closed episode fixture reads No review scheduled.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-summary-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6c62769e77cc053ee95e02c8c2436eaa8e899fed4ccd4b50e7f525718442e7d5",
+    "alt": "Care-gap summary opens the same all-closed fixture brand’s active aggregate, rather than carrying a Closed queue filter.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 2
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ac1c722b3d4cffedf74e57de7633b9c688230037cf6d1cdd9da81d260efb6f19",
+    "alt": "The native Brand form identifies Demo F closed caseload and its company after this assigned scope is loaded.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3dedd739ea0074b8712eb9870c258a5a3e5cec45e11842884fabab94324f82cd",
+    "alt": "The native scope sentence identifies Demo F closed caseload for the active episode summary.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-matrix-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "73bcd5bb7113e3267df21f0cfbc694043ae685149716e6fda1b519f4cd155e03",
+    "alt": "The complete fixed sixteen-cell matrix for Demo F closed caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-tier-1-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b87507656d81222ccd1eb4f722740a9ee628fa2d61d79ff1e4f07e7ed64aaa5f",
+    "alt": "The native Tier 1 row for Demo F closed caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The native Tier 2 row for Demo F closed caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-tier-3-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "65a78dbc6a14ddc7c93c38752ee6c6fa117dc90650f7ba03166ed8d30f74cdae",
+    "alt": "The native Tier 3 row for Demo F closed caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-closed-tier-4-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "731aa149d1f7aa6e4375e83fd284ea063000a49a594e18f0221d84eb1c4adb21",
+    "alt": "The native Tier 4 row for Demo F closed caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.",
+    "guide_features": [
+      "Read closed episode fixtures separately from the active care-gap summary"
+    ],
+    "guide_steps": {
+      "Read closed episode fixtures separately from the active care-gap summary": 0
+    },
+    "guide_phases": {
+      "Read closed episode fixtures separately from the active care-gap summary": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-refresh-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e59d9d446177f93c84c72463db5dd57ab3d98fd5ec25754804bfcadf62afdcce",
+    "alt": "Refresh summary starts the native read-only reload for Demo B reported caseload.",
+    "guide_features": [
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Refresh a care-gap summary and check its observed time without an episode save": 2
+    },
+    "guide_phases": {
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-refresh-clock-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1e9ab82dbebd370d3a0d16b9b738469207358268ca06c40b9e042a00a102919",
+    "alt": "The scoped report’s actual observed time is shown before refresh, at minute precision.",
+    "guide_features": [
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Refresh a care-gap summary and check its observed time without an episode save": 0
+    },
+    "guide_phases": {
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-refresh-clock-after-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1e9ab82dbebd370d3a0d16b9b738469207358268ca06c40b9e042a00a102919",
+    "alt": "The refreshed report shows its observed time in Manila time; a rapid refresh can display the same minute.",
+    "guide_features": [
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Refresh a care-gap summary and check its observed time without an episode save": 3
+    },
+    "guide_phases": {
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-refresh-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f00e881db8bd0c0cf84f10393f8fba2c895a687608a36689985a8d9b4428fead",
+    "alt": "The refreshed Tier 2 Upcoming cell retains its reported episode count of 5.",
+    "guide_features": [
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Refresh a care-gap summary and check its observed time without an episode save": 0
+    },
+    "guide_phases": {
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-refresh-reloaded-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f00e881db8bd0c0cf84f10393f8fba2c895a687608a36689985a8d9b4428fead",
+    "alt": "Full-page reload retains the scoped Tier 2 Upcoming count of 5.",
+    "guide_features": [
+      "Refresh a care-gap summary and check its observed time without an episode save"
+    ],
+    "guide_steps": {
+      "Refresh a care-gap summary and check its observed time without an episode save": 0
+    },
+    "guide_phases": {
+      "Refresh a care-gap summary and check its observed time without an episode save": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-selection-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7a0e0e67997525575f037ac30e0b3ac89f1031b1063daeba2fdce4391b7e4d1c",
+    "alt": "Demo A empty caseload is selected as the next target; the current report still belongs to Demo B until Switch brand is applied.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 1
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-old-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9e2acabd7fee4056cf408fcc9ddd90ea27146fbad2eb25d90f2f86d0368e5166",
+    "alt": "The scope sentence still names Demo B reported caseload while the different dropdown target is unapplied.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c1b38433857cd96353be0248141063d908947baef26a2581cb4ef171e7e07814",
+    "alt": "Switch brand applies the next assigned brand selection through the native form.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 2
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-loaded-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "639eed7af3e3f47e99442468213574d29715b89c0ad5c1adb8225ca05e9ea548",
+    "alt": "After applying the selection, the scope sentence names Demo A empty caseload.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 3
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-loaded-tier-2-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7b1efe49267f134186d752e8c2cc7589eab25ce7b56e6d8624d1baabb99b067",
+    "alt": "The loaded empty fixture’s Tier 2 row shows withheld labels rather than numeric zeros.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-switch-reloaded-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "639eed7af3e3f47e99442468213574d29715b89c0ad5c1adb8225ca05e9ea548",
+    "alt": "Full-page reload retains Demo A empty caseload as the current report scope.",
+    "guide_features": [
+      "Apply an assigned-brand selection before interpreting a care-gap report"
+    ],
+    "guide_steps": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": 0
+    },
+    "guide_phases": {
+      "Apply an assigned-brand selection before interpreting a care-gap report": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-return-link-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes/care-gap",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5b67a5dc6ba1cb8602491bf6fb265c092764349ba784206ac35dcf1ba6eb3ab8",
+    "alt": "The native Case episodes return link preserves the selected Demo B reported caseload brand.",
+    "guide_features": [
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Return from a care-gap summary to the same brand’s episode queue": 1
+    },
+    "guide_phases": {
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-return-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0d3f4a3d15ad9a854eda9f44ee1d4870200e834e30882e8101bcafa6f92f4a6b",
+    "alt": "The return link reaches the native Case episodes workspace.",
+    "guide_features": [
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-return-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0a11c115303020d941a11ff43e2ae5c35a2ce4af06c76cdfc1aebbab787f408d",
+    "alt": "The returned named queue retains Demo B reported caseload under Brand.",
+    "guide_features": [
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Return from a care-gap summary to the same brand’s episode queue": 2
+    },
+    "guide_phases": {
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-return-all-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9a836599de015af5591d940140e34aa54985f43a893ddd03996ea25ae4073be9",
+    "alt": "All episodes (10) is the retained queue of five Open and five On hold synthetic episode fixtures.",
+    "guide_features": [
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Return from a care-gap summary to the same brand’s episode queue": 0
+    },
+    "guide_phases": {
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-care-gap-return-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes/care-gap",
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a80b44153ecef6ec3da0cd796bd33f8ea0dff46440dfe8866b72e69530306bd3",
+    "alt": "Demo reported client 01 is an existing fictional client in the returned brand’s named episode queue.",
+    "guide_features": [
+      "Return from a care-gap summary to the same brand’s episode queue"
+    ],
+    "guide_steps": {
+      "Return from a care-gap summary to the same brand’s episode queue": 3
+    },
+    "guide_phases": {
+      "Return from a care-gap summary to the same brand’s episode queue": [
+        "action"
+      ]
+    },
+    "layout": "wide"
   }
 ]

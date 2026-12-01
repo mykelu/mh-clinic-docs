@@ -8138,5 +8138,105 @@
     "area": "Case management: operational episodes and follow-up queue",
     "photo_count": 9,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-818",
+    "name": "0818-case-manager-read-an-empty-fictional-care-gap-summary-without-interpreting-withheld-cells-as",
+    "persona": "case-manager",
+    "feature": "Read an empty fictional care-gap summary without interpreting withheld cells as zero",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 18,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-819",
+    "name": "0819-case-manager-read-a-reported-upcoming-episode-count-that-meets-the-cohort-minimum",
+    "persona": "case-manager",
+    "feature": "Read a reported Upcoming episode count that meets the cohort minimum",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 14,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-820",
+    "name": "0820-case-manager-read-a-reported-on-hold-count-in-the-active-care-gap-projection",
+    "persona": "case-manager",
+    "feature": "Read a reported On hold count in the active care-gap projection",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 14,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-821",
+    "name": "0821-case-manager-read-a-withheld-small-cohort-without-inferring-its-client-count",
+    "persona": "case-manager",
+    "feature": "Read a withheld small cohort without inferring its client count",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 14,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-822",
+    "name": "0822-case-manager-read-complementary-tier-suppression-while-a-separate-held-state-remains-reporte",
+    "persona": "case-manager",
+    "feature": "Read complementary-tier suppression while a separate held state remains reported",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 14,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-823",
+    "name": "0823-case-manager-distinguish-repeated-episodes-from-distinct-clients-in-the-privacy-gate",
+    "persona": "case-manager",
+    "feature": "Distinguish repeated episodes from distinct clients in the privacy gate",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 17,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-824",
+    "name": "0824-case-manager-read-closed-episode-fixtures-separately-from-the-active-care-gap-summary",
+    "persona": "case-manager",
+    "feature": "Read closed episode fixtures separately from the active care-gap summary",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 18,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-825",
+    "name": "0825-case-manager-refresh-a-care-gap-summary-and-check-its-observed-time-without-an-episode-save",
+    "persona": "case-manager",
+    "feature": "Refresh a care-gap summary and check its observed time without an episode save",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 13,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-826",
+    "name": "0826-case-manager-apply-an-assigned-brand-selection-before-interpreting-a-care-gap-report",
+    "persona": "case-manager",
+    "feature": "Apply an assigned-brand selection before interpreting a care-gap report",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 13,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-827",
+    "name": "0827-case-manager-return-from-a-care-gap-summary-to-the-same-brand-s-episode-queue",
+    "persona": "case-manager",
+    "feature": "Return from a care-gap summary to the same brand’s episode queue",
+    "application": "Clinic",
+    "area": "Case management: active care-gap summary and cohort privacy",
+    "photo_count": 12,
+    "slide_count": 6
   }
 ]

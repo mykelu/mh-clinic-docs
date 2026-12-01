@@ -1021,6 +1021,10 @@ The [checked restoration task](personas/35-company-case-management-assignments.m
 
 No. The [checked Case manager examples](personas/36-case-manager-operational-episodes.md) track fictional operational episodes and their recorded review windows. A separate case-management assignment is required in addition to existing eligible brand staff access. Clinical tier recommendations, actual care, elapsed follow-up and notifications are not demonstrated. Reopening starts a new window; On hold and Closed have no review scheduled.
 
+## Does Withheld for privacy in the Case manager summary mean zero?
+
+No. The [checked care-gap summary examples](personas/37-case-manager-care-gap-summary.md) show that empty, small and complementary cohorts can be withheld. Displayed numbers count active operational episodes that passed the distinct-client privacy gate. Held episodes are included; Closed episodes are excluded. Refresh and brand navigation read existing data without saving an episode. These are synthetic operational examples, not clinical recommendations or completed care.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

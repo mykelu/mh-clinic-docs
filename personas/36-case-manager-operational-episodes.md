@@ -170,6 +170,8 @@ Client identities/history, staff grants, case assignments, other identities, res
 
 These twelve paths are additional source-identified operational examples. They do not consolidate unrelated MFA source candidates or establish exhaustive Case manager coverage. Multiple-brand switching, rejected access, other validation boundaries, conflicts, unknown/replayed saves, actual clinical care, Care-gap summary and Shared care plan require separate checked examples.
 
+For the separate active-episode projection and privacy-protected counts, use [Case Manager Care-Gap Summary](37-case-manager-care-gap-summary.md). Those examples are read-only and use preconfigured cohorts.
+
 ## 14. Short task guides
 
 - [Read an assigned brand with no operational case episodes](../decks/persona-features/0806-case-manager-read-an-assigned-brand-with-no-operational-case-episodes.md)

@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Case manager care-gap summary
+
+- Added ten read-only Case manager guides and 76 reviewed native captures: empty and reported cohorts, held counts, small/complementary withholding, repeated episodes for one client, closed exclusion, refresh and scoped navigation.
+- The fictional actor has six verified active brand Coordinator grants, six separate case designations, native password/authenticator verification and no Company administrator grant or clinical qualification. Six brands, 28 clients, 32 episodes and 47 reasoned history entries are operator prerequisites, not native creation flows. The current resolved minimum is five distinct clients; no policy is edited.
+- The fixed sixteen-cell projection matches independent current-account reads and native displayed rows. Eligible Tier 2 Upcoming and Tier 3 On hold cohorts report 5 episodes each. A small populated Upcoming tier suppresses other Upcoming-tier counts while a separate held state can remain reported. Five episodes for one known fixture client remain withheld. The all-closed fixture retains five Closed records, excluded from the active projection.
+- Withheld for privacy is never treated as zero or a disclosed population. Known fixture composition is operator setup. Reported values count episodes rather than unique clients, and matching names alone do not establish identity. The sixteen cells are matrix dimensions, not a client total.
+- Native entry, actual-clock refresh, brand form application, full reload and return to the same brand’s default queue are checked. The unapplied dropdown does not change the current report scope. Minute-precision pictures can look unchanged while independent observed timestamps advance.
+- No business or clinical submissions occur. Underlying client/history, staff/assignment, episode/history, policy, resource and clinical/financial snapshots stay unchanged. Appointment/note/version/financial-case/payment fixtures remain empty. Reads create access audits; normal signed-in activity is classified separately. Single-brand layout, access rejection, loading/errors, populated Due now/Overdue, clinical care, notifications, policy editing and Shared care plan are separate scenarios.
+- Added ten newly identified paths without consolidating unrelated raw MFA candidates. The expanded 1,614-path plan has 824 checked decks, 3,336 reviewed captures and 790 pending Clinic candidates. Existing consolidations remain 411 source entries across 312 checked tasks. These examples do not establish exhaustive Case manager coverage.
+- All 824 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 814 retain content. Ten complete HTML/PDF flows have browser checks; all 60 LibreOffice slide previews and the mobile gallery have manual review. All 41 distinct new native pixel groups are reviewed, with hashes/privacy sidecars matched for all 76 originals. The 3,336-image gallery passes target, search/filter, keyboard and mobile checks.
+- Known shared-format limits remain: smaller secondary text, enlarged soft controls, tight long headings, awkward summary grammar and a reused heading image on summary slides. Full-size native originals remain available. No central renderer correction is claimed.
+- Added Persona Guide 37, linked the operational episode guide and updated README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Wiki front doors are updated in commit `90798a7746646439a849f3c87e20cc6475bfeb3d`.
+
 ## 1 December 2026: Case manager operational episodes
 
 - Added twelve Case manager guides and 94 reviewed native captures: scoped empty reads, unmatched search, unsent draft cancellation, whitespace-only reason validation, four tier openings, hold/reopen/close updates and queue filtering/refresh.
