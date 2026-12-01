@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 734 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 730 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -631,6 +631,36 @@
       "impact": "Readers with valid signed-in accounts could mistake the absence of an authenticator prompt for a setup failure.",
       "suggested_next_action": "The FAQ now asks readers to complete verification when prompted and links to the account-specific examples. Keep this wording aligned with future role requirements.",
       "evidence": "FAQ.md#why-did-a-staff-authenticator-link-return-me-to-my-schedule"
+    },
+    {
+      "id": "F-064",
+      "category": "Case manager sees a Coordinator badge after verification",
+      "status": "Observed · Solutions and design",
+      "priority": "Medium",
+      "observed": "After initial enrollment and a later sign-in, the verified synthetic account showed Coordinator in Your workspace. The same account retained an active brand-specific case assignment and could open Case episodes.",
+      "impact": "A newly assigned Case manager could read Coordinator as evidence that the expected assignment is missing.",
+      "suggested_next_action": "Decide where the workspace should show the case assignment. If Coordinator remains the role badge, add a clear path for users to confirm the assigned brand and open Case episodes.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths"
+    },
+    {
+      "id": "F-065",
+      "category": "Passkey registration confirmation does not explain Case manager verification",
+      "status": "Open verification gap · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "The synthetic account registered a named virtual passkey and saw Passkey added. You can use it on the staff sign-in page. The native flow also required authenticator verification for the tested password sign-in and the passkey-management recheck. The registration run did not try passkey sign-in or Case episodes access from a passkey session.",
+      "impact": "The confirmation may lead staff to expect the new passkey to cover every identity check for case management.",
+      "suggested_next_action": "Verify the complete passkey sign-in and Case episodes entry path for an assigned Case manager. Clarify the confirmation or add a next-step cue if that path still requires an authenticator or another identity check.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths"
+    },
+    {
+      "id": "F-066",
+      "category": "Generated summary can read awkwardly for action titles",
+      "status": "Observed · Engineering and documentation",
+      "priority": "Low",
+      "observed": "The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence.",
+      "impact": "The summary is harder to read even when the task instructions are clear.",
+      "suggested_next_action": "During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.",
+      "evidence": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here"
     }
   ]
 }

@@ -23644,6 +23644,121 @@
     "exported": true
   },
   {
+    "plan_key": "ce9f9733956257eb4a5c",
+    "id": "MHD-DCK-1032",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Set up an authenticator for Case manager access",
+    "route": "/mfa/setup",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "93c281c4def4d992cc76",
+    "id": "MHD-DCK-1033",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Verify a later Case manager password sign-in",
+    "route": "/sign-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/1033-case-manager-verify-a-later-case-manager-password-sign-in.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e57e97dba99b66a753cf",
+    "id": "MHD-DCK-1034",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review Staff passkeys as Case manager",
+    "route": "/mfa/passkeys",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1034-case-manager-review-staff-passkeys-as-case-manager.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5134da55cc65a412a313",
+    "id": "MHD-DCK-1035",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Reverify identity before managing Case manager passkeys",
+    "route": "/mfa/verify",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a798bcbd5d3d29ca6ee8",
+    "id": "MHD-DCK-1036",
+    "persona": "case-manager",
+    "persona_name": "Case manager",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Add a Case manager passkey with a virtual training device",
+    "route": "/mfa/passkeys",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1036-case-manager-add-a-case-manager-passkey-with-a-virtual-training-device.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -28044,31 +28159,6 @@
     "exported": false
   },
   {
-    "plan_key": "a159a51ae4e39e6aec14",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ba357a509cd5737fd5b3",
     "id": null,
     "persona": "psychiatrist",
@@ -28208,33 +28298,6 @@
     "id": null,
     "persona": "acupuncturist",
     "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Add a passkey — Staff passkeys",
-    "route": "/mfa/passkeys",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7cbb32c5ae2ac51bf6fb",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Add a passkey — Staff passkeys",
@@ -28408,31 +28471,6 @@
     "exported": false
   },
   {
-    "plan_key": "ff7ebfca18d6d8e8e598",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/setup",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f9d84ab0fb2a490b65d3",
     "id": null,
     "persona": "psychiatrist",
@@ -28562,31 +28600,6 @@
     "id": null,
     "persona": "acupuncturist",
     "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Verify your identity",
-    "route": "/mfa/verify",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "46dd5078a79ec191b11f",
-    "id": null,
-    "persona": "case-manager",
-    "persona_name": "Case manager",
     "application": "Clinic",
     "area": "Sign-in and invitations",
     "feature": "Verify your identity",

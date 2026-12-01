@@ -80,6 +80,18 @@ The synthetic Coach and Counselor each had one brand-scoped professional grant a
 | Counselor | [Check where the generic authenticator setup link leads](../decks/persona-features/1030-counselor-check-where-the-generic-authenticator-setup-link-leads.md) |
 | Counselor | [Check where the generic authenticator verification link leads](../decks/persona-features/1031-counselor-check-where-the-generic-authenticator-verification-link-leads.md) |
 
+### Checked Case manager identity paths
+
+The synthetic account had a Coordinator role for one brand and an active Case manager assignment in that brand. On the first password sign-in, it enrolled an authenticator. A later password sign-in prompted for a fresh authenticator code in **Verify your sign-in**. The workspace badge displayed **Coordinator**, and the verified account opened **Case episodes**.
+
+**Verify MFA again** on **Staff passkeys** opened **Verify your identity**. This check accepted the current authenticator code and returned to **Staff passkeys**. Adding a named passkey was a separate action. The virtual training device demonstrated registration and the retained credential after reload. The run did not verify real-device screens, backup-code use, passkey sign-in or opening Case episodes from a passkey session.
+
+- [Set up an authenticator for Case manager access](../decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md).
+- [Verify a later Case manager password sign-in](../decks/persona-features/1033-case-manager-verify-a-later-case-manager-password-sign-in.md).
+- [Review Staff passkeys as Case manager](../decks/persona-features/1034-case-manager-review-staff-passkeys-as-case-manager.md).
+- [Reverify identity before managing Case manager passkeys](../decks/persona-features/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.md).
+- [Add a Case manager passkey with a virtual training device](../decks/persona-features/1036-case-manager-add-a-case-manager-passkey-with-a-virtual-training-device.md).
+
 ### Checked Company oversight viewer authentication
 
 Six additional [short visual guides](../decks/04-persona-feature-library.md) independently check a **Company oversight viewer** with only its existing company-wide oversight grant and no operations role or clinical qualification. First-time authenticator setup and the later inline password challenge are distinct tasks. Accepted native codes return to **Cross-brand oversight**, where **COMPANY OVERSIGHT / READ ONLY** remains after reload with a verified session.

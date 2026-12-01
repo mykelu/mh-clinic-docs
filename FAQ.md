@@ -721,6 +721,10 @@ The [two own-note reading guides](decks/04-persona-feature-library.md) show a Co
 
 No. The [specialist history-access guides](decks/04-persona-feature-library.md) show an existing client and confirmed appointment. In the captured Professional plus reviewed-specialty booking setup, without additional general clinical qualification or broad client care access, the existing **Clinical history** link opens **PAGE NOT FOUND / This page isn’t available**, including after reload. Its document and note controls are absent. Return to **My schedule**, match the known appointment and select its actual **Neurological exam**, **Nutrition chart** or **Acupuncture chart** link. Other qualification/care-grant combinations and chart editing/signing remain unverified in these examples.
 
+## Why does my workspace show Coordinator when I am assigned as Case manager?
+
+The verified synthetic account displayed **Coordinator** in **Your workspace** and could open **Case episodes** for its assigned brand. [Case manager identity guides](manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths) show the verification flow and where to check that access. Ask your administrator to confirm the case assignment if Case episodes is missing.
+
 ## Why did a staff authenticator link return me to My schedule?
 
 In the [checked Coach and Counselor examples](manuals/01-getting-started-and-mfa.md#checked-coach-and-counselor-identity-paths), the signed-in accounts had no pending authenticator requirement. The generic setup and verification links returned to **My schedule**. Follow the prompts for your own account, since additional duties or a pending identity check can change the flow.

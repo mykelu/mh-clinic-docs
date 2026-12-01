@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,028 / 1,762 checked task paths (58.3%)**, 4,422 reviewed images and 734 pending Clinic candidates. Use the [1,028-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,033 / 1,763 checked task paths (58.6%)**, 4,447 reviewed images and 730 pending Clinic candidates. Use the [1,033-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -81,6 +81,9 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-061](#f-061) | Generic authenticator links return to the schedule without explanation | Observed · Engineering and Solutions | Medium |
 | [F-062](#f-062) | Passkey identity refresh uses the word verify for two different actions | Observed · Solutions and design | Low |
 | [F-063](#f-063) | The staff sign-in FAQ overstated when MFA is mandatory | Resolved · Documentation | Medium |
+| [F-064](#f-064) | Case manager sees a Coordinator badge after verification | Observed · Solutions and design | Medium |
+| [F-065](#f-065) | Passkey registration confirmation does not explain Case manager verification | Open verification gap · Engineering and Solutions | Medium |
+| [F-066](#f-066) | Generated summary can read awkwardly for action titles | Observed · Engineering and documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -304,7 +307,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 734 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 730 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -839,6 +842,42 @@ Reader or process impact. Readers with valid signed-in accounts could mistake th
 Suggested next action. The FAQ now asks readers to complete verification when prompted and links to the account-specific examples. Keep this wording aligned with future role requirements.
 
 [Evidence](FAQ.md#why-did-a-staff-authenticator-link-return-me-to-my-schedule).
+
+### F-064
+
+**Case manager sees a Coordinator badge after verification** · Observed · Solutions and design. Suggested priority Medium.
+
+Observed. After initial enrollment and a later sign-in, the verified synthetic account showed Coordinator in Your workspace. The same account retained an active brand-specific case assignment and could open Case episodes.
+
+Reader or process impact. A newly assigned Case manager could read Coordinator as evidence that the expected assignment is missing.
+
+Suggested next action. Decide where the workspace should show the case assignment. If Coordinator remains the role badge, add a clear path for users to confirm the assigned brand and open Case episodes.
+
+[Evidence](manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths).
+
+### F-065
+
+**Passkey registration confirmation does not explain Case manager verification** · Open verification gap · Engineering and Solutions. Suggested priority Medium.
+
+Observed. The synthetic account registered a named virtual passkey and saw Passkey added. You can use it on the staff sign-in page. The native flow also required authenticator verification for the tested password sign-in and the passkey-management recheck. The registration run did not try passkey sign-in or Case episodes access from a passkey session.
+
+Reader or process impact. The confirmation may lead staff to expect the new passkey to cover every identity check for case management.
+
+Suggested next action. Verify the complete passkey sign-in and Case episodes entry path for an assigned Case manager. Clarify the confirmation or add a next-step cue if that path still requires an authenticator or another identity check.
+
+[Evidence](manuals/01-getting-started-and-mfa.md#checked-case-manager-identity-paths).
+
+### F-066
+
+**Generated summary can read awkwardly for action titles** · Observed · Engineering and documentation. Suggested priority Low.
+
+Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence.
+
+Reader or process impact. The summary is harder to read even when the task instructions are clear.
+
+Suggested next action. During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.
+
+[Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here).
 
 ## 4. Record findings during every remaining walkthrough
 

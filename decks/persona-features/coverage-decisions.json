@@ -7573,6 +7573,82 @@
         "variant": "review"
       },
       "reason": "Exact-role GCP capture describes the observed control or destination for the account’s policy."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ff7ebfca18d6d8e8e598",
+          "route": "/mfa/setup",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/setup",
+        "feature": "Set up an authenticator for Case manager access",
+        "variant": "action"
+      },
+      "reason": "The exact Case manager account verified the native policy and workflow. The separate inline password-sign-in challenge has a distinct entry and outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a159a51ae4e39e6aec14",
+          "route": "/mfa/passkeys",
+          "feature": "Staff passkeys",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Review Staff passkeys as Case manager",
+        "variant": "review"
+      },
+      "reason": "The exact Case manager account verified the native policy and workflow. The separate inline password-sign-in challenge has a distinct entry and outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "46dd5078a79ec191b11f",
+          "route": "/mfa/verify",
+          "feature": "Verify your identity",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/mfa/verify",
+        "feature": "Reverify identity before managing Case manager passkeys",
+        "variant": "action"
+      },
+      "reason": "The exact Case manager account verified the native policy and workflow. The separate inline password-sign-in challenge has a distinct entry and outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "case-manager",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7cbb32c5ae2ac51bf6fb",
+          "route": "/mfa/passkeys",
+          "feature": "Add a passkey — Staff passkeys",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/mfa/passkeys",
+        "feature": "Add a Case manager passkey with a virtual training device",
+        "variant": "action"
+      },
+      "reason": "The exact Case manager account verified the native policy and workflow. The separate inline password-sign-in challenge has a distinct entry and outcome."
     }
   ]
 }

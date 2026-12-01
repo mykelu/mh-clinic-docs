@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Case manager identity and passkeys
+
+- Added five guides and 25 reviewed images for the native Case manager setup, password challenge, passkey review, verification recheck and virtual registration.
+- Recorded the Coordinator badge, the open end-to-end passkey sign-in check and the generated summary wording issue. Coverage is 1,033 of 1,763 paths with 730 pending. The split added one separate password verification path.
+
 ## 2 December 2026: Coach and Counselor identity and passkeys
 
 - Added eight role-specific guides and 18 reviewed images. Both generic authenticator links returned to the schedule for the tested signed-in roles. Each role registered and retained its own virtual training passkey.

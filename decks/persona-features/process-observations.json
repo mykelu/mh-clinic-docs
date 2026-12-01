@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1028 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1033 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -14393,6 +14393,76 @@
       "walkthrough_steps": "Keep your existing session in the same browser. Start from My schedule. | If you were given a generic staff verification link, open it in the same browser session. | Check the destination for a prompt. This account returned to My schedule, and no code input appeared.",
       "persona_guide": "manuals/01-getting-started-and-mfa.md",
       "deck": "decks/persona-features/1031-counselor-check-where-the-generic-authenticator-verification-link-leads.md"
+    },
+    {
+      "key": "staff-identity-1032",
+      "persona": "Case manager",
+      "application": "Clinic",
+      "route": "/mfa/setup",
+      "feature": "Set up an authenticator for Case manager access",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations.",
+      "checked_expected_result": "The assigned Case manager account completed authenticator setup and reached Your workspace. Reload retained the verified session.",
+      "walkthrough_steps": "Sign in with your assigned staff account. When Crew opens Set up staff MFA, check that you are using the intended account. | Enter your current password when prompted, then select Set up authenticator. Follow the private instructions in your authenticator app and store any backup codes safely. | Enter the current authenticator code and select Verify and continue. Check that Your workspace opens.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md"
+    },
+    {
+      "key": "staff-identity-1033",
+      "persona": "Case manager",
+      "application": "Clinic",
+      "route": "/sign-in",
+      "feature": "Verify a later Case manager password sign-in",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations. The workspace badge says Coordinator. The allowed Case episodes screen confirms this account’s case assignment.",
+      "checked_expected_result": "The current code established a new verified session. Your workspace remained available after reload, and the assigned Case manager opened Case episodes.",
+      "walkthrough_steps": "Sign in with your existing account from a fresh signed-out browser. Check for Verify your sign-in on the staff sign-in page. | Choose Authenticator code in Verification method. Use the current code from your enrolled authenticator. | Select Verify code. Check that Your workspace opens, then open Case episodes for the assigned brand.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1033-case-manager-verify-a-later-case-manager-password-sign-in.md"
+    },
+    {
+      "key": "staff-identity-1034",
+      "persona": "Case manager",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Review Staff passkeys as Case manager",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations.",
+      "checked_expected_result": "The account could review the empty passkey list and use the Verify MFA again link for a passkey-focused recheck.",
+      "walkthrough_steps": "From your verified staff session, open Staff passkeys and check the page title. | Read the current list. This synthetic account begins with No passkeys added yet. | Find Verify MFA again. Use the separate recheck guide when Crew asks you to refresh verification before managing a passkey.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1034-case-manager-review-staff-passkeys-as-case-manager.md"
+    },
+    {
+      "key": "staff-identity-1035",
+      "persona": "Case manager",
+      "application": "Clinic",
+      "route": "/mfa/verify",
+      "feature": "Reverify identity before managing Case manager passkeys",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations.",
+      "checked_expected_result": "The recheck accepted the authenticator code and returned to Staff passkeys in the same verified staff session. The case assignment stayed active.",
+      "walkthrough_steps": "On Staff passkeys, select Verify MFA again. Check that Verify your identity opens for this task. | Choose Authenticator code. Get the current code from your enrolled authenticator. | Enter the code and select Verify and continue. Check that Staff passkeys opens again.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.md"
+    },
+    {
+      "key": "staff-identity-1036",
+      "persona": "Case manager",
+      "application": "Clinic",
+      "route": "/mfa/passkeys",
+      "feature": "Add a Case manager passkey with a virtual training device",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations. The registration uses a virtual training device. The operating-system prompt is outside the capture.",
+      "checked_expected_result": "Crew confirmed that the passkey was added. The owned credential remained after reload. This run checked registration with a virtual device. Sign-in with that credential and access to Case episodes after passkey sign-in remain separate checks.",
+      "walkthrough_steps": "From a recently verified session, open Staff passkeys and locate Passkey label and Add a passkey. | Enter a recognizable label and select Add a passkey. Follow your device verification instructions. The synthetic device is labeled Synthetic training laptop. | Check the registered name in the list, then reload and check that the entry remains.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1036-case-manager-add-a-case-manager-passkey-with-a-virtual-training-device.md"
     }
   ]
 }

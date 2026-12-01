@@ -1,0 +1,79 @@
+# Reverify identity before managing Case manager passkeys — Case manager
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
+>
+> **Doc ID:** `MHD-DCK-1035` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 2 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/mfa/verify` · **Path:** action
+
+[HTML presentation](formats/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.html) · [PDF](formats/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.pdf) · [PowerPoint](formats/1035-case-manager-reverify-identity-before-managing-case-manager-passkeys.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Reverify identity before managing Case manager passkeys
+
+Use this short guide as case manager.
+
+This synthetic account had one Coordinator role for its brand and an active Case manager assignment. Private password, authenticator and recovery values are outside the illustrations.
+
+![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-heading-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Open the passkey-focused identity check
+
+On **Staff passkeys**, select **Verify MFA again**. Check that **Verify your identity** opens for this task.
+
+![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-heading-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Select the authenticator method
+
+Choose **Authenticator code**. Get the current code from your enrolled authenticator.
+
+![Verification method selector on the identity recheck.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-method-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Verify and return to Staff passkeys
+
+Enter the code and select **Verify and continue**. Check that **Staff passkeys** opens again.
+
+![Masked authenticator code input and Verify and continue control.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-code-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The recheck accepted the authenticator code and returned to **Staff passkeys** in the same verified staff session. The case assignment stayed active.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Staff passkeys after the accepted identity recheck.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-return-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed reverify identity before managing case manager passkeys in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-purpose-heading-2026-12-02.png)
+
+*Synthetic Case manager with a synthetic brand assignment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/01-getting-started-and-mfa.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/01-getting-started-and-mfa.md) →
