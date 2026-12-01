@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Couples chart signing readiness
+
+- Added nine role-specific guides and 51 reviewed synthetic screenshots. The shown roles could open the chart after current-care confirmation. Their unverified signing sessions saved no revision.
+- Coverage is 1,124 of 1,778 checked paths. The three missing-care and three refused-signature workflows add six tracked variations.
+
 ## 2 December 2026: Couples session chart and addenda
 
 - Added four Psychotherapist guides and 20 reviewed synthetic screenshots. The checked workflow covers missing participant care, the served prerequisite, signing an exact revision and separate participant addenda.

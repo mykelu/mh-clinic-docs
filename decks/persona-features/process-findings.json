@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 657 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 654 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -827,10 +827,20 @@
       "category": "The couples chart link appears before all roster care access is ready",
       "status": "Observed · Engineering and Solutions",
       "priority": "Medium",
-      "observed": "In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite.",
+      "observed": "In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite. The same current-care transition was verified in the Psychologist, Psychiatrist and Counselor training cases.",
       "impact": "The generic page gives the assigned clinician no indication which care or encounter prerequisite should be checked.",
       "suggested_next_action": "Consider explaining that the group chart requires current care for the full roster. Provide an appropriate staff follow-up route without disclosing another participant’s details.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-session-chart-and-addenda"
+    },
+    {
+      "id": "F-084",
+      "category": "Group signing gives a generic refusal when signing MFA is missing",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "The synthetic Psychologist, Psychiatrist and Counselor could open a served couples chart after both participants were in current care. Their sessions had no MFA enrollment or recent verification. Signing displayed a generic checklist and saved no revision. The generic MFA setup address returned each active session to My schedule.",
+      "impact": "The clinician has no indication that signing requires MFA or how to reach the supported verification flow.",
+      "suggested_next_action": "Show the signing MFA requirement before submission and provide the supported enrollment or verification path for that session. Keep role and care checks in place.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal"
     }
   ]
 }

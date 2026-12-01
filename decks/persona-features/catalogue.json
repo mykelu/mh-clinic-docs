@@ -58827,6 +58827,321 @@
         "Group session addenda",
         "Signed revision 1"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1119",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize the unavailable couples session chart before participant access is ready",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Follow Group session chart",
+        "Return after participant access is confirmed"
+      ],
+      "steps": [
+        "Open Session notes for the assigned appointment.",
+        "Choose Group session chart. This example shows This page isn’t available in the same signed-in session.",
+        "Ask authorized staff to verify care access for the roster. When access is confirmed, reopen Group session chart."
+      ],
+      "result": "The two-participant chart opened after authorized staff confirmed the second participant’s current care access. The test left service and signing unchanged at this point.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the assigned synthetic couples visit. The clinician initially has access to the primary client only.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1120",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the signing prerequisite in a couples session chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the group chart",
+        "Review the participant scope",
+        "Read the signing prerequisite"
+      ],
+      "steps": [
+        "Open Group session chart from the appointment’s Session notes.",
+        "Check the visit type and participant count. This synthetic visit shows Couples and 2 participants.",
+        "Read the signing section. It asks you to attest the consultation as served before signing."
+      ],
+      "result": "The chart opened and showed its participants. The signing section displayed the served-attestation prerequisite.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Both fictional participants have the required care access. The assigned visit has no served outcome yet.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "Couples",
+        "Sign group session"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1121",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused couples chart signature before MFA verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the served outcome and open signing",
+        "Review the fields for the synthetic chart",
+        "Read the refusal and check its outcome"
+      ],
+      "steps": [
+        "Open Group session chart for the assigned visit recorded as served. Locate Sign group session.",
+        "For the synthetic case, fill the Shared group narrative. Set each attendee’s Attendance and give each one an Individual chart addendum.",
+        "Review the account-name and confirmation fields. When Sign group chart is refused, read the message and check whether a signed revision appears."
+      ],
+      "result": "The form asked the clinician to check care access, attendance, addenda and signature. The chart recorded no signed revision. The generic MFA setup entry returned to My schedule in this tested session.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic chart has two participants in scope and a served outcome. The tested account has no enrolled factor or recent signing verification.",
+      "ui_labels": [
+        "Group session chart",
+        "Sign group session",
+        "Shared group narrative",
+        "Attendance",
+        "Individual chart addendum",
+        "SIGN GROUP SESSION",
+        "Sign group chart",
+        "My schedule"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1122",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize the unavailable couples session chart before participant access is ready",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Follow Group session chart",
+        "Return after participant access is confirmed"
+      ],
+      "steps": [
+        "Open Session notes for the assigned appointment.",
+        "Choose Group session chart. This example shows This page isn’t available in the same signed-in session.",
+        "Ask authorized staff to verify care access for the roster. When access is confirmed, reopen Group session chart."
+      ],
+      "result": "The two-participant chart opened after authorized staff confirmed the second participant’s current care access. The test left service and signing unchanged at this point.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the assigned synthetic couples visit. The clinician initially has access to the primary client only.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1123",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the signing prerequisite in a couples session chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the group chart",
+        "Review the participant scope",
+        "Read the signing prerequisite"
+      ],
+      "steps": [
+        "Open Group session chart from the appointment’s Session notes.",
+        "Check the visit type and participant count. This synthetic visit shows Couples and 2 participants.",
+        "Read the signing section. It asks you to attest the consultation as served before signing."
+      ],
+      "result": "The chart opened and showed its participants. The signing section displayed the served-attestation prerequisite.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Both fictional participants have the required care access. The assigned visit has no served outcome yet.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "Couples",
+        "Sign group session"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1124",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused couples chart signature before MFA verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the served outcome and open signing",
+        "Review the fields for the synthetic chart",
+        "Read the refusal and check its outcome"
+      ],
+      "steps": [
+        "Open Group session chart for the assigned visit recorded as served. Locate Sign group session.",
+        "For the synthetic case, fill the Shared group narrative. Set each attendee’s Attendance and give each one an Individual chart addendum.",
+        "Review the account-name and confirmation fields. When Sign group chart is refused, read the message and check whether a signed revision appears."
+      ],
+      "result": "The form asked the clinician to check care access, attendance, addenda and signature. The chart recorded no signed revision. The generic MFA setup entry returned to My schedule in this tested session.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic chart has two participants in scope and a served outcome. The tested account has no enrolled factor or recent signing verification.",
+      "ui_labels": [
+        "Group session chart",
+        "Sign group session",
+        "Shared group narrative",
+        "Attendance",
+        "Individual chart addendum",
+        "SIGN GROUP SESSION",
+        "Sign group chart",
+        "My schedule"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1125",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize the unavailable couples session chart before participant access is ready",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Follow Group session chart",
+        "Return after participant access is confirmed"
+      ],
+      "steps": [
+        "Open Session notes for the assigned appointment.",
+        "Choose Group session chart. This example shows This page isn’t available in the same signed-in session.",
+        "Ask authorized staff to verify care access for the roster. When access is confirmed, reopen Group session chart."
+      ],
+      "result": "The two-participant chart opened after authorized staff confirmed the second participant’s current care access. The test left service and signing unchanged at this point.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the assigned synthetic couples visit. The clinician initially has access to the primary client only.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1126",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the signing prerequisite in a couples session chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the group chart",
+        "Review the participant scope",
+        "Read the signing prerequisite"
+      ],
+      "steps": [
+        "Open Group session chart from the appointment’s Session notes.",
+        "Check the visit type and participant count. This synthetic visit shows Couples and 2 participants.",
+        "Read the signing section. It asks you to attest the consultation as served before signing."
+      ],
+      "result": "The chart opened and showed its participants. The signing section displayed the served-attestation prerequisite.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Both fictional participants have the required care access. The assigned visit has no served outcome yet.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "Couples",
+        "Sign group session"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "group-chart-signing-readiness-1127",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused couples chart signature before MFA verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the served outcome and open signing",
+        "Review the fields for the synthetic chart",
+        "Read the refusal and check its outcome"
+      ],
+      "steps": [
+        "Open Group session chart for the assigned visit recorded as served. Locate Sign group session.",
+        "For the synthetic case, fill the Shared group narrative. Set each attendee’s Attendance and give each one an Individual chart addendum.",
+        "Review the account-name and confirmation fields. When Sign group chart is refused, read the message and check whether a signed revision appears."
+      ],
+      "result": "The form asked the clinician to check care access, attendance, addenda and signature. The chart recorded no signed revision. The generic MFA setup entry returned to My schedule in this tested session.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This synthetic chart has two participants in scope and a served outcome. The tested account has no enrolled factor or recent signing verification.",
+      "ui_labels": [
+        "Group session chart",
+        "Sign group session",
+        "Shared group narrative",
+        "Attendance",
+        "Individual chart addendum",
+        "SIGN GROUP SESSION",
+        "Sign group chart",
+        "My schedule"
+      ]
     }
   ],
   "revised": "2 December 2026"

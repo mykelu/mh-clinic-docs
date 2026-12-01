@@ -9036,6 +9036,63 @@
         "variant": "review"
       },
       "reason": "The native supervised Psychotherapist walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a32da6c7d360fa5d6ada",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Group session chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Check the signing prerequisite in a couples session chart",
+        "variant": "review"
+      },
+      "reason": "The native exact professional walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a3aaa0d1a12db963ab43",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Group session chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Check the signing prerequisite in a couples session chart",
+        "variant": "review"
+      },
+      "reason": "The native exact professional walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4349621a4a124270cbfa",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Group session chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Check the signing prerequisite in a couples session chart",
+        "variant": "review"
+      },
+      "reason": "The native exact professional walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
     }
   ]
 }

@@ -138356,5 +138356,1463 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-group-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart is offered in Session notes.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 1,
+      "Check the signing prerequisite in a couples session chart": 1
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "entry"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "The chart opened to This page isn’t available before second-participant current care was established.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b04091bb161c352697743e7913839cb0a7b9dd3e31ba8a4e16b0dbb554f18f9",
+    "alt": "The chart opens after authorized staff confirm the permitted care scope.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 3
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-couples-participants-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "392b96d12963a75387671590210a79ffd8066fe916c309d7e7439a32326b72e4",
+    "alt": "The reopened chart shows Couples and 2 participants.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 0,
+      "Check the signing prerequisite in a couples session chart": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "result"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-before-served-signing-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e8351d3b5221a96f5bdeb4bf1bf8a6291e1de44dba24a39aae12ec85c7fea593",
+    "alt": "The signing section explains that the consultation must first be attested as served.",
+    "guide_features": [
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Check the signing prerequisite in a couples session chart": 3
+    },
+    "guide_phases": {
+      "Check the signing prerequisite in a couples session chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-sign-group-session-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d81e8c3828d71c789ecf14a8263895aa9aa9e92ddac0044e223fee22a3fe0ac",
+    "alt": "The group signing section is available after service is recorded.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 1
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-recorded-served-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "452032b26ac41ebd7030e61bb33a118010026ef52474391784fe6426b18bcb6b",
+    "alt": "The exact synthetic visit shows the served outcome.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-completed-shared-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2fa2f6516d10514f404073d52fcba91269d6136d96ccec6c23bd0a4819514794",
+    "alt": "Shared group narrative contains fictional training text.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-first-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5dcf040de080ccd07966d9f1b213d8a2409f837ccdaff280391f7a4e1efa6b54",
+    "alt": "The first fictional participant is marked attended with an addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 2
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-second-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4c205b59d9463d91d4cb4d0128b3dd4464784838c0d914cd8554035291587d10",
+    "alt": "The other fictional participant is marked attended with its own addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-individual-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "32d6b2213997676b5174cc654ca0a5e9caa3fc818ccf002fef46bc07f421b1a2",
+    "alt": "The form explains the separate addendum rule for attending participants.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signature-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21d28aef7706c55078117411d52585a61d83853dedb9fe3fce613c378c0111f6",
+    "alt": "The signing form asks for the signer’s account name.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signature-confirmation-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc2c0607fbf6a93973a43c1c05e3e716bb62df55fc62c6f74c0d2770d8cb6179",
+    "alt": "The signing form shows the exact confirmation phrase.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "797858240836c17cfb1a5d085d2f2f50f98fec83a2be0cac17dab57bd28a7cc5",
+    "alt": "The signature section shows the account name, phrase and sign action.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 3
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-sign-group-chart-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5cdb06b2432e2e0726360472fda92fbed6671f72a9f17f3a9f81e23840b0bb47",
+    "alt": "Sign group chart submits the exact chart for signing.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signing-result-needs-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c3a5701dae69b0d7cd5ad8c11accc29acce071527fa0ffe78fe7d7f93070c528",
+    "alt": "The browser shows a general checklist after refusing the signature.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-generic-mfa-entry-returns-to-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "capture_persona": "Psychologist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The generic MFA setup entry returns to My schedule in this active session.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-group-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart is offered in Session notes.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 1,
+      "Check the signing prerequisite in a couples session chart": 1
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "entry"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "The chart opened to This page isn’t available before second-participant current care was established.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b04091bb161c352697743e7913839cb0a7b9dd3e31ba8a4e16b0dbb554f18f9",
+    "alt": "The chart opens after authorized staff confirm the permitted care scope.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 3
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-couples-participants-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "392b96d12963a75387671590210a79ffd8066fe916c309d7e7439a32326b72e4",
+    "alt": "The reopened chart shows Couples and 2 participants.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 0,
+      "Check the signing prerequisite in a couples session chart": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "result"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-before-served-signing-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e8351d3b5221a96f5bdeb4bf1bf8a6291e1de44dba24a39aae12ec85c7fea593",
+    "alt": "The signing section explains that the consultation must first be attested as served.",
+    "guide_features": [
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Check the signing prerequisite in a couples session chart": 3
+    },
+    "guide_phases": {
+      "Check the signing prerequisite in a couples session chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-sign-group-session-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d81e8c3828d71c789ecf14a8263895aa9aa9e92ddac0044e223fee22a3fe0ac",
+    "alt": "The group signing section is available after service is recorded.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 1
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-recorded-served-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "452032b26ac41ebd7030e61bb33a118010026ef52474391784fe6426b18bcb6b",
+    "alt": "The exact synthetic visit shows the served outcome.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-completed-shared-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2fa2f6516d10514f404073d52fcba91269d6136d96ccec6c23bd0a4819514794",
+    "alt": "Shared group narrative contains fictional training text.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-first-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "669ae16a141c210dd1afe81b4bbb978cb7bcd21b4de0e78c8f755aefd527b495",
+    "alt": "The first fictional participant is marked attended with an addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 2
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-second-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ca9dde322b381b3abcf76671d61694ae922fa0b5e144046c33bf99ce58307769",
+    "alt": "The other fictional participant is marked attended with its own addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-individual-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "32d6b2213997676b5174cc654ca0a5e9caa3fc818ccf002fef46bc07f421b1a2",
+    "alt": "The form explains the separate addendum rule for attending participants.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-signature-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21d28aef7706c55078117411d52585a61d83853dedb9fe3fce613c378c0111f6",
+    "alt": "The signing form asks for the signer’s account name.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-signature-confirmation-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc2c0607fbf6a93973a43c1c05e3e716bb62df55fc62c6f74c0d2770d8cb6179",
+    "alt": "The signing form shows the exact confirmation phrase.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "797858240836c17cfb1a5d085d2f2f50f98fec83a2be0cac17dab57bd28a7cc5",
+    "alt": "The signature section shows the account name, phrase and sign action.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 3
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-sign-group-chart-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5cdb06b2432e2e0726360472fda92fbed6671f72a9f17f3a9f81e23840b0bb47",
+    "alt": "Sign group chart submits the exact chart for signing.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-signing-result-needs-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c3a5701dae69b0d7cd5ad8c11accc29acce071527fa0ffe78fe7d7f93070c528",
+    "alt": "The browser shows a general checklist after refusing the signature.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-generic-mfa-entry-returns-to-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "capture_persona": "Psychiatrist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The generic MFA setup entry returns to My schedule in this active session.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-group-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart is offered in Session notes.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 1,
+      "Check the signing prerequisite in a couples session chart": 1
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "entry"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "The chart opened to This page isn’t available before second-participant current care was established.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b04091bb161c352697743e7913839cb0a7b9dd3e31ba8a4e16b0dbb554f18f9",
+    "alt": "The chart opens after authorized staff confirm the permitted care scope.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 3
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-couples-participants-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "392b96d12963a75387671590210a79ffd8066fe916c309d7e7439a32326b72e4",
+    "alt": "The reopened chart shows Couples and 2 participants.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 0,
+      "Check the signing prerequisite in a couples session chart": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "result"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-before-served-signing-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e8351d3b5221a96f5bdeb4bf1bf8a6291e1de44dba24a39aae12ec85c7fea593",
+    "alt": "The signing section explains that the consultation must first be attested as served.",
+    "guide_features": [
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Check the signing prerequisite in a couples session chart": 3
+    },
+    "guide_phases": {
+      "Check the signing prerequisite in a couples session chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-sign-group-session-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d81e8c3828d71c789ecf14a8263895aa9aa9e92ddac0044e223fee22a3fe0ac",
+    "alt": "The group signing section is available after service is recorded.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 1
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-recorded-served-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "452032b26ac41ebd7030e61bb33a118010026ef52474391784fe6426b18bcb6b",
+    "alt": "The exact synthetic visit shows the served outcome.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-completed-shared-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2fa2f6516d10514f404073d52fcba91269d6136d96ccec6c23bd0a4819514794",
+    "alt": "Shared group narrative contains fictional training text.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-first-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2cb40ade3835671addfd826cb030f7af57a9ac03b589b2e8fcce86e7b7c8588a",
+    "alt": "The first fictional participant is marked attended with an addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 2
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-second-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1460349e5c65709011431ab80c86094cf8d7357e50a74515df0e357fd6eff4f1",
+    "alt": "The other fictional participant is marked attended with its own addendum.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-individual-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "32d6b2213997676b5174cc654ca0a5e9caa3fc818ccf002fef46bc07f421b1a2",
+    "alt": "The form explains the separate addendum rule for attending participants.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-signature-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21d28aef7706c55078117411d52585a61d83853dedb9fe3fce613c378c0111f6",
+    "alt": "The signing form asks for the signer’s account name.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-signature-confirmation-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc2c0607fbf6a93973a43c1c05e3e716bb62df55fc62c6f74c0d2770d8cb6179",
+    "alt": "The signing form shows the exact confirmation phrase.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "797858240836c17cfb1a5d085d2f2f50f98fec83a2be0cac17dab57bd28a7cc5",
+    "alt": "The signature section shows the account name, phrase and sign action.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 3
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-sign-group-chart-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5cdb06b2432e2e0726360472fda92fbed6671f72a9f17f3a9f81e23840b0bb47",
+    "alt": "Sign group chart submits the exact chart for signing.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-signing-result-needs-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c3a5701dae69b0d7cd5ad8c11accc29acce071527fa0ffe78fe7d7f93070c528",
+    "alt": "The browser shows a general checklist after refusing the signature.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinical-group-chart-signing-readiness-counselor-generic-mfa-entry-returns-to-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71ed497a4c41e687ef5977b1d2d69e8d59f70af5800af5fbae5c87dc68600520",
+    "alt": "The generic MFA setup entry returns to My schedule in this active session.",
+    "guide_features": [
+      "Recognize a refused couples chart signature before MFA verification"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature before MFA verification": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature before MFA verification": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

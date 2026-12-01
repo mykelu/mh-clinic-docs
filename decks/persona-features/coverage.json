@@ -25645,6 +25645,213 @@
     "exported": true
   },
   {
+    "plan_key": "d560f4eff71fcf27afed",
+    "id": "MHD-DCK-1119",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize the unavailable couples session chart before participant access is ready",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1119-psychologist-recognize-the-unavailable-couples-session-chart-before-participant-access-is-re.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "85963f5d10088abc5466",
+    "id": "MHD-DCK-1120",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the signing prerequisite in a couples session chart",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1120-psychologist-check-the-signing-prerequisite-in-a-couples-session-chart.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6dc94c83899693e0dfa4",
+    "id": "MHD-DCK-1121",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize a refused couples chart signature before MFA verification",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/1121-psychologist-recognize-a-refused-couples-chart-signature-before-mfa-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "486802633f24b30060e5",
+    "id": "MHD-DCK-1122",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize the unavailable couples session chart before participant access is ready",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1122-psychiatrist-recognize-the-unavailable-couples-session-chart-before-participant-access-is-re.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a8e636e6435a789c3f94",
+    "id": "MHD-DCK-1123",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the signing prerequisite in a couples session chart",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1123-psychiatrist-check-the-signing-prerequisite-in-a-couples-session-chart.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0b9f5e4a8eea8b2cafb1",
+    "id": "MHD-DCK-1124",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize a refused couples chart signature before MFA verification",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/1124-psychiatrist-recognize-a-refused-couples-chart-signature-before-mfa-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7cbc5f3fe33f65c23dcb",
+    "id": "MHD-DCK-1125",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize the unavailable couples session chart before participant access is ready",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1125-counselor-recognize-the-unavailable-couples-session-chart-before-participant-access-is-ready.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "269797ca2f3fb9ec6a8d",
+    "id": "MHD-DCK-1126",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the signing prerequisite in a couples session chart",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1126-counselor-check-the-signing-prerequisite-in-a-couples-session-chart.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "174eadbb53a1300aebc2",
+    "id": "MHD-DCK-1127",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize a refused couples chart signature before MFA verification",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 12,
+    "file": "decks/persona-features/1127-counselor-recognize-a-refused-couples-chart-signature-before-mfa-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "6313794ec6b37ae12a6b",
     "id": null,
     "persona": "company-administrator",
@@ -30035,81 +30242,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a3aaa0d1a12db963ab43",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Group session chart",
-    "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a32da6c7d360fa5d6ada",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Group session chart",
-    "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4349621a4a124270cbfa",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Group session chart",
-    "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

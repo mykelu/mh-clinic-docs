@@ -171,6 +171,20 @@ The supervised synthetic Psychotherapist rehearsed a couples visit with two atte
 - [Sign a served couples session chart with separate participant addenda](../decks/persona-features/1117-psychotherapist-sign-a-served-couples-session-chart-with-separate-participant-addenda.md)
 - [Review the separate signed couples session addenda](../decks/persona-features/1118-psychotherapist-review-the-separate-signed-couples-session-addenda.md)
 
+#### Checked couples chart signing refusal
+
+The synthetic Psychologist, Psychiatrist and Counselor opened the couples chart after authorized staff confirmed care for both participants. The visit was recorded as served. The tested sessions lacked enrolled MFA and a recent verification. Signing saved no revision. The form displayed a general checklist. The generic MFA setup address returned to My schedule. Successful signing and reading saved addenda for these roles remain pending. [Signing refusal](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signing-result-needs-review-2026-12-02.png) · [Return to My schedule](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-generic-mfa-entry-returns-to-schedule-2026-12-02.png).
+
+- Psychologist · [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1119-psychologist-recognize-the-unavailable-couples-session-chart-before-participant-access-is-re.md)
+- Psychologist · [Check the signing prerequisite in a couples session chart](../decks/persona-features/1120-psychologist-check-the-signing-prerequisite-in-a-couples-session-chart.md)
+- Psychologist · [Recognize a refused couples chart signature before MFA verification](../decks/persona-features/1121-psychologist-recognize-a-refused-couples-chart-signature-before-mfa-verification.md)
+- Psychiatrist · [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1122-psychiatrist-recognize-the-unavailable-couples-session-chart-before-participant-access-is-re.md)
+- Psychiatrist · [Check the signing prerequisite in a couples session chart](../decks/persona-features/1123-psychiatrist-check-the-signing-prerequisite-in-a-couples-session-chart.md)
+- Psychiatrist · [Recognize a refused couples chart signature before MFA verification](../decks/persona-features/1124-psychiatrist-recognize-a-refused-couples-chart-signature-before-mfa-verification.md)
+- Counselor · [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1125-counselor-recognize-the-unavailable-couples-session-chart-before-participant-access-is-ready.md)
+- Counselor · [Check the signing prerequisite in a couples session chart](../decks/persona-features/1126-counselor-check-the-signing-prerequisite-in-a-couples-session-chart.md)
+- Counselor · [Recognize a refused couples chart signature before MFA verification](../decks/persona-features/1127-counselor-recognize-a-refused-couples-chart-signature-before-mfa-verification.md)
+
 ### Checked appointment certificate draft
 
 The supervised synthetic Psychotherapist saw Consultation certificates after the assigned visit was recorded as served. The completed form produced a saved revision 1. Reloading and opening that revision recovered the fictional title and text. The draft stayed unsigned and unshared. [Encounter before service was recorded](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png) · [Completed fictional form](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png) · [Reopened revision](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png).
