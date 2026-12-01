@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Coordinator Guide](../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-MAN-02` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-02` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Referral-to-Settlement Lifecycle](../assets/visuals/eight-gate-booking-flow.svg)
 
@@ -24,6 +24,10 @@ Administrators can promote draft planned hours to bookable calendar capacity in 
 ![Care pathways workspace showing brand, service, booking channel, and payer selectors for testing a sample booking match](../assets/screenshots/admin-workflows-pathways.png)
 
 *Synthetic administrator-training capture, November 2026. Use the sample matcher to verify which care pathway and intake bundle apply before publishing a new service or channel.*
+
+### Record an unexcused sponsored no-show decision
+
+The GCP example used an authorized staff operator with company administrator and coordinator grants. After the staff member recorded the synthetic no-show, **Sponsored benefit review** offered the benefit decision. The selected unexcused decision counted one visit in the fictional benefit balance. The alternate excused outcome needs its own walkthrough. [Saved staff outcome](../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-reload-2026-12-02.png) · [Record an unexcused sponsored no-show decision](../decks/persona-features/1084-company-administrator-record-an-unexcused-sponsored-no-show-decision.md).
 
 ### Reviewing an appointment detail panel
 

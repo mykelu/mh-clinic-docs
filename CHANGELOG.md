@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Sponsored no-show and concern category
+
+- Added three guides and 15 reviewed synthetic captures. The same sponsored no-show shows the staff benefit decision and the assigned Psychotherapist concern category as separate work.
+- Added the distinct staff path to the coverage inventory and reconciled two professional candidates. Coverage is 1,081 of 1,767 paths, with 686 pending.
+
 ## 2 December 2026: Specialty consultation queue states
 
 - Added four role-specific guides and 33 reviewed synthetic captures. Three unsigned chart cases showed disabled attestation. The Lifestyle medicine physician queue showed zero scoped appointments in the tested setup.

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,078 / 1,766 checked task paths (61.0%)**, 4,634 reviewed images and 688 pending Clinic candidates. Use the [1,078-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,081 / 1,767 checked task paths (61.2%)**, 4,649 reviewed images and 686 pending Clinic candidates. Use the [1,081-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -89,6 +89,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-069](#f-069) | Long appointment labels hide the visit time in the selector | Observed · Design and Solutions | Medium |
 | [F-070](#f-070) | Disabled attestation leaves the chart prerequisite implicit | Observed · Engineering, Solutions and Design | Medium |
 | [F-071](#f-071) | Lifestyle medicine queue omits two assigned synthetic visits | Observed · Engineering and Solutions | Medium |
+| [F-072](#f-072) | Professional task inventory lists a staff benefit action | Observed · Engineering and Documentation | Medium |
+| [F-073](#f-073) | A presenting concern can be saved after a sponsored no-show | Observed · Solutions decision requested | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -312,7 +314,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 688 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 686 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -943,6 +945,30 @@ Reader or process impact. In this case the physician could not locate either ass
 Suggested next action. Confirm whether reviewed Lifestyle medicine appointments belong in this queue. Compare schedule, queue and direct lookup rules for the same brand and role. If the scope is intentional, explain where to review those visits.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states).
+
+### F-072
+
+**Professional task inventory lists a staff benefit action** · Observed · Engineering and Documentation. Suggested priority Medium.
+
+Observed. The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit.
+
+Reader or process impact. A guide generated from the shared label alone could send a professional to a control that does not appear in their workspace.
+
+Suggested next action. Keep staff-only actions attached to the staff audience when generating the task inventory. Verify the remaining role mappings before counting them as checked.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions).
+
+### F-073
+
+**A presenting concern can be saved after a sponsored no-show** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. In the synthetic sponsored visit, Current outcome showed no show and the assigned Psychotherapist could select and save a broad presenting concern category. The saved category remained after reload.
+
+Reader or process impact. A reader may infer that a saved category describes an attended consultation. The form describes aggregate sponsor reporting and does not explain how a no-show category is used.
+
+Suggested next action. Clarify whether the field records a pre-visit concern, how the no-show state affects aggregate counts, and what should be shown to the professional. Verify the intended treatment of unclassified and changed values.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions).
 
 ## 4. Record findings during every remaining walkthrough
 

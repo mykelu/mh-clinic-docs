@@ -52,6 +52,16 @@ The Lifestyle medicine physician example showed **0 of 0 scoped appointments** b
 
 [Process findings](../PROCESS_FINDINGS.md#f-070).
 
+### Checked sponsored encounter actions
+
+On the same synthetic sponsored visit, the authorized staff operator recorded the no-show and counted one visit with the unexcused decision. The assigned Psychotherapist saw **Current outcome: no show** and could save the broad concern category. **Save benefit decision** appeared in the staff workspace. [Professional outcome](../assets/screenshots/short-guides/sponsor-encounter-boundary-professional-no-show-2026-12-02.png) · [Category confirmation](../assets/screenshots/short-guides/sponsor-encounter-boundary-professional-concern-saved-2026-12-02.png) · [Staff decision control](../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-save-2026-12-02.png).
+
+- [Check who records a sponsored benefit decision](../decks/persona-features/1082-psychotherapist-check-who-records-a-sponsored-benefit-decision.md)
+- [Save a presenting concern category for a sponsored visit](../decks/persona-features/1083-psychotherapist-save-a-presenting-concern-category-for-a-sponsored-visit.md)
+- [Record an unexcused sponsored no-show decision](../decks/persona-features/1084-company-administrator-record-an-unexcused-sponsored-no-show-decision.md)
+
+[Process findings](../PROCESS_FINDINGS.md#f-072).
+
 ### Reviewing a note draft conflict
 
 ![Current appointment note showing a draft conflict and a disabled Save current changes button](../assets/screenshots/soap-draft-conflict.png)

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 688 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 686 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -711,6 +711,26 @@
       "impact": "In this case the physician could not locate either assigned appointment for encounter review. The empty-state copy did not explain the difference between assigned visits and queue scope.",
       "suggested_next_action": "Confirm whether reviewed Lifestyle medicine appointments belong in this queue. Compare schedule, queue and direct lookup rules for the same brand and role. If the scope is intentional, explain where to review those visits.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-consultation-queue-states"
+    },
+    {
+      "id": "F-072",
+      "category": "Professional task inventory lists a staff benefit action",
+      "status": "Observed · Engineering and Documentation",
+      "priority": "Medium",
+      "observed": "The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit.",
+      "impact": "A guide generated from the shared label alone could send a professional to a control that does not appear in their workspace.",
+      "suggested_next_action": "Keep staff-only actions attached to the staff audience when generating the task inventory. Verify the remaining role mappings before counting them as checked.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions"
+    },
+    {
+      "id": "F-073",
+      "category": "A presenting concern can be saved after a sponsored no-show",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "In the synthetic sponsored visit, Current outcome showed no show and the assigned Psychotherapist could select and save a broad presenting concern category. The saved category remained after reload.",
+      "impact": "A reader may infer that a saved category describes an attended consultation. The form describes aggregate sponsor reporting and does not explain how a no-show category is used.",
+      "suggested_next_action": "Clarify whether the field records a pre-visit concern, how the no-show state affects aggregate counts, and what should be shown to the professional. Verify the intended treatment of unclassified and changed values.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions"
     }
   ]
 }

@@ -57549,6 +57549,110 @@
         "No appointments are visible within this scope/window.",
         "Back to My schedule"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "sponsor-encounter-1082",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the professional encounter",
+        "Check the current outcome",
+        "Check which actions are available"
+      ],
+      "steps": [
+        "Open Consultations to attest in the professional workspace and select the assigned sponsored visit.",
+        "Confirm Booking: confirmed and Current outcome: no show.",
+        "Review the actions on the visit. This Psychotherapist sees Presenting concern category. Sponsored benefit review is handled in the staff encounter workspace."
+      ],
+      "result": "After reload the assigned professional still had no Save benefit decision control. Authorized staff saved the decision separately in the staff workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The assigned synthetic Psychotherapist opens a sponsored visit with a no-show already recorded.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Current outcome: no show",
+        "Presenting concern category"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "sponsor-encounter-1083",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Presenting concern category",
+        "Choose the fictional category",
+        "Save and reread the category"
+      ],
+      "steps": [
+        "Open Consultations to attest and select the assigned sponsored visit. Find Presenting concern category.",
+        "The synthetic value starts as Unclassified. For this example, select Sleep from Presenting concern.",
+        "Select Save concern category. Read Presenting concern category saved. Reload and confirm the selected value."
+      ],
+      "result": "Sleep remained selected after reload. The category was saved for aggregate sponsor reporting.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This assigned synthetic Psychotherapist sees Presenting concern category on a sponsored visit with a no-show outcome.",
+      "ui_labels": [
+        "Presenting concern category",
+        "Presenting concern",
+        "Unclassified",
+        "Sleep",
+        "Save concern category"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "sponsor-encounter-1084",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/02-scheduling-and-hmo-operations.md",
+      "scope": "your staff grants and authorized brand",
+      "application": "Clinic",
+      "route": "/staff/encounters",
+      "feature": "Record an unexcused sponsored no-show decision",
+      "area": "Scheduling and client operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Record the synthetic no-show",
+        "Review the sponsored benefit",
+        "Save the unexcused decision"
+      ],
+      "steps": [
+        "Open the staff encounter and confirm the visit. Enter the required operational reason and select Record no-show.",
+        "In Sponsored benefit review, choose Unexcused · count the visit for this approved fictional example. Enter the required reason.",
+        "Select Save benefit decision. Check the confirmation and reload to verify it is retained."
+      ],
+      "result": "Unexcused. The sponsored visit was counted. The message remained after reload. The synthetic benefit balance recorded one used visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic operator had a company administrator grant and a coordinator grant for this brand. The sponsored visit was confirmed and eligible to record a no-show.",
+      "ui_labels": [
+        "Record no-show",
+        "Sponsored benefit review",
+        "Benefit decision",
+        "Unexcused · count the visit",
+        "Reason",
+        "Save benefit decision"
+      ]
     }
   ],
   "revised": "2 December 2026"

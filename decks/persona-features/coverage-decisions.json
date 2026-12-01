@@ -8447,6 +8447,44 @@
         "variant": "review"
       },
       "reason": "Native role-specific queue review confirmed the observed state. The queue stayed empty after reload. QA separately confirmed two assigned visits in the fixture. The mismatch is recorded for investigation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "afc1d9b586df95b15c52",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check who records a sponsored benefit decision",
+        "variant": "review"
+      },
+      "reason": "Native GCP synthetic QA checked the assigned professional and compared the same visit in the staff workspace. After reload the assigned professional still had no Save benefit decision control. Authorized staff saved the decision separately in the staff workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aa0188bcc541408e14c0",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Save a presenting concern category for a sponsored visit",
+        "variant": "action"
+      },
+      "reason": "Native GCP synthetic QA checked the assigned professional and compared the same visit in the staff workspace. Sleep remained selected after reload. The category was saved for aggregate sponsor reporting."
     }
   ]
 }
