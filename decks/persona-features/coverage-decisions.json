@@ -6421,6 +6421,44 @@
         "variant": "review"
       },
       "reason": "The exact Company administrator Cancellation refund policies candidate maps to an empty brand policy and financial-queue read/reload under one company-wide grant with native password/MFA. Six additional tasks check unsent Add/Remove, brand refund-recommendation creation, brand rule edit, service inheritance without a save, separate service override creation and clearing override rules while retaining its row/history. Four direct policy POST saves have native refreshed notices, matched stored policy rows and reasoned version-history snapshots, fresh reads and full reloads. These are policyId/version responses, not full funding-command ledger receipts; no separate review confirmation is present. The active fictional client-payment service is preconfigured setup. Explicit Brand and Service scope selectors are pictured. Empty service override stays separate from brand inheritance; the brand policy/history remains unchanged. Other policies, services/resources, grants, schedules, booking policies, clinical/financial snapshots and landing publications stay unchanged. Note/version/appointment/case/payment/funding/execution tables remain empty. Actual cancellation matching, entitlement, case decisions, funding findings and external financial actions are not demonstrated. Reads create access audits. The tracking and funding source candidates remain pending for actual case workflows; other priorities, boundaries, billing modes, invalid/rejected/conflicting and unknown outcomes remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8d506336bd56f11b3ebd",
+          "route": "/admin/cancellation-refunds",
+          "feature": "Save tracking — Cancellation refund policies",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/cancellation-refunds",
+        "feature": "Record external refund action evidence for an approved case",
+        "variant": "action"
+      },
+      "reason": "The exact pending Company administrator source candidate maps to the native Record external refund action evidence for an approved case task. Twelve distinct case tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Three cancelled appointments and pending cases are preconfigured operator fixtures, not native appointment creation/cancellation. Three plain case decisions have matched stored rows/history; two funding and five execution commands have matched normalized V2 payloads, receipts, verified native notices, fresh reads and full reloads. Read/draft/filter/refresh create no financial submission. Positive external-total funding retains PHP 50 cap; external evidence, failed follow-up, resume and reconciliation retain one PHP 50 action. A separate explicit zero-total review permits a zero-amount no-external-action-due closure, distinct from a no-refund decision. Original appointments, cancellation details, clinical/operational/policy snapshots, grants and manual payments remain unchanged during financial actions. All evidence and attestations are fictional manual records; actual bank/provider settlement or money transfer is not demonstrated. Recorded-receipts funding, HMO, stale/discrepant/conflicting evidence and unknown-command replay remain separate. Raw source-candidate completion does not imply exhaustive outcome coverage."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f3cdc7a761672499755",
+          "route": "/admin/cancellation-refunds",
+          "feature": "Save verified funding review — Cancellation refund policies",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/cancellation-refunds",
+        "feature": "Record a positive verified external-total funding review",
+        "variant": "action"
+      },
+      "reason": "The exact pending Company administrator source candidate maps to the native Record a positive verified external-total funding review task. Twelve distinct case tasks use one company-wide administrator grant, native password/MFA and no clinical qualification. Three cancelled appointments and pending cases are preconfigured operator fixtures, not native appointment creation/cancellation. Three plain case decisions have matched stored rows/history; two funding and five execution commands have matched normalized V2 payloads, receipts, verified native notices, fresh reads and full reloads. Read/draft/filter/refresh create no financial submission. Positive external-total funding retains PHP 50 cap; external evidence, failed follow-up, resume and reconciliation retain one PHP 50 action. A separate explicit zero-total review permits a zero-amount no-external-action-due closure, distinct from a no-refund decision. Original appointments, cancellation details, clinical/operational/policy snapshots, grants and manual payments remain unchanged during financial actions. All evidence and attestations are fictional manual records; actual bank/provider settlement or money transfer is not demonstrated. Recorded-receipts funding, HMO, stale/discrepant/conflicting evidence and unknown-command replay remain separate. Raw source-candidate completion does not imply exhaustive outcome coverage."
     }
   ]
 }

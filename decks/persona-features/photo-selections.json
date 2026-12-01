@@ -87197,5 +87197,2941 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9883a3903dcd3894e6aa1458fc9e032ac10c648e199b5e3547ae14871b33fed3",
+    "alt": "Cancellation refund policies is the entry point for company-wide financial case review and tracking.",
+    "guide_features": [
+      "Read pending cancellation financial cases",
+      "Discard an unsent cancellation decision draft by reloading",
+      "Record a no-refund decision for a pending cancellation",
+      "Approve a cancellation refund decision for later execution",
+      "Record a positive verified external-total funding review",
+      "Record external refund action evidence for an approved case",
+      "Record failed follow-up while retaining external refund evidence",
+      "Resume failed refund tracking without repeating the external action",
+      "Record reconciliation of retained external refund evidence",
+      "Record an explicitly verified zero external funding total",
+      "Close an approved case as no external action due after verified zero",
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 0,
+      "Discard an unsent cancellation decision draft by reloading": 0,
+      "Record a no-refund decision for a pending cancellation": 0,
+      "Approve a cancellation refund decision for later execution": 0,
+      "Record a positive verified external-total funding review": 0,
+      "Record external refund action evidence for an approved case": 0,
+      "Record failed follow-up while retaining external refund evidence": 0,
+      "Resume failed refund tracking without repeating the external action": 0,
+      "Record reconciliation of retained external refund evidence": 0,
+      "Record an explicitly verified zero external funding total": 0,
+      "Close an approved case as no external action due after verified zero": 0,
+      "Filter and refresh retained approved financial actions": 0
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "entry"
+      ],
+      "Discard an unsent cancellation decision draft by reloading": [
+        "entry"
+      ],
+      "Record a no-refund decision for a pending cancellation": [
+        "entry"
+      ],
+      "Approve a cancellation refund decision for later execution": [
+        "entry"
+      ],
+      "Record a positive verified external-total funding review": [
+        "entry"
+      ],
+      "Record external refund action evidence for an approved case": [
+        "entry"
+      ],
+      "Record failed follow-up while retaining external refund evidence": [
+        "entry"
+      ],
+      "Resume failed refund tracking without repeating the external action": [
+        "entry"
+      ],
+      "Record reconciliation of retained external refund evidence": [
+        "entry"
+      ],
+      "Record an explicitly verified zero external funding total": [
+        "entry"
+      ],
+      "Close an approved case as no external action due after verified zero": [
+        "entry"
+      ],
+      "Filter and refresh retained approved financial actions": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-case-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "802ed32e062dcdb6780a16b7f02dbb87456672cffe4844cab3e7d2392e69d5b2",
+    "alt": "The pending fictional psychotherapy appointment is identified as appointment 2.",
+    "guide_features": [
+      "Read pending cancellation financial cases",
+      "Discard an unsent cancellation decision draft by reloading"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 1,
+      "Discard an unsent cancellation decision draft by reloading": 1
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "form"
+      ],
+      "Discard an unsent cancellation decision draft by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-quote-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f22b6904c78537771f542905d146c15e00583cc42de01103b463979dc9b575ee",
+    "alt": "The pending case retains a PHP 100.00 full-payment quote and 96.00 hours cancellation notice.",
+    "guide_features": [
+      "Read pending cancellation financial cases"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 2
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae15a11af8dc9e1e9ad4773c8c1157d18b89d1febe197df2aa5875a7d9cf49fb",
+    "alt": "Client requested is the cancellation reason; Manual review required is the recommendation, not a decision.",
+    "guide_features": [
+      "Read pending cancellation financial cases"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 3
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-pending-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "665a0da590b6a1c16af478fe11ffd4c85b61b882cec95bc9a5a0b83e9785110b",
+    "alt": "Three fictional cancellation cases await financial review before any decision.",
+    "guide_features": [
+      "Read pending cancellation financial cases"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 0
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-read-empty-tracking-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ee0821f12090ab941f84eb49239e5a8a9244427d04de631baf81f416fafb9fb2",
+    "alt": "No approved financial actions exist before the fictional case decisions.",
+    "guide_features": [
+      "Read pending cancellation financial cases"
+    ],
+    "guide_steps": {
+      "Read pending cancellation financial cases": 0
+    },
+    "guide_phases": {
+      "Read pending cancellation financial cases": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-draft-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e95bb599a52fdcac6f748d6551ac8dfb9971c8cad8de8791097cdf59825237a7",
+    "alt": "Demo draft is entered only in the local unsent decision reason.",
+    "guide_features": [
+      "Discard an unsent cancellation decision draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent cancellation decision draft by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent cancellation decision draft by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-draft-restored-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e23269ade85c04f4d76fa9784072579acb6ad788864a5a49054bb949e7a94b43",
+    "alt": "Reload restores the blank decision reason without submitting a decision.",
+    "guide_features": [
+      "Discard an unsent cancellation decision draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent cancellation decision draft by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent cancellation decision draft by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-draft-restored-share-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "345289cc74ef843f2c4acd4820408d5249b3745fdeeb85c39ddea21cacb8054e",
+    "alt": "The refund-share field remains blank after discarding the unsent reason.",
+    "guide_features": [
+      "Discard an unsent cancellation decision draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent cancellation decision draft by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent cancellation decision draft by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-case-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f1786da0717fa42cead19ce6ef53dd99f247b5a4c46653b84187448c6a9c09ca",
+    "alt": "Appointment 1 is the separate pending case selected for a no-refund decision.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 1
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "67df9d0dcc5ab8b00d3bd17d2bc6e4094b9018c192d217c293905a5e763cfd5a",
+    "alt": "Demo close is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 2
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "61d36bd3075102e7d4ac8bf6f82477c235ec20cc5c4b108741583092e0518afe",
+    "alt": "No refund submits the intended fictional case action.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 0
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native Saved notice confirms a refreshed case decision; it does not transfer money or adjust an invoice.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 3
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-remaining-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a2420845d52f71f8b08f327bbf7ee37d8ff5a412dad3176bbd404b7cbbadb902",
+    "alt": "Two other cases still await financial review after the checked no-refund save.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 0
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-no-refund-empty-tracking-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ee0821f12090ab941f84eb49239e5a8a9244427d04de631baf81f416fafb9fb2",
+    "alt": "The no-refund decision creates no approved financial tracking case.",
+    "guide_features": [
+      "Record a no-refund decision for a pending cancellation"
+    ],
+    "guide_steps": {
+      "Record a no-refund decision for a pending cancellation": 0
+    },
+    "guide_phases": {
+      "Record a no-refund decision for a pending cancellation": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-case-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "802ed32e062dcdb6780a16b7f02dbb87456672cffe4844cab3e7d2392e69d5b2",
+    "alt": "Appointment 2 is the pending case selected for a fictional refund decision.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 1
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-share-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f4ceb3e47a93843604a02c9345777207964e1eeda5b9aac087fbbda7ffa88aab",
+    "alt": "The fictional approved refund share is entered as 50 percent.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 2
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "771a069822a23e325c5404d9fc8f96362831d5b1a0d73352037e5edd83d31535",
+    "alt": "Demo review is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "959cdae1448b1ff6568c0c0d876ec47756690b269e8645acdeba7b9eb7461bde",
+    "alt": "Approve refund for execution submits the intended fictional case action.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native Saved notice confirms a refreshed case decision; it does not transfer money or adjust an invoice.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 3
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-execution-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f90586b86213f2443b36a10c6d0b4ecbb195562127e9d231a6e151a67103e873",
+    "alt": "The tracking header identifies the same appointment 2 after refund approval.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution",
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0,
+      "Record a positive verified external-total funding review": 1
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "detail"
+      ],
+      "Record a positive verified external-total funding review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e374d6df452182bbf8cbba3cc10c925ccdadf8004e68670280b47cf7767b879",
+    "alt": "The saved refund decision is Pending external action, not a completed refund.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-unknown-funding-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba07ef84cfc13ea2920589c9d0582bf9b9b9436e263307abd458c460e7e46f96",
+    "alt": "Funding is review_required and the remaining refundable cap is Not verified after approval.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-approve-entitlement-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e187f28006200baa1c2620810428fe394e0dad9fe5ab6bd42344f5c754135a12",
+    "alt": "A PHP 50.00 policy entitlement does not establish funding; net manual receipt evidence and prior recorded refunds both read PHP 0.00.",
+    "guide_features": [
+      "Approve a cancellation refund decision for later execution"
+    ],
+    "guide_steps": {
+      "Approve a cancellation refund decision for later execution": 0
+    },
+    "guide_phases": {
+      "Approve a cancellation refund decision for later execution": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-unknown-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ba07ef84cfc13ea2920589c9d0582bf9b9b9436e263307abd458c460e7e46f96",
+    "alt": "Missing funding evidence leaves the cap Not verified before review.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f7a0b5e686d72229068598dfc6c57f562cb10f859d786e465c3edabed7aab82f",
+    "alt": "Verified external / legacy total is selected as the funding evidence source.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-total-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a48e888100d200fe3253dd6ec7062eed6666f1dff074f05acd3fc18afbad3d5",
+    "alt": "The fictional PHP 80.00 input is TOTAL settled funding before prior refunds, not an additional payment.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 2
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "de7fb3e325c7975b7d0b6cf649bf23b97ebda652e494784420cf9b889f1fc8b4",
+    "alt": "The complete fictional positive funding form shows PHP 80.00, DEMO-FUNDS, a local evidence time and Demo funds before attestation.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2a7a7a130d64637b478925bfb988bbb691515cfdf8bb11b334671f885aee71aa",
+    "alt": "The selected attestation confirms TOTAL funding and explains that absent records alone do not prove zero funding.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b0ce088bd27f61e675835a7012b0f46e2a8c696ff7c9a41a5ac9a6c3fe930ef2",
+    "alt": "Save verified funding review submits the intended fictional case action.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 3
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-retained-cap-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6844113f56128483fddcc27344670813795458673de44256edb559d91289a108",
+    "alt": "Reload retains current funding and a PHP 50.00 remaining refundable cap after the positive review.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-funding-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3fe2026461352fce68ec7c6a6383d4938e83b82b900650075efc2a5f127b1775",
+    "alt": "The case retains one funding-review history entry.",
+    "guide_features": [
+      "Record a positive verified external-total funding review"
+    ],
+    "guide_steps": {
+      "Record a positive verified external-total funding review": 0
+    },
+    "guide_phases": {
+      "Record a positive verified external-total funding review": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "92f68ec19b05c1e8300ae07beefbe18f4737357b238df95e1450719a9655ec3a",
+    "alt": "Record external action evidence is selected for the approved case.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 1
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4cc2ea9541a20cd6b2c0ff9fb24e23bb388b4a4a81878e335a1c95e42569b049",
+    "alt": "Demo evidence is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d534f0618ec226d3c410a194c7bf6dffc3a2f0f66e4a3fda185bf2770c9aced",
+    "alt": "DEMO-REFUND is the fictional external payment or invoice reference.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 2
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6f58927876c09721fed1d1d3939a89112f534e96c90dc64954c4c5cb5390524",
+    "alt": "The fictional external-evidence attestation is selected before recording the manual evidence.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7d966eff44f78a2e5bc85ecf1cda440ccb3c307cec01058e3f2729d281b001e6",
+    "alt": "The complete external-action form shows DEMO-REFUND, the local action time, Demo evidence and the selected attestation; its warning says the app does not transfer money.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f07879f212dd91088d2c61e4699ce7a0344252ffebddf09e0bc33b5bba38608",
+    "alt": "Record external action evidence submits the intended fictional case action.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 3
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b465b05b12a8871e93bc4d80d328a61b7e913ae4046ee7a16dd2175b5ff70bb",
+    "alt": "The retained state is Evidence recorded; awaiting reconciliation.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-retained-evidence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a58b0300815ee01f5b1b6b1d1a5fa9f295d44b2c27ea2e7f0f161d00b324a376",
+    "alt": "The original DEMO-REFUND reference and 1 December 2026 9:00 AM Philippine Time remain attached to the case.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case",
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0,
+      "Record failed follow-up while retaining external refund evidence": 1
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ],
+      "Record failed follow-up while retaining external refund evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "566c7410983043b668854e6db6580642a4f7c45a87bb66b53011963c2bf733a3",
+    "alt": "One external-action history event is retained.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-external-remaining-cap-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dbd5b33f2809ae83133c0f4e04f88fe8447a1574b365322b9cd0efc68aee96af",
+    "alt": "The remaining refundable cap is PHP 0.00 after recording the single PHP 50.00 action.",
+    "guide_features": [
+      "Record external refund action evidence for an approved case"
+    ],
+    "guide_steps": {
+      "Record external refund action evidence for an approved case": 0
+    },
+    "guide_phases": {
+      "Record external refund action evidence for an approved case": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "249a61cc18871d0eedfa6c8b08aded153e3ad47d01c6a89ed5975f8ef50737d7",
+    "alt": "Record failed follow-up is selected without repeating the external action.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "91ca571cd465346a7ae4ea85f9b760d25b96dcbcf66d1bf44bb257be1ecf3bf2",
+    "alt": "Demo followup is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 2
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f79228a063f5f45d60ef2bf6096b3c457cd5f840c4e9d6e744762512b6c0d67f",
+    "alt": "Record failed follow-up submits the intended fictional case action.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 3
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9628456bf66c2f47c00b3b3e8856846392f4f770f53ead837a5a87c646377304",
+    "alt": "The saved follow-up state is Tracking failed; follow-up required.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-retained-evidence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a58b0300815ee01f5b1b6b1d1a5fa9f295d44b2c27ea2e7f0f161d00b324a376",
+    "alt": "The failed follow-up retains the original DEMO-REFUND reference and action time.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "07dfd18dda8fcd5464da28611bbe55751a29bed95e91e476621179652fb46e88",
+    "alt": "The failed follow-up adds a second execution-history event.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-failed-warning-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "70b133382a5fda326504d699643f9cd38e98c50d86bea3c5480540b0b8cee8cb",
+    "alt": "The native warning says retained external evidence means resuming returns to reconciliation; do not repeat the refund or invoice adjustment.",
+    "guide_features": [
+      "Record failed follow-up while retaining external refund evidence",
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Record failed follow-up while retaining external refund evidence": 0,
+      "Resume failed refund tracking without repeating the external action": 1
+    },
+    "guide_phases": {
+      "Record failed follow-up while retaining external refund evidence": [
+        "result"
+      ],
+      "Resume failed refund tracking without repeating the external action": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "80a210d5966f00ac0c240e86522d7a6b91e94d3cb6d2b0748a773bc39ac059d6",
+    "alt": "Resume tracking is a new business action for the failed follow-up.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 2
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5cf50883fde990d7616e49b048a10a4ebef4fcffb23758898c9f36e5f43261a3",
+    "alt": "Demo resume is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 0
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "55cc28a0cebb2835aaf8c4e3b1807c2256b8944f7b5f334bc5a81f6eca3e391f",
+    "alt": "Resume tracking submits the intended fictional case action.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 0
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 3
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6b465b05b12a8871e93bc4d80d328a61b7e913ae4046ee7a16dd2175b5ff70bb",
+    "alt": "After resume, the retained state returns to Evidence recorded; awaiting reconciliation.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 0
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-retained-evidence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a58b0300815ee01f5b1b6b1d1a5fa9f295d44b2c27ea2e7f0f161d00b324a376",
+    "alt": "Resuming retains the original DEMO-REFUND external reference and action time.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action",
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 0,
+      "Record reconciliation of retained external refund evidence": 1
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "detail"
+      ],
+      "Record reconciliation of retained external refund evidence": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-resume-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b8c9fb0d029733ba2f55059f82aba8dfa008f7dbf99e735e9f703dafa2f323dd",
+    "alt": "The resumed case retains three execution-history events.",
+    "guide_features": [
+      "Resume failed refund tracking without repeating the external action"
+    ],
+    "guide_steps": {
+      "Resume failed refund tracking without repeating the external action": 0
+    },
+    "guide_phases": {
+      "Resume failed refund tracking without repeating the external action": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3e19b6d50527fa0d2cccf77ada4736b9df0cef4cbd0a6e9b7b6f38e08828e71a",
+    "alt": "Record reconciliation is selected for the existing external evidence.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cdfaec1971b27fb7ebe82a324a6f3a2cdf9e59b132c37f852df9106af1a4def8",
+    "alt": "Demo reconcile is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-reference-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "93ac8114e25399af78ad697910abf6769574452bfcd56d4d86aa677d8056cbc8",
+    "alt": "DEMO-RECON is the fictional reconciliation reference, separate from the original external reference.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 2
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "120691d940cc41dd60889e424436749316b8f7f7141e98a0cb3a03b2a2d4c96e",
+    "alt": "The selected attestation confirms checking retained evidence against the settlement or invoice ledger.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8b57e841c3a01a4d2522356869444805d03935db7422f0dd2c59ae8371d7f342",
+    "alt": "The complete reconciliation form shows DEMO-RECON, a local reconciliation time, Demo reconcile and the selected attestation.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8272f3c7e9968d80ed5f100770a301e1c6a2dc2915fc03712b4f9147a23623c4",
+    "alt": "Record reconciliation submits the intended fictional case action.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 3
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-open-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "822e349c6c7430b34b3fdf68e577dd8193ed6fbae8c98da3f2eca22f5179b064",
+    "alt": "Open follow-up has no matching approved actions after reconciliation; the retained case remains available in All approved actions.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "46db1e05bbcb51e552540c07734e8ca7fe4bb8b05117009c72702c2b7b6d2f93",
+    "alt": "The retained approved case reads Manually reconciled.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-retained-evidence-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a58b0300815ee01f5b1b6b1d1a5fa9f295d44b2c27ea2e7f0f161d00b324a376",
+    "alt": "Reconciliation retains the original DEMO-REFUND external reference and date/time.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f93519ac0eea83f9030b911fe8f565822afc604a2794c49b341d9fdb1f90a07",
+    "alt": "Four execution-history events remain after reconciliation.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-reconcile-history-detail-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5ec835a948595433b5070913200f7d882873debd23fcd55ff6d2d5b962d56bdb",
+    "alt": "The expanded four-event history retains the original PHP 50.00 external evidence, failed follow-up, resume and separate DEMO-RECON reconciliation reference.",
+    "guide_features": [
+      "Record reconciliation of retained external refund evidence"
+    ],
+    "guide_steps": {
+      "Record reconciliation of retained external refund evidence": 0
+    },
+    "guide_phases": {
+      "Record reconciliation of retained external refund evidence": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-case-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "102df58e9cd13219f1bf8df72d5886b5f4b8c2ccaaccfe830ca4dc3a83f40967",
+    "alt": "Appointment 3 is a separate pending case used for the verified-zero example.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-share-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f4ceb3e47a93843604a02c9345777207964e1eeda5b9aac087fbbda7ffa88aab",
+    "alt": "The separate fictional case is approved with a 50-percent refund share before funding review.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e188f8744c94012ae9ae854c10fc95b2579a6e588783ba3360432b182266258",
+    "alt": "Demo zero review is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "959cdae1448b1ff6568c0c0d876ec47756690b269e8645acdeba7b9eb7461bde",
+    "alt": "Approve refund for execution submits the intended fictional case action.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native Saved notice confirms a refreshed case decision; it does not transfer money or adjust an invoice.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-approve-execution-header-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0346deb4d71d58a181ec641acddb3175ed572cf2c2843ff919a834959a20ac13",
+    "alt": "The tracking header identifies appointment 3 after its separate native 50-percent refund decision.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 1
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-unknown-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c7fea4e137cc80ffcadc6d8659829cbe6ba19bbcf014707f80e10e7bb1809b99",
+    "alt": "The separate approved case initially has unknown funding and a Not verified cap; missing records are not verified zero.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "412614abdcd89b66471d5073a3e21fe4afe234f5222598c3e11861379feaa420",
+    "alt": "The verified-zero case uses the Verified external / legacy total evidence source.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-total-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "632c365345b6d99f9872916663e488c5ffc04a33bd6b8c62783ce0eb41340ef5",
+    "alt": "PHP 0.00 is explicitly entered as the reviewed TOTAL, not inferred from missing payments.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 2
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-fields-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dabc5084a77e1e933551913c130ac74147026bb6c7179ab13225596f2ad7c7be",
+    "alt": "The complete fictional zero-total form shows 0.00, DEMO-ZERO, a local evidence time and Demo zero before attestation.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-attestation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e17d7b05c559e7f333257d1e159c914cf0a8bc8a15584f4f4c95d32bb0e1292e",
+    "alt": "The selected TOTAL-funding attestation distinguishes an explicit verified-zero finding from absent records.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b0ce088bd27f61e675835a7012b0f46e2a8c696ff7c9a41a5ac9a6c3fe930ef2",
+    "alt": "Save verified funding review submits the intended fictional case action.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 3
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-retained-cap-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f8907838d3624f68f6e4c2473e516ebfec55025f59d32b01dd583afa6be5e60",
+    "alt": "The separate case retains current funding and a PHP 0.00 remaining refundable cap after the explicit zero review.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "88f1bf3aa95047d114a3ca42ef56aaf99ff3a23f2c431d806d793cfecafdd2fa",
+    "alt": "The separate zero-funded case retains one funding-review history entry.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-funding-available-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3b0a2db3f35c723d7ef997f8a1c2ca7dbc3ad83a03f7412bbca2d6c13ebb576b",
+    "alt": "Close as no external action due becomes available after the explicit current zero-funding review.",
+    "guide_features": [
+      "Record an explicitly verified zero external funding total"
+    ],
+    "guide_steps": {
+      "Record an explicitly verified zero external funding total": 0
+    },
+    "guide_phases": {
+      "Record an explicitly verified zero external funding total": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-action-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3b0a2db3f35c723d7ef997f8a1c2ca7dbc3ad83a03f7412bbca2d6c13ebb576b",
+    "alt": "Close as no external action due is selected for the eligible approved zero-funded case.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 1
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c1528f53e9ceded868b8f62a867f56c4698fd8096abe2861c71b808c6f270893",
+    "alt": "Demo zero close is the explicit fictional reason entered before the native submission.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 2
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "600cffe642f7eedc967ada1dbd6f7d7bba25513a4f274b444c8fcae065b9a29f",
+    "alt": "Close as no external action due submits the intended fictional case action.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 0
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "78beeb2bc60b95dd579308038e29e674850618126862744addcc131bb11dc35a",
+    "alt": "The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 3
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-open-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b7912ccaa15603aff066f047a2e85dcf6d99dbc64b4cd67119c4dd22dfcb611c",
+    "alt": "The closed case leaves Open follow-up while remaining available in All approved actions.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 0
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f0fc6b160f8630215e190fdec3700603daef6756b500bcf03ef057bd487d4bb",
+    "alt": "The retained approved case reads Verified no external action due.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 0
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-history-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "adf4c1ec84859a119169db54c128922c79e1d0318a350ca39958f10079d6e743",
+    "alt": "One zero-amount closure history event remains for the separate verified-zero case.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 0
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-zero-close-retained-cap-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f8907838d3624f68f6e4c2473e516ebfec55025f59d32b01dd583afa6be5e60",
+    "alt": "The retained current refundable cap stays PHP 0.00 after closure.",
+    "guide_features": [
+      "Close an approved case as no external action due after verified zero"
+    ],
+    "guide_steps": {
+      "Close an approved case as no external action due after verified zero": 0
+    },
+    "guide_phases": {
+      "Close an approved case as no external action due after verified zero": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-all-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6d9f03244708563b6cafbf9a1977c00d16efedc9acc243a7805df1460b313b36",
+    "alt": "All approved actions shows both retained approved cases in this fixture.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 1
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-reconciled-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f66af3388428cd4b2a7dc66751932ed57f8266de0417ce0ccc29846224a96962",
+    "alt": "Manually reconciled filters the visible list to the single reconciled case.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 2
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-reconciled-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "49afdcabb510ca5ff7f197842624b5a97a15f94ff886f4a7f8ff8a7429ac3fbb",
+    "alt": "The filtered retained case shows Manually reconciled.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 0
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-no-awaiting-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b32d95c14b51f3fe8571a9b6620c20c9f904a29dcf86fc384b8ab9ca329ca05b",
+    "alt": "Awaiting reconciliation has no matching cases in this completed synthetic fixture.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 0
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-open-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "aec44108b3b46bcc4d5fc0bde6836b9e2b84adde4cf09af1aef7fcbe073bb6bd",
+    "alt": "Open follow-up selects currently unresolved tracking cases; this completed fixture has none.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 0
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-refresh-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c1206cf20a5204170991b7436f54b428b6e453d09d50a19da50be467bb3418b1",
+    "alt": "Refresh tracking reads current retained cases without submitting a financial command.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 3
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-cases-filters-retained-count-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c77ecac22c78acf384ff4fdc95517521a9a60e4243b29b9f82bc9087c51b8289",
+    "alt": "The heading counts two total approved cases, rather than the number visible under each filter.",
+    "guide_features": [
+      "Filter and refresh retained approved financial actions"
+    ],
+    "guide_steps": {
+      "Filter and refresh retained approved financial actions": 0
+    },
+    "guide_phases": {
+      "Filter and refresh retained approved financial actions": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

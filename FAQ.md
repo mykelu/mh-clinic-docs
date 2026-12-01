@@ -977,6 +977,22 @@ The [checked inherited read](personas/32-company-cancellation-policies.md) leave
 
 Those controls select the recommendation policy being edited. The [cancellation-policy guide](personas/32-company-cancellation-policies.md) distinguishes the separate company-wide financial queues; populated case filtering is not demonstrated in this batch.
 
+## Does recording external refund evidence transfer money?
+
+The [checked cancellation-case tasks](personas/33-company-cancellation-cases.md) retain fictional manual evidence and tracking. The app does not perform a money transfer, invoice adjustment or credit restoration; reconciliation remains a separate recorded step.
+
+## Does missing payment evidence mean verified zero funding?
+
+No. The [funding examples](personas/33-company-cancellation-cases.md) start with an unverified cap despite zero manual receipt records; an explicit, supported total-funding review is required to record a verified zero.
+
+## Should I repeat the refund after failed follow-up?
+
+The [checked failed-follow-up and resume tasks](personas/33-company-cancellation-cases.md) retain the original external reference, date/time and amount. The native warning says resuming returns to reconciliation and the external action should not be repeated.
+
+## Why does a completed case disappear from Open follow-up?
+
+The [checked tracking views](personas/33-company-cancellation-cases.md) retain completed cases in **All approved actions**. The heading counts all approved cases, while the selected view filters the visible list.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

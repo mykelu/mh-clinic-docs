@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Cancellation Financial Cases Route
+- `/admin/cancellation-refunds` — Company-wide case decisions, external-total funding findings and retained manual execution tracking ([Company Administrator Cancellation Financial Cases](personas/33-company-cancellation-cases.md)). The policy Brand/Service scope controls do not filter case queues.
+
 ### Company Administrator Cancellation Policies Route
 - `/admin/cancellation-refunds` — Empty rules, unsent removal, versioned brand/service recommendations, inheritance and retained empty overrides ([Company Administrator Cancellation Policies](personas/32-company-cancellation-policies.md)). Individual financial decisions and funding/execution evidence remain separate.
 

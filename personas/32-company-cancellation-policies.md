@@ -108,6 +108,8 @@ The unsent **Add rule** / **Remove rule** example and inherited read create no p
 
 Other priorities, notice boundaries, multiple-rule ordering, billing modes, invalid or rejected saves, conflicts and uncertain-result recovery require separate checked examples. Financial decisions, funding verification and execution tracking remain separate case workflows. These examples do not establish exhaustive Company administrator coverage.
 
+For separate individual case decisions and manual tracking, use [Company Administrator Cancellation Financial Cases](33-company-cancellation-cases.md). Those examples begin with preconfigured cancelled appointments and distinguish missing funding from explicit verified zero.
+
 ## 9. Short task guides
 
 - [Read empty cancellation rules and financial queues](../decks/persona-features/0773-company-administrator-read-empty-cancellation-rules-and-financial-queues.md)
@@ -120,4 +122,4 @@ Other priorities, notice boundaries, multiple-rule ordering, billing modes, inva
 
 ---
 
-← Previous: [Company Administrator Booking Policies](31-company-booking-policies.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Booking Policies](31-company-booking-policies.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Cancellation Financial Cases](33-company-cancellation-cases.md) →
