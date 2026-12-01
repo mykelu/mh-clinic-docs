@@ -58689,6 +58689,144 @@
         "Assessment score changes",
         "This page isn’t available"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "psychotherapist-group-chart-1115",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize the unavailable couples session chart before participant access is ready",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Follow Group session chart",
+        "Return after participant access is confirmed"
+      ],
+      "steps": [
+        "Open Session notes for the assigned appointment.",
+        "Choose Group session chart. This example shows This page isn’t available in the same signed-in session.",
+        "Ask authorized staff to verify care access for the roster. When access is confirmed, reopen Group session chart."
+      ],
+      "result": "The two-participant chart opened after authorized staff confirmed the second participant’s current care access. The test left service and signing unchanged at this point.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the assigned synthetic couples visit. The clinician initially has access to the primary client only.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "This page isn’t available"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "psychotherapist-group-chart-1116",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the signing prerequisite in a couples session chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the group chart",
+        "Review the participant scope",
+        "Read the signing prerequisite"
+      ],
+      "steps": [
+        "Open Group session chart from the appointment’s Session notes.",
+        "Check the visit type and participant count. This synthetic visit shows Couples and 2 participants.",
+        "Read the signing section. It asks you to attest the consultation as served before signing."
+      ],
+      "result": "The chart opened and showed its participants. The signing section displayed the served-attestation prerequisite.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Both fictional participants have the required care access. The assigned visit has no served outcome yet.",
+      "ui_labels": [
+        "Session notes",
+        "Group session chart",
+        "Couples",
+        "Sign group session"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "psychotherapist-group-chart-1117",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Sign a served couples session chart with separate participant addenda",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the served outcome and open signing",
+        "Complete the narrative, attendance and addenda",
+        "Confirm and sign the chart"
+      ],
+      "steps": [
+        "Check the served outcome. Reopen Group session chart and locate Sign group session.",
+        "Enter the Shared group narrative. Set each participant’s Attendance. Add a separate Individual chart addendum for each participant who attended.",
+        "Enter your own account name and type SIGN GROUP SESSION as shown. Select Sign group chart and check the signed revision."
+      ],
+      "result": "Signed group narrative showed revision 1. The same signing step saved the distinct addendum for each attending synthetic participant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic couples visit is recorded as served, with access to both participant charts. Practise with fictional narrative and addenda.",
+      "ui_labels": [
+        "Group session chart",
+        "Sign group session",
+        "Shared group narrative",
+        "Attendance",
+        "Individual chart addendum",
+        "SIGN GROUP SESSION",
+        "Sign group chart",
+        "Signed group narrative"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "psychotherapist-group-chart-1118",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Review the separate signed couples session addenda",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose one participant chart",
+        "Check the signed addendum",
+        "Open the second chart separately"
+      ],
+      "steps": [
+        "In Participant charts, open the first participant’s link.",
+        "In Group session addenda, check Signed revision 1 and read that participant’s individual addendum.",
+        "Return to Participant charts. Open the second participant’s link and verify its own distinct addendum."
+      ],
+      "result": "Each participant chart showed only its own fictional addendum. Both were saved under the same signed group chart revision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start from this signed synthetic couples session chart. Keep the participant scope clear when opening individual charts.",
+      "ui_labels": [
+        "Participant charts",
+        "Group session addenda",
+        "Signed revision 1"
+      ]
     }
   ],
   "revised": "2 December 2026"

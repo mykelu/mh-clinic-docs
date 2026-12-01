@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1111 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1115 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15555,6 +15555,62 @@
       "walkthrough_steps": "Open Reviews and drafts from the professional workspace. | Look below the workspace introduction for an Assessment score changes link. The link is absent for this assigned synthetic visit. | The direct report page showed This page isn’t available in the same active session. Return to Reviews and drafts to continue other work.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md"
+    },
+    {
+      "key": "psychotherapist-group-chart-1115",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize the unavailable couples session chart before participant access is ready",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use the assigned synthetic couples visit. The clinician initially has access to the primary client only.",
+      "checked_expected_result": "The two-participant chart opened after authorized staff confirmed the second participant’s current care access. The test left service and signing unchanged at this point.",
+      "walkthrough_steps": "Open Session notes for the assigned appointment. | Choose Group session chart. This example shows This page isn’t available in the same signed-in session. | Ask authorized staff to verify care access for the roster. When access is confirmed, reopen Group session chart.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1115-psychotherapist-recognize-the-unavailable-couples-session-chart-before-participant-access-is.md"
+    },
+    {
+      "key": "psychotherapist-group-chart-1116",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the signing prerequisite in a couples session chart",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Both fictional participants have the required care access. The assigned visit has no served outcome yet.",
+      "checked_expected_result": "The chart opened and showed its participants. The signing section displayed the served-attestation prerequisite.",
+      "walkthrough_steps": "Open Group session chart from the appointment’s Session notes. | Check the visit type and participant count. This synthetic visit shows Couples and 2 participants. | Read the signing section. It asks you to attest the consultation as served before signing.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1116-psychotherapist-check-the-signing-prerequisite-in-a-couples-session-chart.md"
+    },
+    {
+      "key": "psychotherapist-group-chart-1117",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Sign a served couples session chart with separate participant addenda",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The synthetic couples visit is recorded as served, with access to both participant charts. Practise with fictional narrative and addenda.",
+      "checked_expected_result": "Signed group narrative showed revision 1. The same signing step saved the distinct addendum for each attending synthetic participant.",
+      "walkthrough_steps": "Check the served outcome. Reopen Group session chart and locate Sign group session. | Enter the Shared group narrative. Set each participant’s Attendance. Add a separate Individual chart addendum for each participant who attended. | Enter your own account name and type SIGN GROUP SESSION as shown. Select Sign group chart and check the signed revision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1117-psychotherapist-sign-a-served-couples-session-chart-with-separate-participant-addenda.md"
+    },
+    {
+      "key": "psychotherapist-group-chart-1118",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Review the separate signed couples session addenda",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Start from this signed synthetic couples session chart. Keep the participant scope clear when opening individual charts.",
+      "checked_expected_result": "Each participant chart showed only its own fictional addendum. Both were saved under the same signed group chart revision.",
+      "walkthrough_steps": "In Participant charts, open the first participant’s link. | In Group session addenda, check Signed revision 1 and read that participant’s individual addendum. | Return to Participant charts. Open the second participant’s link and verify its own distinct addendum.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1118-psychotherapist-review-the-separate-signed-couples-session-addenda.md"
     }
   ]
 }

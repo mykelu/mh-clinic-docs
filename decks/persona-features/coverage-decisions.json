@@ -8979,6 +8979,63 @@
         "variant": "review"
       },
       "reason": "The native role verified Reviews and drafts access and the report-specific unavailable state for the assigned specialty visit. The separate report query candidate remains pending."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "501d72a4abdc1673e7a8",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Group session chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Check the signing prerequisite in a couples session chart",
+        "variant": "review"
+      },
+      "reason": "The native supervised Psychotherapist walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b8394630b121f5bf2839",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign a served couples session chart with separate participant addenda",
+        "variant": "action"
+      },
+      "reason": "The native supervised Psychotherapist walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6a0ea03aaa13e83f164e",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Review the separate signed couples session addenda",
+        "variant": "review"
+      },
+      "reason": "The native supervised Psychotherapist walkthrough covers this task with an exact synthetic couples roster and corresponding participant scope."
     }
   ]
 }

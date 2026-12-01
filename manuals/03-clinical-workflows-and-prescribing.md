@@ -162,6 +162,15 @@ Four specialty training roles opened Reviews and drafts for their assigned visit
 - Neurologist · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1113-neurologist-check-assessment-score-report-access-for-an-assigned-specialty-visit.md)
 - Lifestyle medicine physician · [Check assessment score report access for an assigned specialty visit](../decks/persona-features/1114-lifestyle-medicine-physician-check-assessment-score-report-access-for-an-assigned-specialty-.md)
 
+### Checked couples session chart and addenda
+
+The supervised synthetic Psychotherapist rehearsed a couples visit with two attending participants. The chart opened after both participants were within the authorized care scope. Signing required a recorded served outcome. After signing, each individual chart showed its own addendum. [Unavailable chart](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-no-secondary-care-2026-12-02.png) · [Served prerequisite](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-before-served-signing-prerequisite-2026-12-02.png) · [Signed revision](../assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-group-narrative-2026-12-02.png).
+
+- [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1115-psychotherapist-recognize-the-unavailable-couples-session-chart-before-participant-access-is.md)
+- [Check the signing prerequisite in a couples session chart](../decks/persona-features/1116-psychotherapist-check-the-signing-prerequisite-in-a-couples-session-chart.md)
+- [Sign a served couples session chart with separate participant addenda](../decks/persona-features/1117-psychotherapist-sign-a-served-couples-session-chart-with-separate-participant-addenda.md)
+- [Review the separate signed couples session addenda](../decks/persona-features/1118-psychotherapist-review-the-separate-signed-couples-session-addenda.md)
+
 ### Checked appointment certificate draft
 
 The supervised synthetic Psychotherapist saw Consultation certificates after the assigned visit was recorded as served. The completed form produced a saved revision 1. Reloading and opening that revision recovered the fictional title and text. The draft stayed unsigned and unshared. [Encounter before service was recorded](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-visit-before-completion-2026-12-02.png) · [Completed fictional form](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-completed-draft-form-2026-12-02.png) · [Reopened revision](../assets/screenshots/short-guides/appointment-certificate-draft-illustrated-opened-revision-2026-12-02.png).

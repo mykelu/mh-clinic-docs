@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Couples session chart and addenda
+
+- Added four Psychotherapist guides and 20 reviewed synthetic screenshots. The checked workflow covers missing participant care, the served prerequisite, signing an exact revision and separate participant addenda.
+- Coverage is 1,115 of 1,772 checked paths. The separate unavailable-chart case adds one tracked workflow.
+
 ## 2 December 2026: Assessment score report availability for specialty visits
 
 - Added four report availability guides with 20 reviewed synthetic screenshots. The guides capture Reviews and drafts and the generic unavailable page in the same role scope.

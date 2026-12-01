@@ -137786,5 +137786,575 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart is offered in Session notes.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 1,
+      "Check the signing prerequisite in a couples session chart": 1
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "entry"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "The chart opened to This page isn’t available before second-participant current care was established.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b04091bb161c352697743e7913839cb0a7b9dd3e31ba8a4e16b0dbb554f18f9",
+    "alt": "The chart opens after authorized staff confirm the permitted care scope.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 3
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-couples-participants-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "392b96d12963a75387671590210a79ffd8066fe916c309d7e7439a32326b72e4",
+    "alt": "The reopened chart shows Couples and 2 participants.",
+    "guide_features": [
+      "Recognize the unavailable couples session chart before participant access is ready",
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Recognize the unavailable couples session chart before participant access is ready": 0,
+      "Check the signing prerequisite in a couples session chart": 2
+    },
+    "guide_phases": {
+      "Recognize the unavailable couples session chart before participant access is ready": [
+        "result"
+      ],
+      "Check the signing prerequisite in a couples session chart": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-before-served-signing-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e8351d3b5221a96f5bdeb4bf1bf8a6291e1de44dba24a39aae12ec85c7fea593",
+    "alt": "The signing section explains that the consultation must first be attested as served.",
+    "guide_features": [
+      "Check the signing prerequisite in a couples session chart"
+    ],
+    "guide_steps": {
+      "Check the signing prerequisite in a couples session chart": 3
+    },
+    "guide_phases": {
+      "Check the signing prerequisite in a couples session chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-sign-group-session-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d81e8c3828d71c789ecf14a8263895aa9aa9e92ddac0044e223fee22a3fe0ac",
+    "alt": "The group signing section is available after service is recorded.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 1
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-recorded-served-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14a93ae6be79e07f6f4e1b94f46cb6e33631044381826b583ae477bcd156cc2c",
+    "alt": "The same fictional visit now shows the served outcome.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-completed-shared-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2fa2f6516d10514f404073d52fcba91269d6136d96ccec6c23bd0a4819514794",
+    "alt": "Shared group narrative contains fictional training text.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-first-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "040cd93e5a17dc4d4cfcf6d81856e80fcbda700ce5fa954880d98272b7ab1690",
+    "alt": "The first synthetic participant is marked attended with one addendum.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 2
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-second-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37038846eaabba585240eb6b826ed78ad3e9974901e2aee870002039af5ddf0",
+    "alt": "The second synthetic participant is marked attended with a different addendum.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-individual-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "92e24cefe6a52db7e4c0abddb1169ce6e724fdd513489e3a0017f89cacd5ad3e",
+    "alt": "The form explains the separate chart addendum rule for attending participants.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-signature-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65dfb4e85e2784cf4c1da9096504984503beb0dfd80b088adb76308077a89c89",
+    "alt": "The signing form asks for the signer’s full account name.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-signature-confirmation-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "407dfb9395d467dd28721cca372e8ea826e41743c2c82bad5ede9327facacd6a",
+    "alt": "The signing form shows the exact confirmation phrase.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "68d5307b228329bedc2d563d91c3b98ef346bb065b801ed5365faf59694007a2",
+    "alt": "The final section displays the account-name field, the confirmation phrase and the signing button.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 3
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-sign-group-chart-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b0a87574806f31101f78e76a25c96ca1d3220663bfbc9002f68b1223fae189e",
+    "alt": "Sign group chart records the exact eligible chart.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-group-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5cb88032dbcfa38bd67b62baf9e417bfa2bd1813cd6a630eb684447cdc28c01e",
+    "alt": "Signed group narrative confirms revision 1.",
+    "guide_features": [
+      "Sign a served couples session chart with separate participant addenda"
+    ],
+    "guide_steps": {
+      "Sign a served couples session chart with separate participant addenda": 0
+    },
+    "guide_phases": {
+      "Sign a served couples session chart with separate participant addenda": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-participant-links-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9bce941e4bc771c6f9c086679f39350cbda0c1091c93d1517202aefafd4ffee9",
+    "alt": "Participant charts offers a separate link for each synthetic participant.",
+    "guide_features": [
+      "Review the separate signed couples session addenda"
+    ],
+    "guide_steps": {
+      "Review the separate signed couples session addenda": 1
+    },
+    "guide_phases": {
+      "Review the separate signed couples session addenda": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-session-addenda-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e61876095da8be023d0877fefd103a459363c84464b406208d152750f16e34e3",
+    "alt": "The individual client chart opens at Group session addenda.",
+    "guide_features": [
+      "Review the separate signed couples session addenda"
+    ],
+    "guide_steps": {
+      "Review the separate signed couples session addenda": 0
+    },
+    "guide_phases": {
+      "Review the separate signed couples session addenda": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-first-addendum-only-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e2eab90a8fd3a8ea05b40b9e6d03795003351349ed184c5ed0d8f33835d47a25",
+    "alt": "The first chart shows Signed revision 1 and its own fictional addendum.",
+    "guide_features": [
+      "Review the separate signed couples session addenda"
+    ],
+    "guide_steps": {
+      "Review the separate signed couples session addenda": 2
+    },
+    "guide_phases": {
+      "Review the separate signed couples session addenda": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/psychotherapist-group-chart-guide-second-addendum-only-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "capture_persona": "Psychotherapist with a synthetic couples appointment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1ba26376961594d742518daf056bfa29ab1665013bd3186f1426ad3ee978c251",
+    "alt": "The second chart shows Signed revision 1 and the other fictional addendum in its own record.",
+    "guide_features": [
+      "Review the separate signed couples session addenda"
+    ],
+    "guide_steps": {
+      "Review the separate signed couples session addenda": 3
+    },
+    "guide_phases": {
+      "Review the separate signed couples session addenda": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
