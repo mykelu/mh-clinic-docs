@@ -67701,6 +67701,123 @@
         "Synthetic minor pathway",
         "Sample age"
       ]
+    },
+    {
+      "key": "care-pathway-sponsor-1367",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a contract-term sponsor program with discounted self-pay",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the program name",
+        "Set the benefit terms",
+        "Save sponsor program"
+      ],
+      "steps": [
+        "Enter the program name and the sessions allowed in each period.",
+        "Choose Contract term and Review discounted self-pay. Enter the intended discount.",
+        "Check the active setting, enter the reason and select Save sponsor program."
+      ],
+      "result": "The program loaded again with the saved contract period, discounted self-pay fallback and discount.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Contract term",
+        "Review discounted self-pay",
+        "Save sponsor program",
+        "Sponsored service",
+        "Paid equivalent",
+        "Save paid service mapping",
+        "Configure an eligible paid service with the same duration and currency."
+      ]
+    },
+    {
+      "key": "care-pathway-sponsor-1368",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a paid equivalent for a sponsored service",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the sponsored service",
+        "Choose a paid equivalent",
+        "Save the mapping"
+      ],
+      "steps": [
+        "Open the program that uses Review discounted self-pay and choose Sponsored service.",
+        "Select a paid service with the same duration and currency.",
+        "Enter the mapping reason and select Save paid service mapping."
+      ],
+      "result": "The editor showed Paid service mapping saved. The equivalent remained selected after reopening the program.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Contract term",
+        "Review discounted self-pay",
+        "Save sponsor program",
+        "Sponsored service",
+        "Paid equivalent",
+        "Save paid service mapping",
+        "Configure an eligible paid service with the same duration and currency."
+      ]
+    },
+    {
+      "key": "care-pathway-sponsor-1369",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Check a sponsored service with no eligible paid equivalent",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose a sponsored service",
+        "Check the paid options",
+        "Read the eligibility instruction"
+      ],
+      "steps": [
+        "In Discounted self-pay service, select the sponsored service.",
+        "Inspect Paid equivalent for an eligible option.",
+        "Configure an eligible paid service with the same duration and currency."
+      ],
+      "result": "The checked sponsored service had no eligible paid option. Save paid service mapping stayed disabled.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "ui_labels": [
+        "Manage sponsored benefits",
+        "Program name",
+        "Contract term",
+        "Review discounted self-pay",
+        "Save sponsor program",
+        "Sponsored service",
+        "Paid equivalent",
+        "Save paid service mapping",
+        "Configure an eligible paid service with the same duration and currency."
+      ]
     }
   ],
   "revised": "2 December 2026"

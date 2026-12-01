@@ -31349,6 +31349,75 @@
     "exported": true
   },
   {
+    "plan_key": "ad2a22b56a7024e76e0a",
+    "id": "MHD-DCK-1367",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a contract-term sponsor program with discounted self-pay",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1367-company-administrator-save-a-contract-term-sponsor-program-with-discounted-self-pay.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1bed1be94b5ed158c4c3",
+    "id": "MHD-DCK-1368",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a paid equivalent for a sponsored service",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1368-company-administrator-save-a-paid-equivalent-for-a-sponsored-service.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9ea2a156eb4eff7fb615",
+    "id": "MHD-DCK-1369",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Check a sponsored service with no eligible paid equivalent",
+    "route": "/admin/workflows",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1369-company-administrator-check-a-sponsored-service-with-no-eligible-paid-equivalent.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -32838,60 +32907,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9d603758e6013f8061eb",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save sponsor program — Care pathways",
-    "route": "/admin/workflows",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c84672fec20f42cbeed8",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save paid service mapping — Care pathways",
-    "route": "/admin/workflows",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -44080,6 +44095,114 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "8502028440d9aabe0500",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Set a calendar-year sponsor benefit period",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "61601e3caa7383bdaa53",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Set a rolling 12-month sponsor benefit period",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "9b66cb470f918bd384f4",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Set coordinator hold for an exhausted sponsor balance",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "ac2846c5580529c55c3f",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Set the block and notify HR fallback for an exhausted sponsor balance",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
     ],
     "photo_count": 0,
     "file": null,

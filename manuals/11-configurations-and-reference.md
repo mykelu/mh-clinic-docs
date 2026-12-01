@@ -133,6 +133,16 @@ The independent Company administrator approved the submitted rule. Approval made
 - [Retire a published care pathway rule](../decks/persona-features/1365-company-administrator-retire-a-published-care-pathway-rule.md)
 - [Test a sample after retiring a care pathway rule](../decks/persona-features/1366-company-administrator-test-a-sample-after-retiring-a-care-pathway-rule.md)
 
+### Checked sponsor program and paid equivalent
+
+The administrator saved a contract-term sponsor program and an eligible paid equivalent. The unmatched service example showed the eligibility message and disabled mapping control.
+
+- [Save a contract-term sponsor program with discounted self-pay](../decks/persona-features/1367-company-administrator-save-a-contract-term-sponsor-program-with-discounted-self-pay.md)
+- [Save a paid equivalent for a sponsored service](../decks/persona-features/1368-company-administrator-save-a-paid-equivalent-for-a-sponsored-service.md)
+- [Check a sponsored service with no eligible paid equivalent](../decks/persona-features/1369-company-administrator-check-a-sponsored-service-with-no-eligible-paid-equivalent.md)
+
+The calendar-year and rolling 12-month periods and the two other exhausted-balance settings have their own planned checks.
+
 ### Checked Short HMO intake draft and publication
 
 The tested Company administrator saved and reloaded the Short HMO intake draft, then provided the publication reason and typed PUBLISH. Submitting with the confirmation field empty kept the draft. The published version was visible after correction and reload.

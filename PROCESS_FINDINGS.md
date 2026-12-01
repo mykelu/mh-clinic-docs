@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,363 / 1,850 checked task paths (73.7%)**, 5,917 reviewed images and 487 pending Clinic candidates. Use the [1,363-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,366 / 1,855 checked task paths (73.6%)**, 5,931 reviewed images and 489 pending Clinic candidates. Use the [1,366-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -145,6 +145,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-123](#f-123) | Full intake can publish with a single name question | Observed · Clinical Solutions and Design | Medium |
 | [F-124](#f-124) | R21 labels make partial milestone suppression hard to read | Observed · Design and Solutions | Medium |
 | [F-125](#f-125) | Clinical history offers both an on-page follow-up link and a separate follow-up page | Documented route variation · Clinical Solutions and Documentation | Low |
+| [F-126](#f-126) | The sponsored service selector leaves out the terms needed to check a paid equivalent | Observed · Solutions and Design | Medium |
+| [F-127](#f-127) | A long sponsored service name is clipped in its selected field | Observed · Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -368,7 +370,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 487 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 489 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1647,6 +1649,30 @@ Reader or process impact. People who learn one entry route may need help recogni
 Suggested next action. Show both entry routes in training, using the visible link wording and the destination in each guide.
 
 [On-page section link](assets/screenshots/short-guides/professional-history-follow-up-participation-shared-history-navigation-2026-12-02.png) · [Standalone page link](assets/screenshots/short-guides/professional-history-follow-up-participation-shared-direct-link-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history).
+
+### F-126
+
+**The sponsored service selector leaves out the terms needed to check a paid equivalent** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. When the test had no eligible paid equivalent, the editor asked for a paid service with the same duration and currency. The selected service control displayed its name without the duration or currency.
+
+Reader or process impact. An administrator needs to look up the selected service terms before comparing paid equivalents.
+
+Suggested next action. Show the selected duration and currency beside the eligibility message and link to the service configuration.
+
+[Selected service](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png) · [Eligibility message](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-eligibility-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent).
+
+### F-127
+
+**A long sponsored service name is clipped in its selected field** · Observed · Design. Suggested priority Low.
+
+Observed. At the tested 1,160-pixel viewport, the Sponsored service selector clipped the final part of the fictional name.
+
+Reader or process impact. Similar service names may be difficult to distinguish after selection.
+
+Suggested next action. Let the selected name wrap or show the complete name beside the control.
+
+[Selected service](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png) · [Eligibility message](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-eligibility-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent).
 
 ## 4. Record findings during every remaining walkthrough
 

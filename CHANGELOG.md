@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Sponsor program and paid equivalent
+
+- Added three guides and 14 captures for program terms, an eligible paid equivalent and the unmatched service state.
+- Added four pending checks for other period and exhausted-balance settings.
+- Coverage is 1,366 of 1,855 checked paths, with 489 pending.
+
 ## 2 December 2026: Care pathway rule lifecycle
 
 - Added six guides and 12 captures for independent approval, publication, retirement and the corresponding sample results.

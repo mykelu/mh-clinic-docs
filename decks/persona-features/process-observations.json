@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1363 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1366 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -19083,6 +19083,48 @@
       "walkthrough_steps": "Verify the rule is Retired in Rules for this brand. | Choose the service and enter Sample age. The fictional example uses age 15. | Select Test pathway match and read the result heading.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1366-company-administrator-test-a-sample-after-retiring-a-care-pathway-rule.md"
+    },
+    {
+      "key": "care-pathway-sponsor-1367",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a contract-term sponsor program with discounted self-pay",
+      "variant": "action",
+      "observation_type": "Verified sponsor configuration or eligibility",
+      "recorded_context_and_limits": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "checked_expected_result": "The program loaded again with the saved contract period, discounted self-pay fallback and discount.",
+      "walkthrough_steps": "Enter the program name and the sessions allowed in each period. | Choose Contract term and Review discounted self-pay. Enter the intended discount. | Check the active setting, enter the reason and select Save sponsor program.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1367-company-administrator-save-a-contract-term-sponsor-program-with-discounted-self-pay.md"
+    },
+    {
+      "key": "care-pathway-sponsor-1368",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a paid equivalent for a sponsored service",
+      "variant": "action",
+      "observation_type": "Verified sponsor configuration or eligibility",
+      "recorded_context_and_limits": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "checked_expected_result": "The editor showed Paid service mapping saved. The equivalent remained selected after reopening the program.",
+      "walkthrough_steps": "Open the program that uses Review discounted self-pay and choose Sponsored service. | Select a paid service with the same duration and currency. | Enter the mapping reason and select Save paid service mapping.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1368-company-administrator-save-a-paid-equivalent-for-a-sponsored-service.md"
+    },
+    {
+      "key": "care-pathway-sponsor-1369",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Check a sponsored service with no eligible paid equivalent",
+      "variant": "review",
+      "observation_type": "Verified sponsor configuration or eligibility",
+      "recorded_context_and_limits": "In Care pathways, select the authorized brand and open Manage sponsored benefits.",
+      "checked_expected_result": "The checked sponsored service had no eligible paid option. Save paid service mapping stayed disabled.",
+      "walkthrough_steps": "In Discounted self-pay service, select the sponsored service. | Inspect Paid equivalent for an eligible option. | Configure an eligible paid service with the same duration and currency.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1369-company-administrator-check-a-sponsored-service-with-no-eligible-paid-equivalent.md"
     }
   ]
 }

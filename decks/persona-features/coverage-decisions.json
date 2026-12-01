@@ -12266,6 +12266,44 @@
         "variant": "action"
       },
       "reason": "This role-specific clinical history walkthrough checks the embedded disclosure section and the stated outcome. Other document and note actions remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9d603758e6013f8061eb",
+          "route": "/admin/workflows",
+          "feature": "Save sponsor program — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a contract-term sponsor program with discounted self-pay",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c84672fec20f42cbeed8",
+          "route": "/admin/workflows",
+          "feature": "Save paid service mapping — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Save a paid equivalent for a sponsored service",
+        "variant": "action"
+      },
+      "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
     }
   ]
 }

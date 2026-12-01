@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 487 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 489 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1251,6 +1251,26 @@
       "impact": "People who learn one entry route may need help recognizing the other route and locating the same tracking controls.",
       "suggested_next_action": "Show both entry routes in training, using the visible link wording and the destination in each guide.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-disclosure-and-participation-from-clinical-history"
+    },
+    {
+      "id": "F-126",
+      "category": "The sponsored service selector leaves out the terms needed to check a paid equivalent",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "When the test had no eligible paid equivalent, the editor asked for a paid service with the same duration and currency. The selected service control displayed its name without the duration or currency.",
+      "impact": "An administrator needs to look up the selected service terms before comparing paid equivalents.",
+      "suggested_next_action": "Show the selected duration and currency beside the eligibility message and link to the service configuration.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent"
+    },
+    {
+      "id": "F-127",
+      "category": "A long sponsored service name is clipped in its selected field",
+      "status": "Observed · Design",
+      "priority": "Low",
+      "observed": "At the tested 1,160-pixel viewport, the Sponsored service selector clipped the final part of the fictional name.",
+      "impact": "Similar service names may be difficult to distinguish after selection.",
+      "suggested_next_action": "Let the selected name wrap or show the complete name beside the control.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-program-and-paid-equivalent"
     }
   ]
 }
