@@ -961,6 +961,22 @@ Yes. The [cross-field example](personas/31-company-booking-policies.md) retains 
 
 The [currency task](personas/31-company-booking-policies.md) saves a fictional three-letter policy value while retaining booking windows. It does not verify exchange rates, service-price conversion, payment support or any financial transfer.
 
+## Does clearing a service cancellation rule restore brand inheritance?
+
+The [checked empty-override task](personas/32-company-cancellation-policies.md) saves an empty rule list while retaining the service policy and its version history. It does not delete the override or return it to inherited brand rules.
+
+## Does a saved refund recommendation approve or fund a refund?
+
+The [cancellation-policy examples](personas/32-company-cancellation-policies.md) store fictional recommendation rules. They do not record an individual case decision, verify available client funds or execute a refund.
+
+## Does reading inherited service rules create a policy override?
+
+The [checked inherited read](personas/32-company-cancellation-policies.md) leaves the brand policy unchanged and creates no local service policy. Saving a separate service draft is a different task.
+
+## Does Brand or Service scope select a financial case queue?
+
+Those controls select the recommendation policy being edited. The [cancellation-policy guide](personas/32-company-cancellation-policies.md) distinguishes the separate company-wide financial queues; populated case filtering is not demonstrated in this batch.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

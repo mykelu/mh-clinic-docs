@@ -6,6 +6,21 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator cancellation recommendation policies
+
+- Added seven exact-role Company administrator guides and forty-nine reviewed native captures: empty reads, unsent rule removal, brand recommendation creation/edit, service inheritance, separate service override and clearing its rules while retaining the saved policy/history.
+- The fictional account has one company-wide grant, native password/authenticator verification and no clinical qualification. Explicit brand/service controls identify the targets. The active client-payment service is preconfigured synthetic setup.
+- Four direct submissions have native saved notices after current-workspace refresh, matched policy rows and reasoned version histories, fresh reads and full reloads. This endpoint returns policy identifiers/versions, not funding-command ledger receipts. Submission response bodies are not inspected directly and no separate review confirmation is present.
+- Brand and Service scope select the policy editor; the separate empty financial queues are company-wide. Populated case filtering is not demonstrated.
+- Inheritance creates no local service policy. The separate override starts at Version 1; clearing rules retains it as Version 2 with both history entries. Both service saves leave the brand policy/history unchanged. Unsent removal creates no policy submission. Reads record access audits.
+- Other policies, services/resources, grants, schedules, booking policies, clinical/financial snapshots and landing publications stay unchanged. Note/version/appointment/case/payment/funding/execution tables remain empty. Actual rule matching, individual case decisions, entitlement, funding verification and external financial actions are not demonstrated.
+- Mapped one source candidate and added six variants. Consolidations preserve 405 source entries across 306 checked tasks. The library has 776 checked decks and 2,961 reviewed captures; the expanded 1,572-path plan retains 796 pending Clinic candidates. The tracking and funding source candidates remain pending for actual case workflows.
+- Added Persona Guide 32 and linked booking policies, README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- All 776 deck formats pass; the previous 769 retain content. Seven complete browser walkthroughs, all 42 slide previews rendered from editable PowerPoint files with LibreOffice and the 2,961-image gallery are checked. Every distinct new original, every final slide preview and the mobile gallery are manually reviewed or SHA-identical to an accepted view. Long reason values that clipped were replaced with complete native retakes using short fictional reasons. Policy-editor scope and separate company-wide financial queues were clarified before publication; populated case filtering is not demonstrated. Some prerequisite text remains small, enlarged controls soft and occasional text spacing tight. Full originals remain available. Shared summary wording/casing, repetitive prerequisites, entry-heading illustrations and older partial UI-label formatting remain recorded for final review. Microsoft PowerPoint itself is not tested.
+
+- Updated wiki front doors at commit [`0021c63`](https://github.com/mykelu/mh-clinic-docs/wiki/_history/0021c63).
+
 ## 1 December 2026: Company administrator booking-policy review
 
 - Added six exact-role Company administrator guides and thirty-five reviewed native captures: default read/reload, zero-day horizon rejection, inconsistent lead/horizon rejection, retained drafts after Keep editing, reviewed window save and separate policy-currency save.

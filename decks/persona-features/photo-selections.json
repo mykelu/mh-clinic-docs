@@ -85780,5 +85780,1422 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9883a3903dcd3894e6aa1458fc9e032ac10c648e199b5e3547ae14871b33fed3",
+    "alt": "Cancellation refund policies is the Company administrator configuration entry point.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues",
+      "Remove an unsent cancellation-policy rule without saving",
+      "Save a fictional brand refund recommendation rule",
+      "Update a saved brand rule to recommend no refund",
+      "Read inherited brand cancellation rules for a service",
+      "Save a separate service cancellation-policy override",
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 0,
+      "Remove an unsent cancellation-policy rule without saving": 0,
+      "Save a fictional brand refund recommendation rule": 0,
+      "Update a saved brand rule to recommend no refund": 0,
+      "Read inherited brand cancellation rules for a service": 0,
+      "Save a separate service cancellation-policy override": 0,
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "entry"
+      ],
+      "Remove an unsent cancellation-policy rule without saving": [
+        "entry"
+      ],
+      "Save a fictional brand refund recommendation rule": [
+        "entry"
+      ],
+      "Update a saved brand rule to recommend no refund": [
+        "entry"
+      ],
+      "Read inherited brand cancellation rules for a service": [
+        "entry"
+      ],
+      "Save a separate service cancellation-policy override": [
+        "entry"
+      ],
+      "Clear service rules while retaining the saved override": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fe0e55910e1af444446612966d5b1853036a3667b6b7f6ce2c35d1ce49942b78",
+    "alt": "The native Brand selector explicitly identifies the intended fictional brand.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues",
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 1,
+      "Save a fictional brand refund recommendation rule": 1
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "form"
+      ],
+      "Save a fictional brand refund recommendation rule": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "94ccf79ccaec042adb1e6296e7ef8ad5b06ea57adb84f7adf3bfb7f087225082",
+    "alt": "All services in this brand selects brand-wide cancellation rules.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 0
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bc4fe55c66219a953b8de5b97dd406ad0d12c9b81f5297c6b23454da0676f16",
+    "alt": "The unconfigured scope has an empty rule list and a manual-review explanation.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 2
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-empty-cases-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "420d78d7c18ce9de447e90188341bed6a3935aa0f281e6a91e4ffb1cca141e78",
+    "alt": "No cancellation cases await financial review in the synthetic fixture.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 3
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-read-empty-tracking-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b32d95c14b51f3fe8571a9b6620c20c9f904a29dcf86fc384b8ab9ca329ca05b",
+    "alt": "The default manual-tracking view has no approved financial actions.",
+    "guide_features": [
+      "Read empty cancellation rules and financial queues"
+    ],
+    "guide_steps": {
+      "Read empty cancellation rules and financial queues": 0
+    },
+    "guide_phases": {
+      "Read empty cancellation rules and financial queues": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-draft-add-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d2bd2702d497e9c99f80f69de320ae9ef814fc7b4fee1e9afd0a7d8c23d204e9",
+    "alt": "Add rule starts a local unsent cancellation-policy draft.",
+    "guide_features": [
+      "Remove an unsent cancellation-policy rule without saving"
+    ],
+    "guide_steps": {
+      "Remove an unsent cancellation-policy rule without saving": 1
+    },
+    "guide_phases": {
+      "Remove an unsent cancellation-policy rule without saving": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-draft-minimum-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "416a72da8bce4f61c8e4b12eaf247f494d6db57092eee24eada2542c3a903baf",
+    "alt": "The unsaved minimum-notice example is 24 hours.",
+    "guide_features": [
+      "Remove an unsent cancellation-policy rule without saving"
+    ],
+    "guide_steps": {
+      "Remove an unsent cancellation-policy rule without saving": 2
+    },
+    "guide_phases": {
+      "Remove an unsent cancellation-policy rule without saving": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-draft-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f226151f8e94126d3d4e7f642c93130dd3b29a413731252df70bfb1b0a6b52af",
+    "alt": "The new unsent rule starts with Manual review selected.",
+    "guide_features": [
+      "Remove an unsent cancellation-policy rule without saving"
+    ],
+    "guide_steps": {
+      "Remove an unsent cancellation-policy rule without saving": 0
+    },
+    "guide_phases": {
+      "Remove an unsent cancellation-policy rule without saving": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-draft-remove-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d7b4d33652c9f0ae36df007f81ec2dc865813ac6c1aa7236b7553305c7e2967",
+    "alt": "Remove rule is selected before any Save versioned policy submission.",
+    "guide_features": [
+      "Remove an unsent cancellation-policy rule without saving"
+    ],
+    "guide_steps": {
+      "Remove an unsent cancellation-policy rule without saving": 3
+    },
+    "guide_phases": {
+      "Remove an unsent cancellation-policy rule without saving": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-draft-restored-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bc4fe55c66219a953b8de5b97dd406ad0d12c9b81f5297c6b23454da0676f16",
+    "alt": "Removing the unsent rule restores the empty local editor without a policy save.",
+    "guide_features": [
+      "Remove an unsent cancellation-policy rule without saving"
+    ],
+    "guide_steps": {
+      "Remove an unsent cancellation-policy rule without saving": 0
+    },
+    "guide_phases": {
+      "Remove an unsent cancellation-policy rule without saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-minimum-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b43de3629ea906ea794f547826e4ee3b384609d57ac164ab8a43af3937b109cb",
+    "alt": "The fictional brand rule uses a 24-hour minimum notice.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-billing-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "03d388f18c6d7b62e126336ace6a53906b75a5fdf952fbf4a7cee4f7dcf0d1a1",
+    "alt": "Client payment is the rule billing responsibility for the fictional refund recommendation.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0d8ad9bcfb26fdd605c7143b0614d02bfdc87eebff1327ee82b12fb6b6d2495d",
+    "alt": "Refund recommendation is a proposed configuration outcome, not a case approval.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-share-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7b2fc1f03f21945933dcce7ce21c35f877726cef9be4c9267a579a56e2e3ff2a",
+    "alt": "The fictional recommendation share is 50 percent in the unsaved rule.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 2
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2b4d0446b9edcd5eb1cb416c294527ec226133465c4c697ce2713003779570b7",
+    "alt": "Demo create is the explicit fictional reason for creating the policy.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d8492282886fd66a9c3999bfa3c37baba6c99063f5af2db36667885f8f0e8bc9",
+    "alt": "Save versioned policy directly submits the brand recommendation rules and reason.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native notice follows a successful save and current-workspace refresh, without transferring money.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 3
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f03fb5f48e3555bdd1297067e0d5edda0a9cad6967c0d27e8b005b9ceda4e5a",
+    "alt": "The saved brand policy is Version 1.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule",
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0,
+      "Update a saved brand rule to recommend no refund": 1
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ],
+      "Update a saved brand rule to recommend no refund": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-history-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf447e85abf0cd12ffbe12f4559495324440b3f650c74f2c4a066675de704e7e",
+    "alt": "The brand policy has one retained version-history entry; raw actor identifiers are not shown.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-create-retained-share-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5e9399020a736ebee9e968c9520bada2e99aaca434b0744aeb47487b9c9a2cc0",
+    "alt": "Reload retains the saved 50-percent brand recommendation share.",
+    "guide_features": [
+      "Save a fictional brand refund recommendation rule"
+    ],
+    "guide_steps": {
+      "Save a fictional brand refund recommendation rule": 0
+    },
+    "guide_phases": {
+      "Save a fictional brand refund recommendation rule": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-maximum-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce9c2ce7fd795a06c537ff007921d61941870b566f737028bb26db4d4e839491",
+    "alt": "The revised fictional notice range has an exclusive 24-hour maximum.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e8953960158c8744dbc2dccbf795522a6db9476b34756da55123af6c8b4b142e",
+    "alt": "No refund is the edited recommendation, not a recorded individual decision.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 2
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3427fce837b5680cfcf7f5dacde4ef0b02d9e7334575bb7b9be6180fbadb2541",
+    "alt": "Demo edit records why the fictional policy changes.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4f81e29a02e35b09522b1fa03bd5655e3cb30c04ad41944fb20ec1917a301d71",
+    "alt": "Save versioned policy submits the revised brand rule and reason.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native saved notice follows the brand-rule update and workspace refresh.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 3
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c24a119e306615946eee1aa159ecb488239b2a443ea9955a3836e4da896ecc7d",
+    "alt": "The same saved brand policy advances to Version 2.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-history-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a3720a9aaef7ae0b52a23102df3310704ab45cbca24be82db6a33bc5278375e1",
+    "alt": "Two brand-policy version-history entries remain after reload.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-edit-retained-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a704e0a710085f18e10dbe8c28274ec428807b2cfcf8acd8ab7912302ec28b0",
+    "alt": "Reload retains No refund as the brand-level configuration recommendation.",
+    "guide_features": [
+      "Update a saved brand rule to recommend no refund"
+    ],
+    "guide_steps": {
+      "Update a saved brand rule to recommend no refund": 0
+    },
+    "guide_phases": {
+      "Update a saved brand rule to recommend no refund": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-inherit-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bacb7fa387e9893ddb23e59ef28a349fd6abd5e2394441321d62e849a26e2748",
+    "alt": "The service selector identifies preconfigured Demo policy service with client-payment billing.",
+    "guide_features": [
+      "Read inherited brand cancellation rules for a service",
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Read inherited brand cancellation rules for a service": 1,
+      "Save a separate service cancellation-policy override": 1
+    },
+    "guide_phases": {
+      "Read inherited brand cancellation rules for a service": [
+        "form"
+      ],
+      "Save a separate service cancellation-policy override": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-inherit-note-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a29f13f9a6ffd5d7a23d79a96805eb457696e980108cb94f7fb8bc45195e7035",
+    "alt": "The native notice explains that no service override exists and brand rules are inherited.",
+    "guide_features": [
+      "Read inherited brand cancellation rules for a service"
+    ],
+    "guide_steps": {
+      "Read inherited brand cancellation rules for a service": 2
+    },
+    "guide_phases": {
+      "Read inherited brand cancellation rules for a service": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-inherit-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "591e18f4dd77a47ad26181923b57ed66f046162a7b210a365536a5cb09aa2dbc",
+    "alt": "Version 2 inherited identifies the existing brand policy displayed for this service.",
+    "guide_features": [
+      "Read inherited brand cancellation rules for a service"
+    ],
+    "guide_steps": {
+      "Read inherited brand cancellation rules for a service": 3
+    },
+    "guide_phases": {
+      "Read inherited brand cancellation rules for a service": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-inherit-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4a704e0a710085f18e10dbe8c28274ec428807b2cfcf8acd8ab7912302ec28b0",
+    "alt": "The service displays the inherited No refund recommendation without saving an override.",
+    "guide_features": [
+      "Read inherited brand cancellation rules for a service"
+    ],
+    "guide_steps": {
+      "Read inherited brand cancellation rules for a service": 0
+    },
+    "guide_phases": {
+      "Read inherited brand cancellation rules for a service": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-inherit-retained-note-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a29f13f9a6ffd5d7a23d79a96805eb457696e980108cb94f7fb8bc45195e7035",
+    "alt": "Reload and explicit service reselection retain the inherited notice without a save.",
+    "guide_features": [
+      "Read inherited brand cancellation rules for a service"
+    ],
+    "guide_steps": {
+      "Read inherited brand cancellation rules for a service": 0
+    },
+    "guide_phases": {
+      "Read inherited brand cancellation rules for a service": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f226151f8e94126d3d4e7f642c93130dd3b29a413731252df70bfb1b0a6b52af",
+    "alt": "Manual review is the unsaved service-specific recommendation draft.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 2
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "form"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "892cfe9929d5b5f7955fe5106d9ff0a80cdfcaed058bad9861fa2d4617acde3a",
+    "alt": "Demo override is the explicit fictional change reason.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 0
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4f81e29a02e35b09522b1fa03bd5655e3cb30c04ad41944fb20ec1917a301d71",
+    "alt": "Save versioned policy submits a separate service-scope rule.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 0
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native saved notice follows creation of the service override and workspace refresh.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 3
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f03fb5f48e3555bdd1297067e0d5edda0a9cad6967c0d27e8b005b9ceda4e5a",
+    "alt": "The separate service override starts at Version 1 without an inherited label.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 0
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-history-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bf447e85abf0cd12ffbe12f4559495324440b3f650c74f2c4a066675de704e7e",
+    "alt": "The separate service policy has one retained version-history entry.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 0
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-override-retained-recommendation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f226151f8e94126d3d4e7f642c93130dd3b29a413731252df70bfb1b0a6b52af",
+    "alt": "Reload retains Manual review in the separate service override.",
+    "guide_features": [
+      "Save a separate service cancellation-policy override"
+    ],
+    "guide_steps": {
+      "Save a separate service cancellation-policy override": 0
+    },
+    "guide_phases": {
+      "Save a separate service cancellation-policy override": [
+        "result"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-remove-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d7b4d33652c9f0ae36df007f81ec2dc865813ac6c1aa7236b7553305c7e2967",
+    "alt": "Remove rule starts a local empty-list draft for the existing service override.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 1
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-unsent-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bc4fe55c66219a953b8de5b97dd406ad0d12c9b81f5297c6b23454da0676f16",
+    "alt": "The editor becomes empty locally before the versioned save.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 2
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8fa1fa2f303591f71d3a654f5b91522ad5565a234913d6592b7713badf7cce91",
+    "alt": "Demo clear explains saving the fictional empty override.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "detail"
+      ]
+    },
+    "layout": "split"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d8492282886fd66a9c3999bfa3c37baba6c99063f5af2db36667885f8f0e8bc9",
+    "alt": "Save versioned policy submits an empty rule list at the existing service scope.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be75c9bf2851e2a24a088f2dbf603dd99a2005948db817f05b8870f155b40bb9",
+    "alt": "The native saved notice follows clearing service rules without deleting the policy.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 3
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c24a119e306615946eee1aa159ecb488239b2a443ea9955a3836e4da896ecc7d",
+    "alt": "The same service override advances to Version 2 and stays separate from the brand policy.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-history-summary-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a3720a9aaef7ae0b52a23102df3310704ab45cbca24be82db6a33bc5278375e1",
+    "alt": "Two service-policy version-history entries remain after clearing the rules.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-cancellation-policy-clear-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/cancellation-refunds",
+    "guide_routes": [
+      "/admin/cancellation-refunds"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0bc4fe55c66219a953b8de5b97dd406ad0d12c9b81f5297c6b23454da0676f16",
+    "alt": "Reload and service reselection retain an empty saved override with the manual-review explanation.",
+    "guide_features": [
+      "Clear service rules while retaining the saved override"
+    ],
+    "guide_steps": {
+      "Clear service rules while retaining the saved override": 0
+    },
+    "guide_phases": {
+      "Clear service rules while retaining the saved override": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

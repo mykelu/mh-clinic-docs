@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Cancellation Policies Route
+- `/admin/cancellation-refunds` — Empty rules, unsent removal, versioned brand/service recommendations, inheritance and retained empty overrides ([Company Administrator Cancellation Policies](personas/32-company-cancellation-policies.md)). Individual financial decisions and funding/execution evidence remain separate.
+
 ### Company Administrator Booking Policies Route
 - `/admin/booking-policies` — Defaults, validation, retained review drafts and separately reviewed window/currency saves ([Company Administrator Booking Policies](personas/31-company-booking-policies.md)). Staff confirmation is fixed; configuration does not establish appointment or financial outcomes.
 

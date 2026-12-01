@@ -94,6 +94,8 @@ Other brand policies, parent locations, rooms, equipment, grants, schedules, cli
 
 Other boundaries, field corrections, dirty-page exits, access rejection, conflicting updates, unknown outcomes, original-command retries, replay and explicit comparison recovery require separate checked examples. These paths exist in source but are not demonstrated by this batch. Authentication setup values are omitted. These examples do not establish exhaustive Company administrator coverage.
 
+For separate recommendation rules, use [Company Administrator Cancellation Policies](32-company-cancellation-policies.md). Booking-notice windows and cancellation recommendations do not demonstrate actual financial outcomes.
+
 ## 8. Short task guides
 
 - [Read brand booking-policy defaults and empty history](../decks/persona-features/0767-company-administrator-read-brand-booking-policy-defaults-and-empty-history.md)
@@ -105,4 +107,4 @@ Other boundaries, field corrections, dirty-page exits, access rejection, conflic
 
 ---
 
-← Previous: [Company Administrator Location Equipment](30-company-equipment.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Location Equipment](30-company-equipment.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Cancellation Policies](32-company-cancellation-policies.md) →
