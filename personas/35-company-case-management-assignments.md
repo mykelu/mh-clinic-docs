@@ -106,6 +106,8 @@ The underlying staff grant, other brands/assignments, identities, domain eligibi
 
 Restoration is a new intentional grant after revocation. It is not retrying an unknown original command. Target sign-in, operational episode actions, clinical-note access, inactive staff, access rejection, other validation boundaries, concurrent changes and unknown-save recovery or replay require separate checked examples. These seven tasks do not establish exhaustive Company administrator coverage.
 
+The colleague’s separate operational workspace is now illustrated in [Case Manager Operational Episodes](36-case-manager-operational-episodes.md). Those examples use an existing active verified brand Coordinator staff grant and case designation. They do not grant clinical-note access.
+
 ## 9. Short task guides
 
 - [Read an unassigned staff member for case-management access](../decks/persona-features/0799-company-administrator-read-an-unassigned-staff-member-for-case-management-access.md)

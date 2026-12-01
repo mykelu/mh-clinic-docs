@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Case Manager Operational Episodes Route
+- `/case-manager/episodes` — Assigned-brand operational queue, scoped client search, unsent/invalid reasons, tier openings, hold/reopen/close and status filtering/refresh ([Case Manager Operational Episodes](personas/36-case-manager-operational-episodes.md)). Clinical notes and actual follow-up care are separate.
+
 ### Company Administrator Case-Management Assignments Route
 - `/admin/configuration/case-management` — Selected-brand operational assignments, scoped roster reads, unsent/invalid reasons and direct grant/revoke/restore changes ([Company Administrator Case-Management Assignments](personas/35-company-case-management-assignments.md)). Staff roles and clinical note access remain separate.
 

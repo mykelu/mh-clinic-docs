@@ -1017,6 +1017,10 @@ The [checked reload examples](personas/35-company-case-management-assignments.md
 
 The [checked restoration task](personas/35-company-case-management-assignments.md) records a new intentional grant after revocation. It does not demonstrate replaying an unknown earlier command; the interface shows the current assignment status.
 
+## Do the operational episode tiers prove clinical care or a completed follow-up?
+
+No. The [checked Case manager examples](personas/36-case-manager-operational-episodes.md) track fictional operational episodes and their recorded review windows. A separate case-management assignment is required in addition to existing eligible brand staff access. Clinical tier recommendations, actual care, elapsed follow-up and notifications are not demonstrated. Reopening starts a new window; On hold and Closed have no review scheduled.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

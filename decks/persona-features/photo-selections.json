@@ -93097,5 +93097,2697 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1f1c1cf21cb1831667c87b835e545d730c784e694ee0e850fd3e5a6d17047ba8",
+    "alt": "Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes",
+      "Search for an episode client with no matching name",
+      "Cancel an unsent operational episode tier and reason",
+      "Check a whitespace-only operational reason before opening an episode",
+      "Filter and refresh recorded operational episode follow-up states",
+      "Open a fictional Tier 1 operational case episode",
+      "Open a fictional Tier 2 operational case episode",
+      "Open a fictional Tier 3 operational case episode",
+      "Open a fictional Tier 4 operational case episode",
+      "Put an existing operational case episode on hold",
+      "Reopen a held operational episode with a new follow-up window",
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 0,
+      "Search for an episode client with no matching name": 0,
+      "Cancel an unsent operational episode tier and reason": 0,
+      "Check a whitespace-only operational reason before opening an episode": 0,
+      "Filter and refresh recorded operational episode follow-up states": 0,
+      "Open a fictional Tier 1 operational case episode": 0,
+      "Open a fictional Tier 2 operational case episode": 0,
+      "Open a fictional Tier 3 operational case episode": 0,
+      "Open a fictional Tier 4 operational case episode": 0,
+      "Put an existing operational case episode on hold": 0,
+      "Reopen a held operational episode with a new follow-up window": 0,
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "entry"
+      ],
+      "Search for an episode client with no matching name": [
+        "entry"
+      ],
+      "Cancel an unsent operational episode tier and reason": [
+        "entry"
+      ],
+      "Check a whitespace-only operational reason before opening an episode": [
+        "entry"
+      ],
+      "Filter and refresh recorded operational episode follow-up states": [
+        "entry"
+      ],
+      "Open a fictional Tier 1 operational case episode": [
+        "entry"
+      ],
+      "Open a fictional Tier 2 operational case episode": [
+        "entry"
+      ],
+      "Open a fictional Tier 3 operational case episode": [
+        "entry"
+      ],
+      "Open a fictional Tier 4 operational case episode": [
+        "entry"
+      ],
+      "Put an existing operational case episode on hold": [
+        "entry"
+      ],
+      "Reopen a held operational episode with a new follow-up window": [
+        "entry"
+      ],
+      "Close an existing operational case episode": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6d82fa917916d66f5fec7c218d2225e4d8cfacd9fd1626fdd79767452c9eeba0",
+    "alt": "The single assigned fictional Demo episode team brand and its company are selected; Switch brand is a native control, but multiple-brand switching is not exercised.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 1
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-scope-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "48b2f25b240a006f1186988704929a1c1e04c8b0b43a5ca98446572d9476ef36",
+    "alt": "The scope sentence names the fictional Demo episode team for operational case status and follow-up tracking.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 3
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-timezone-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "da18f0b507db0b35c44e769dcf26c9bc86a4726719a31de0f45620b32e87e2e1",
+    "alt": "The native queue says Times shown in Philippine time.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 2
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "The assigned fictional brand initially has no operational case episodes; preconfigured clients still exist.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 0
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-new-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a071ea1350304c543e93fc55cfb04b656d72366021c683e6766a8d69adc12688",
+    "alt": "New case episode opens client selection; selecting this control alone does not save an episode.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes",
+      "Search for an episode client with no matching name"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 0,
+      "Search for an episode client with no matching name": 1
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "detail"
+      ],
+      "Search for an episode client with no matching name": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-read-reloaded-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "Full reload retains the same assigned brand and empty operational episode queue.",
+    "guide_features": [
+      "Read an assigned brand with no operational case episodes"
+    ],
+    "guide_steps": {
+      "Read an assigned brand with no operational case episodes": 0
+    },
+    "guide_phases": {
+      "Read an assigned brand with no operational case episodes": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-search-query-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f362a35403ae5a503823c0dda392387515ea58ea2ce98e5ed5d5342491b738b8",
+    "alt": "NoMatch is the intentional fictional client-name search query.",
+    "guide_features": [
+      "Search for an episode client with no matching name"
+    ],
+    "guide_steps": {
+      "Search for an episode client with no matching name": 0
+    },
+    "guide_phases": {
+      "Search for an episode client with no matching name": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-search-none-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f4b2db2df7078731f9779b389a88965e035a62d1816085206cc57248ab6ad18",
+    "alt": "The scoped search reads No clients matched. without an episode save.",
+    "guide_features": [
+      "Search for an episode client with no matching name"
+    ],
+    "guide_steps": {
+      "Search for an episode client with no matching name": 2
+    },
+    "guide_phases": {
+      "Search for an episode client with no matching name": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-search-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cb21f1c897d7f46c6057c599aaabf7153f2848ce0425f68e6c9ba9a91ac68fe9",
+    "alt": "Cancel returns from client search to the queue without creating an episode.",
+    "guide_features": [
+      "Search for an episode client with no matching name"
+    ],
+    "guide_steps": {
+      "Search for an episode client with no matching name": 3
+    },
+    "guide_phases": {
+      "Search for an episode client with no matching name": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-search-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "The queue stays empty after cancelling the unmatched search.",
+    "guide_features": [
+      "Search for an episode client with no matching name"
+    ],
+    "guide_steps": {
+      "Search for an episode client with no matching name": 0
+    },
+    "guide_phases": {
+      "Search for an episode client with no matching name": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-draft-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f65d3d5034fc25820bce217dfa778a6384989af1953319f003b430ab0a87b1cc",
+    "alt": "Select Demo episode One chooses an existing fictional client for an unsent episode draft.",
+    "guide_features": [
+      "Cancel an unsent operational episode tier and reason"
+    ],
+    "guide_steps": {
+      "Cancel an unsent operational episode tier and reason": 1
+    },
+    "guide_phases": {
+      "Cancel an unsent operational episode tier and reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-draft-tier-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8878daf41fe8aeef331dfe94ecbca628000e68de5b543f97245dc51100769982",
+    "alt": "The complete native draft form shows Tier 2, Demo draft, the operational-only reason instruction and Open case episode/Cancel controls.",
+    "guide_features": [
+      "Cancel an unsent operational episode tier and reason"
+    ],
+    "guide_steps": {
+      "Cancel an unsent operational episode tier and reason": 2
+    },
+    "guide_phases": {
+      "Cancel an unsent operational episode tier and reason": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-draft-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3416063451234449051aebf68a973b89a0ef0d2e1083a1478dfc91d22bfd1bfe",
+    "alt": "Demo draft is the fictional operational reason entered without saving an episode.",
+    "guide_features": [
+      "Cancel an unsent operational episode tier and reason"
+    ],
+    "guide_steps": {
+      "Cancel an unsent operational episode tier and reason": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent operational episode tier and reason": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-draft-cancel-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "415c4fdccf23fb52ce920c6f9d68b9ea128a6c1755a86a9344d8f7c117c368a0",
+    "alt": "Cancel discards the unsent episode tier and reason without a separate confirmation.",
+    "guide_features": [
+      "Cancel an unsent operational episode tier and reason"
+    ],
+    "guide_steps": {
+      "Cancel an unsent operational episode tier and reason": 3
+    },
+    "guide_phases": {
+      "Cancel an unsent operational episode tier and reason": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-draft-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "The empty episode queue is retained after discarding the unsent draft.",
+    "guide_features": [
+      "Cancel an unsent operational episode tier and reason"
+    ],
+    "guide_steps": {
+      "Cancel an unsent operational episode tier and reason": 0
+    },
+    "guide_phases": {
+      "Cancel an unsent operational episode tier and reason": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-invalid-tier-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8a42001d57d4e8a953204c6b700d828651024a2b6a96641d9d06ade3729bae5c",
+    "alt": "Tier 1 is selected for the deliberate whitespace-only reason validation example.",
+    "guide_features": [
+      "Check a whitespace-only operational reason before opening an episode"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only operational reason before opening an episode": 1
+    },
+    "guide_phases": {
+      "Check a whitespace-only operational reason before opening an episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-invalid-spaces-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a9e90d3cf7c338f679c95aa46671bbce647a759ee01c1e97410513e9e1f8acf5",
+    "alt": "The deliberately blank-looking Operational reason contains exactly five spaces; the app trims them before validating.",
+    "guide_features": [
+      "Check a whitespace-only operational reason before opening an episode"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only operational reason before opening an episode": 2
+    },
+    "guide_phases": {
+      "Check a whitespace-only operational reason before opening an episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-invalid-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "202ea8b5dab4474425f2dbc9e79336e6f19dcc16969b7fe63b4f68b92fc87cfa",
+    "alt": "Open case episode is selected with the deliberate whitespace-only reason.",
+    "guide_features": [
+      "Check a whitespace-only operational reason before opening an episode"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only operational reason before opening an episode": 3
+    },
+    "guide_phases": {
+      "Check a whitespace-only operational reason before opening an episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-invalid-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a248f9a7081f5bf09ade8e6b3987ca1c9805c74d4d00b7ba7a74bad64e0d3a71",
+    "alt": "The native inline message says Check the tier, status, and operational reason. before any episode record submission.",
+    "guide_features": [
+      "Check a whitespace-only operational reason before opening an episode"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only operational reason before opening an episode": 0
+    },
+    "guide_phases": {
+      "Check a whitespace-only operational reason before opening an episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-invalid-retained-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a6e9ebc962fd7232d9831e7ebd686b815a400e9c3e652c8d5c5a0b265ffca51e",
+    "alt": "The queue remains empty after cancelling the blocked whitespace-only example.",
+    "guide_features": [
+      "Check a whitespace-only operational reason before opening an episode"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only operational reason before opening an episode": 0
+    },
+    "guide_phases": {
+      "Check a whitespace-only operational reason before opening an episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f65d3d5034fc25820bce217dfa778a6384989af1953319f003b430ab0a87b1cc",
+    "alt": "Select Demo episode One chooses the intended existing fictional client.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 1
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a42f4c405b8c70c2124ea4815c03ac42f5c070d59ea28cd65019ad57a38061cf",
+    "alt": "The complete native creation form shows Tier 1, Demo one, the instruction to leave clinical notes out, and Open case episode/Cancel controls.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 2
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad13bd26a4e876a00fd6ecc73dc87a1fff3c4aabe103287f68612040a09740b0",
+    "alt": "Demo one is the short fictional operational reason for this new episode.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "202ea8b5dab4474425f2dbc9e79336e6f19dcc16969b7fe63b4f68b92fc87cfa",
+    "alt": "Open case episode directly submits the intended fictional episode after its tier and reason have been selected.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 3
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce74e859558cec5f02748a8aae8e81389dc17fa5f8302baac849e384d17dd2ac",
+    "alt": "The native source-client verified-receipt notice reads Case episode opened.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60bbb479392d5a02b9d7c764f49f3fec4313f359c36bca7b47d539893d6de64b",
+    "alt": "The saved fictional episode reads Tier 1 · Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d4b80bd5645fc5e5e9f132446e0b2231f49fc2c583840f64507b57e75ef1d75f",
+    "alt": "The saved Tier 1 Follow-up window shows complete Philippine-time dates derived from its actual recorded time; the episode is independently retained after full reload.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "693dcab707747840fe01adc722507e31d3b9e8e36b5b69a1d745333c9c826e37",
+    "alt": "Revision 1 and its actual Philippine-time recorded timestamp identify the new operational episode.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-1-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60bbb479392d5a02b9d7c764f49f3fec4313f359c36bca7b47d539893d6de64b",
+    "alt": "Full-page reload retains the fictional Tier 1 episode as Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 1 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 1 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 1 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "322a851d9e1eae4f298071630e57364aafc4e7948d53ba8ab8dd8ef5edf7d883",
+    "alt": "Select Demo episode Two chooses the intended existing fictional client.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 1
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f9a3e00b7f0b1be3ed6c79cce48dde593d0f4b12665506bc0487e78f6dc519b4",
+    "alt": "The complete native creation form shows Tier 2, Demo two, the instruction to leave clinical notes out, and Open case episode/Cancel controls.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 2
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "be7449c0ced043f094152a1690e4b69164926d3e9a335ad899dd99a2641645cc",
+    "alt": "Demo two is the short fictional operational reason for this new episode.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "202ea8b5dab4474425f2dbc9e79336e6f19dcc16969b7fe63b4f68b92fc87cfa",
+    "alt": "Open case episode directly submits the intended fictional episode after its tier and reason have been selected.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 3
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce74e859558cec5f02748a8aae8e81389dc17fa5f8302baac849e384d17dd2ac",
+    "alt": "The native source-client verified-receipt notice reads Case episode opened.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "87260bb2a0cabc8a72cb17dd31779e35e90da9b7d3a8ad81ae3637b4c22a1309",
+    "alt": "The saved fictional episode reads Tier 2 · Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4d502ec56a804b70790a14c65aa8bba9c70e1d16764842fcce52525f3d86e56c",
+    "alt": "The saved Tier 2 Follow-up window shows complete Philippine-time dates derived from its actual recorded time; the episode is independently retained after full reload.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "693dcab707747840fe01adc722507e31d3b9e8e36b5b69a1d745333c9c826e37",
+    "alt": "Revision 1 and its actual Philippine-time recorded timestamp identify the new operational episode.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-2-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "87260bb2a0cabc8a72cb17dd31779e35e90da9b7d3a8ad81ae3637b4c22a1309",
+    "alt": "Full-page reload retains the fictional Tier 2 episode as Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 2 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 2 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 2 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "28502d5548c86c98be7274a55efb7d9fa8290972046e4e74ee5b62924a2d29cd",
+    "alt": "Select Demo episode Three chooses the intended existing fictional client.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 1
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7e63393e653da21cd2209e05a1164eabf52483e5d0d384bf4080a2709ff41258",
+    "alt": "The complete native creation form shows Tier 3, Demo three, the instruction to leave clinical notes out, and Open case episode/Cancel controls.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 2
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9555abaaad9ed9c36eda6befc837e3a781742e6c70d3ecf39d408c16f927c161",
+    "alt": "Demo three is the short fictional operational reason for this new episode.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "202ea8b5dab4474425f2dbc9e79336e6f19dcc16969b7fe63b4f68b92fc87cfa",
+    "alt": "Open case episode directly submits the intended fictional episode after its tier and reason have been selected.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 3
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce74e859558cec5f02748a8aae8e81389dc17fa5f8302baac849e384d17dd2ac",
+    "alt": "The native source-client verified-receipt notice reads Case episode opened.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1901f7f446570b47a70a052a68cda0e817470a5488a7230378f13941d9d9b3e6",
+    "alt": "The saved fictional episode reads Tier 3 · Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "073ca859a92078098892b56e53aac5e02c94b806477baa97e6bb61be0e8da7f7",
+    "alt": "The saved Tier 3 Follow-up window shows complete Philippine-time dates derived from its actual recorded time; the episode is independently retained after full reload.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cb2d7352500f50f85636f0c6dd778a93568f602db4e10d16d1d28b1ab153ff16",
+    "alt": "Revision 1 and its actual Philippine-time recorded timestamp identify the new operational episode.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-3-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1901f7f446570b47a70a052a68cda0e817470a5488a7230378f13941d9d9b3e6",
+    "alt": "Full-page reload retains the fictional Tier 3 episode as Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 3 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 3 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 3 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-client-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "08830647f3c9447478c0a4db050e8b23e1d1776c39d90f6b7e718203eabb23e1",
+    "alt": "Select Demo episode Four chooses the intended existing fictional client.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 1
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "28ad34eeac20a71d0b320a1160cb179802af72a194009e515efcfb4127484eb1",
+    "alt": "The complete native creation form shows Tier 4, Demo four, the instruction to leave clinical notes out, and Open case episode/Cancel controls.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 2
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2c9355db7f4d55ddc5ff9c2c873d95a42830ae9ffa0cca7309e4e4d80d6f1bdd",
+    "alt": "Demo four is the short fictional operational reason for this new episode.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "202ea8b5dab4474425f2dbc9e79336e6f19dcc16969b7fe63b4f68b92fc87cfa",
+    "alt": "Open case episode directly submits the intended fictional episode after its tier and reason have been selected.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 3
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ce74e859558cec5f02748a8aae8e81389dc17fa5f8302baac849e384d17dd2ac",
+    "alt": "The native source-client verified-receipt notice reads Case episode opened.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ffd40f2c0e28cbc393fd09495193fe3d5a98a990641d0d633f7712c997951611",
+    "alt": "The saved fictional episode reads Tier 4 · Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "693add675466e9dbc6990f736ffa1638c5537261115d5656b423d7e49ce29253",
+    "alt": "The saved Tier 4 Follow-up window shows complete Philippine-time dates derived from its actual recorded time; the episode is independently retained after full reload.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "cb2d7352500f50f85636f0c6dd778a93568f602db4e10d16d1d28b1ab153ff16",
+    "alt": "Revision 1 and its actual Philippine-time recorded timestamp identify the new operational episode.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-open-4-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ffd40f2c0e28cbc393fd09495193fe3d5a98a990641d0d633f7712c997951611",
+    "alt": "Full-page reload retains the fictional Tier 4 episode as Upcoming.",
+    "guide_features": [
+      "Open a fictional Tier 4 operational case episode"
+    ],
+    "guide_steps": {
+      "Open a fictional Tier 4 operational case episode": 0
+    },
+    "guide_phases": {
+      "Open a fictional Tier 4 operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-card-before-edit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b6f66a9d0a27dc6d40079b76d2d0f9e93d2565eeaa3a08c6ad72c6e99e7872ef",
+    "alt": "Demo episode One is Open at revision 1 with Demo one before Edit episode starts the separate hold update.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 1
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eba8f1ef78e848fc637203c8477e0070098113215f2bc0232750ee9db6255fd0",
+    "alt": "The complete native update form shows Tier 1, the chosen On hold Status, Demo hold, and Save episode update/Cancel controls.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 2
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6278149c69f0e46787d44caaee90675790729e7b856951769b314773519c95d9",
+    "alt": "Demo hold is the explicit fictional operational reason for this update.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bcb403c6478bf8dcafad653101bc12fea96843cec8b577099bd52118358d44f1",
+    "alt": "Save episode update directly submits the chosen status and operational reason for the existing episode.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 3
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad82e876f6dd429cf2f60879dcc4102b0e6ce35fc25bc73121c13c7693bd7e38",
+    "alt": "The native source-client verified-receipt notice reads Case episode updated.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f48c4cf962d25badb71d361fb1f1ff723fb6d3346276bddc119e4390ae667857",
+    "alt": "The refreshed saved episode reads Tier 1 · On hold.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8d7074ccd22f4414173ec7b2810cb1956e8410135e5b2582053c4295ba89858a",
+    "alt": "The recorded Follow-up window shows No review scheduled after hold.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8f48e75e067df7939e3b4ba92e0fae3bfea677ccf6eabb159c93aa1012b1d3d4",
+    "alt": "Revision 2 and its actual Philippine-time timestamp identify this retained update.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f48c4cf962d25badb71d361fb1f1ff723fb6d3346276bddc119e4390ae667857",
+    "alt": "Full-page reload retains the same episode as Tier 1 · On hold.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-filter-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2afa0f20bb7ae614b920d84cc643673fab5623c68750c04162fa100afcbeadbc",
+    "alt": "On hold (1) selects the one held fictional episode without changing it.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-hold-filtered-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fde8a0f0714e7ceb4aaf92b89e5e202435860d4faf4d515b65feded0b7e98450",
+    "alt": "The filtered held episode reads Tier 1 · On hold.",
+    "guide_features": [
+      "Put an existing operational case episode on hold"
+    ],
+    "guide_steps": {
+      "Put an existing operational case episode on hold": 0
+    },
+    "guide_phases": {
+      "Put an existing operational case episode on hold": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-card-before-edit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a4215340e8925b54407e268ab710e834d16796715106d3f308979cf6909faa6d",
+    "alt": "Demo episode One is On hold at revision 2 with No review scheduled before the intentional reopening update.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 1
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b2208f8bcdcc2aa1ee4439d0f65abff0f83fdb69e908a73000dca388e702c3d1",
+    "alt": "The complete native update form shows Tier 1, the chosen Open Status, Demo reopen, and Save episode update/Cancel controls.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 2
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ae93fe6b86fa725f900cbe9ced4251759b3a1a785b359a36393b12b2620aceb7",
+    "alt": "Demo reopen is the explicit fictional operational reason for this update.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bcb403c6478bf8dcafad653101bc12fea96843cec8b577099bd52118358d44f1",
+    "alt": "Save episode update directly submits the chosen status and operational reason for the existing episode.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 3
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad82e876f6dd429cf2f60879dcc4102b0e6ce35fc25bc73121c13c7693bd7e38",
+    "alt": "The native source-client verified-receipt notice reads Case episode updated.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60bbb479392d5a02b9d7c764f49f3fec4313f359c36bca7b47d539893d6de64b",
+    "alt": "The refreshed saved episode reads Tier 1 · Upcoming.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "d4b80bd5645fc5e5e9f132446e0b2231f49fc2c583840f64507b57e75ef1d75f",
+    "alt": "The recorded Follow-up window shows the new three-day Philippine-time review date after reopening.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fc325596afe3953e4a2685ead8eb6dd14fcf1a3b60f0ff32679c846259626b38",
+    "alt": "Revision 3 and its actual Philippine-time timestamp identify this retained update.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-reopen-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "60bbb479392d5a02b9d7c764f49f3fec4313f359c36bca7b47d539893d6de64b",
+    "alt": "Full-page reload retains the same episode as Tier 1 · Upcoming.",
+    "guide_features": [
+      "Reopen a held operational episode with a new follow-up window"
+    ],
+    "guide_steps": {
+      "Reopen a held operational episode with a new follow-up window": 0
+    },
+    "guide_phases": {
+      "Reopen a held operational episode with a new follow-up window": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-card-before-edit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "48a962f333fa0a3c940aece25ffb1ae3a5cb5a2e7b2a3e2286fe9aa67574b031",
+    "alt": "Demo episode One is Open again at revision 3 with Demo reopen before the closure update.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 1
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-choice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e30de611ec79515bc4314efbd26aaf4e9ab92072f630314e8ac0c5b6830484e",
+    "alt": "The complete native update form shows Tier 1, the chosen Closed Status, Demo close, and Save episode update/Cancel controls.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 2
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7101f182560f8b99b4d939743b47a21de88b37e445e3052cf5b47a07a85ec5ae",
+    "alt": "Demo close is the explicit fictional operational reason for this update.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "bcb403c6478bf8dcafad653101bc12fea96843cec8b577099bd52118358d44f1",
+    "alt": "Save episode update directly submits the chosen status and operational reason for the existing episode.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 3
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "ad82e876f6dd429cf2f60879dcc4102b0e6ce35fc25bc73121c13c7693bd7e38",
+    "alt": "The native source-client verified-receipt notice reads Case episode updated.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "815265a5206dfbb0f5a652e94881067931fb94a05e1026ebf5e65c7af2c73b36",
+    "alt": "The refreshed saved episode reads Tier 1 · Closed.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-window-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "abfed87ac83a0ff6dd8c6ed8a4a5439fff657e61c62b58c9977a8ab5e94a14a3",
+    "alt": "The recorded Follow-up window shows No review scheduled after close.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-revision-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "17fa56b7d11b2ac08e0e5cb605506759d8e79db65e443333ec049db7f5b72b63",
+    "alt": "Revision 4 and its actual Philippine-time timestamp identify this retained update.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-close-reloaded-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "815265a5206dfbb0f5a652e94881067931fb94a05e1026ebf5e65c7af2c73b36",
+    "alt": "Full-page reload retains the same episode as Tier 1 · Closed.",
+    "guide_features": [
+      "Close an existing operational case episode"
+    ],
+    "guide_steps": {
+      "Close an existing operational case episode": 0
+    },
+    "guide_phases": {
+      "Close an existing operational case episode": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-all-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83eec07dbcfe4e0773674fb560cccec3e4e7dd7053fa9be2c17e1897aadf9c7e",
+    "alt": "All episodes (4) selects the four retained fictional episodes.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 0
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-upcoming-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f0723222003d445cd404caed8d19ed3a6bc558c2d39ea89beddc8db64da7261d",
+    "alt": "Upcoming (3) selects the three open future-window episodes without changing their records.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 1
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-upcoming-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "87260bb2a0cabc8a72cb17dd31779e35e90da9b7d3a8ad81ae3637b4c22a1309",
+    "alt": "The filtered Demo episode Two card reads Tier 2 · Upcoming.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 0
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-closed-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc475f7274e3171bc4bd7edfbb4c2b334301f92f07a2e298267c2236253cf3c1",
+    "alt": "Closed (1) selects the one closed fictional episode.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 0
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-closed-badge-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7f14c310b4e8ca060827bcc45a93fd668122d2e97cdc1441e76321299314eee6",
+    "alt": "The filtered closed episode reads Tier 1 · Closed.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 0
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-empty-overdue-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9078ff82f714067dcb002675cb3d21d163765f2231026b9c23d0bad0a30f95d2",
+    "alt": "No case episodes match this follow-up status. is an empty Overdue filter, not deletion of the recorded queue.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 2
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-refreshed-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9f664db18555b0922dca3da14c0d0f3726d041cda615833897a93c09cbc14e77",
+    "alt": "The native read-only refresh notice says Case episodes refreshed.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 3
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/case-manager-episodes-filter-restored-all-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/case-manager/episodes",
+    "guide_routes": [
+      "/case-manager/episodes"
+    ],
+    "persona": "case-manager",
+    "shared": false,
+    "capture_persona": "Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "83eec07dbcfe4e0773674fb560cccec3e4e7dd7053fa9be2c17e1897aadf9c7e",
+    "alt": "All episodes (4) restores the retained full queue after filtering and refresh.",
+    "guide_features": [
+      "Filter and refresh recorded operational episode follow-up states"
+    ],
+    "guide_steps": {
+      "Filter and refresh recorded operational episode follow-up states": 0
+    },
+    "guide_phases": {
+      "Filter and refresh recorded operational episode follow-up states": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
