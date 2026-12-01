@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,327 / 1,831 checked task paths (72.5%)**, 5,837 reviewed images and 504 pending Clinic candidates. Use the [1,327-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,330 / 1,840 checked task paths (72.3%)**, 5,850 reviewed images and 510 pending Clinic candidates. Use the [1,330-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -140,6 +140,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-118](#f-118) | Participation outcomes and missing-context recovery have separate examples | Verified for six roles · Clinical Solutions and Documentation | Medium |
 | [F-119](#f-119) | Participation context becomes required without a visible required marker | Observed · Clinical Solutions and Design | Medium |
 | [F-120](#f-120) | One capture showed a participation row in place of the save confirmation | Excluded from the checked decks · Documentation | Low |
+| [F-121](#f-121) | Care pathways has different review steps for rules and intake versions | Observed · Solutions and Design | Medium |
+| [F-122](#f-122) | Missing intake publication confirmation also calls out the title and reason | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -363,7 +365,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 504 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1582,6 +1584,30 @@ Reader or process impact. A capture receipt alone would have let an incorrectly 
 Suggested next action. Keep visual comparison in the capture review and check the confirmation after the form finishes updating.
 
 [Reviewed confirmation](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png) · [Retained partial outcome](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-history-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
+
+### F-121
+
+**Care pathways has different review steps for rules and intake versions** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. A Company administrator authored and published the checked Short HMO intake after typing PUBLISH. In the checked rule workflow, the author could submit a rule and the page required another administrator to approve it.
+
+Reader or process impact. An administrator working on both configurations may be unsure when an independent reviewer is needed.
+
+Suggested next action. Show the applicable review requirement when each item is opened and confirm the intended approval policy for intake versions.
+
+[Short HMO published version](assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-published-version-2026-12-02.png) · [Pathway rule review message](assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-independent-review-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication).
+
+### F-122
+
+**Missing intake publication confirmation also calls out the title and reason** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. The synthetic Short HMO intake already had a valid title and reason. With confirmation empty, Publish intake version showed Check the title and reason. Type PUBLISH to publish the version. The corrected request published.
+
+Reader or process impact. The combined message can send an administrator back to fields that were already valid.
+
+Suggested next action. Place a specific confirmation message beside Type PUBLISH to publish. Keep title, reason and question feedback beside their own controls.
+
+[Confirmation reminder](assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-missing-message-2026-12-02.png) · [Corrected confirmation](assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-typed-confirmation-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication).
 
 ## 4. Record findings during every remaining walkthrough
 

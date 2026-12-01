@@ -169188,5 +169188,350 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-manage-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8fe78edc57082b9c3c6c409c21647da9b99814e40c7cfa89c033a18050d569ae",
+    "alt": "Manage intake variants",
+    "guide_features": [
+      "Save a Short HMO intake draft"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 1
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-variant-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "178648f0b397c369a61fadcca8a9427c90daf2062e86dc2a821b89e6d29ec373",
+    "alt": "Short HMO intake",
+    "guide_features": [
+      "Save a Short HMO intake draft",
+      "Publish a Short HMO intake version"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 2,
+      "Publish a Short HMO intake version": 1
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "form"
+      ],
+      "Publish a Short HMO intake version": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-question-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f11b6e0f2facb77eaaf40214fa6266488acc038f7433dd25769c48921ab1c3a7",
+    "alt": "Name you would like us to use",
+    "guide_features": [
+      "Save a Short HMO intake draft"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 0
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e577be103757242e2483e4378aaf5ca537ceb19dcbfdd14f25c963746cc1a76",
+    "alt": "Save draft",
+    "guide_features": [
+      "Save a Short HMO intake draft"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 3
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9fd4cb64011cc659ecaf779ca23507f7e3b75960e070f2a4c912c9e3c135f37",
+    "alt": "Intake variant draft saved.",
+    "guide_features": [
+      "Save a Short HMO intake draft"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 0
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-draft-retained-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bc426830946bdec96f2b4e5cf29a036de7879d97f06ac724ac349454eafc0eb1",
+    "alt": "Title field retaining the synthetic Short HMO intake draft after reload",
+    "guide_features": [
+      "Save a Short HMO intake draft"
+    ],
+    "guide_steps": {
+      "Save a Short HMO intake draft": 0
+    },
+    "guide_phases": {
+      "Save a Short HMO intake draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-missing-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "18c0b1138762896b59391dd406f444df3e3cc211fd2ec79035351ae5e9d2675b",
+    "alt": "Type PUBLISH to publish",
+    "guide_features": [
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Correct missing confirmation before publishing Short HMO intake": 0
+    },
+    "guide_phases": {
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-missing-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "882f095d25ffe5fb695530d34a7b9c0d513bcb1eebd4511d0e8e2b86a903b8e1",
+    "alt": "Check the title and reason. Type PUBLISH to publish the version.",
+    "guide_features": [
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Correct missing confirmation before publishing Short HMO intake": 1
+    },
+    "guide_phases": {
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-typed-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "81556f3e798aaea61577286ff3b1ed1f58c28544a737fae3ab20bbb1a5b8f224",
+    "alt": "Type PUBLISH to publish field containing PUBLISH",
+    "guide_features": [
+      "Publish a Short HMO intake version",
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Publish a Short HMO intake version": 2,
+      "Correct missing confirmation before publishing Short HMO intake": 2
+    },
+    "guide_phases": {
+      "Publish a Short HMO intake version": [
+        "form"
+      ],
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-publish-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8430b5f0eee369d6d05d1b05ee83704089090140316ea12b61fa6b552ebc36b3",
+    "alt": "Publish intake version",
+    "guide_features": [
+      "Publish a Short HMO intake version",
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Publish a Short HMO intake version": 3,
+      "Correct missing confirmation before publishing Short HMO intake": 3
+    },
+    "guide_phases": {
+      "Publish a Short HMO intake version": [
+        "action"
+      ],
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e97a79973b80123ac8621390787219cb3a61bad1837b2b432f632e3e09e18841",
+    "alt": "Intake variant published.",
+    "guide_features": [
+      "Publish a Short HMO intake version",
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Publish a Short HMO intake version": 0,
+      "Correct missing confirmation before publishing Short HMO intake": 0
+    },
+    "guide_phases": {
+      "Publish a Short HMO intake version": [
+        "detail"
+      ],
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-published-version-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c89a4e1aa7cff5ad4da62f3d5041e7b6e8d81ac28a33458321e8ef7105bc1b6b",
+    "alt": "Published version · Synthetic short HMO intake",
+    "guide_features": [
+      "Publish a Short HMO intake version"
+    ],
+    "guide_steps": {
+      "Publish a Short HMO intake version": 0
+    },
+    "guide_phases": {
+      "Publish a Short HMO intake version": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-retained-version-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9ec3a1e71565e58fe8d937a799b817da34a85720bf18dd09b7d78e0e78543849",
+    "alt": "Published version · Synthetic short HMO intake",
+    "guide_features": [
+      "Correct missing confirmation before publishing Short HMO intake"
+    ],
+    "guide_steps": {
+      "Correct missing confirmation before publishing Short HMO intake": 0
+    },
+    "guide_phases": {
+      "Correct missing confirmation before publishing Short HMO intake": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

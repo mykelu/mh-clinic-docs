@@ -11943,6 +11943,25 @@
         "variant": "action"
       },
       "reason": "The generic save action was checked for the completed-discussion outcome. Participation variations and responsibility acceptance have separate planned paths."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c325f48d34cc81de662e",
+          "route": "/admin/workflows",
+          "feature": "Publish intake version — Care pathways",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows",
+        "feature": "Publish a Short HMO intake version",
+        "variant": "action"
+      },
+      "reason": "This checked publication applies to Short HMO intake. Draft retention, the missing confirmation recovery and other form types have separate paths."
     }
   ]
 }

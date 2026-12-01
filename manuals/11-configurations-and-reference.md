@@ -122,6 +122,16 @@ These Company administrator workflows cover the brand’s rule list, a new draft
 
 [Confirm validation](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-validation-2026-12-02.png) · [Confirm submission](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-submission-2026-12-02.png) · [Independent review requirement](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-independent-review-2026-12-02.png) · [Sample default requirements](../assets/screenshots/short-guides/company-admin-care-pathways-rules-match-default-2026-12-02.png) · [Clipped selected brand](../assets/screenshots/short-guides/company-admin-care-pathways-rules-workspace-brand-2026-12-02.png).
 
+### Checked Short HMO intake draft and publication
+
+The tested Company administrator saved and reloaded the Short HMO intake draft, then provided the publication reason and typed PUBLISH. Submitting with the confirmation field empty kept the draft. The published version was visible after correction and reload.
+
+- [Save a Short HMO intake draft](../decks/persona-features/1331-company-administrator-save-a-short-hmo-intake-draft.md)
+- [Publish a Short HMO intake version](../decks/persona-features/1332-company-administrator-publish-a-short-hmo-intake-version.md)
+- [Correct missing confirmation before publishing Short HMO intake](../decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md)
+
+Full intake, Returning client check-in and Teen intake are tracked separately for draft and publication. Publishing with no question selected remains a pending recovery walkthrough.
+
 ## 2. 6-Layer Policy Resolution Hierarchy
 
 When evaluating any operational or clinical rule (such as booking lead time, telehealth eligibility, or cancellation fee), MH-Clinic resolves settings from most general to most specific:

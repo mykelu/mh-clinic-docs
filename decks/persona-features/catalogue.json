@@ -66241,6 +66241,123 @@
         "Client was unavailable",
         "Partially participated"
       ]
+    },
+    {
+      "key": "company-intake-publication-1331",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a Short HMO intake draft",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the intake editor",
+        "Set up Short HMO intake",
+        "Save draft"
+      ],
+      "steps": [
+        "Select Manage intake variants in Pathway intake variants.",
+        "Choose Short HMO intake. Enter the title, select the question and provide the reason for the draft.",
+        "Select Save draft and look for Intake variant draft saved."
+      ],
+      "result": "The form retained the synthetic title and checked question after reload. The new version remained a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Short HMO intake",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Published version · Synthetic short HMO intake",
+        "Check the title and reason. Type PUBLISH to publish the version."
+      ]
+    },
+    {
+      "key": "company-intake-publication-1332",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish a Short HMO intake version",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the saved Short HMO draft",
+        "Confirm the intended publication",
+        "Publish the version"
+      ],
+      "steps": [
+        "In Manage intake variants, select Short HMO intake and check the saved title and question.",
+        "Provide the reason and type PUBLISH in Type PUBLISH to publish.",
+        "Select Publish intake version and check the publication status."
+      ],
+      "result": "The editor showed Published version · Synthetic short HMO intake. The published version remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Short HMO intake",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Published version · Synthetic short HMO intake",
+        "Check the title and reason. Type PUBLISH to publish the version."
+      ]
+    },
+    {
+      "key": "company-intake-publication-1333",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Correct missing confirmation before publishing Short HMO intake",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Read the confirmation reminder",
+        "Enter the confirmation",
+        "Publish the corrected version"
+      ],
+      "steps": [
+        "When Check the title and reason. Type PUBLISH to publish the version. appears, check the title, reason and publication confirmation.",
+        "Type PUBLISH in Type PUBLISH to publish.",
+        "Select Publish intake version and verify the published version."
+      ],
+      "result": "With the confirmation blank, the editor kept the draft. With PUBLISH entered, it showed the published version after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "ui_labels": [
+        "Manage intake variants",
+        "Pathway intake variants",
+        "Short HMO intake",
+        "Save draft",
+        "Intake variant draft saved.",
+        "Type PUBLISH to publish",
+        "Publish intake version",
+        "Published version · Synthetic short HMO intake",
+        "Check the title and reason. Type PUBLISH to publish the version."
+      ]
     }
   ],
   "revised": "2 December 2026"

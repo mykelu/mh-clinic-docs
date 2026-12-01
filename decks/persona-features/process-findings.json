@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 504 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1201,6 +1201,26 @@
       "impact": "A capture receipt alone would have let an incorrectly labeled image appear in the guide.",
       "suggested_next_action": "Keep visual comparison in the capture review and check the confirmation after the form finishes updating.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context"
+    },
+    {
+      "id": "F-121",
+      "category": "Care pathways has different review steps for rules and intake versions",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "A Company administrator authored and published the checked Short HMO intake after typing PUBLISH. In the checked rule workflow, the author could submit a rule and the page required another administrator to approve it.",
+      "impact": "An administrator working on both configurations may be unsure when an independent reviewer is needed.",
+      "suggested_next_action": "Show the applicable review requirement when each item is opened and confirm the intended approval policy for intake versions.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication"
+    },
+    {
+      "id": "F-122",
+      "category": "Missing intake publication confirmation also calls out the title and reason",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "The synthetic Short HMO intake already had a valid title and reason. With confirmation empty, Publish intake version showed Check the title and reason. Type PUBLISH to publish the version. The corrected request published.",
+      "impact": "The combined message can send an administrator back to fields that were already valid.",
+      "suggested_next_action": "Place a specific confirmation message beside Type PUBLISH to publish. Keep title, reason and question feedback beside their own controls.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-short-hmo-intake-draft-and-publication"
     }
   ]
 }

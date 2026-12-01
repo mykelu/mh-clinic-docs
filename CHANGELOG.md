@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Short HMO intake draft and publication
+
+- Added three guides and 13 reviewed captures for draft retention, publication and missing confirmation.
+- Added seven pending paths for the three other intake types and missing-question recovery.
+- Coverage is 1,330 of 1,840 checked paths, with 510 pending.
+
 ## 2 December 2026: Participation outcomes and recovery
 
 - Added 24 guides and eleven reviewed captures for three additional participation outcomes and missing-context recovery across six roles.

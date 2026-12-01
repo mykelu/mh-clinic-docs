@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1327 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1330 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -18579,6 +18579,48 @@
       "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1330-ihc-professional-correct-missing-context-before-saving-a-participation-record.md"
+    },
+    {
+      "key": "company-intake-publication-1331",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Save a Short HMO intake draft",
+      "variant": "action",
+      "observation_type": "Verified company configuration action",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The form retained the synthetic title and checked question after reload. The new version remained a draft.",
+      "walkthrough_steps": "Select Manage intake variants in Pathway intake variants. | Choose Short HMO intake. Enter the title, select the question and provide the reason for the draft. | Select Save draft and look for Intake variant draft saved.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1331-company-administrator-save-a-short-hmo-intake-draft.md"
+    },
+    {
+      "key": "company-intake-publication-1332",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish a Short HMO intake version",
+      "variant": "action",
+      "observation_type": "Verified company configuration action",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "The editor showed Published version · Synthetic short HMO intake. The published version remained visible after reload.",
+      "walkthrough_steps": "In Manage intake variants, select Short HMO intake and check the saved title and question. | Provide the reason and type PUBLISH in Type PUBLISH to publish. | Select Publish intake version and check the publication status.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1332-company-administrator-publish-a-short-hmo-intake-version.md"
+    },
+    {
+      "key": "company-intake-publication-1333",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Correct missing confirmation before publishing Short HMO intake",
+      "variant": "action",
+      "observation_type": "Verified company configuration action",
+      "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
+      "checked_expected_result": "With the confirmation blank, the editor kept the draft. With PUBLISH entered, it showed the published version after reload.",
+      "walkthrough_steps": "When Check the title and reason. Type PUBLISH to publish the version. appears, check the title, reason and publication confirmation. | Type PUBLISH in Type PUBLISH to publish. | Select Publish intake version and verify the published version.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md"
     }
   ]
 }

@@ -30521,6 +30521,75 @@
     "exported": true
   },
   {
+    "plan_key": "0153f65dd7cdf1ee2ecc",
+    "id": "MHD-DCK-1331",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a Short HMO intake draft",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1331-company-administrator-save-a-short-hmo-intake-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f771a9f87f30cb6c0236",
+    "id": "MHD-DCK-1332",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish a Short HMO intake version",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1332-company-administrator-publish-a-short-hmo-intake-version.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b328add81ba7acb2cb41",
+    "id": "MHD-DCK-1333",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Correct missing confirmation before publishing Short HMO intake",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -32010,33 +32079,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c325f48d34cc81de662e",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Publish intake version — Care pathways",
-    "route": "/admin/workflows",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -43703,6 +43745,195 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "cdce82a80fbc6757c36c",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a draft for Full intake",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "2683973244063dd51e61",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish Full intake",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "bc51beaee72814cda51d",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a draft for Returning client check-in",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "6841365fc8008307e046",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish Returning client check-in",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "52deac5a2d2075ce8c4b",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a draft for Teen intake",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "431f9d5b9bf51e252f86",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish Teen intake",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "cf972049b1951f77fc7f",
+    "id": null,
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Select a question before publishing an intake version",
+    "route": "/admin/workflows",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
     ],
     "photo_count": 0,
     "file": null,
