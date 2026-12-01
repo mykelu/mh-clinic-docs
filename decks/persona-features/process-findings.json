@@ -1,5 +1,5 @@
 {
-  "revised": "1 December 2026",
+  "revised": "2 December 2026",
   "priority_is_triage_suggestion": true,
   "findings": [
     {
@@ -7,7 +7,7 @@
       "category": "Export rendering",
       "status": "Open · Engineering",
       "priority": "High",
-      "observed": "Converted slide previews can omit persona labels, leading letters/words and left-edge image text. Editable PowerPoint and checked converted PDF text retain the content; Microsoft PowerPoint visual behavior is not verified. In the latest converted preview, deck 926 slide 3 omits the leading R in Remove and slide 6 omits the leading C in Continue; checked source and extracted titles are intact.",
+      "observed": "Converted slide previews can omit persona labels, leading letters or words, and text at the left edge of images. The editable PowerPoint file and the text extracted from the converted PDF retain the content. Native Microsoft PowerPoint viewing remains unverified. In deck 926, the converted preview loses the leading R in Remove on slide 3 and the leading C in Continue on slide 6.",
       "impact": "Readers can lose instructions in a converted presentation.",
       "suggested_next_action": "Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.",
       "evidence": "personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation"
@@ -27,8 +27,8 @@
       "category": "Secondary text size",
       "status": "Open · Design/documentation",
       "priority": "Medium",
-      "observed": "Some prerequisites and secondary form/review text are small at slide scale. Original images are linked for closer inspection. The complete review image in decks 935 and 938 is one current example of small secondary text at slide scale.",
-      "impact": "Readers may need zoom to follow a step.",
+      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection.",
+      "impact": "Readers may need to zoom to follow a step.",
       "suggested_next_action": "Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
     },
@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 678 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 676 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -777,10 +777,20 @@
       "category": "Session notes gives no certificate eligibility hint before service is recorded",
       "status": "Observed · Engineering and Solutions",
       "priority": "Low",
-      "observed": "In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served.",
+      "observed": "In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served. GCP reproduced the same transition for Psychologist and Psychiatrist in the tested configuration without supervisor co-sign.",
       "impact": "The clinician may look for the drafting form without knowing which encounter status to check.",
       "suggested_next_action": "Consider showing the eligibility reason and a link to the encounter outcome in Session notes before certificate drafting becomes available.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft"
+    },
+    {
+      "id": "F-079",
+      "category": "Certificate draft capture assumed the signing confirmation was already open",
+      "status": "Resolved in the identified QA capture · Engineering and Documentation",
+      "priority": "Low",
+      "observed": "The Psychologist and Psychiatrist runs saved and reopened an unsigned revision. The capture runner then waited for the final signing button and labeled the timeout as part of the save step. On the opened draft, the actual control is Review certificate issuance.",
+      "impact": "A screenshot timeout appeared to be a failed save. A reader following the earlier control label would also miss the separate review step.",
+      "suggested_next_action": "Keep save receipt, reopened revision and issuance-review checks distinct in automation. Use the exact control label in the save guide and verify the signing confirmation in a separate workflow.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign"
     }
   ]
 }

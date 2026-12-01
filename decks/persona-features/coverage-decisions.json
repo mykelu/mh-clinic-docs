@@ -8637,6 +8637,44 @@
         "variant": "action"
       },
       "reason": "The native GCP scenario verified the assigned supervised author saved and reopened the exact unsigned revision."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "936f507234075b07dfa4",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned appointment certificate draft",
+        "variant": "action"
+      },
+      "reason": "The native GCP scenario verified the assigned author saved and reopened the exact unsigned revision. Signing was a separate action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ab933b601039aecb4ce4",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned appointment certificate draft",
+        "variant": "action"
+      },
+      "reason": "The native GCP scenario verified the assigned author saved and reopened the exact unsigned revision. Signing was a separate action."
     }
   ]
 }

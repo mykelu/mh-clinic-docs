@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,091 / 1,769 checked task paths (61.7%)**, 4,717 reviewed images and 678 pending Clinic candidates. Use the [1,091-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,095 / 1,771 checked task paths (61.8%)**, 4,745 reviewed images and 676 pending Clinic candidates. Use the [1,095-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -96,6 +96,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-076](#f-076) | MSE validation identifies the domain and leaves the missing field implicit | Observed · Design and Documentation | Low |
 | [F-077](#f-077) | A confirmed Lifestyle medicine visit has no accessible general session note | Observed · Engineering and Solutions | Medium |
 | [F-078](#f-078) | Session notes gives no certificate eligibility hint before service is recorded | Observed · Engineering and Solutions | Low |
+| [F-079](#f-079) | Certificate draft capture assumed the signing confirmation was already open | Resolved in the identified QA capture · Engineering and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -103,9 +104,9 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 
 **Export rendering** — Open · Engineering. Suggested priority: High.
 
-Observed: Converted slide previews can omit persona labels, leading letters/words and left-edge image text. Editable PowerPoint and checked converted PDF text retain the content; Microsoft PowerPoint visual behavior is not verified.
+Observed: Converted slide previews can omit persona labels, leading letters or words, and text at the left edge of images. The editable PowerPoint file and the text extracted from the converted PDF retain the content. Native Microsoft PowerPoint viewing remains unverified. In deck 926, the converted preview loses the leading R in Remove on slide 3 and the leading C in Continue on slide 6.
 
-Reader or process impact: Readers can lose instructions in a converted presentation. In the latest converted preview, deck 926 slide 3 loses the leading R in Remove and slide 6 loses the leading C in Continue; checked source and extracted titles retain both.
+Reader or process impact: Readers can lose instructions in a converted presentation.
 
 Suggested next action: Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.
 
@@ -127,9 +128,9 @@ Evidence: [recorded guide or source](CHANGELOG.md).
 
 **Secondary text size** — Open · Design/documentation. Suggested priority: Medium.
 
-Observed: Some prerequisites and secondary form/review text are small at slide scale. Original images are linked for closer inspection.
+Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection.
 
-Reader or process impact: Readers may need zoom to follow a step. Complete review images in decks 935 and 938 are current examples.
+Reader or process impact: Readers may need to zoom to follow a step.
 
 Suggested next action: Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.
 
@@ -319,7 +320,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 678 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 676 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1027,13 +1028,25 @@ Suggested next action. Confirm the supported documentation route for reviewed Li
 
 **Session notes gives no certificate eligibility hint before service is recorded** · Observed · Engineering and Solutions. Suggested priority Low.
 
-Observed. In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served.
+Observed. In the supervised Psychotherapist walkthrough, a confirmed visit without a recorded service outcome opened Session notes with no Consultation certificates panel or reason for its absence. The panel appeared after the encounter outcome was recorded as served. GCP reproduced the same transition for Psychologist and Psychiatrist in the tested configuration without supervisor co-sign.
 
 Reader or process impact. The clinician may look for the drafting form without knowing which encounter status to check.
 
 Suggested next action. Consider showing the eligibility reason and a link to the encounter outcome in Session notes before certificate drafting becomes available.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-certificate-draft).
+
+### F-079
+
+**Certificate draft capture assumed the signing confirmation was already open** · Resolved in the identified QA capture · Engineering and Documentation. Suggested priority Low.
+
+Observed. The Psychologist and Psychiatrist runs saved and reopened an unsigned revision. The capture runner then waited for the final signing button and labeled the timeout as part of the save step. On the opened draft, the actual control is Review certificate issuance.
+
+Reader or process impact. A screenshot timeout appeared to be a failed save. A reader following the earlier control label would also miss the separate review step.
+
+Suggested next action. Keep save receipt, reopened revision and issuance-review checks distinct in automation. Use the exact control label in the save guide and verify the signing confirmation in a separate workflow.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-availability-without-supervisor-co-sign).
 
 ## 4. Record findings during every remaining walkthrough
 

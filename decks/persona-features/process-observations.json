@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1091 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1095 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -15275,6 +15275,62 @@
       "walkthrough_steps": "In Session notes, open Prepare a certificate draft under Consultation certificates. | Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation. | Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1094-psychotherapist-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
+    },
+    {
+      "key": "appointment-certificate-1095",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This example follows one assigned synthetic visit before and after its service outcome is recorded.",
+      "checked_expected_result": "The certificate panel appeared after the service outcome changed to served. This walkthrough ends at the panel.",
+      "walkthrough_steps": "Open Session notes for the appointment. Look for Consultation certificates. | Open the same visit in Consultations to attest. The confirmed visit initially has no recorded outcome. | After the clinician records the visit as served, return to Session notes and look for Consultation certificates.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1095-psychologist-check-when-appointment-certificate-drafting-becomes-available.md"
+    },
+    {
+      "key": "appointment-certificate-1096",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The synthetic consultation is recorded as served. The tested policy shows Review certificate issuance as a separate action on the opened revision.",
+      "checked_expected_result": "The saved title and fictional text reopened at revision 1 after reload. The guide ends at the unsigned draft.",
+      "walkthrough_steps": "In Session notes, open Prepare a certificate draft under Consultation certificates. | Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation. | Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1096-psychologist-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
+    },
+    {
+      "key": "appointment-certificate-1097",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "variant": "review",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "This example follows one assigned synthetic visit before and after its service outcome is recorded.",
+      "checked_expected_result": "The certificate panel appeared after the service outcome changed to served. This walkthrough ends at the panel.",
+      "walkthrough_steps": "Open Session notes for the appointment. Look for Consultation certificates. | Open the same visit in Consultations to attest. The confirmed visit initially has no recorded outcome. | After the clinician records the visit as served, return to Session notes and look for Consultation certificates.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1097-psychiatrist-check-when-appointment-certificate-drafting-becomes-available.md"
+    },
+    {
+      "key": "appointment-certificate-1098",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "The synthetic consultation is recorded as served. The tested policy shows Review certificate issuance as a separate action on the opened revision.",
+      "checked_expected_result": "The saved title and fictional text reopened at revision 1 after reload. The guide ends at the unsigned draft.",
+      "walkthrough_steps": "In Session notes, open Prepare a certificate draft under Consultation certificates. | Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation. | Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1098-psychiatrist-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
     }
   ]
 }

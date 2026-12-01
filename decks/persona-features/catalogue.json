@@ -57999,6 +57999,144 @@
         "Certificate text",
         "Save certificate draft"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "appointment-certificate-1095",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Check the encounter outcome",
+        "Return to Session notes after completion"
+      ],
+      "steps": [
+        "Open Session notes for the appointment. Look for Consultation certificates.",
+        "Open the same visit in Consultations to attest. The confirmed visit initially has no recorded outcome.",
+        "After the clinician records the visit as served, return to Session notes and look for Consultation certificates."
+      ],
+      "result": "The certificate panel appeared after the service outcome changed to served. This walkthrough ends at the panel.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This example follows one assigned synthetic visit before and after its service outcome is recorded.",
+      "ui_labels": [
+        "Session notes",
+        "Consultations to attest",
+        "Consultation certificates"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "appointment-certificate-1096",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the appointment certificate form",
+        "Save fictional certificate details",
+        "Reopen the saved revision"
+      ],
+      "steps": [
+        "In Session notes, open Prepare a certificate draft under Consultation certificates.",
+        "Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation.",
+        "Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared."
+      ],
+      "result": "The saved title and fictional text reopened at revision 1 after reload. The guide ends at the unsigned draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic consultation is recorded as served. The tested policy shows Review certificate issuance as a separate action on the opened revision.",
+      "ui_labels": [
+        "Consultation certificates",
+        "Prepare a certificate draft",
+        "Certificate type",
+        "Certificate title",
+        "Certificate text",
+        "Save certificate draft"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "appointment-certificate-1097",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Check the encounter outcome",
+        "Return to Session notes after completion"
+      ],
+      "steps": [
+        "Open Session notes for the appointment. Look for Consultation certificates.",
+        "Open the same visit in Consultations to attest. The confirmed visit initially has no recorded outcome.",
+        "After the clinician records the visit as served, return to Session notes and look for Consultation certificates."
+      ],
+      "result": "The certificate panel appeared after the service outcome changed to served. This walkthrough ends at the panel.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This example follows one assigned synthetic visit before and after its service outcome is recorded.",
+      "ui_labels": [
+        "Session notes",
+        "Consultations to attest",
+        "Consultation certificates"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "appointment-certificate-1098",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the appointment certificate form",
+        "Save fictional certificate details",
+        "Reopen the saved revision"
+      ],
+      "steps": [
+        "In Session notes, open Prepare a certificate draft under Consultation certificates.",
+        "Choose the certificate type, enter a title and certificate text, then select Save certificate draft. Check the save confirmation.",
+        "Reload, open revision 1 and verify the title and text. In this case the draft remains unsigned and unshared."
+      ],
+      "result": "The saved title and fictional text reopened at revision 1 after reload. The guide ends at the unsigned draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic consultation is recorded as served. The tested policy shows Review certificate issuance as a separate action on the opened revision.",
+      "ui_labels": [
+        "Consultation certificates",
+        "Prepare a certificate draft",
+        "Certificate type",
+        "Certificate title",
+        "Certificate text",
+        "Save certificate draft"
+      ]
     }
   ],
   "revised": "2 December 2026"

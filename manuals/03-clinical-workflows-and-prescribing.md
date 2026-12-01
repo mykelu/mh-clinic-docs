@@ -140,6 +140,15 @@ The supervised synthetic Psychotherapist saw Consultation certificates after the
 
 [Process finding](../PROCESS_FINDINGS.md#f-078).
 
+#### Checked certificate availability without supervisor co-sign
+
+The tested Psychologist and Psychiatrist configurations showed the certificate panel and editor after the visit was recorded as served, with no co-sign requirement for those appointments. Psychologist and Psychiatrist reopened revision 1 as an unsigned draft. Both roles saw Review certificate issuance on the saved revision. [Separate issuance review control](../assets/screenshots/short-guides/appointment-certificate-draft-direct-observed-psychologist-separate-issue-control-2026-12-02.png).
+
+- Psychologist · [Check when appointment certificate drafting becomes available](../decks/persona-features/1095-psychologist-check-when-appointment-certificate-drafting-becomes-available.md)
+- Psychologist · [Save and reopen an unsigned appointment certificate draft](../decks/persona-features/1096-psychologist-save-and-reopen-an-unsigned-appointment-certificate-draft.md)
+- Psychiatrist · [Check when appointment certificate drafting becomes available](../decks/persona-features/1097-psychiatrist-check-when-appointment-certificate-drafting-becomes-available.md)
+- Psychiatrist · [Save and reopen an unsigned appointment certificate draft](../decks/persona-features/1098-psychiatrist-save-and-reopen-an-unsigned-appointment-certificate-draft.md)
+
 ### Checking a saved certificate draft
 
 ![Document workspace showing a synthetic consultation certificate saved as Draft, revision 1](../assets/screenshots/certificate-draft-saved.png)

@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Appointment certificate draft by role
+
+- Added 4 guides and 28 reviewed synthetic captures for Psychologist and Psychiatrist. The tested Psychologist and Psychiatrist configurations showed the certificate panel and editor after the visit was recorded as served, with no co-sign requirement for those appointments. Psychologist and Psychiatrist reopened revision 1 as an unsigned draft. Both roles saw Review certificate issuance on the saved revision. [Separate issuance review control](assets/screenshots/short-guides/appointment-certificate-draft-direct-observed-psychologist-separate-issue-control-2026-12-02.png).
+- Coverage is 1,095 of 1,771 checked paths, with 676 pending.
+
 ## 2 December 2026: Appointment certificate draft
 
 - Added two Psychotherapist guides and thirteen reviewed synthetic captures covering certificate availability and reopening saved revision 1. The draft stayed unsigned and unshared.
