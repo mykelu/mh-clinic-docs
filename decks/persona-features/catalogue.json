@@ -67461,6 +67461,246 @@
         "Save participation record",
         "Participation history"
       ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1361",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Approve a submitted care pathway rule independently",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the approve rule action",
+        "Enter the reason and confirm",
+        "Check the approved status"
+      ],
+      "steps": [
+        "Choose Approve rule for the rule in Rules for this brand.",
+        "Complete Reason for change and select Confirm change.",
+        "Read the Approved confirmation and review the updated rule."
+      ],
+      "result": "The rule showed Approved. Publish approved rule was available as a separate action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested reviewer was a different Company administrator from the author.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1362",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample with an approved and unpublished pathway rule",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the rule status",
+        "Set the sample conditions",
+        "Run the sample"
+      ],
+      "steps": [
+        "Verify the rule is Approved in Rules for this brand.",
+        "Choose the service and enter Sample age. The fictional example uses age 15.",
+        "Select Test pathway match and read the result heading."
+      ],
+      "result": "The reviewed rule was approved and awaiting publication. The sample showed Default booking requirements.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1363",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish an approved care pathway rule",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the publish approved rule action",
+        "Enter the reason and confirm",
+        "Check the published status"
+      ],
+      "steps": [
+        "Choose Publish approved rule for the rule in Rules for this brand.",
+        "Complete Reason for change and select Confirm change.",
+        "Read the Published confirmation and review the updated rule."
+      ],
+      "result": "The rule showed Published and remained available in the brand’s rule list after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Select a rule that has already been independently approved.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1364",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample that matches a published care pathway rule",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the rule status",
+        "Set the sample conditions",
+        "Run the sample"
+      ],
+      "steps": [
+        "Verify the rule is Published in Rules for this brand.",
+        "Choose the service and enter Sample age. The fictional example uses age 15.",
+        "Select Test pathway match and read the result heading."
+      ],
+      "result": "The checked sample matched the published synthetic rule.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1365",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Retire a published care pathway rule",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the retire rule action",
+        "Enter the reason and confirm",
+        "Check the retired status"
+      ],
+      "steps": [
+        "Choose Retire rule for the rule in Rules for this brand.",
+        "Complete Reason for change and select Confirm change.",
+        "Read the Retired confirmation and review the updated rule."
+      ],
+      "result": "The rule showed Retired. A subsequent sample no longer matched that rule.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Select the published rule and check its intended brand before retiring it.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1366",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample after retiring a care pathway rule",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the rule status",
+        "Set the sample conditions",
+        "Run the sample"
+      ],
+      "steps": [
+        "Verify the rule is Retired in Rules for this brand.",
+        "Choose the service and enter Sample age. The fictional example uses age 15.",
+        "Select Test pathway match and read the result heading."
+      ],
+      "result": "After retirement, the same checked sample displayed Default booking requirements.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "ui_labels": [
+        "Rules for this brand",
+        "Approve rule",
+        "Publish approved rule",
+        "Retire rule",
+        "Reason for change",
+        "Confirm change",
+        "Test pathway match",
+        "Default booking requirements",
+        "Synthetic minor pathway",
+        "Sample age"
+      ]
     }
   ],
   "revised": "2 December 2026"

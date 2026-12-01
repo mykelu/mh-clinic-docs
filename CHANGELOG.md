@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Care pathway rule lifecycle
+
+- Added six guides and 12 captures for independent approval, publication, retirement and the corresponding sample results.
+- Coverage is 1,363 of 1,850 checked paths, with 487 pending.
+
 ## 2 December 2026: Disclosure and participation from Clinical history
 
 - Added 18 guides for the embedded workspace and two checked tracking actions across six roles.

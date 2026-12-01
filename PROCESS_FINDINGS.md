@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,357 / 1,844 checked task paths (73.6%)**, 5,905 reviewed images and 487 pending Clinic candidates. Use the [1,357-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,363 / 1,850 checked task paths (73.7%)**, 5,917 reviewed images and 487 pending Clinic candidates. Use the [1,363-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -132,8 +132,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
 | [F-111](#f-111) | The clinical manual overstated what the disclosure and follow-up workspace includes | Documentation corrected · Clinical Solutions and Documentation | Medium |
 | [F-112](#f-112) | One-line workflow screenshots become small in editable decks | Observed · Documentation and Design | Low |
-| [F-113](#f-113) | Care pathways uses Confirm change for both validation and submission | Observed · Solutions and Design | Low |
-| [F-114](#f-114) | Sample pathway matching still shows default rules before independent approval | Observed · Solutions and Documentation | Low |
+| [F-113](#f-113) | Care pathway rule transitions share the Confirm change label | Observed · Solutions and Design | Low |
+| [F-114](#f-114) | The sample matcher shows default requirements in several rule states | Observed · Solutions and Documentation | Low |
 | [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
 | [F-116](#f-116) | A confirmed specialty booking can leave disclosure and follow-up unavailable | Observed · Clinical Solutions and Design | Medium |
 | [F-117](#f-117) | Clinical review acceptance controls and discussion availability | Observed · Clinical Solutions and Design | Medium |
@@ -1494,27 +1494,27 @@ Suggested next action. Capture tighter views of one-line messages and include th
 
 ### F-113
 
-**Care pathways uses Confirm change for both validation and submission** · Observed · Solutions and Design. Suggested priority Low.
+**Care pathway rule transitions share the Confirm change label** · Observed · Solutions and Design. Suggested priority Low.
 
-Observed. The synthetic author opened Validate draft and later Submit for review. Both forms presented the same Confirm change button even though they performed different operations.
+Observed. Validate draft, Submit for review, Approve rule, Publish approved rule and Retire rule all used Confirm change in the tested synthetic workflow.
 
-Reader or process impact. The button wording alone gives the author little help confirming which action is pending.
+Reader or process impact. The confirmation button gives little help distinguishing the rule transition that will be recorded.
 
-Suggested next action. Use distinct confirmation labels for validating a draft and sending it for review.
+Suggested next action. Use the name of the selected transition on its confirmation button.
 
-[Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
+[Confirm approval](assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-confirm-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement).
 
 ### F-114
 
-**Sample pathway matching still shows default rules before independent approval** · Observed · Solutions and Documentation. Suggested priority Low.
+**The sample matcher shows default requirements in several rule states** · Observed · Solutions and Documentation. Suggested priority Low.
 
-Observed. The submitted synthetic draft required another administrator to approve it. In that brand, the sample still displayed Default booking requirements and a guardian-consent requirement.
+Observed. The checked sample showed Default booking requirements while the rule awaited independent approval, after approval while it awaited publication, and after retirement. It showed Synthetic minor pathway only while the rule was published.
 
-Reader or process impact. A rule author may expect the sample to use criteria entered in a draft before review is complete.
+Reader or process impact. The same default heading can appear in different rule states, giving an administrator little help identifying why the sample did not match.
 
-Suggested next action. Explain the publication status shown by the sample tester and link to the pending rule review state.
+Suggested next action. Show which rule state applies when a sample falls back to the default requirements.
 
-[Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review).
+[Default result](assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-sample-result-2026-12-02.png) · [Published rule match](assets/screenshots/short-guides/company-admin-care-pathways-independent-publish-sample-result-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement).
 
 ### F-115
 

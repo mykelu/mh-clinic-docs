@@ -171106,5 +171106,365 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "311a9fd6d15e99852033191c3f77092e1f85cb62f6155a490a5e31601828bc4f",
+    "alt": "Approve rule",
+    "guide_features": [
+      "Approve a submitted care pathway rule independently"
+    ],
+    "guide_steps": {
+      "Approve a submitted care pathway rule independently": 1
+    },
+    "guide_phases": {
+      "Approve a submitted care pathway rule independently": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2cf35209e76a0671e78b485c4242383823bcfdac23eec7dcb93ad33b1ecf2eaa",
+    "alt": "Confirm change",
+    "guide_features": [
+      "Approve a submitted care pathway rule independently",
+      "Publish an approved care pathway rule",
+      "Retire a published care pathway rule"
+    ],
+    "guide_steps": {
+      "Approve a submitted care pathway rule independently": 2,
+      "Publish an approved care pathway rule": 2,
+      "Retire a published care pathway rule": 2
+    },
+    "guide_phases": {
+      "Approve a submitted care pathway rule independently": [
+        "form"
+      ],
+      "Publish an approved care pathway rule": [
+        "form"
+      ],
+      "Retire a published care pathway rule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e0ba1f035bba5adace9caea353041180742011754646f7e658842cc2c386e0dc",
+    "alt": "Approved · Revision 4 saved.",
+    "guide_features": [
+      "Approve a submitted care pathway rule independently",
+      "Test a sample with an approved and unpublished pathway rule"
+    ],
+    "guide_steps": {
+      "Approve a submitted care pathway rule independently": 3,
+      "Test a sample with an approved and unpublished pathway rule": 1
+    },
+    "guide_phases": {
+      "Approve a submitted care pathway rule independently": [
+        "action"
+      ],
+      "Test a sample with an approved and unpublished pathway rule": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-publish-available-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4c7a9ed5c8f3f42a3b5e6f84ccb903cd80dfae8be75d9027067682f595acf1fa",
+    "alt": "Publish approved rule",
+    "guide_features": [
+      "Approve a submitted care pathway rule independently",
+      "Publish an approved care pathway rule"
+    ],
+    "guide_steps": {
+      "Approve a submitted care pathway rule independently": 0,
+      "Publish an approved care pathway rule": 1
+    },
+    "guide_phases": {
+      "Approve a submitted care pathway rule independently": [
+        "result"
+      ],
+      "Publish an approved care pathway rule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-sample-age-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0aa92ae0f1fbdcfaa4435518238801413965cf4be36af1fc66cd4016b777068d",
+    "alt": "Sample age",
+    "guide_features": [
+      "Test a sample with an approved and unpublished pathway rule",
+      "Test a sample that matches a published care pathway rule",
+      "Test a sample after retiring a care pathway rule"
+    ],
+    "guide_steps": {
+      "Test a sample with an approved and unpublished pathway rule": 2,
+      "Test a sample that matches a published care pathway rule": 2,
+      "Test a sample after retiring a care pathway rule": 2
+    },
+    "guide_phases": {
+      "Test a sample with an approved and unpublished pathway rule": [
+        "form"
+      ],
+      "Test a sample that matches a published care pathway rule": [
+        "form"
+      ],
+      "Test a sample after retiring a care pathway rule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-sample-test-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "95d8b3fd8694c235202ffe508e3096daa0eb40756cc9f650df2a2e7703ea92cf",
+    "alt": "Test pathway match",
+    "guide_features": [
+      "Test a sample with an approved and unpublished pathway rule",
+      "Test a sample that matches a published care pathway rule",
+      "Test a sample after retiring a care pathway rule"
+    ],
+    "guide_steps": {
+      "Test a sample with an approved and unpublished pathway rule": 3,
+      "Test a sample that matches a published care pathway rule": 3,
+      "Test a sample after retiring a care pathway rule": 3
+    },
+    "guide_phases": {
+      "Test a sample with an approved and unpublished pathway rule": [
+        "action"
+      ],
+      "Test a sample that matches a published care pathway rule": [
+        "action"
+      ],
+      "Test a sample after retiring a care pathway rule": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-approve-sample-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "490c564b26fe8efb8f539f169b361cd89b70fea4e1eae419a503520eda8f0e6b",
+    "alt": "Default booking requirements",
+    "guide_features": [
+      "Test a sample with an approved and unpublished pathway rule",
+      "Retire a published care pathway rule",
+      "Test a sample after retiring a care pathway rule"
+    ],
+    "guide_steps": {
+      "Test a sample with an approved and unpublished pathway rule": 0,
+      "Retire a published care pathway rule": 0,
+      "Test a sample after retiring a care pathway rule": 0
+    },
+    "guide_phases": {
+      "Test a sample with an approved and unpublished pathway rule": [
+        "result"
+      ],
+      "Retire a published care pathway rule": [
+        "result"
+      ],
+      "Test a sample after retiring a care pathway rule": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-publish-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3a43baa3ff415614488c63d53457ef893b37552de74ff7609efde172e5c96803",
+    "alt": "Published · Revision 5 saved.",
+    "guide_features": [
+      "Publish an approved care pathway rule",
+      "Test a sample that matches a published care pathway rule"
+    ],
+    "guide_steps": {
+      "Publish an approved care pathway rule": 3,
+      "Test a sample that matches a published care pathway rule": 1
+    },
+    "guide_phases": {
+      "Publish an approved care pathway rule": [
+        "action"
+      ],
+      "Test a sample that matches a published care pathway rule": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-publish-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e968e33b4a9958d7f75dd91c1f9da4dcc91b925fe2327f094d794b1dd1cca92",
+    "alt": "Published · Revision 5 · This brand",
+    "guide_features": [
+      "Publish an approved care pathway rule"
+    ],
+    "guide_steps": {
+      "Publish an approved care pathway rule": 0
+    },
+    "guide_phases": {
+      "Publish an approved care pathway rule": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-publish-sample-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "424df0ba499f326b843ede9d57ceb2395ab900e08ecf9923459099461b73e6f2",
+    "alt": "Synthetic minor pathway",
+    "guide_features": [
+      "Test a sample that matches a published care pathway rule"
+    ],
+    "guide_steps": {
+      "Test a sample that matches a published care pathway rule": 0
+    },
+    "guide_phases": {
+      "Test a sample that matches a published care pathway rule": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-retire-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "056d967770f3f485e3fa1f0e2799df13715155b3e9ef7aa84de8e8404f565774",
+    "alt": "Retire rule",
+    "guide_features": [
+      "Retire a published care pathway rule"
+    ],
+    "guide_steps": {
+      "Retire a published care pathway rule": 1
+    },
+    "guide_phases": {
+      "Retire a published care pathway rule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-admin-care-pathways-independent-retire-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workflows",
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator in a synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "800fb69e7d6f027586be99e4eb7043ae45f0d22548de7a39a0a81f388982100f",
+    "alt": "Retired · Revision 6 saved.",
+    "guide_features": [
+      "Retire a published care pathway rule",
+      "Test a sample after retiring a care pathway rule"
+    ],
+    "guide_steps": {
+      "Retire a published care pathway rule": 3,
+      "Test a sample after retiring a care pathway rule": 1
+    },
+    "guide_phases": {
+      "Retire a published care pathway rule": [
+        "action"
+      ],
+      "Test a sample after retiring a care pathway rule": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
   }
 ]

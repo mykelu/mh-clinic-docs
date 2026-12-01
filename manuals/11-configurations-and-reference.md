@@ -122,6 +122,17 @@ These Company administrator workflows cover the brand’s rule list, a new draft
 
 [Confirm validation](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-validation-2026-12-02.png) · [Confirm submission](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-confirm-submission-2026-12-02.png) · [Independent review requirement](../assets/screenshots/short-guides/company-admin-care-pathways-rules-rule-independent-review-2026-12-02.png) · [Sample default requirements](../assets/screenshots/short-guides/company-admin-care-pathways-rules-match-default-2026-12-02.png) · [Clipped selected brand](../assets/screenshots/short-guides/company-admin-care-pathways-rules-workspace-brand-2026-12-02.png).
 
+### Checked Care pathway approval, publication and retirement
+
+The independent Company administrator approved the submitted rule. Approval made the publication action available. The sample matched the rule after publication and returned to the default requirements after retirement.
+
+- [Approve a submitted care pathway rule independently](../decks/persona-features/1361-company-administrator-approve-a-submitted-care-pathway-rule-independently.md)
+- [Test a sample with an approved and unpublished pathway rule](../decks/persona-features/1362-company-administrator-test-a-sample-with-an-approved-and-unpublished-pathway-rule.md)
+- [Publish an approved care pathway rule](../decks/persona-features/1363-company-administrator-publish-an-approved-care-pathway-rule.md)
+- [Test a sample that matches a published care pathway rule](../decks/persona-features/1364-company-administrator-test-a-sample-that-matches-a-published-care-pathway-rule.md)
+- [Retire a published care pathway rule](../decks/persona-features/1365-company-administrator-retire-a-published-care-pathway-rule.md)
+- [Test a sample after retiring a care pathway rule](../decks/persona-features/1366-company-administrator-test-a-sample-after-retiring-a-care-pathway-rule.md)
+
 ### Checked Short HMO intake draft and publication
 
 The tested Company administrator saved and reloaded the Short HMO intake draft, then provided the publication reason and typed PUBLISH. Submitting with the confirmation field empty kept the draft. The published version was visible after correction and reload.

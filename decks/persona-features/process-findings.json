@@ -1124,23 +1124,23 @@
     },
     {
       "id": "F-113",
-      "category": "Care pathways uses Confirm change for both validation and submission",
+      "category": "Care pathway rule transitions share the Confirm change label",
       "status": "Observed · Solutions and Design",
       "priority": "Low",
-      "observed": "The synthetic author opened Validate draft and later Submit for review. Both forms presented the same Confirm change button even though they performed different operations.",
-      "impact": "The button wording alone gives the author little help confirming which action is pending.",
-      "suggested_next_action": "Use distinct confirmation labels for validating a draft and sending it for review.",
-      "evidence": "manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review"
+      "observed": "Validate draft, Submit for review, Approve rule, Publish approved rule and Retire rule all used Confirm change in the tested synthetic workflow.",
+      "impact": "The confirmation button gives little help distinguishing the rule transition that will be recorded.",
+      "suggested_next_action": "Use the name of the selected transition on its confirmation button.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement"
     },
     {
       "id": "F-114",
-      "category": "Sample pathway matching still shows default rules before independent approval",
+      "category": "The sample matcher shows default requirements in several rule states",
       "status": "Observed · Solutions and Documentation",
       "priority": "Low",
-      "observed": "The submitted synthetic draft required another administrator to approve it. In that brand, the sample still displayed Default booking requirements and a guardian-consent requirement.",
-      "impact": "A rule author may expect the sample to use criteria entered in a draft before review is complete.",
-      "suggested_next_action": "Explain the publication status shown by the sample tester and link to the pending rule review state.",
-      "evidence": "manuals/11-configurations-and-reference.md#checked-care-pathway-draft-and-review"
+      "observed": "The checked sample showed Default booking requirements while the rule awaited independent approval, after approval while it awaited publication, and after retirement. It showed Synthetic minor pathway only while the rule was published.",
+      "impact": "The same default heading can appear in different rule states, giving an administrator little help identifying why the sample did not match.",
+      "suggested_next_action": "Show which rule state applies when a sample falls back to the default requirements.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-care-pathway-approval-publication-and-retirement"
     },
     {
       "id": "F-115",

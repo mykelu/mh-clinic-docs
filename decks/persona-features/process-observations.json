@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1357 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1363 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -18999,6 +18999,90 @@
       "walkthrough_steps": "In the disclosure section, expand Safety planning discussion for the accepted episode. | Enter the discussion time in Manila time and choose Participated in the discussion. | Select Save participation record, then reopen the discussion to verify the saved outcome.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1360-ihc-professional-save-completed-discussion-participation-from-clinical-history.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1361",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Approve a submitted care pathway rule independently",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "The tested reviewer was a different Company administrator from the author.",
+      "checked_expected_result": "The rule showed Approved. Publish approved rule was available as a separate action.",
+      "walkthrough_steps": "Choose Approve rule for the rule in Rules for this brand. | Complete Reason for change and select Confirm change. | Read the Approved confirmation and review the updated rule.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1361-company-administrator-approve-a-submitted-care-pathway-rule-independently.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1362",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample with an approved and unpublished pathway rule",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "checked_expected_result": "The reviewed rule was approved and awaiting publication. The sample showed Default booking requirements.",
+      "walkthrough_steps": "Verify the rule is Approved in Rules for this brand. | Choose the service and enter Sample age. The fictional example uses age 15. | Select Test pathway match and read the result heading.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1362-company-administrator-test-a-sample-with-an-approved-and-unpublished-pathway-rule.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1363",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Publish an approved care pathway rule",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "Select a rule that has already been independently approved.",
+      "checked_expected_result": "The rule showed Published and remained available in the brand’s rule list after reload.",
+      "walkthrough_steps": "Choose Publish approved rule for the rule in Rules for this brand. | Complete Reason for change and select Confirm change. | Read the Published confirmation and review the updated rule.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1363-company-administrator-publish-an-approved-care-pathway-rule.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1364",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample that matches a published care pathway rule",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "checked_expected_result": "The checked sample matched the published synthetic rule.",
+      "walkthrough_steps": "Verify the rule is Published in Rules for this brand. | Choose the service and enter Sample age. The fictional example uses age 15. | Select Test pathway match and read the result heading.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1364-company-administrator-test-a-sample-that-matches-a-published-care-pathway-rule.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1365",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Retire a published care pathway rule",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "Select the published rule and check its intended brand before retiring it.",
+      "checked_expected_result": "The rule showed Retired. A subsequent sample no longer matched that rule.",
+      "walkthrough_steps": "Choose Retire rule for the rule in Rules for this brand. | Complete Reason for change and select Confirm change. | Read the Retired confirmation and review the updated rule.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1365-company-administrator-retire-a-published-care-pathway-rule.md"
+    },
+    {
+      "key": "care-pathway-rule-lifecycle-1366",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows",
+      "feature": "Test a sample after retiring a care pathway rule",
+      "variant": "action",
+      "observation_type": "Verified pathway rule lifecycle action or result",
+      "recorded_context_and_limits": "Keep the same intended brand and service when comparing the synthetic sample.",
+      "checked_expected_result": "After retirement, the same checked sample displayed Default booking requirements.",
+      "walkthrough_steps": "Verify the rule is Retired in Rules for this brand. | Choose the service and enter Sample age. The fictional example uses age 15. | Select Test pathway match and read the result heading.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1366-company-administrator-test-a-sample-after-retiring-a-care-pathway-rule.md"
     }
   ]
 }
