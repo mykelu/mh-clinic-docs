@@ -100,6 +100,8 @@ Empty companies, additional companies, denied access, malformed filters, loading
 
 Two raw Company administrator candidates map to the checked read and native form tasks. Three additional tasks cover older-page stability, return navigation and viewer self-auditing. The whole-repository official Elephant-Goldfish review remains after coverage completion.
 
+The separate [Company Administrator Assessment Drafts](40-company-administrator-assessment-drafts.md) guide covers original inactive practice definitions, draft scoring and the pending-review gate.
+
 ## 8. Short task guides
 
 - [Read metadata for covered staff directory access](../decks/persona-features/0837-company-administrator-read-metadata-for-covered-staff-directory-access.md)

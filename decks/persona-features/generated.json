@@ -8378,5 +8378,85 @@
     "area": "Administration: covered read-access metadata and audit pagination",
     "photo_count": 7,
     "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-842",
+    "name": "0842-company-administrator-review-assessment-setup-and-the-exact-version-activation-gate",
+    "persona": "company-administrator",
+    "feature": "Review assessment setup and the exact-version activation gate",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 6,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-843",
+    "name": "0843-company-administrator-discard-an-unsent-original-assessment-draft-by-reloading",
+    "persona": "company-administrator",
+    "feature": "Discard an unsent original assessment draft by reloading",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 7,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-844",
+    "name": "0844-company-administrator-correct-question-item-json-syntax-before-saving-a-draft",
+    "persona": "company-administrator",
+    "feature": "Correct question-item JSON syntax before saving a draft",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-845",
+    "name": "0845-company-administrator-save-an-original-fictional-assessment-as-an-inactive-draft",
+    "persona": "company-administrator",
+    "feature": "Save an original fictional assessment as an inactive draft",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 15,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-846",
+    "name": "0846-company-administrator-revise-an-unreviewed-draft-while-retaining-its-version",
+    "persona": "company-administrator",
+    "feature": "Revise an unreviewed draft while retaining its version",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 8,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-847",
+    "name": "0847-company-administrator-correct-scoring-json-syntax-without-changing-the-saved-draft",
+    "persona": "company-administrator",
+    "feature": "Correct scoring JSON syntax without changing the saved draft",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 5,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-848",
+    "name": "0848-company-administrator-save-fictional-draft-scoring-for-the-matching-form-version",
+    "persona": "company-administrator",
+    "feature": "Save fictional draft scoring for the matching form version",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 9,
+    "slide_count": 6
+  },
+  {
+    "id": "MHD-DCK-849",
+    "name": "0849-company-administrator-check-that-a-configured-draft-remains-inactive-while-reviews-are-pendi",
+    "persona": "company-administrator",
+    "feature": "Check that a configured draft remains inactive while reviews are pending",
+    "application": "Clinic",
+    "area": "Administration: original assessment drafts and versioned draft scoring",
+    "photo_count": 6,
+    "slide_count": 6
   }
 ]

@@ -222,6 +222,8 @@ Nine Company administrator branch-access guides cover unsent reviews and discard
 
 Five Company administrator read-audit guides cover metadata interpretation, the latest company page, older entries and reload, return to latest entries and an earlier viewer self-audit. The page counts 50 and 15 metadata entries; the source directory count is 3 returned objects, not clients.
 
+Eight Company administrator guides cover original inactive assessment drafts, unsent reload, item/scoring JSON syntax, same-version unreviewed revision, draft scoring and the pending-review gate. The fictional form remains v1 Draft; no real clinical instrument, rights/professional review, activation or retirement is demonstrated.
+
 Use the [reviewed screenshot index](decks/persona-features/screenshots.md) to find supporting close-ups and their related task guides. The searchable HTML gallery works offline with the extracted repository.
 
 Accounting examples distinguish balanced previews, saved drafts, independent approval and posting. Separate payroll guides explain preparation, review and linking a matching posted journal; each guide identifies its required book access and the result to check. Bank guides cover CSV import and header recovery, offered-line matching, independent reconciliation, reopening and match removal. Period guides distinguish setup, current readiness blockers, closing, reopening and saved close checks. Statutory-preparation guides distinguish draft and schedule inputs, independent review, owner designation, accountant signoff and acceptance awaiting release. Separate access guides show the isolated book roles, payroll-only unavailable view and a current designation with missing signoff prerequisites.
@@ -286,6 +288,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [37 · Case Manager Care-Gap Summary](personas/37-case-manager-care-gap-summary.md)
 - [38 · Company Administrator Branch Access](personas/38-company-administrator-branch-access.md)
 - [39 · Company Administrator Read-Access Audit](personas/39-company-administrator-read-audit.md)
+- [40 · Company Administrator Assessment Drafts](personas/40-company-administrator-assessment-drafts.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

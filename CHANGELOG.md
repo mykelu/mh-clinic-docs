@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator original assessment drafts
+
+- Added eight tasks and 54 reviewed native captures for original inactive draft setup, unsent reload, item/scoring JSON syntax, native creation, unreviewed revision, draft scoring and the pending-review gate.
+- The exact account has one company-wide administrator grant, native password/authenticator verification and no clinical qualification. Account/grant/empty training brand are operator setup. The form contains one original nonclinical practice question, with no proprietary wording, real clinical measure or client answers.
+- Three direct submissions create, revise the same unreviewed v1 and save matching draft scoring. Sent fields match independent stored values, fresh current-account workspace and full reload. No full command ledger or separate review confirmation is claimed. The normal retained JSON editor can reorder keys; parsed values match, with separate beginning/end pictures.
+- Unsent reload and malformed item/scoring JSON create no assessment submission. All four review types stay pending, proposed risk classification remains unconfirmed and the form stays inactive/unpublished/unretired. Publish/retire controls are absent in the checked card.
+- Other templates, staff/identities, resources/policies, clinical/financial snapshots, review records and client-assessment assignments/submissions stay unchanged. Rights/professional review, official packs, real clinical scoring, reviewed-version cloning, activation/retirement and other eligibility/error variants remain separate scenarios.
+- Three raw candidates map to checked read/save/scoring tasks. The expanded 1,630-path plan has 846 checked decks, 3,485 reviewed captures and 784 pending Clinic candidates; consolidations preserve 417 source entries across 318 checked tasks. These examples do not establish exhaustive assessment coverage.
+- All 846 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 838 retain content. Eight complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 48 LibreOffice previews have visual review: 47 exactly match the reviewed first export and the corrected result slide is reviewed individually. All 34 distinct native pixel groups, hashes/privacy sidecars for all 54 originals and the mobile gallery are reviewed. The 3,485-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- The result wording uses plain submission language. Known shared-format limits remain: small secondary prerequisites/editor text, soft enlarged controls, tight headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Native narrow fields/editor portions have explicit limits, with complete retained metadata/cards and original practice JSON examples available. No central renderer correction is claimed.
+- Added Persona Guide 40, linked the read-audit guide and updated README/index/FAQ/register/wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors are updated in commit `28e26887a1132e14df82786b64509189aae9dbf5`.
+
 ## 1 December 2026: Company administrator read-access audit
 
 - Added five Company administrator tasks and 44 reviewed native captures for covered-read metadata, the latest company page, older-page navigation and reload, return to newest entries and viewer self-auditing.

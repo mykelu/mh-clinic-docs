@@ -100793,5 +100793,1390 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7c5fb9254d347483be103120dadc812d3625993778bef32e43e4be782370cf50",
+    "alt": "Assessment versions identifies the Company administrator setup page.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate",
+      "Discard an unsent original assessment draft by reloading",
+      "Correct question-item JSON syntax before saving a draft",
+      "Save an original fictional assessment as an inactive draft",
+      "Revise an unreviewed draft while retaining its version",
+      "Correct scoring JSON syntax without changing the saved draft",
+      "Save fictional draft scoring for the matching form version",
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 0,
+      "Discard an unsent original assessment draft by reloading": 0,
+      "Correct question-item JSON syntax before saving a draft": 0,
+      "Save an original fictional assessment as an inactive draft": 0,
+      "Revise an unreviewed draft while retaining its version": 0,
+      "Correct scoring JSON syntax without changing the saved draft": 0,
+      "Save fictional draft scoring for the matching form version": 0,
+      "Check that a configured draft remains inactive while reviews are pending": 0
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "entry"
+      ],
+      "Discard an unsent original assessment draft by reloading": [
+        "entry"
+      ],
+      "Correct question-item JSON syntax before saving a draft": [
+        "entry"
+      ],
+      "Save an original fictional assessment as an inactive draft": [
+        "entry"
+      ],
+      "Revise an unreviewed draft while retaining its version": [
+        "entry"
+      ],
+      "Correct scoring JSON syntax without changing the saved draft": [
+        "entry"
+      ],
+      "Save fictional draft scoring for the matching form version": [
+        "entry"
+      ],
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-gate-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e9e9f26a0250dc27ff4b264532e776e2c27040c89574131aeaf57dcc32fdca1e",
+    "alt": "Assessment activation gate identifies the separate exact-version review requirements.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 1
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-gate-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "99af5a3dbf5a4f7e903ba9834d746bde4fa5a9928ff4168504dcf38648c74905",
+    "alt": "The native gate requires exact-language, source-rights, clinical, scoring and safety review before activation and says never to enter client answers here.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 0
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-review-rule-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "473d744e11f9d3ded8ef5f1ab05e24666e82c29ef7cbdf4d3ad57b65fb56a03b",
+    "alt": "The native rule separates Company administrator source/rights review from the verified same-brand professional’s clinical, scoring and safety reviews.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 2
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3a801e269844b5bc85fca3fbd06f18e4e281e452663f25d44ef4b88bf4cadd61",
+    "alt": "Create a draft version identifies the custom original-form editor.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 0
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4377455be8568c8ec508408bfa33dbad40ca59fa84cc8a49feba498fdffe8bf3",
+    "alt": "Demo assessment training is explicitly selected as the custom draft’s Brand; one company is allowed and no Company selector is shown.",
+    "guide_features": [
+      "Review assessment setup and the exact-version activation gate"
+    ],
+    "guide_steps": {
+      "Review assessment setup and the exact-version activation gate": 3
+    },
+    "guide_phases": {
+      "Review assessment setup and the exact-version activation gate": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f70eefbbf3e2e5bdc537fd193398cbd23c6aa0857c10f3ff900cf6c92b884a0a",
+    "alt": "The fictional title is entered in the unsent custom draft.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 1
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-edition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "53124884b5b940df57197efd46a02bfa07502c64ea73a8a89c3bba1ec52c5966",
+    "alt": "The unsent form names Original fictional edition 1 rather than a real clinical instrument edition.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "db61064691b51cdbb4a6a12b841f64f8dc8d5cd24a6ea7d8e1b76aac29c765fe",
+    "alt": "The unsent source context identifies original fictional content and disclaims clinical or licensed wording.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-items-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "94a31d222241c6c69bbbfa47730f0d703ea6d5ca155a9f9dfcfedd32c0c1c241",
+    "alt": "The beginning of the unsent original item JSON identifies the nonclinical practice question; editing does not save it.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 2
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-cleared-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "21ab758d1e076bea4e6a5ab98050b580e012697f28633dfb002c4c6a74c1bbd1",
+    "alt": "After standard browser Reload, Display title is blank and the unsent draft has not been stored.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 3
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-unsent-cleared-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "238dbd809aa4ea70311ca61c3dd22db65167f979d00f59cd2211171a1cf14609",
+    "alt": "Assessment code is also blank after reloading the unsent form.",
+    "guide_features": [
+      "Discard an unsent original assessment draft by reloading"
+    ],
+    "guide_steps": {
+      "Discard an unsent original assessment draft by reloading": 0
+    },
+    "guide_phases": {
+      "Discard an unsent original assessment draft by reloading": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-items-invalid-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f9e4621dfe326e5d3678ff16680b247b5d8062397f6f429850614f41441026d5",
+    "alt": "The incomplete value [ is deliberately invalid Question items JSON.",
+    "guide_features": [
+      "Correct question-item JSON syntax before saving a draft"
+    ],
+    "guide_steps": {
+      "Correct question-item JSON syntax before saving a draft": 1
+    },
+    "guide_phases": {
+      "Correct question-item JSON syntax before saving a draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-items-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e7974158643049d4067b16b77658931e9b1d0d43f9e9e0fcf3071aea9d0330a",
+    "alt": "Save draft triggers the native JSON syntax check before an assessment submission.",
+    "guide_features": [
+      "Correct question-item JSON syntax before saving a draft"
+    ],
+    "guide_steps": {
+      "Correct question-item JSON syntax before saving a draft": 2
+    },
+    "guide_phases": {
+      "Correct question-item JSON syntax before saving a draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-items-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f5d75c8e9a48dfd9e304643ccac8878c4ff6a13249d24ead698de8e9542438e3",
+    "alt": "Items must be valid JSON. appears without a submission or new draft.",
+    "guide_features": [
+      "Correct question-item JSON syntax before saving a draft"
+    ],
+    "guide_steps": {
+      "Correct question-item JSON syntax before saving a draft": 3
+    },
+    "guide_phases": {
+      "Correct question-item JSON syntax before saving a draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-items-corrected-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "94a31d222241c6c69bbbfa47730f0d703ea6d5ca155a9f9dfcfedd32c0c1c241",
+    "alt": "The beginning of the corrected original item JSON replaces the incomplete value; editing alone does not save it.",
+    "guide_features": [
+      "Correct question-item JSON syntax before saving a draft"
+    ],
+    "guide_steps": {
+      "Correct question-item JSON syntax before saving a draft": 0
+    },
+    "guide_phases": {
+      "Correct question-item JSON syntax before saving a draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4377455be8568c8ec508408bfa33dbad40ca59fa84cc8a49feba498fdffe8bf3",
+    "alt": "The custom draft explicitly uses Demo assessment training as its Brand.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 1
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9b066407d0420af0b86bb921a91dd0b9039d339017efaa567038bc5e546dc57d",
+    "alt": "The original training code identifies the custom form within its selected brand.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f70eefbbf3e2e5bdc537fd193398cbd23c6aa0857c10f3ff900cf6c92b884a0a",
+    "alt": "Display title identifies the original fictional practice form before saving.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-language-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "283cd8803b7205f4e3cf8e15c3ecae4377818a66f45642496412ce90ffadeb19",
+    "alt": "Language/version label is English training version for this original practice form.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-edition-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "53124884b5b940df57197efd46a02bfa07502c64ea73a8a89c3bba1ec52c5966",
+    "alt": "Form/source edition is Original fictional edition 1 for the custom practice definition.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-source-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "db61064691b51cdbb4a6a12b841f64f8dc8d5cd24a6ea7d8e1b76aac29c765fe",
+    "alt": "Source context describes original fictional training content without real instrument wording or licensing claims.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 2
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-source-end-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "452ca19e4040191705b0f447610fda7e955ace880bf3b85fa95c23220846c3ad",
+    "alt": "Native keyboard navigation shows the end of the original fictional source context without changing it.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-items-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "94a31d222241c6c69bbbfa47730f0d703ea6d5ca155a9f9dfcfedd32c0c1c241",
+    "alt": "The beginning of the original item JSON identifies its fictional practice question; the end view shows its numeric options.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-items-end-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e8e65cdfb5173bcabfeadfb2d6c82ea6e39404dc278e14eeb840225b615a3bf8",
+    "alt": "Native keyboard navigation shows the end of the same original practice item JSON, including numeric options 0 and 1.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e7974158643049d4067b16b77658931e9b1d0d43f9e9e0fcf3071aea9d0330a",
+    "alt": "Save draft directly submits the original fictional definition without a separate review-confirmation dialog.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 3
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-result-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9e5fe065aff67af70594054bfc36c2b8db7544112cc432f4b92b79324e907ab2",
+    "alt": "The saved original title appears under Configured versions for the intended training brand.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1924371fc7d6d8d1e0656fa983c46e4c0d8374a4dd35481127f1057e37c3785",
+    "alt": "After full reload the stored form shows v1 and Draft with the intended code, language and fictional edition.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0e1a2d75c71345442464027ed5620db294492975388e735a678d88d8e09171ed",
+    "alt": "Rights, clinical, scoring and safety all remain pending after the original draft save.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-create-locked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "09d88f15f6325d489e5f24dc77e11a8f4f4ab0e98f530aa6e95c9566127c35fc",
+    "alt": "The native activation message keeps the new draft locked until four exact-version review records exist.",
+    "guide_features": [
+      "Save an original fictional assessment as an inactive draft"
+    ],
+    "guide_steps": {
+      "Save an original fictional assessment as an inactive draft": 0
+    },
+    "guide_phases": {
+      "Save an original fictional assessment as an inactive draft": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-before-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9e5fe065aff67af70594054bfc36c2b8db7544112cc432f4b92b79324e907ab2",
+    "alt": "The original saved title identifies the unreviewed Draft before revision.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 1
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-same-code-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9b066407d0420af0b86bb921a91dd0b9039d339017efaa567038bc5e546dc57d",
+    "alt": "The create form explicitly reuses the same Assessment code for the intended unreviewed draft.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 0
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2f7d618c16100ce24cba0008f360fa87a5c7d9eecd9c45e0fa8857221e32c116",
+    "alt": "Display title is changed to Demo revised training form while re-entering the required definition fields.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 2
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-instructions-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "52b517c3e0c16054bd51ab1afa3186b173bf8d87ba5e2bb16ec91d57fce154c9",
+    "alt": "Instructions are revised using original fictional practice text without clinical use.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 0
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1e7974158643049d4067b16b77658931e9b1d0d43f9e9e0fcf3071aea9d0330a",
+    "alt": "Save draft directly resubmits the same-brand, same-code original definition with revised text.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 3
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-retained-title-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14c571d980b929f48ee2c09d8853b0f721059496f531dcd1b36f09ea81572e2b",
+    "alt": "The revised fictional title is retained after full reload.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 0
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-revise-retained-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1924371fc7d6d8d1e0656fa983c46e4c0d8374a4dd35481127f1057e37c3785",
+    "alt": "The revised unreviewed definition retains v1 and Draft; the independent stored identity also stays the same.",
+    "guide_features": [
+      "Revise an unreviewed draft while retaining its version"
+    ],
+    "guide_steps": {
+      "Revise an unreviewed draft while retaining its version": 0
+    },
+    "guide_phases": {
+      "Revise an unreviewed draft while retaining its version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-invalid-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "7cdfe04233bb9ed10a7e6c7e56f48b96f754327cbcea737fd58acb1fa8d399db",
+    "alt": "The exact revised draft’s scoring editor contains deliberately incomplete JSON.",
+    "guide_features": [
+      "Correct scoring JSON syntax without changing the saved draft"
+    ],
+    "guide_steps": {
+      "Correct scoring JSON syntax without changing the saved draft": 1
+    },
+    "guide_phases": {
+      "Correct scoring JSON syntax without changing the saved draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-invalid-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1468a0851ec4b8b97c28d54ed8f25f26bb84dbad66b9bf18279dd23e44866f1b",
+    "alt": "Save scoring definition triggers native syntax validation for the incomplete text.",
+    "guide_features": [
+      "Correct scoring JSON syntax without changing the saved draft"
+    ],
+    "guide_steps": {
+      "Correct scoring JSON syntax without changing the saved draft": 2
+    },
+    "guide_phases": {
+      "Correct scoring JSON syntax without changing the saved draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3399766f2aa0f8dfb904aad84500bc197de4e93aad94df91171d139c19326743",
+    "alt": "Scoring definition must be valid JSON. appears before an assessment submission and leaves stored scoring absent.",
+    "guide_features": [
+      "Correct scoring JSON syntax without changing the saved draft"
+    ],
+    "guide_steps": {
+      "Correct scoring JSON syntax without changing the saved draft": 3
+    },
+    "guide_phases": {
+      "Correct scoring JSON syntax without changing the saved draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-corrected-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9c0ec628da8c2fab25e3a892577bd54bca8e06d7553c42313d203e1cd4571aa4",
+    "alt": "The beginning of the corrected original scoring JSON replaces the incomplete value; editing alone does not save it.",
+    "guide_features": [
+      "Correct scoring JSON syntax without changing the saved draft"
+    ],
+    "guide_steps": {
+      "Correct scoring JSON syntax without changing the saved draft": 0
+    },
+    "guide_phases": {
+      "Correct scoring JSON syntax without changing the saved draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-target-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14c571d980b929f48ee2c09d8853b0f721059496f531dcd1b36f09ea81572e2b",
+    "alt": "The revised original title identifies the exact draft receiving fictional scoring rules.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 1
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-draft-rules-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9c0ec628da8c2fab25e3a892577bd54bca8e06d7553c42313d203e1cd4571aa4",
+    "alt": "The beginning of the original scoring JSON identifies the matching practice code and edition; the native end view continues its draft status and numeric mapping.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 2
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-draft-rules-end-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eb80a0c281f738a54f31e17e2daa971fb605cb51614b804831e4e43555a11c3d",
+    "alt": "Native keyboard navigation shows the end of the same unsaved original scoring JSON with its draft status, null approval reference, numeric values and empty subscales.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 0
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-save-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1468a0851ec4b8b97c28d54ed8f25f26bb84dbad66b9bf18279dd23e44866f1b",
+    "alt": "Save scoring definition directly submits the matching fictional draft rules.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 3
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-retained-rules-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fa8254f4ca56d9a33324d923500bc44de74b15b988ef156f87a7b21fa4202b43",
+    "alt": "After reload the native editor shows the beginning of its formatted retained scoring definition; the full stored JSON is checked independently.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 0
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-retained-rules-end-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f6b4dc1c56d21321e798684313f4385426eb39c67e5dcbd7621973c65637e39b",
+    "alt": "Native keyboard navigation shows the end of the same reordered retained scoring definition, including definitionVersion and the original fictional instrumentVersion; the full parsed value matches independently.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 0
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-retained-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1924371fc7d6d8d1e0656fa983c46e4c0d8374a4dd35481127f1057e37c3785",
+    "alt": "The form remains v1 Draft after saving and reloading the fictional scoring rules.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 0
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-scoring-locked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "09d88f15f6325d489e5f24dc77e11a8f4f4ab0e98f530aa6e95c9566127c35fc",
+    "alt": "Saving draft scoring leaves activation locked while the four review records are absent.",
+    "guide_features": [
+      "Save fictional draft scoring for the matching form version"
+    ],
+    "guide_steps": {
+      "Save fictional draft scoring for the matching form version": 0
+    },
+    "guide_phases": {
+      "Save fictional draft scoring for the matching form version": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-gate-version-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "14c571d980b929f48ee2c09d8853b0f721059496f531dcd1b36f09ea81572e2b",
+    "alt": "The revised fictional form identifies the exact version being checked for inactive status.",
+    "guide_features": [
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Check that a configured draft remains inactive while reviews are pending": 1
+    },
+    "guide_phases": {
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-gate-risk-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "241d220b1ae80c17473e2e9ef16e16bfe8a1cebee81648a3f66873869dd17326",
+    "alt": "The proposed non-risk-bearing classification is still pending professional safety review; the unchecked draft classification is not final.",
+    "guide_features": [
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Check that a configured draft remains inactive while reviews are pending": 0
+    },
+    "guide_phases": {
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-gate-four-pending-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0e1a2d75c71345442464027ed5620db294492975388e735a678d88d8e09171ed",
+    "alt": "All four exact-version review types remain pending even after draft scoring is stored.",
+    "guide_features": [
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Check that a configured draft remains inactive while reviews are pending": 2
+    },
+    "guide_phases": {
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-gate-locked-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "09d88f15f6325d489e5f24dc77e11a8f4f4ab0e98f530aa6e95c9566127c35fc",
+    "alt": "The native gate says activation stays locked until rights, clinical, scoring and safety records exist for this exact version.",
+    "guide_features": [
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Check that a configured draft remains inactive while reviews are pending": 3
+    },
+    "guide_phases": {
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-assessment-drafts-gate-retained-draft-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/assessments",
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator configuring an original fictional inactive assessment draft, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b1924371fc7d6d8d1e0656fa983c46e4c0d8374a4dd35481127f1057e37c3785",
+    "alt": "After another full reload the same revised original form still reads v1 Draft.",
+    "guide_features": [
+      "Check that a configured draft remains inactive while reviews are pending"
+    ],
+    "guide_steps": {
+      "Check that a configured draft remains inactive while reviews are pending": 0
+    },
+    "guide_phases": {
+      "Check that a configured draft remains inactive while reviews are pending": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

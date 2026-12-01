@@ -1033,6 +1033,10 @@ No. The [checked branch-access tasks](personas/38-company-administrator-branch-a
 
 No. In the [checked read-audit examples](personas/39-company-administrator-read-audit.md), **50 shown** is the current page size and an **audit log view** row can record 50 metadata entries returned by an earlier viewer read. The source directory example counts 3 returned objects. Viewing the audit creates metadata of its own; staff, business and clinical snapshots remain unchanged.
 
+## Does saving an assessment draft or scoring rules activate the form?
+
+No. In the [original fictional draft examples](personas/40-company-administrator-assessment-drafts.md), three saves retain one inactive v1 Draft with rights, clinical, scoring and safety reviews still pending. The proposed risk classification is not a final professional safety decision; real instruments, rights/professional review, activation and retirement are separate tasks.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

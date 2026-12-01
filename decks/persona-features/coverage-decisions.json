@@ -6592,6 +6592,63 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator source candidate maps to this checked native read-audit task. Five distinct tasks use one company-wide administrator grant and native password/authenticator verification, with no clinical qualification. Account and administrator grant are operator fixtures; prior covered activity is55 genuine actor-pinned directory reads, not staff/clinical writes. Current actor/company-scoped visible metadata matches independent stored records and actual Manila date/time labels. The newest page shows50; a terminal older cursor page has fewer than50 and retains the same record identities/visible values after reload. The Company form resets the cursor. Viewer reads create audit_log_view metadata after assembling their page; a subsequent read displays an earlier viewer entry whose count is the metadata rows returned, not clients. Native navigation may prepare additional reads, so no one-event-per-visible-click assumption is made. Business/clinical/staff/identity/policy/resource snapshots remain unchanged; access-audit metadata and normal session activity are expected. Other-company/empty/denied/malformed/error variants and clinical content are not exercised."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4c59a1a62d1b69be901f",
+          "route": "/admin/assessments",
+          "feature": "Assessment versions",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/assessments",
+        "feature": "Review assessment setup and the exact-version activation gate",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator candidate maps to this checked original inactive draft task. The actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification; account/grant/empty training brand are operator fixtures. Original nonclinical practice content has one numeric-option item, never a real measure or client answers. Unsent reload and malformed JSON syntax create no assessment POST. Three direct native POSTs create, revise the same unreviewed v1 and save matching draft scoring; submitted fields match the independent stored version, fresh exact-actor workspace and full reload. No full stored-command ledger or separate confirmation is claimed. Draft scoring retains status draft/null approval reference; all four review types remain pending, proposed risk classification remains unconfirmed and activation/retirement controls are absent. Other templates, staff, identities, clinical/financial/resource/policy, approvals and client-assessment assignment/submission snapshots remain unchanged. Source-pack loading, rights/professional reviews, reviewed-version cloning, activation/retirement and other validation/eligibility/error paths remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "80dee1095fae12a6cb82",
+          "route": "/admin/assessments",
+          "feature": "Save draft — Assessment versions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/assessments",
+        "feature": "Save an original fictional assessment as an inactive draft",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator candidate maps to this checked original inactive draft task. The actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification; account/grant/empty training brand are operator fixtures. Original nonclinical practice content has one numeric-option item, never a real measure or client answers. Unsent reload and malformed JSON syntax create no assessment POST. Three direct native POSTs create, revise the same unreviewed v1 and save matching draft scoring; submitted fields match the independent stored version, fresh exact-actor workspace and full reload. No full stored-command ledger or separate confirmation is claimed. Draft scoring retains status draft/null approval reference; all four review types remain pending, proposed risk classification remains unconfirmed and activation/retirement controls are absent. Other templates, staff, identities, clinical/financial/resource/policy, approvals and client-assessment assignment/submission snapshots remain unchanged. Source-pack loading, rights/professional reviews, reviewed-version cloning, activation/retirement and other validation/eligibility/error paths remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ff925a94a79b29e825b2",
+          "route": "/admin/assessments",
+          "feature": "Save scoring definition — Assessment versions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/assessments",
+        "feature": "Save fictional draft scoring for the matching form version",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator candidate maps to this checked original inactive draft task. The actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification; account/grant/empty training brand are operator fixtures. Original nonclinical practice content has one numeric-option item, never a real measure or client answers. Unsent reload and malformed JSON syntax create no assessment POST. Three direct native POSTs create, revise the same unreviewed v1 and save matching draft scoring; submitted fields match the independent stored version, fresh exact-actor workspace and full reload. No full stored-command ledger or separate confirmation is claimed. Draft scoring retains status draft/null approval reference; all four review types remain pending, proposed risk classification remains unconfirmed and activation/retirement controls are absent. Other templates, staff, identities, clinical/financial/resource/policy, approvals and client-assessment assignment/submission snapshots remain unchanged. Source-pack loading, rights/professional reviews, reviewed-version cloning, activation/retirement and other validation/eligibility/error paths remain separate."
     }
   ]
 }
