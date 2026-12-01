@@ -1,0 +1,79 @@
+# Add a third-party report from intake follow-up to Subjective — Psychotherapist
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/58-psychotherapist-intake-followup.md)
+>
+> **Doc ID:** `MHD-DCK-984` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 1 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
+
+[HTML presentation](formats/0984-psychotherapist-add-a-third-party-report-from-intake-follow-up-to-subjective.html) · [PDF](formats/0984-psychotherapist-add-a-third-party-report-from-intake-follow-up-to-subjective.pdf) · [PowerPoint](formats/0984-psychotherapist-add-a-third-party-report-from-intake-follow-up-to-subjective.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Add a third-party report from intake follow-up to Subjective
+
+Use this short guide as psychotherapist.
+
+Sign in with a Psychotherapist account and use an assigned appointment. Selecting the question supplies a reference. Enter the follow-up wording yourself.
+
+![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-third-destination-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Choose the intake question
+
+Open the assigned appointment from **Schedule**. In **Session notes**, open **Client intake reference** and find Preferred language and select **Use this question for follow-up**.
+
+![Use this question for follow-up button in the appointment intake reference.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-appointment-question-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Classify and enter the information
+
+Choose **Third-party report** under **Information source**. Check that the destination is **Subjective**. Enter the relevant information and omit unnecessary details about the third party.
+
+![Information source picker shows Third-party report.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-third-source-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Add and review Subjective
+
+Select **Add follow-up to SOAP draft**. Select **Review subjective draft** to move to the updated section.
+
+![Add follow-up to SOAP draft is ready after a source and follow-up wording are entered.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-insert-action-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The draft gains a sourced entry in **Subjective** and keeps the earlier text. Use **Save current draft** when you are ready to store it.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Review subjective draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-third-review-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed add a third-party report from intake follow-up to subjective in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/psychotherapist-intake-followup-third-destination-2026-12-01.png)
+
+*Synthetic Psychotherapist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../personas/58-psychotherapist-intake-followup.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/58-psychotherapist-intake-followup.md) →

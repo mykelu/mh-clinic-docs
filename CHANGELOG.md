@@ -6,6 +6,16 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Psychotherapist and Psychologist intake follow-up
+
+- Added 16 task guides and 58 reviewed captures for two assigned synthetic roles. The walkthroughs cover four sources, clearing, saving, reopening and the Clinical history route.
+- Mapped four source entries. The library covers 995 of 1,744 planned paths, with 4,318 reviewed captures and 749 pending Clinic candidates.
+- Both assigned roles saved once and reopened the same draft after a full browser reload. Separate reads verified the four sourced entries, prior SOAP wording and saved version. The original intake submission stayed unchanged.
+- The findings register now has 55 entries and links to 995 task observations. The first Psychologist attempt stopped at a role mismatch in the QA fixture. The corrected fixture created the appointment for the intended role and both roles passed the retry. See [Appointment type in the QA fixture](PROCESS_FINDINGS.md#f-055).
+- GCP checked all 995 guides in four formats, stable content in the 979 earlier guides, all 4,318 screenshot hashes, the 16 new browser guides and both role filters in the mobile screenshot gallery.
+- Reviewed 96 slide previews across the 16 LibreOffice-converted decks. All 96 screenshots are embedded in the editable PowerPoint, printable PDF and converted PDF. Tight control crops are soft at presentation size, and several summary sentences need editing. Microsoft PowerPoint visual verification remains open. See [Enlarged controls](PROCESS_FINDINGS.md#f-004) and [Long headings and summary copy](PROCESS_FINDINGS.md#f-005).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/2ec40c3b14298c7384e21ffb26185d9a7a3b09ec).
+
 ## 1 December 2026: Counselor intake follow-up
 
 - Added eight task guides and 29 reviewed captures. The synthetic GCP exercise checked four source choices, clearing unsaved follow-up, saving and reopening an appointment draft and the boundary of read-only intake in **Clinical history**.

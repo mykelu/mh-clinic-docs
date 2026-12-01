@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 753 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 749 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -457,7 +457,7 @@
       "category": "Intake follow-up inventory lists an action under Clinical history",
       "status": "Observed · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history.",
+      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer.",
       "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
       "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
       "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
@@ -467,7 +467,7 @@
       "category": "Inserting follow-up leaves the appointment draft unsaved",
       "status": "Observed · Design decision requested",
       "priority": "Medium",
-      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording.",
+      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion.",
       "impact": "A Coach can complete the insertion and leave before storing the draft.",
       "suggested_next_action": "Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.",
       "evidence": "assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png"
@@ -527,7 +527,7 @@
       "category": "Full page reload stalls after a confirmed synthetic save",
       "status": "Open QA investigation · Engineering",
       "priority": "Medium",
-      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open.",
+      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open. The verified Psychotherapist and Psychologist drafts also retained the same wording and version after full reload.",
       "impact": "The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.",
       "suggested_next_action": "Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.",
       "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
@@ -541,6 +541,16 @@
       "impact": "A capture-stage failure can delay documentation of the Counselor workflow. The two incomplete runs do not establish a sign-in defect in ordinary use.",
       "suggested_next_action": "Collect the exact screenshot or browser error in a dedicated QA capture run. Keep sign-in evidence separate from intake flow captures.",
       "evidence": "personas/57-counselor-intake-followup.md#9-scope-of-the-evidence"
+    },
+    {
+      "id": "F-055",
+      "category": "Fixed appointment type in older clinical QA fixture",
+      "status": "Corrected in the QA capture · Engineering",
+      "priority": "Medium",
+      "observed": "The first Psychologist capture stopped before the appointment opened. The older fixture created a Psychotherapist appointment for the synthetic Psychologist, and the booking check reported a qualification interval error. The corrected fixture created the requested type and asserted the appointment and calendar slot matched the account.",
+      "impact": "A fixture mismatch can look like a qualification problem and delay proof for the requested role.",
+      "suggested_next_action": "Use the role-aware appointment setup in new role tests. Verify that the fixture type matches the intended role before testing browser actions.",
+      "evidence": "personas/59-psychologist-intake-followup.md#9-scope-of-the-evidence"
     }
   ]
 }

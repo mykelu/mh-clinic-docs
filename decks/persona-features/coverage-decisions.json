@@ -7212,6 +7212,82 @@
         "variant": "review"
       },
       "reason": "The generated inventory listed the action under Clinical history. Native Counselor verification found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3e2427da098ce11cf6c1",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Add a client report from intake follow-up to Subjective",
+        "variant": "action"
+      },
+      "reason": "The appointment action is checked with all four sources. This target shows the client report path, and the sibling task guides distinguish other sources, clearing and saving."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ce687870aa2b0a8f1c77",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find where to add intake follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The generated inventory listed the action under Clinical history. A native Psychotherapist check found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1b23bf8934b23535efb1",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Add a client report from intake follow-up to Subjective",
+        "variant": "action"
+      },
+      "reason": "The appointment action is checked with all four sources. This target shows the client report path, and the sibling task guides distinguish other sources, clearing and saving."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bb9cb5057092c2476879",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find where to add intake follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The generated inventory listed the action under Clinical history. A native Psychologist check found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
     }
   ]
 }

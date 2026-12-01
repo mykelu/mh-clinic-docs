@@ -67,6 +67,14 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Psychotherapist Intake Follow-up in Session Notes
+
+- [The assigned appointment intake follow-up](personas/58-psychotherapist-intake-followup.md) from choosing a source through reopening a saved draft.
+
+### Psychologist Intake Follow-up in Session Notes
+
+- [The assigned appointment intake follow-up](personas/59-psychologist-intake-followup.md) from choosing a source through reopening a saved draft.
+
 ### Counselor Intake Follow-up in Session Notes
 
 - [Review, add, clear and save intake follow-up](personas/57-counselor-intake-followup.md) for an assigned appointment.

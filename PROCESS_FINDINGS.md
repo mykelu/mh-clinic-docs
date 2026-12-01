@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **979 / 1,732 checked task paths (56.5%)**, 4,260 reviewed images and 753 pending Clinic candidates. Use the [979-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **995 / 1,744 checked task paths (57.1%)**, 4,318 reviewed images and 749 pending Clinic candidates. Use the [995-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -72,6 +72,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-052](#f-052) | Sticky save bar overlaps early close-up captures | Observed · Capture and design review | Low |
 | [F-053](#f-053) | Full page reload stalls after a confirmed synthetic save | Open QA investigation · Engineering | Medium |
 | [F-054](#f-054) | Preliminary sign-in capture interrupts Counselor QA | Observed · Capture harness follow-up | Low |
+| [F-055](#f-055) | Fixed appointment type in older clinical QA fixture | Corrected in the QA capture · Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -295,7 +296,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 753 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 749 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -619,7 +620,7 @@ Suggested next action. Use singular and plural status text for the staged count.
 
 **Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
 
-Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history.
+Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer.
 
 Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
 
@@ -631,7 +632,7 @@ Suggested next action. Keep the inventory route-specific. Consider clearer instr
 
 **Inserting follow-up leaves the appointment draft unsaved** · Observed · Design decision requested. Suggested priority Medium.
 
-Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording.
+Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion.
 
 Reader or process impact. A Coach can complete the insertion and leave before storing the draft.
 
@@ -703,7 +704,7 @@ Suggested next action. Check focused source and clear controls at the affected v
 
 **Full page reload stalls after a confirmed synthetic save** · Open QA investigation · Engineering. Suggested priority Medium.
 
-Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open.
+Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending. A separate Counselor run successfully reopened version 1 after a full reload and verified the same stored wording. The earlier Coach reload case remains open. The verified Psychotherapist and Psychologist drafts also retained the same wording and version after full reload.
 
 Reader or process impact. The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.
 
@@ -722,6 +723,18 @@ Reader or process impact. A capture-stage failure can delay documentation of the
 Suggested next action. Collect the exact screenshot or browser error in a dedicated QA capture run. Keep sign-in evidence separate from intake flow captures.
 
 [Evidence](personas/57-counselor-intake-followup.md#9-scope-of-the-evidence).
+
+### F-055
+
+**Fixed appointment type in older clinical QA fixture** · Corrected in the QA capture · Engineering. Suggested priority Medium.
+
+Observed. The first Psychologist capture stopped before the appointment opened. The older fixture created a Psychotherapist appointment for the synthetic Psychologist, and the booking check reported a qualification interval error. The corrected fixture created the requested type and asserted the appointment and calendar slot matched the account.
+
+Reader or process impact. A fixture mismatch can look like a qualification problem and delay proof for the requested role.
+
+Suggested next action. Use the role-aware appointment setup in new role tests. Verify that the fixture type matches the intended role before testing browser actions.
+
+[Evidence](personas/59-psychologist-intake-followup.md#9-scope-of-the-evidence).
 
 ## 4. Record findings during every remaining walkthrough
 

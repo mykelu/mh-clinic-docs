@@ -123,4 +123,4 @@ Two early runs stopped after preliminary mobile sign-in capture. A focused run k
 
 ---
 
-← Previous: [Coach Intake Follow-up in Session Notes](56-coach-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Coach Intake Follow-up in Session Notes](56-coach-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Psychotherapist Intake Follow-up in Session Notes](58-psychotherapist-intake-followup.md) →
