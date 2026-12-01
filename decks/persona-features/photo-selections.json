@@ -164688,5 +164688,2627 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e04fe1ba207519451028df6a4a465adc21d76d4af5d386a6dad4ac8aa2303ab",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychologist-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychologist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "50e91a5e9a8dc05a4a26857332e13093ea6c7de38fd452faf934b7e8d741b5a5",
+    "alt": "Episode #1 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychologist-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e04fe1ba207519451028df6a4a465adc21d76d4af5d386a6dad4ac8aa2303ab",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychotherapist-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychotherapist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f6b1966d4a24de92431063c930495756568201fed16fec6512f21b69aa964584",
+    "alt": "Episode #2 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychotherapist-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e04fe1ba207519451028df6a4a465adc21d76d4af5d386a6dad4ac8aa2303ab",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-psychiatrist-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychiatrist-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb30dd7136ef5a402fc258a1011f554177a092bfb62e5507e699026ea7d93d01",
+    "alt": "Episode #3 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-psychiatrist-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e04fe1ba207519451028df6a4a465adc21d76d4af5d386a6dad4ac8aa2303ab",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-counselor-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-counselor-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df0145ea3234aaa2405367eba54142ef1f74cc409f12058d59a69ae532c924a6",
+    "alt": "Episode #4 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-counselor-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5e04fe1ba207519451028df6a4a465adc21d76d4af5d386a6dad4ac8aa2303ab",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-coach-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-coach-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b148138ac369bd7f63ad49dfbf8b49400c747975cca2f86985d05cbcdb34ed7e",
+    "alt": "Episode #5 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-coach-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-assigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4794e60d749301908e1ec8b3e41eb2f3dcd81726a1a995c2fc57245b14984954",
+    "alt": "Assigned clients",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 1,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "entry"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-menu-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c48a81c94431fb1cb7d9a38d86221a885239ec2c8b112f0743553e4afd4e4ee",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 2,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "form"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa6eb70a7d1725b8d36443f4207f94681bf765aab7031e53bccb0cc5b4024f2d",
+    "alt": "Disclosure and follow-up",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-reviewer-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef662a7af959a65d796af88c4f01a8ed02ca3d68f3543634d8ed16ad9818220f",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 3,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "action"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-tracking-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "968356316f2c627c4044387a642832e48f66443bd3fadd33c31f175d48abee92",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "995924f72d8ec3bd81693a7b0214ec4a73c36b3301a78fc9309451361ef480e6",
+    "alt": "Open full clinical history",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-empty-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4a85b439c7b1731c5a236e8662e82fce8c9339ba6c9043630555e394e9d0a8",
+    "alt": "No disclosure episodes are currently authorized for you for this client.",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "result"
+      ],
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c96c8e5f707e4ccebe1363d7cb33b2e52f88714747f80c0f287fefacb08e931a",
+    "alt": "Record disclosure or professional concern",
+    "guide_features": [
+      "Open an assigned client’s disclosure and follow-up workspace",
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Open an assigned client’s disclosure and follow-up workspace": 0,
+      "Record a professional concern for an assigned client": 1
+    },
+    "guide_phases": {
+      "Open an assigned client’s disclosure and follow-up workspace": [
+        "detail"
+      ],
+      "Record a professional concern for an assigned client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-source-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9cf79ed8984529999e3f602da67a4f4e805e783ed7ac774e1370ef564a2c748",
+    "alt": "Professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 2
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff7857285305f3f558e7cead9a5e3515b1962ef8e8a487632d332599a6e88437",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 3
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-ihc-professional-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4abbb333b4b59d8283b3a74faddbebdf882977e664cdb0fecd2616e627b98793",
+    "alt": "Clinical tracking saved. No message was sent.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-ihc-professional-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9df9e62140d87089ecb87eac0f986e5af4be5bf19fa712873a1d64248f9d8c46",
+    "alt": "Episode #6 · awaiting review",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-persisted-ihc-professional-owner-unassigned-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "guide_routes": [
+      "/professional/clients/[clientId]/follow-up"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "Professional in a role-specific synthetic workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "320888dfa8af88db75cb7e430a810ece26ce9592474e973ea115dd238d51f731",
+    "alt": "Recorded clinical owner: Unassigned — qualified clinical review has not been accepted. Arrange appropriate review using clinic procedures; an offered handoff remains pending until explicitly accepted.",
+    "guide_features": [
+      "Record a professional concern for an assigned client"
+    ],
+    "guide_steps": {
+      "Record a professional concern for an assigned client": 0
+    },
+    "guide_phases": {
+      "Record a professional concern for an assigned client": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
   }
 ]

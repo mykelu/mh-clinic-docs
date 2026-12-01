@@ -63983,6 +63983,426 @@
         "Run report",
         "Withheld for privacy"
       ]
+    },
+    {
+      "key": "professional-client-follow-up-1273",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1274",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1275",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1276",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1277",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1278",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1279",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1280",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1281",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1282",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1283",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Open an assigned client’s disclosure and follow-up workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Assigned clients",
+        "Open Disclosure and follow-up",
+        "Read the clinical reviewer status"
+      ],
+      "steps": [
+        "From My schedule, select Assigned clients.",
+        "Choose Disclosure and follow-up for the assigned client.",
+        "Read the scope notice. A professional without an active designation can record their own concerns and authorized coordination."
+      ],
+      "result": "The assigned client’s workspace opened. The account showed an inactive reviewer designation and no authorized episodes during this initial view and after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The tested professional has an active care assignment for this synthetic client.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
+    },
+    {
+      "key": "professional-client-follow-up-1284",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Record a professional concern for an assigned client",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the tracking action",
+        "Complete the concern fields",
+        "Save the record"
+      ],
+      "steps": [
+        "Choose Record disclosure or professional concern under Tracking action.",
+        "Select Professional concern as Source. Enter the observed time, explicit review deadline and your own documentation.",
+        "Select Save record disclosure or professional concern and check the on-screen confirmation."
+      ],
+      "result": "The synthetic episode was saved and reappeared as awaiting review after reload, with clinical responsibility unassigned. The screen confirmed that no message was sent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Disclosure and follow-up for an assigned client. Use your clinic procedure to arrange review and communication.",
+      "ui_labels": [
+        "Assigned clients",
+        "Disclosure and follow-up",
+        "Tracking action",
+        "Professional concern",
+        "Save record disclosure or professional concern"
+      ]
     }
   ],
   "revised": "2 December 2026"

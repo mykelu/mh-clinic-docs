@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,269 / 1,799 checked task paths (70.5%)**, 5,691 reviewed images and 530 pending Clinic candidates. Use the [1,269-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,281 / 1,799 checked task paths (71.2%)**, 5,775 reviewed images and 518 pending Clinic candidates. Use the [1,281-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -128,6 +128,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-108](#f-108) | The completed year label and its editable value visually run together | Observed · Design | Low |
 | [F-109](#f-109) | The HMO confirmations link opens a generic unavailable page without an active contract | Observed · Engineering and Solutions | Medium |
 | [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
+| [F-111](#f-111) | The clinical manual overstated what the disclosure and follow-up workspace includes | Documentation corrected · Clinical Solutions and Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -351,7 +352,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 530 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 518 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1450,6 +1451,18 @@ Reader or process impact. A reader may reselect a valid contract while trying to
 Suggested next action. Identify the date range that exceeds two months and place its correction next to the month inputs.
 
 [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths).
+
+### F-111
+
+**The clinical manual overstated what the disclosure and follow-up workspace includes** · Documentation corrected · Clinical Solutions and Documentation. Suggested priority Medium.
+
+Observed. The manual described an embedded safety-plan form. The tested workspace explicitly described tracking only and said that the licensed form is not included. Saving the concern displayed Clinical tracking saved. No message was sent.
+
+Reader or process impact. Staff following the old manual could look for a licensed form in the workspace or assume a saved concern has been communicated.
+
+Suggested next action. Keep the tracking steps and clinic-led form and communication procedures clearly described where staff open this workflow.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up).
 
 ## 4. Record findings during every remaining walkthrough
 

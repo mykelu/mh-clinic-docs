@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 530 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 518 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1101,6 +1101,16 @@
       "impact": "A reader may reselect a valid contract while trying to identify which field needs correcting.",
       "suggested_next_action": "Identify the date range that exceeds two months and place its correction next to the month inputs.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-hmo-loa-confirmation-report-paths"
+    },
+    {
+      "id": "F-111",
+      "category": "The clinical manual overstated what the disclosure and follow-up workspace includes",
+      "status": "Documentation corrected · Clinical Solutions and Documentation",
+      "priority": "Medium",
+      "observed": "The manual described an embedded safety-plan form. The tested workspace explicitly described tracking only and said that the licensed form is not included. Saving the concern displayed Clinical tracking saved. No message was sent.",
+      "impact": "Staff following the old manual could look for a licensed form in the workspace or assume a saved concern has been communicated.",
+      "suggested_next_action": "Keep the tracking steps and clinic-led form and communication procedures clearly described where staff open this workflow.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up"
     }
   ]
 }

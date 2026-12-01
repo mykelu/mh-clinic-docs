@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Assigned-client disclosure and follow-up
+
+- Added twelve guides and 84 screenshots for opening the workspace and saving a professional concern in six roles.
+- Coverage is 1,281 of 1,799 checked paths, with 518 pending.
+
 ## 2 December 2026: HMO LOA confirmation report
 
 - Added five guides and 15 screenshots for contract availability, one- and two-month report runs and date correction.

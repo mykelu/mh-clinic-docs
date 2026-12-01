@@ -11449,6 +11449,234 @@
         "variant": "action"
       },
       "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "34b917bdb4fe1611ed97",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "77d8e3222c67d6622dca",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c94a139859f25ddc56ee",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2f749184923e77558e58",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f344e816c0305c523e52",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "87f256c7d00e63a51379",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "206909392bbed56af8f5",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "caf5d22139eaeb152322",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5e153efec24e64df1031",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "917577de1677f6d1ab7c",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5c913b6e924ad50e3b0a",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Disclosure and follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Open an assigned client’s disclosure and follow-up workspace",
+        "variant": "review"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b02bd8797ad7920b239e",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/follow-up",
+        "feature": "Record a professional concern for an assigned client",
+        "variant": "action"
+      },
+      "reason": "The exact native professional scope, current care relationship, starting state and resulting screen were verified in GCP."
     }
   ]
 }

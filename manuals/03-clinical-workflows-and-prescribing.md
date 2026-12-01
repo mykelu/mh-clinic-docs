@@ -108,8 +108,28 @@ The Lifestyle medicine physician saw the confirmed visit on My schedule without 
 [Process finding](../PROCESS_FINDINGS.md#f-077).
 
 ## 3. Suicide & Safety Risk Protocol (`WP-22`)
-- Embedded **`C-SSRS`** screening + **6-step Stanley-Brown Safety Plan** (`Warning Signs`, `Internal Coping`, `Social/Distraction`, `People Who Can Help`, `Professionals/Crisis Lines`, `Making Environment Safe`).
-- Author-only safety follow-up episodes (`/professional/safety-followup`) track SLA timers (`R06`) and closed-loop **"Referral Out"** handoffs.
+- Use your clinic emergency procedure for immediate action.
+- Use Disclosure and follow-up for authorized tracking and manual coordination. Use the clinic’s licensed forms and communication procedures separately.
+- Clinical follow-up opens the worklist at `/professional/safety-followup`. Read the review designation and episode ownership before planning further action.
+
+### Checked assigned-client disclosure and follow-up
+
+These six professional roles opened a synthetic assigned client and saved a fictional professional concern without an active reviewer designation. The record remained awaiting review after reload. It showed unassigned clinical responsibility, and the participation control was unavailable in this state.
+
+- [Psychologist — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1273-psychologist-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Psychologist — Record a professional concern for an assigned client](../decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md)
+- [Psychotherapist — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1275-psychotherapist-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Psychotherapist — Record a professional concern for an assigned client](../decks/persona-features/1276-psychotherapist-record-a-professional-concern-for-an-assigned-client.md)
+- [Psychiatrist — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1277-psychiatrist-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Psychiatrist — Record a professional concern for an assigned client](../decks/persona-features/1278-psychiatrist-record-a-professional-concern-for-an-assigned-client.md)
+- [Counselor — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1279-counselor-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Counselor — Record a professional concern for an assigned client](../decks/persona-features/1280-counselor-record-a-professional-concern-for-an-assigned-client.md)
+- [Coach — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1281-coach-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Coach — Record a professional concern for an assigned client](../decks/persona-features/1282-coach-record-a-professional-concern-for-an-assigned-client.md)
+- [Institutional counselor — Open an assigned client’s disclosure and follow-up workspace](../decks/persona-features/1283-ihc-professional-open-an-assigned-client-s-disclosure-and-follow-up-workspace.md)
+- [Institutional counselor — Record a professional concern for an assigned client](../decks/persona-features/1284-ihc-professional-record-a-professional-concern-for-an-assigned-client.md)
+
+[Tracking scope](../assets/screenshots/short-guides/professional-client-follow-up-psychologist-tracking-scope-2026-12-02.png) · [Save confirmation](../assets/screenshots/short-guides/professional-client-follow-up-psychologist-saved-2026-12-02.png) · [Retained episode state](../assets/screenshots/short-guides/professional-client-follow-up-persisted-psychologist-owner-unassigned-2026-12-02.png).
 
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
