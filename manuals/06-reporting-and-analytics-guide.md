@@ -56,6 +56,27 @@ R04 withheld slot figures in the checked workspace. R30 defines a preview from 1
 
 The checked empty report tables put several column headings directly beside one another. [R02 billing headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-table-headings-2026-12-02.png) · [R07 monitoring headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r07-table-headings-2026-12-02.png) · [R25 contract headings](../assets/screenshots/short-guides/company-admin-report-workflows-retake-r25-table-headings-2026-12-02.png).
 
+### Checked operations reports and Report Studio
+
+Use these Company administrator guides for operations report filters and saving and previewing a Report Studio recipe. In GCP the report reads used synthetic scope and the recipe writes saved two revisions in the training database.
+
+- [Review the Clinic operations report workspace](../decks/persona-features/1234-company-administrator-review-the-clinic-operations-report-workspace.md)
+- [Review the appointment lifecycle filters](../decks/persona-features/1235-company-administrator-review-the-appointment-lifecycle-filters.md)
+- [Run the appointment lifecycle report](../decks/persona-features/1236-company-administrator-run-the-appointment-lifecycle-report.md)
+- [Review the waitlist backfill filters](../decks/persona-features/1237-company-administrator-review-the-waitlist-backfill-filters.md)
+- [Run the waitlist backfill report](../decks/persona-features/1238-company-administrator-run-the-waitlist-backfill-report.md)
+- [Review the linked inquiry acquisition filters](../decks/persona-features/1239-company-administrator-review-the-linked-inquiry-acquisition-filters.md)
+- [Run the linked inquiry acquisition report](../decks/persona-features/1240-company-administrator-run-the-linked-inquiry-acquisition-report.md)
+- [Review the scheduling and referrals filters](../decks/persona-features/1241-company-administrator-review-the-scheduling-and-referrals-filters.md)
+- [Run the scheduling and referrals report](../decks/persona-features/1242-company-administrator-run-the-scheduling-and-referrals-report.md)
+- [Review the Report Studio workspace for a brand](../decks/persona-features/1243-company-administrator-review-the-report-studio-workspace-for-a-brand.md)
+- [Save an appointment report recipe in Report Studio](../decks/persona-features/1244-company-administrator-save-an-appointment-report-recipe-in-report-studio.md)
+- [Preview a saved appointment recipe as a table](../decks/persona-features/1245-company-administrator-preview-a-saved-appointment-recipe-as-a-table.md)
+- [Preview a saved bar chart recipe with withheld counts](../decks/persona-features/1246-company-administrator-preview-a-saved-bar-chart-recipe-with-withheld-counts.md)
+- [Restore the preview after changing a saved report recipe](../decks/persona-features/1247-company-administrator-restore-the-preview-after-changing-a-saved-report-recipe.md)
+
+Saving a change restored the inactive preview control. The selected bar chart displayed no bars when the entire synthetic cohort result was withheld. [Bar chart selected](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-choice-2026-12-02.png) · [Preview before saving](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-preview-disabled-2026-12-02.png) · [Saved revision confirmation](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-saved-2026-12-02.png) · [Withheld preview cell](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-preview-cell-bar-2026-12-02.png) · [Bar chart selection retained after reload](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-reloaded-visual-2026-12-02.png).
+
 ### Executive & Operations (`/staff/reports` & `/admin/configuration/consultation-retention`)
 | Code | Report | Route |
 | :--- | :--- | :--- |

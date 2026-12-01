@@ -62648,6 +62648,488 @@
         "Loaded scope",
         "Brand"
       ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1234",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports",
+      "feature": "Review the Clinic operations report workspace",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Operational reports",
+        "Read the report scope",
+        "Find related reports"
+      ],
+      "steps": [
+        "Choose Operational reports from the staff workspace.",
+        "Review the scope text about appointment volumes and inquiry statuses.",
+        "Locate Appointment lifecycle report and Scheduling and referrals for their separate walkthroughs."
+      ],
+      "result": "The tested workspace showed the two report links and retained its scope guidance after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access. The source menu is Operational reports, which opens Clinic operations.",
+      "ui_labels": [
+        "Operational reports",
+        "Clinic operations"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1235",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/scheduling",
+      "feature": "Review the appointment lifecycle filters",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Appointment lifecycle report",
+        "Select the report brand",
+        "Read the month controls"
+      ],
+      "steps": [
+        "Choose Appointment lifecycle report from Clinic operations.",
+        "Use the Brand selector for the intended scope.",
+        "Set Start month and End month to the closed period you intend to review."
+      ],
+      "result": "The checked form displayed the selected brand and the closed-month fields.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1236",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/scheduling",
+      "feature": "Run the appointment lifecycle report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Confirm the closed months",
+        "Select Run report"
+      ],
+      "steps": [
+        "Open Appointment lifecycle report and choose the authorized brand.",
+        "Read Start month and End month before applying the query.",
+        "Select Run report and check the resulting scope."
+      ],
+      "result": "The synthetic query loaded Appointment breakdown for the selected scope and covered appointments and cancellation timing. The same result section returned after reload and rerunning the query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1237",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/waitlist",
+      "feature": "Review the waitlist backfill filters",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Waitlist backfill report",
+        "Select the report brand",
+        "Read the month controls"
+      ],
+      "steps": [
+        "Choose Waitlist backfill report from Clinic operations.",
+        "Use the Brand selector for the intended scope.",
+        "Set Start month and End month to the closed period you intend to review."
+      ],
+      "result": "The checked form displayed the selected brand and the closed-month fields.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1238",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/waitlist",
+      "feature": "Run the waitlist backfill report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Confirm the closed months",
+        "Select Run report"
+      ],
+      "steps": [
+        "Open Waitlist backfill report and choose the authorized brand.",
+        "Read Start month and End month before applying the query.",
+        "Select Run report and check the resulting scope."
+      ],
+      "result": "The synthetic query loaded Offered slots and confirmed replacements for the selected scope and covered offered slots and confirmed replacements. The same result section returned after reload and rerunning the query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1239",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/acquisition",
+      "feature": "Review the linked inquiry acquisition filters",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Linked inquiry acquisition report",
+        "Select the report brand",
+        "Read the month controls"
+      ],
+      "steps": [
+        "Choose Linked inquiry acquisition report from Clinic operations.",
+        "Use the Brand selector for the intended scope.",
+        "Set Start month and End month to the closed period you intend to review."
+      ],
+      "result": "The checked form displayed the selected brand and the closed-month fields.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1240",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/acquisition",
+      "feature": "Run the linked inquiry acquisition report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Confirm the closed months",
+        "Select Run report"
+      ],
+      "steps": [
+        "Open Linked inquiry acquisition report and choose the authorized brand.",
+        "Read Start month and End month before applying the query.",
+        "Select Run report and check the resulting scope."
+      ],
+      "result": "The synthetic query loaded MindWell.PH for the selected scope and covered linked inquiries by recorded source. The same result section returned after reload and rerunning the query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1241",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/scheduling-referrals",
+      "feature": "Review the scheduling and referrals filters",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Scheduling and referrals",
+        "Select the report brand",
+        "Read the month controls"
+      ],
+      "steps": [
+        "Choose Scheduling and referrals from Clinic operations.",
+        "Use the Brand selector for the intended scope.",
+        "Set Start month and End month to the closed period you intend to review."
+      ],
+      "result": "The checked form displayed the selected brand and the closed-month fields.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1242",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/reports/scheduling-referrals",
+      "feature": "Run the scheduling and referrals report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the brand",
+        "Confirm the closed months",
+        "Select Run dashboard"
+      ],
+      "steps": [
+        "Open Scheduling and referrals and choose the authorized brand.",
+        "Read Start month and End month before applying the query.",
+        "Select Run dashboard and check the resulting scope."
+      ],
+      "result": "The dashboard opened Appointment lifecycle and Waitlist backfill for the selected brand and period.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access for an authorized brand. Pick one or two closed Manila months.",
+      "ui_labels": [
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Run dashboard"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1243",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Review the Report Studio workspace for a brand",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Report Studio",
+        "Choose Reporting brand",
+        "Read the recipe entry state"
+      ],
+      "steps": [
+        "Choose Report Studio in Configuration and permissions.",
+        "Select the authorized brand. Saved recipes are scoped to that choice.",
+        "Find Saved recipes and New recipe. The starting synthetic brand showed no saved recipes."
+      ],
+      "result": "The tested brand could open Saved recipes and the recipe editor. A saved recipe could be reopened after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to the brand whose appointment report recipes you manage.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Save recipe"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1244",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Save an appointment report recipe in Report Studio",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Start a recipe",
+        "Enter the recipe details",
+        "Select Save recipe"
+      ],
+      "steps": [
+        "Select New recipe for the chosen brand.",
+        "Enter Recipe name, check the closed months, and choose Visualization. The synthetic recipe started with Table.",
+        "Select Save recipe and check Recipe saved. Reopen the saved item from the list after reload."
+      ],
+      "result": "The synthetic appointment recipe saved as revision 1 with Table and remained available from Saved recipes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Report Studio and choose the authorized Reporting brand. A recipe records filter and visualization choices.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Save recipe"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1245",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Preview a saved appointment recipe as a table",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the saved visualization",
+        "Select Preview report",
+        "Read the result cells"
+      ],
+      "steps": [
+        "Open the saved recipe and confirm Visualization is Table.",
+        "Select Preview report for the saved recipe.",
+        "Review the displayed privacy status. A withheld cell leaves the count private."
+      ],
+      "result": "The synthetic preview opened the table and displayed Withheld for privacy in the tested cells.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a saved appointment report recipe in the authorized brand. The training recipe uses Table.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Save recipe"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1246",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Preview a saved bar chart recipe with withheld counts",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select Bar chart",
+        "Save the change",
+        "Open the saved preview"
+      ],
+      "steps": [
+        "Choose Bar chart under Visualization.",
+        "Select Save recipe and wait for Recipe saved.",
+        "Use Preview report. Read the labeled privacy state alongside the displayed table."
+      ],
+      "result": "The saved bar-chart revision opened a preview. In the synthetic result every count was withheld, so the preview showed the withheld table cells without bars.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized brand and saved recipe. Set Visualization to Bar chart and save the change before previewing.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Save recipe"
+      ]
+    },
+    {
+      "key": "company-admin-operations-and-studio-1247",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/reports-studio",
+      "feature": "Restore the preview after changing a saved report recipe",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Change the visualization",
+        "Check the inactive preview control",
+        "Save the pending changes"
+      ],
+      "steps": [
+        "Open the saved recipe and change Visualization.",
+        "The changed recipe disables Preview report before the new revision is saved.",
+        "Select Save recipe and wait for the confirmation. Preview report becomes available again."
+      ],
+      "result": "The synthetic recipe suppressed the preview action while the changes were unsaved. Saving revision 2 restored the preview action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start with an existing saved recipe. This run changes Visualization from Table to Bar chart.",
+      "ui_labels": [
+        "Report Studio",
+        "Reporting brand",
+        "Preview report",
+        "Save recipe"
+      ]
     }
   ],
   "revised": "2 December 2026"

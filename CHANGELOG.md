@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Operations reports and Report Studio
+
+- Added 14 guides and 65 screenshots, including two distinct preview states that add two planned tasks.
+- Coverage is 1,244 of 1,790 checked paths, with 546 pending.
+
 ## 2 December 2026: Company administrator reporting guides
 
 - Added 25 guides with 141 reviewed images. Two separate date correction walkthroughs add two planned tasks.

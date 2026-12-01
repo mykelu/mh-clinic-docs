@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,230 / 1,788 checked task paths (68.8%)**, 5,506 reviewed images and 558 pending Clinic candidates. Use the [1,230-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,244 / 1,790 checked task paths (69.5%)**, 5,571 reviewed images and 546 pending Clinic candidates. Use the [1,244-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -119,6 +119,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-099](#f-099) | The R01 Brand selector loads a company-wide scope | Observed · Design and Documentation | Medium |
 | [F-100](#f-100) | The reporting manual called the R30 preview an NPS summary | Documentation corrected · Documentation | Medium |
 | [F-101](#f-101) | Some report table headers run together visually | Observed · Design | Low |
+| [F-102](#f-102) | An unsaved Report Studio edit disables Preview report | Observed · Solutions and Design | Low |
+| [F-103](#f-103) | A Report Studio bar preview can contain withheld cells and no bars | Observed · Design and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -342,7 +344,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 558 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 546 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1333,6 +1335,30 @@ Reader or process impact. A reader may interpret adjoining labels as one field o
 Suggested next action. Add cell spacing or quiet rules for report headings and check the empty and populated tables at the supported widths.
 
 [Evidence](manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows).
+
+### F-102
+
+**An unsaved Report Studio edit disables Preview report** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. After changing a saved recipe from Table to Bar chart, Preview report remained visible and inactive. Saving the new revision restored the control.
+
+Reader or process impact. A user can see the control and may need guidance to understand which step makes it available again.
+
+Suggested next action. Add a brief Save recipe prompt next to the disabled preview when a recipe has unsaved changes.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio).
+
+### F-103
+
+**A Report Studio bar preview can contain withheld cells and no bars** · Observed · Design and Documentation. Suggested priority Low.
+
+Observed. The synthetic recipe was saved and reopened with Bar chart selected. Its preview displayed the appointment table with every small-cohort value withheld, and no bars were available for those withheld cells.
+
+Reader or process impact. A user may think the visualization choice failed to save when privacy rules suppress all values.
+
+Suggested next action. Show the saved visualization and explain when bars are hidden by privacy rules in the preview.
+
+[Evidence](manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio).
 
 ## 4. Record findings during every remaining walkthrough
 

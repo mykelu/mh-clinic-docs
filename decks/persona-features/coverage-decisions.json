@@ -10917,6 +10917,234 @@
         "variant": "action"
       },
       "reason": "The checked role used the native operations menu, confirmed the report scope and verified the displayed synthetic result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b7f3afabaee6cc083d65",
+          "route": "/staff/reports",
+          "feature": "Clinic operations",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports",
+        "feature": "Review the Clinic operations report workspace",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dd142ab0e36912b92b17",
+          "route": "/staff/reports/scheduling",
+          "feature": "Appointment lifecycle",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/scheduling",
+        "feature": "Review the appointment lifecycle filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a89a1bb61623ada62702",
+          "route": "/staff/reports/scheduling",
+          "feature": "Run report — Appointment lifecycle",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/scheduling",
+        "feature": "Run the appointment lifecycle report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1488c0b55e8b3a79eae4",
+          "route": "/staff/reports/waitlist",
+          "feature": "Waitlist backfill",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/waitlist",
+        "feature": "Review the waitlist backfill filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4ba6ba8c4c36254400e3",
+          "route": "/staff/reports/waitlist",
+          "feature": "Run report — Waitlist backfill",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/waitlist",
+        "feature": "Run the waitlist backfill report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4f97513b98538d304ee9",
+          "route": "/staff/reports/acquisition",
+          "feature": "Linked inquiries to first recorded individual consultation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/acquisition",
+        "feature": "Review the linked inquiry acquisition filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c8347f8be56662fce99c",
+          "route": "/staff/reports/acquisition",
+          "feature": "Run report — Linked inquiries to first recorded individual consultation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/acquisition",
+        "feature": "Run the linked inquiry acquisition report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "30ec0d0ecc6b87a07cf8",
+          "route": "/staff/reports/scheduling-referrals",
+          "feature": "Scheduling and referrals",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/scheduling-referrals",
+        "feature": "Review the scheduling and referrals filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "350f231c7c3ada3d16ab",
+          "route": "/staff/reports/scheduling-referrals",
+          "feature": "Run dashboard — Scheduling and referrals",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/reports/scheduling-referrals",
+        "feature": "Run the scheduling and referrals report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e859bc3466c089a6c530",
+          "route": "/admin/reports-studio",
+          "feature": "Report Studio",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/reports-studio",
+        "feature": "Review the Report Studio workspace for a brand",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cdbb0fb64be5f3fd5923",
+          "route": "/admin/reports-studio",
+          "feature": "Save recipe — Report Studio",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/reports-studio",
+        "feature": "Save an appointment report recipe in Report Studio",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "806ac78ae5edf179bf93",
+          "route": "/admin/reports-studio",
+          "feature": "Preview report — Report Studio",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/reports-studio",
+        "feature": "Preview a saved appointment recipe as a table",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
     }
   ]
 }

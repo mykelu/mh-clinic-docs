@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 558 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 546 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1011,6 +1011,26 @@
       "impact": "A reader may interpret adjoining labels as one field or miss which headings go together.",
       "suggested_next_action": "Add cell spacing or quiet rules for report headings and check the empty and populated tables at the supported widths.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-company-administrator-report-workflows"
+    },
+    {
+      "id": "F-102",
+      "category": "An unsaved Report Studio edit disables Preview report",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "After changing a saved recipe from Table to Bar chart, Preview report remained visible and inactive. Saving the new revision restored the control.",
+      "impact": "A user can see the control and may need guidance to understand which step makes it available again.",
+      "suggested_next_action": "Add a brief Save recipe prompt next to the disabled preview when a recipe has unsaved changes.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio"
+    },
+    {
+      "id": "F-103",
+      "category": "A Report Studio bar preview can contain withheld cells and no bars",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "The synthetic recipe was saved and reopened with Bar chart selected. Its preview displayed the appointment table with every small-cohort value withheld, and no bars were available for those withheld cells.",
+      "impact": "A user may think the visualization choice failed to save when privacy rules suppress all values.",
+      "suggested_next_action": "Show the saved visualization and explain when bars are hidden by privacy rules in the preview.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio"
     }
   ]
 }
