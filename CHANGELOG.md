@@ -6,6 +6,15 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Coach intake follow-up
+
+- Added seven task guides and 31 reviewed captures. The synthetic GCP exercise checked four source choices, clearing unsaved follow-up, saving an appointment draft and the boundary of read-only intake in **Clinical history**.
+- Mapped two Coach source entries. The library covers 971 of 1,726 planned paths, with 4,231 reviewed captures and 755 pending Clinic candidates.
+- Added eight findings for Engineering, Solutions and documentation. The register now has 53 entries and links to 971 task observations. The save response and **Saved.** confirmation were checked. The stored wording after a full reload remains open.
+- GCP checked all 971 guides across four formats, the 964 earlier guides for stable content, all image hashes, the seven new browser guides and the mobile screenshot gallery.
+- Reviewed all 42 LibreOffice slide previews. Each primary image was visible. Some preview rasters omit persona labels, captions or individual characters, and enlarging the **Session notes** link makes the crop pixelated in deck 974. Editable slide titles and image relationships passed. Microsoft PowerPoint visual verification remains pending. See [Export rendering](PROCESS_FINDINGS.md#f-001) and [Enlarged controls](PROCESS_FINDINGS.md#f-004).
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/102ce2a2580ec356f10d8c0b03652faeedb592a8).
+
 ## 1 December 2026: Institutional roster and training evidence
 
 - Added seven task guides and 37 reviewed captures covering the empty roster, CSV preview and apply, malformed and valid workbook review, and revising and voiding roster-backed workshop evidence.

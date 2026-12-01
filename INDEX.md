@@ -67,6 +67,10 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Coach Intake Follow-up in Session Notes
+
+- [Review, add, clear and save intake follow-up](personas/56-coach-intake-followup.md) for an assigned appointment.
+
 ### Company Administrator Institutional Roster and Training Evidence
 - `/admin/ihc-roster` and `/admin/ihc-workplan` — Review synthetic rosters and track roster-backed workshop evidence. [Task guide](personas/55-company-administrator-institutional-roster-training.md).
 

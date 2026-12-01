@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **964 / 1,721 checked task paths (56.0%)**, 4,200 reviewed images and 757 pending Clinic candidates. Use the [964-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **971 / 1,726 checked task paths (56.3%)**, 4,231 reviewed images and 755 pending Clinic candidates. Use the [971-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -63,6 +63,14 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-043](#f-043) | Previously linked workshop reopens with an empty code field | Observed · Solutions decision requested | Medium |
 | [F-044](#f-044) | Roster links, reach and workplan deliveries | Observed · Solutions decision requested | Medium |
 | [F-045](#f-045) | Singular staged roster status | Observed · Design decision requested | Low |
+| [F-046](#f-046) | Intake follow-up inventory lists an action under Clinical history | Observed · Solutions and documentation | Medium |
+| [F-047](#f-047) | Inserting follow-up leaves the appointment draft unsaved | Observed · Design decision requested | Medium |
+| [F-048](#f-048) | Uninserted follow-up blocks saving other SOAP edits | Observed · Solutions decision requested | Medium |
+| [F-049](#f-049) | Insertion confirmation and draft-save button use different labels | Observed · Design decision requested | Low |
+| [F-050](#f-050) | Desktop roster file picker remains uncaptured | Open capture limitation · Documentation | Low |
+| [F-051](#f-051) | Intermittent note workspace stalls in GCP captures | Open QA investigation · Engineering | Medium |
+| [F-052](#f-052) | Sticky save bar overlaps early close-up captures | Observed · Capture and design review | Low |
+| [F-053](#f-053) | Full page reload stalls after a confirmed synthetic save | Open QA investigation · Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -286,7 +294,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 757 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 755 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -605,6 +613,102 @@ Reader or process impact. The status is understandable but appears grammatically
 Suggested next action. Use singular and plural status text for the staged count.
 
 [Evidence](assets/screenshots/short-guides/company-institutional-roster-training-xlsx-ready-2026-12-01.png).
+
+### F-046
+
+**Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
+
+Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer.
+
+Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
+
+Suggested next action. Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.
+
+[Evidence](personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history).
+
+### F-047
+
+**Inserting follow-up leaves the appointment draft unsaved** · Observed · Design decision requested. Suggested priority Medium.
+
+Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved.
+
+Reader or process impact. A Coach can complete the insertion and leave before storing the draft.
+
+Suggested next action. Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.
+
+[Evidence](assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png).
+
+### F-048
+
+**Uninserted follow-up blocks saving other SOAP edits** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. With SOAP edits present, text in the composer without an information source disables Add follow-up to SOAP draft and Save current draft. Clear uninserted follow-up removes that pending text and keeps earlier SOAP edits.
+
+Reader or process impact. A Coach who wants to save unrelated edits must complete or discard the pending follow-up first.
+
+Suggested next action. Decide whether the blocking behavior is intended. If it is, keep the missing source and the insert and clear choices easy to find from the save status.
+
+[Evidence](assets/screenshots/short-guides/coach-intake-followup-clear-save-status-2026-12-01.png).
+
+### F-049
+
+**Insertion confirmation and draft-save button use different labels** · Observed · Design decision requested. Suggested priority Low.
+
+Observed. The insertion confirmation mentions Save draft or Save changes. The note editor has its own Save draft button. The save bar in the checked first-save workflow says Save current draft.
+
+Reader or process impact. A Coach reading the sticky save bar may be unsure whether its control and the editor button perform the same save.
+
+Suggested next action. Align the language across both controls and verify the corresponding message for changes to previously saved drafts.
+
+[Evidence](personas/56-coach-intake-followup.md#6-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up).
+
+### F-050
+
+**Desktop roster file picker remains uncaptured** · Open capture limitation · Documentation. Suggested priority Low.
+
+Observed. The GCP browser exercise supplied synthetic CSV and XLSX files directly to the roster file control. The guide shows the app before file selection and the resulting staging or validation state. The operating-system picker itself remains uncaptured.
+
+Reader or process impact. A first-time administrator may need help locating the prepared roster file or knowing what happens if the picker is closed.
+
+Suggested next action. Capture opening and cancelling the desktop picker with a dedicated synthetic folder. Check keyboard focus on return and document relevant browser or operating-system differences.
+
+[Evidence](personas/55-company-administrator-institutional-roster-training.md#8-scope-of-the-evidence).
+
+### F-051
+
+**Intermittent note workspace stalls in GCP captures** · Open QA investigation · Engineering. Suggested priority Medium.
+
+Observed. Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.
+
+Reader or process impact. The full four-source sequence lacks one uninterrupted browser check. The individual source guides use checks from separate exercises.
+
+Suggested next action. Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.
+
+[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+
+### F-052
+
+**Sticky save bar overlaps early close-up captures** · Observed · Capture and design review. Suggested priority Low.
+
+Observed. In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content.
+
+Reader or process impact. An obscured image can point readers to the save status instead of the control they need. Ordinary scroll and keyboard behavior at the same size remain unchecked.
+
+Suggested next action. Check focused source and clear controls at the affected viewport and browser zoom levels. Verify that the sticky bar leaves each focused control visible.
+
+[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
+
+### F-053
+
+**Full page reload stalls after a confirmed synthetic save** · Open QA investigation · Engineering. Suggested priority Medium.
+
+Observed. One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending.
+
+Reader or process impact. The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.
+
+Suggested next action. Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.
+
+[Evidence](personas/56-coach-intake-followup.md#8-scope-of-the-evidence).
 
 ## 4. Record findings during every remaining walkthrough
 

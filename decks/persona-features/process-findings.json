@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 757 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 755 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -451,6 +451,86 @@
       "impact": "The status is understandable but appears grammatically incorrect for a single entry.",
       "suggested_next_action": "Use singular and plural status text for the staged count.",
       "evidence": "assets/screenshots/short-guides/company-institutional-roster-training-xlsx-ready-2026-12-01.png"
+    },
+    {
+      "id": "F-046",
+      "category": "Intake follow-up inventory lists an action under Clinical history",
+      "status": "Observed · Solutions and documentation",
+      "priority": "Medium",
+      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer.",
+      "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
+      "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
+      "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
+    },
+    {
+      "id": "F-047",
+      "category": "Inserting follow-up leaves the appointment draft unsaved",
+      "status": "Observed · Design decision requested",
+      "priority": "Medium",
+      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved.",
+      "impact": "A Coach can complete the insertion and leave before storing the draft.",
+      "suggested_next_action": "Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.",
+      "evidence": "assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png"
+    },
+    {
+      "id": "F-048",
+      "category": "Uninserted follow-up blocks saving other SOAP edits",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "With SOAP edits present, text in the composer without an information source disables Add follow-up to SOAP draft and Save current draft. Clear uninserted follow-up removes that pending text and keeps earlier SOAP edits.",
+      "impact": "A Coach who wants to save unrelated edits must complete or discard the pending follow-up first.",
+      "suggested_next_action": "Decide whether the blocking behavior is intended. If it is, keep the missing source and the insert and clear choices easy to find from the save status.",
+      "evidence": "assets/screenshots/short-guides/coach-intake-followup-clear-save-status-2026-12-01.png"
+    },
+    {
+      "id": "F-049",
+      "category": "Insertion confirmation and draft-save button use different labels",
+      "status": "Observed · Design decision requested",
+      "priority": "Low",
+      "observed": "The insertion confirmation mentions Save draft or Save changes. The note editor has its own Save draft button. The save bar in the checked first-save workflow says Save current draft.",
+      "impact": "A Coach reading the sticky save bar may be unsure whether its control and the editor button perform the same save.",
+      "suggested_next_action": "Align the language across both controls and verify the corresponding message for changes to previously saved drafts.",
+      "evidence": "personas/56-coach-intake-followup.md#6-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up"
+    },
+    {
+      "id": "F-050",
+      "category": "Desktop roster file picker remains uncaptured",
+      "status": "Open capture limitation · Documentation",
+      "priority": "Low",
+      "observed": "The GCP browser exercise supplied synthetic CSV and XLSX files directly to the roster file control. The guide shows the app before file selection and the resulting staging or validation state. The operating-system picker itself remains uncaptured.",
+      "impact": "A first-time administrator may need help locating the prepared roster file or knowing what happens if the picker is closed.",
+      "suggested_next_action": "Capture opening and cancelling the desktop picker with a dedicated synthetic folder. Check keyboard focus on return and document relevant browser or operating-system differences.",
+      "evidence": "personas/55-company-administrator-institutional-roster-training.md#8-scope-of-the-evidence"
+    },
+    {
+      "id": "F-051",
+      "category": "Intermittent note workspace stalls in GCP captures",
+      "status": "Open QA investigation · Engineering",
+      "priority": "Medium",
+      "observed": "Early synthetic capture runs stalled at different points. One showed the appointment workspace without SOAP fields before typing. Another had a successful note read and verified an Objective insertion, then stalled later at the source selector. A run that attempted the save after recapturing controls reported a browser TypeError before a write response. Another browser page crashed before the note list could load.",
+      "impact": "The full four-source sequence lacks one uninterrupted browser check. The individual source guides use checks from separate exercises.",
+      "suggested_next_action": "Repeat the entire sequence in a synthetic appointment. Capture scope and workspace state as soon as the controls disappear and determine whether this occurs outside the capture harness.",
+      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+    },
+    {
+      "id": "F-052",
+      "category": "Sticky save bar overlaps early close-up captures",
+      "status": "Observed · Capture and design review",
+      "priority": "Low",
+      "observed": "In some wide-viewport captures, the Save status bar overlapped the information source, destination hint or clear button after the capture tool positioned the control. The published images were checked for correct content.",
+      "impact": "An obscured image can point readers to the save status instead of the control they need. Ordinary scroll and keyboard behavior at the same size remain unchecked.",
+      "suggested_next_action": "Check focused source and clear controls at the affected viewport and browser zoom levels. Verify that the sticky bar leaves each focused control visible.",
+      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
+    },
+    {
+      "id": "F-053",
+      "category": "Full page reload stalls after a confirmed synthetic save",
+      "status": "Open QA investigation · Engineering",
+      "priority": "Medium",
+      "observed": "One interpretation exercise returned a successful save and showed Saved. The workspace then stayed in a loading state after a full browser reload. The note list returned a successful response before the full reload. Checking the stored wording after a full reload remains pending.",
+      "impact": "The save confirmation and a subsequent page load are separate outcomes. A stalled reload can leave a Coach unsure whether to retry the save.",
+      "suggested_next_action": "Reproduce the full reload with synthetic data after a confirmed save. Confirm saved state before retrying any write and check how the UI guides recovery from a delayed read.",
+      "evidence": "personas/56-coach-intake-followup.md#8-scope-of-the-evidence"
     }
   ]
 }

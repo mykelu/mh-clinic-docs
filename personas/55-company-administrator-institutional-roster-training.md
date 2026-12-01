@@ -96,6 +96,8 @@ The checks distinguish two roster previews from the one applied roster revision.
 
 The fictional workshop starts with a saved designation and no linked attendance evidence. After five linked attendance records are used in the checked revision, the D5 annual actual shows one training delivery. **Employees reached** on the roster stays **Withheld for privacy**. Voiding this workshop designation restores **Withheld for privacy** for D5 and keeps the previous revision evidence. The exercise uses one company and brand and the workshop’s Manila delivery year. Raw file contents, source codes, private participant information and internal references stay out of the captures.
 
+The browser checks supply prepared synthetic files directly to the roster control. The desktop file picker and cancellation are separate capture tasks.
+
 The examples leave applying an XLSX replacement, an empty replacement, cross-brand situations, uncertain saves and recovery after conflicts for separate walkthroughs.
 
 ## 9. Short task guides
@@ -110,4 +112,4 @@ The examples leave applying an XLSX replacement, an empty replacement, cross-bra
 
 ---
 
-← Previous: [Company Administrator Institutional Workplan Print](54-company-administrator-institutional-workplan-print.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Institutional Workplan Print](54-company-administrator-institutional-workplan-print.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Coach Intake Follow-up in Session Notes](56-coach-intake-followup.md) →
