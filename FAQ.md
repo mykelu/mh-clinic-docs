@@ -1005,6 +1005,18 @@ The [checked unsent-draft example](personas/34-company-staff-domain-eligibility.
 
 The [checked separate-role example](personas/34-company-staff-domain-eligibility.md) retains Coordinator as not eligible at version 2 while Professional is eligible at version 1. Saving or reading one rule does not overwrite the other.
 
+## Does case-management assignment create a staff role or clinical-note access?
+
+The [checked assignment tasks](personas/35-company-case-management-assignments.md) use a colleague whose active verified brand staff grant is already configured. Grant, revoke and restore change a separate operational designation while leaving that staff role and clinical-note access unchanged.
+
+## Why must I select the brand again after reloading assignments?
+
+The [checked reload examples](personas/35-company-case-management-assignments.md) start again at **Select a brand**. Explicitly reselect the intended **Brand** and **Staff member** before checking **Assigned**, **Revoked** or **Unassigned**.
+
+## Is restoring a revoked case-management assignment the same as retrying a save?
+
+The [checked restoration task](personas/35-company-case-management-assignments.md) records a new intentional grant after revocation. It does not demonstrate replaying an unknown earlier command; the interface shows the current assignment status.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

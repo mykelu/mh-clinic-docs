@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator case-management assignments
+
+- Added seven exact-role Company administrator guides and 46 reviewed native captures: unassigned and empty rosters, unsent brand switching, whitespace-only reason validation and direct grant/revoke/restore changes.
+- The fictional administrator has one company-wide grant, native password/authenticator verification and no clinical qualification. Two fictional brands and a verified active brand Coordinator staff grant are operator prerequisites. Their creation/invitation is not demonstrated natively.
+- Three direct submissions have matched sent fields, reasoned recorded revisions and canonical command digests, source-client verified-receipt notices, independent current-account reads and full reloads with explicit brand/member reselection. Events retain a digest, not a complete command-document ledger. Response bodies are not inspected directly and no separate review confirmation is offered.
+- The colleague moves from Unassigned to Assigned, Revoked and Assigned again, retaining all three reasoned revisions. The native interface shows current status rather than expanded revision history. Restoration is a new intentional grant, not unknown-command replay.
+- Empty-roster reads retain a disabled staff selector. Brand switching clears the unsent reason and target without a save or confirmation. Five spaces trigger the native inline trimmed-reason error before assignment submission. Reads record access audits; normal signed-in session activity continues separately.
+- Underlying staff grants, other brands/assignments, identities, domain eligibility, resources and operational/clinical/financial snapshots remain unchanged. Appointment/note/version/financial-case/payment/operational-episode/event fixtures remain empty. Target sign-in, operational episode actions and clinical-note access are not demonstrated. Inactive staff, other validation boundaries, access rejection, conflicts and unknown/replayed commands remain separate.
+- Mapped two source candidates and added five variants. Consolidations preserve 411 source entries across 312 checked tasks. The expanded 1,592-path plan has 802 checked decks, 3,166 reviewed captures and 790 pending Clinic candidates. Completing raw source candidates does not imply exhaustive outcome coverage.
+- All 802 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 795 retain content. Seven HTML/PDF flows have browser checks, all 42 LibreOffice slide previews have manual review, and the 3,166-image gallery passes search/filter/original-link/mobile checks. Every distinct new original and the mobile gallery are manually reviewed. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Small secondary prerequisites, occasional tight numbered-heading spacing, soft enlarged controls, summary-template wording and entry-state summary-image reuse remain recorded for the final review. No central renderer fix is claimed.
+- Added Persona Guide 35, linked its predecessor and updated README/index/FAQ/register/wiki entry points. Final whole-repository Elephant-Goldfish review remains after coverage completion.
+- Wiki navigation, library entry and FAQ were pushed in wiki commit `286180760d2d05b5f19b5f0e463b137dba05eba1`.
+
 ## 1 December 2026: Company administrator staff-domain eligibility
 
 - Added seven exact-role Company administrator guides and 57 reviewed native captures: scoped read/reload, unsent reload confirmation choices, invalid-domain validation, Coordinator eligibility creation/unused disabling, a separate Professional rule and read-only comparisons.

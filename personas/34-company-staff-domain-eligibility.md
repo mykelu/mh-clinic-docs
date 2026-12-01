@@ -106,6 +106,8 @@ Other domain rules and histories, identities, staff grants, privileged eligibili
 
 Disabling rules with active assignments, reserved-domain rules, other validation boundaries, access rejections, conflicts and uncertain-result recovery or replay require separate checked examples. These seven tasks do not establish exhaustive Company administrator coverage.
 
+For a separate designation that requires existing active brand staff access, use [Company Administrator Case-Management Assignments](35-company-case-management-assignments.md). Those examples use preconfigured verified staff and do not demonstrate creating the underlying role grant.
+
 ## 9. Short task guides
 
 - [Read company staff-domain eligibility without changing a rule](../decks/persona-features/0792-company-administrator-read-company-staff-domain-eligibility-without-changing-a-rule.md)
@@ -118,4 +120,4 @@ Disabling rules with active assignments, reserved-domain rules, other validation
 
 ---
 
-← Previous: [Company Administrator Cancellation Financial Cases](33-company-cancellation-cases.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Company Administrator Cancellation Financial Cases](33-company-cancellation-cases.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Company Administrator Case-Management Assignments](35-company-case-management-assignments.md) →

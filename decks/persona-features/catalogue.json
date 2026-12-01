@@ -42826,6 +42826,349 @@
         "MFA"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-read",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Read an unassigned staff member for case-management access",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select the intended preconfigured brand",
+        "Select the eligible fictional staff member",
+        "Reload and reselect the same brand and member"
+      ],
+      "steps": [
+        "Open Case management assignments with your verified Company administrator account. Brand starts at Select a brand. Choose the intended preconfigured Demo case team brand, checking its company and brand name.",
+        "Choose Synthetic case colleague under Staff member. Read Unassigned and the blank Assignment reason. The colleague already has active Coordinator staff access in this brand; that prerequisite is preconfigured, not created by this read.",
+        "Reload the page. Explicitly reselect the same Brand and Staff member because the page starts with no brand selected. The colleague still reads Unassigned. No assignment save occurs."
+      ],
+      "result": "The eligible fictional staff member remains Unassigned after reload and explicit reselection. Reading creates access audits without a case-management assignment. Clinical note access is managed separately.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. The fictional brands and underlying verified staff grant are operator setup. This guide does not demonstrate brand creation, staff invitation, the colleague’s sign-in or their operational case workspace.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-empty",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Read an empty brand case-management assignment roster",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select the separate fictional empty brand",
+        "Inspect the disabled staff selector and empty message",
+        "Reload and reselect the empty brand"
+      ],
+      "steps": [
+        "Choose the preconfigured Demo empty team brand under Brand. Confirm its company and brand name; it is separate from the brand containing Synthetic case colleague.",
+        "Read No staff members are available in this brand. Staff member is disabled because this fictional brand has no eligible or historically assigned staff in the checked roster.",
+        "Reload the page and explicitly reselect the same empty Brand. The empty message remains and Staff member stays disabled. No assignment is submitted."
+      ],
+      "result": "The reloaded empty brand retains a disabled staff selector and no assignment. This does not mean another brand’s staff were deleted or that an existing assignment was revoked.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. The empty brand is preconfigured synthetic setup. Adding staff, reading inactive historical members and rejecting an ineligible grant require separate checked examples.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-draft",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Clear an unsent case-management reason by switching brands",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter a fictional unsent reason for the selected member",
+        "Switch to the separate empty brand",
+        "Return and reselect the original member"
+      ],
+      "steps": [
+        "Select the intended Demo case team brand and Synthetic case colleague, who is Unassigned. Enter Demo draft under Assignment reason without selecting Grant case management access.",
+        "Switch Brand to Demo empty team. The previous staff selection and reason are cleared, and the empty-brand roster appears. This switch does not submit the unsent grant.",
+        "Return to the original Demo case team brand and explicitly reselect Synthetic case colleague. Assignment reason is blank and the member remains Unassigned. No assignment command or recorded revision is created."
+      ],
+      "result": "Switching brands clears the unsent reason and selected member. Reselecting the original member restores its unchanged Unassigned state without saving a grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. No discard confirmation is offered by this checked brand-switch flow. It differs from unknown-save recovery and from the staff-domain editor’s Reload policy behavior.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-invalid",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Check a whitespace-only reason before granting case-management access",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the intended unassigned member",
+        "Enter an intentionally whitespace-only reason",
+        "Select Grant and read the inline validation"
+      ],
+      "steps": [
+        "Select the intended Demo case team brand and Synthetic case colleague. Confirm Unassigned before testing the fictional invalid reason.",
+        "Enter five spaces under Assignment reason. The field appears blank; this intentionally whitespace-only example is not a meaningful change reason. It passes the field’s raw-length check but fails the app’s trimmed-reason validation.",
+        "Select Grant case management access. Read Enter an assignment reason between 5 and 500 characters. The member remains Unassigned and no assignment submission, recorded revision or grant is created."
+      ],
+      "result": "The whitespace-only reason is rejected before an assignment submission. The colleague’s existing Coordinator staff access stays unchanged and no case-management assignment is recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. This checks the app’s inline trimmed-reason validation. Empty-field browser validation, other length boundaries, access rejection, conflicts and uncertain saves remain separate scenarios.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-grant",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Grant operational case-management access to existing brand staff",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the intended eligible staff member",
+        "Enter the fictional grant reason",
+        "Grant, read the notice and reload the assignment"
+      ],
+      "steps": [
+        "Select the intended Demo case team brand and Synthetic case colleague. Confirm Unassigned. The colleague’s active verified Coordinator staff grant is a preconfigured prerequisite, not an outcome of this task.",
+        "Enter Demo grant under Assignment reason. Case-management access concerns operational case episodes; clinical note access is managed separately.",
+        "Select Grant case management access and read Case management access granted. Reload, explicitly reselect the same Brand and Staff member, and check Assigned. The reason field is blank again after the save."
+      ],
+      "result": "The colleague remains Assigned after reload and reselection. One reasoned assignment revision is recorded. Their existing staff grant stays unchanged; the task creates no clinical qualification or clinical-note access.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. This is a direct grant with no separate review confirmation. It verifies the administrator’s assignment workflow, not the colleague’s sign-in, operational episode actions or clinical workspace.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-revoke",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Revoke case-management access while retaining the staff role",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the currently assigned fictional member",
+        "Enter the fictional revocation reason",
+        "Revoke, read the notice and reload"
+      ],
+      "steps": [
+        "Select the intended Demo case team brand and Synthetic case colleague. Confirm Assigned before proceeding. This task changes the separate operational assignment, not the underlying Coordinator staff role.",
+        "Enter Demo revoke under Assignment reason. The selected member and brand remain the intended fictional targets.",
+        "Select Revoke case management access and read Case management access revoked. Reload and explicitly reselect the same Brand and Staff member. Check Revoked."
+      ],
+      "result": "The colleague remains Revoked after reload and reselection, with a second reasoned assignment revision retained. Their verified active Coordinator staff grant is unchanged, and no clinical or financial record is changed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. This checks revocation while the underlying staff access remains active. Revoking an assignment after staff access becomes inactive, session-expiry handling and concurrent changes need separate checked examples.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "company-case-assignments-restore",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/35-company-case-management-assignments.md",
+      "scope": "your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member",
+      "application": "Clinic",
+      "route": "/admin/configuration/case-management",
+      "feature": "Restore a revoked case-management assignment with a new change",
+      "area": "Company administration: operational case-management assignments",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the revoked member with active staff access",
+        "Enter the fictional restoration reason",
+        "Grant again and inspect the retained assignment"
+      ],
+      "steps": [
+        "Select the intended Demo case team brand and Synthetic case colleague. Confirm Revoked. Their underlying verified Coordinator staff grant remains active and eligible for a separate case-management assignment.",
+        "Enter Demo restore under Assignment reason. This is a new intentional grant after revocation, not a retry of an unknown earlier save.",
+        "Select Grant case management access and read Case management access granted. Reload and explicitly reselect the same Brand and Staff member. Check Assigned again."
+      ],
+      "result": "The colleague remains Assigned after the new grant and reload. Three reasoned assignment revisions are retained in order: grant, revoke and restore. The underlying staff grant and clinical/financial records remain unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an existing Company administrator account with verified multi-factor authentication (MFA). Fictional brands and a verified active Coordinator staff grant are preconfigured operator setup. These tasks change separate operational case-management assignments, not the underlying staff role or clinical-note access. The administrator interface shows the current status rather than an expanded revision history. Unknown-command replay and the colleague’s operational or clinical workspace are not exercised here.",
+      "ui_labels": [
+        "Case management assignments",
+        "Brand assignments",
+        "Brand",
+        "Staff member",
+        "Select a brand",
+        "Select a staff member",
+        "Assignment reason",
+        "Grant case management access",
+        "Revoke case management access",
+        "Case management access granted.",
+        "Case management access revoked.",
+        "Unassigned",
+        "Assigned",
+        "Revoked",
+        "No staff members are available in this brand."
+      ],
+      "glossary_terms": [
+        "MFA"
+      ],
+      "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
     }
   ],
   "revised": "1 December 2026"

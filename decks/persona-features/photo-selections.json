@@ -91769,5 +91769,1333 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "25d4214449a2faadf8a02ae916dd6b7e917fca1e7a3643032aefd6f476d77194",
+    "alt": "Case management assignments is the Company administrator entry point for separate operational designations.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access",
+      "Read an empty brand case-management assignment roster",
+      "Clear an unsent case-management reason by switching brands",
+      "Check a whitespace-only reason before granting case-management access",
+      "Grant operational case-management access to existing brand staff",
+      "Revoke case-management access while retaining the staff role",
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0,
+      "Read an empty brand case-management assignment roster": 0,
+      "Clear an unsent case-management reason by switching brands": 0,
+      "Check a whitespace-only reason before granting case-management access": 0,
+      "Grant operational case-management access to existing brand staff": 0,
+      "Revoke case-management access while retaining the staff role": 0,
+      "Restore a revoked case-management assignment with a new change": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "entry"
+      ],
+      "Read an empty brand case-management assignment roster": [
+        "entry"
+      ],
+      "Clear an unsent case-management reason by switching brands": [
+        "entry"
+      ],
+      "Check a whitespace-only reason before granting case-management access": [
+        "entry"
+      ],
+      "Grant operational case-management access to existing brand staff": [
+        "entry"
+      ],
+      "Revoke case-management access while retaining the staff role": [
+        "entry"
+      ],
+      "Restore a revoked case-management assignment with a new change": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-clinical-separation-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a53e09f0085aa83c2f7a617247c700a9418dcd9cba821d78794fba9d229a919e",
+    "alt": "The native page explicitly says clinical note access is managed separately.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-blank-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "367c17a914903ba7f1db2a212e6aadade4380eca3d5868b2b50ea6f83d1ded1e",
+    "alt": "Brand starts at Select a brand before a roster is read.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "42b8d88d4264572df5c494c9170e3b76798600a148ffdafd545fc3c4dd6e9860",
+    "alt": "The selected company and fictional Demo case team brand identify the intended assignment scope.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 1
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d210a7d6018c949cb38d921a7450a1a6ff4cd441d1fc185d3d0d42575493dd9",
+    "alt": "Synthetic case colleague appears as Unassigned under Staff member in the populated fictional brand.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 2
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-member-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2bb3dc7553a3e488c5dbc66a316e23aadcc21374e538217600c6e66f335ff5ef",
+    "alt": "The selected staff member is Synthetic case colleague; private account identifiers and email are not shown.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access",
+      "Check a whitespace-only reason before granting case-management access",
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0,
+      "Check a whitespace-only reason before granting case-management access": 1,
+      "Grant operational case-management access to existing brand staff": 1
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ],
+      "Check a whitespace-only reason before granting case-management access": [
+        "form"
+      ],
+      "Grant operational case-management access to existing brand staff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-unassigned-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "16699e56b4f69435f6c619825116e1a0b89424d8c53cdb4d37bec4dc588e9348",
+    "alt": "The eligible fictional staff member initially reads Unassigned.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-blank-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b24ce3d9e0af1305e93f46632927d64ae44c8c9868dd1dabb551cbc57822a4b6",
+    "alt": "Assignment reason is blank before any case-management grant.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-grant-button-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50a7bb69041ea14075bd33a7e28e5e0478f1eae5190203154ff4e925fa560335",
+    "alt": "Grant case management access concerns the selected member’s separate operational designation.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-reloaded-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d210a7d6018c949cb38d921a7450a1a6ff4cd441d1fc185d3d0d42575493dd9",
+    "alt": "Reload and explicit brand/member reselection retain Synthetic case colleague as Unassigned.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 3
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-read-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "16699e56b4f69435f6c619825116e1a0b89424d8c53cdb4d37bec4dc588e9348",
+    "alt": "The selected member remains Unassigned after reload without an assignment save.",
+    "guide_features": [
+      "Read an unassigned staff member for case-management access"
+    ],
+    "guide_steps": {
+      "Read an unassigned staff member for case-management access": 0
+    },
+    "guide_phases": {
+      "Read an unassigned staff member for case-management access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-empty-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e83b82d8069615a565dec0f464208349ed0cd761660f9b86e3662e3a1e13baf0",
+    "alt": "The separate Demo empty team brand is selected explicitly.",
+    "guide_features": [
+      "Read an empty brand case-management assignment roster"
+    ],
+    "guide_steps": {
+      "Read an empty brand case-management assignment roster": 1
+    },
+    "guide_phases": {
+      "Read an empty brand case-management assignment roster": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-empty-disabled-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a36584cdc5dfdd57a2290b8d4528ff929002394236e60886a9a5edd8b031dfd5",
+    "alt": "Staff member is disabled because the selected fictional brand has no available roster members.",
+    "guide_features": [
+      "Read an empty brand case-management assignment roster"
+    ],
+    "guide_steps": {
+      "Read an empty brand case-management assignment roster": 2
+    },
+    "guide_phases": {
+      "Read an empty brand case-management assignment roster": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-empty-note-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c9cbb9e3adaafb4c3a517c59c5d9904eff3c477e0f507f4090efadc3e405bd17",
+    "alt": "The native message reports no staff members available in this fictional brand.",
+    "guide_features": [
+      "Read an empty brand case-management assignment roster"
+    ],
+    "guide_steps": {
+      "Read an empty brand case-management assignment roster": 0
+    },
+    "guide_phases": {
+      "Read an empty brand case-management assignment roster": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-empty-reloaded-note-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "c9cbb9e3adaafb4c3a517c59c5d9904eff3c477e0f507f4090efadc3e405bd17",
+    "alt": "Reload and explicit empty-brand reselection retain the no-staff-members message.",
+    "guide_features": [
+      "Read an empty brand case-management assignment roster"
+    ],
+    "guide_steps": {
+      "Read an empty brand case-management assignment roster": 3
+    },
+    "guide_phases": {
+      "Read an empty brand case-management assignment roster": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-empty-reloaded-disabled-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "a36584cdc5dfdd57a2290b8d4528ff929002394236e60886a9a5edd8b031dfd5",
+    "alt": "The empty brand’s staff selector stays disabled after reload; no assignment is created.",
+    "guide_features": [
+      "Read an empty brand case-management assignment roster"
+    ],
+    "guide_steps": {
+      "Read an empty brand case-management assignment roster": 0
+    },
+    "guide_phases": {
+      "Read an empty brand case-management assignment roster": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-draft-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5120bede8d301b9fd8dc9c65f41de3efb3da96ca466eab3c6b80ae06de43459d",
+    "alt": "Demo draft is entered as an unsent assignment reason for the unassigned colleague.",
+    "guide_features": [
+      "Clear an unsent case-management reason by switching brands"
+    ],
+    "guide_steps": {
+      "Clear an unsent case-management reason by switching brands": 1
+    },
+    "guide_phases": {
+      "Clear an unsent case-management reason by switching brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-draft-switched-brand-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "e83b82d8069615a565dec0f464208349ed0cd761660f9b86e3662e3a1e13baf0",
+    "alt": "Switching to the separate empty brand clears the previous staff selection and unsent reason without a save.",
+    "guide_features": [
+      "Clear an unsent case-management reason by switching brands"
+    ],
+    "guide_steps": {
+      "Clear an unsent case-management reason by switching brands": 2
+    },
+    "guide_phases": {
+      "Clear an unsent case-management reason by switching brands": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-draft-reselected-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "5d210a7d6018c949cb38d921a7450a1a6ff4cd441d1fc185d3d0d42575493dd9",
+    "alt": "Returning to the original brand and reselecting Synthetic case colleague retains Unassigned.",
+    "guide_features": [
+      "Clear an unsent case-management reason by switching brands"
+    ],
+    "guide_steps": {
+      "Clear an unsent case-management reason by switching brands": 0
+    },
+    "guide_phases": {
+      "Clear an unsent case-management reason by switching brands": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-draft-restored-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "b24ce3d9e0af1305e93f46632927d64ae44c8c9868dd1dabb551cbc57822a4b6",
+    "alt": "Assignment reason is blank after switching away and explicitly reselecting the original member.",
+    "guide_features": [
+      "Clear an unsent case-management reason by switching brands"
+    ],
+    "guide_steps": {
+      "Clear an unsent case-management reason by switching brands": 3
+    },
+    "guide_phases": {
+      "Clear an unsent case-management reason by switching brands": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-draft-retained-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "16699e56b4f69435f6c619825116e1a0b89424d8c53cdb4d37bec4dc588e9348",
+    "alt": "The member remains Unassigned after the unsent brand-switch example.",
+    "guide_features": [
+      "Clear an unsent case-management reason by switching brands"
+    ],
+    "guide_steps": {
+      "Clear an unsent case-management reason by switching brands": 0
+    },
+    "guide_phases": {
+      "Clear an unsent case-management reason by switching brands": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-invalid-spaces-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "fbc45f972658dae6902abaa1502f97e38df37e36e76224cf34d9f3de7686ab44",
+    "alt": "The blank-looking Assignment reason contains exactly five spaces in the intentional validation example.",
+    "guide_features": [
+      "Check a whitespace-only reason before granting case-management access"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only reason before granting case-management access": 2
+    },
+    "guide_phases": {
+      "Check a whitespace-only reason before granting case-management access": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-invalid-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50a7bb69041ea14075bd33a7e28e5e0478f1eae5190203154ff4e925fa560335",
+    "alt": "Grant case management access is selected with a whitespace-only reason to check inline validation.",
+    "guide_features": [
+      "Check a whitespace-only reason before granting case-management access"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only reason before granting case-management access": 0
+    },
+    "guide_phases": {
+      "Check a whitespace-only reason before granting case-management access": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-invalid-error-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "9fab56d19fa8f20a983248ad9282adba16727614858440936119d240ac086112",
+    "alt": "The native inline error requires an assignment reason between 5 and 500 characters after trimming.",
+    "guide_features": [
+      "Check a whitespace-only reason before granting case-management access"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only reason before granting case-management access": 3
+    },
+    "guide_phases": {
+      "Check a whitespace-only reason before granting case-management access": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-invalid-retained-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "16699e56b4f69435f6c619825116e1a0b89424d8c53cdb4d37bec4dc588e9348",
+    "alt": "The colleague stays Unassigned after whitespace-only validation blocks the submission.",
+    "guide_features": [
+      "Check a whitespace-only reason before granting case-management access"
+    ],
+    "guide_steps": {
+      "Check a whitespace-only reason before granting case-management access": 0
+    },
+    "guide_phases": {
+      "Check a whitespace-only reason before granting case-management access": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "702536407bc5c5ef53de865aadc22cc401261065725acbe1df3542c5534725b7",
+    "alt": "Demo grant is entered as the explicit fictional reason; the selected native action remains visible.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 2
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50a7bb69041ea14075bd33a7e28e5e0478f1eae5190203154ff4e925fa560335",
+    "alt": "Grant case management access directly submits the intended assignment change.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 0
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "76a1cf0ae7d5389692088402fc90ca7c395d9eaa1cec450b027983d5ab029bb1",
+    "alt": "The native verified-receipt notice reads Case management access granted.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 3
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-selected-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc9ec66c8b4a5a7d7be830878f80e1ed70d969e20199650b32b3d1c76729705a",
+    "alt": "The refreshed staff selector shows Synthetic case colleague as Assigned after the first grant.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 0
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "785b4373aaa552c74eb7ac241fb5d61b940bd652073624b134b1159c45fe4b83",
+    "alt": "The refreshed selected member reads Assigned after this assignment change.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 0
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-reloaded-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc9ec66c8b4a5a7d7be830878f80e1ed70d969e20199650b32b3d1c76729705a",
+    "alt": "Full reload and explicit reselection retain the colleague as Assigned.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 0
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-grant-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "785b4373aaa552c74eb7ac241fb5d61b940bd652073624b134b1159c45fe4b83",
+    "alt": "Full-page reload and explicit brand/member reselection retain Assigned after the grant command.",
+    "guide_features": [
+      "Grant operational case-management access to existing brand staff"
+    ],
+    "guide_steps": {
+      "Grant operational case-management access to existing brand staff": 0
+    },
+    "guide_phases": {
+      "Grant operational case-management access to existing brand staff": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-selected-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "dc9ec66c8b4a5a7d7be830878f80e1ed70d969e20199650b32b3d1c76729705a",
+    "alt": "Synthetic case colleague is selected as Assigned before revocation.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 1
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-assigned-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "785b4373aaa552c74eb7ac241fb5d61b940bd652073624b134b1159c45fe4b83",
+    "alt": "Assigned is the current state before the new revocation command.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 0
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "df8e2802e04578c88c50984a46940f814da5089746bfb32cc989117015de69a9",
+    "alt": "Demo revoke is entered as the explicit fictional reason; the selected native action remains visible.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 2
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "0286ca31e997a065f77240cdd8b36eb80bf2942f831e68497b1a897422930dd0",
+    "alt": "Revoke case management access directly submits the intended assignment change.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 0
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "4f3b20155b1e86109c73852b8550914dfea4f5c297abf9f59ce5896d91b5a2e0",
+    "alt": "The native verified-receipt notice reads Case management access revoked.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 3
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ab19c7393bfe9ab04e48d5727396b260f9126cfb50b1a2be81f981704c7c349",
+    "alt": "The refreshed selected member reads Revoked after this assignment change.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 0
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-revoke-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ab19c7393bfe9ab04e48d5727396b260f9126cfb50b1a2be81f981704c7c349",
+    "alt": "Full-page reload and explicit brand/member reselection retain Revoked after the revoke command.",
+    "guide_features": [
+      "Revoke case-management access while retaining the staff role"
+    ],
+    "guide_steps": {
+      "Revoke case-management access while retaining the staff role": 0
+    },
+    "guide_phases": {
+      "Revoke case-management access while retaining the staff role": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-selected-staff-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "2b6042ca88da85b103f67e12327355e9036ad1545a3239077cf2fc1ef7e72e77",
+    "alt": "Synthetic case colleague is selected as Revoked before the separate restoration grant.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 1
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-revoked-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "6ab19c7393bfe9ab04e48d5727396b260f9126cfb50b1a2be81f981704c7c349",
+    "alt": "Revoked is the retained state before the new intentional grant.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 0
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-reason-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "8947ade250a17016bf0cef5c7eb778756b83560fbec6afcff696fc175eba087b",
+    "alt": "Demo restore is entered as the explicit fictional reason; the selected native action remains visible.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 2
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-submit-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "50a7bb69041ea14075bd33a7e28e5e0478f1eae5190203154ff4e925fa560335",
+    "alt": "Grant case management access directly submits the intended assignment change.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 0
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-notice-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "76a1cf0ae7d5389692088402fc90ca7c395d9eaa1cec450b027983d5ab029bb1",
+    "alt": "The native verified-receipt notice reads Case management access granted.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 3
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "785b4373aaa552c74eb7ac241fb5d61b940bd652073624b134b1159c45fe4b83",
+    "alt": "The refreshed selected member reads Assigned after this assignment change.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 0
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-case-assignments-restore-reloaded-status-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/case-management",
+    "guide_routes": [
+      "/admin/configuration/case-management"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "capture_persona": "Company administrator reviewing fictional brand operational case-management assignments, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "785b4373aaa552c74eb7ac241fb5d61b940bd652073624b134b1159c45fe4b83",
+    "alt": "Full-page reload and explicit brand/member reselection retain Assigned after the restore command.",
+    "guide_features": [
+      "Restore a revoked case-management assignment with a new change"
+    ],
+    "guide_steps": {
+      "Restore a revoked case-management assignment with a new change": 0
+    },
+    "guide_phases": {
+      "Restore a revoked case-management assignment with a new change": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
