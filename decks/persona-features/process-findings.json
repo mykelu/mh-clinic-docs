@@ -1321,6 +1321,16 @@
       "impact": "An administrator reading across the form can pair a label with the wrong setting.",
       "suggested_next_action": "Keep each label and selector in the same layout cell. Recheck the form at desktop and narrow widths and retain the native label associations.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings"
+    },
+    {
+      "id": "F-133",
+      "category": "Appointment signing offers no MFA recovery link when a professional can open the form",
+      "status": "Observed · Clinical Solutions and Engineering",
+      "priority": "Medium",
+      "observed": "In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and 5 of those accounts could fill out a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases.",
+      "impact": "A professional can complete the form and reach submission before learning that a recent MFA check is required. The message provides no direct way to continue.",
+      "suggested_next_action": "Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa"
     }
   ]
 }

@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Appointment signing without recent MFA
+
+- Added 11 guides for blocked observation and lifestyle plan signatures, with unchanged records after reload.
+- Documented the point at which the form explains the signing prerequisite and the missing direct action.
+- Coverage is 1,393 of 1,866 checked paths, with 473 pending.
+
 ## 2 December 2026: Sponsor periods and exhausted balance settings
 
 - Added four guides for calendar-year and rolling periods, coordinator review and sponsor renewal.

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,382 / 1,855 checked task paths (74.5%)**, 5,993 reviewed images and 473 pending Clinic candidates. Use the [1,382-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,393 / 1,866 checked task paths (74.7%)**, 6,048 reviewed images and 473 pending Clinic candidates. Use the [1,393-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -152,6 +152,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-130](#f-130) | The first appointment draft capture missed the sticky save button | Corrected capture · Documentation | Medium |
 | [F-131](#f-131) | Self-pay discount stays editable under two fallback settings that discard its value | Observed · Solutions and Design | Medium |
 | [F-132](#f-132) | Sponsor terms labels sit in different grid cells from their selectors | Observed · Design and Engineering | Medium |
+| [F-133](#f-133) | Appointment signing offers no MFA recovery link when a professional can open the form | Observed · Clinical Solutions and Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -1738,6 +1739,18 @@ Reader or process impact. An administrator reading across the form can pair a la
 Suggested next action. Keep each label and selector in the same layout cell. Recheck the form at desktop and narrow widths and retain the native label associations.
 
 [Reopened program terms](assets/screenshots/short-guides/company-admin-care-pathways-sponsor-variants-reopened-hold-retained-terms-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-sponsor-periods-and-exhausted-balance-settings).
+
+### F-133
+
+**Appointment signing offers no MFA recovery link when a professional can open the form** · Observed · Clinical Solutions and Engineering. Suggested priority Medium.
+
+Observed. In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and 5 of those accounts could fill out a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases.
+
+Reader or process impact. A professional can complete the form and reach submission before learning that a recent MFA check is required. The message provides no direct way to continue.
+
+Suggested next action. Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.
+
+[Observation signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-observations-mfa-message-2026-12-02.png) · [Lifestyle plan signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-plans-mfa-message-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa).
 
 ## 4. Record findings during every remaining walkthrough
 

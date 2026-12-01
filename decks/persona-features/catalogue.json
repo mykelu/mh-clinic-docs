@@ -68466,6 +68466,397 @@
         "Stop and request sponsor renewal",
         "Save sponsor program"
       ]
+    },
+    {
+      "key": "appointment-recent-mfa-1386",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1387",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Lifestyle plans and select the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and read the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload the habit was empty and no shared plan revision was shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share",
+        "The plan could not be signed. Check your account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1388",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1389",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Lifestyle plans and select the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and read the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload the habit was empty and no shared plan revision was shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share",
+        "The plan could not be signed. Check your account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1390",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1391",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Lifestyle plans and select the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and read the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload the habit was empty and no shared plan revision was shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share",
+        "The plan could not be signed. Check your account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1392",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1393",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Lifestyle plans and select the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and read the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload the habit was empty and no shared plan revision was shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share",
+        "The plan could not be signed. Check your account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1394",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1395",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Complete the measurement form",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Enter the collection date, measurement source and fictional measurement values in the training example.",
+        "Select Sign and save observation and read the message about the fields, account name and recent MFA."
+      ],
+      "result": "The observation could not be signed. No observation appeared after reloading the visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "The observation could not be signed. Check the fields, account name and recent MFA."
+      ]
+    },
+    {
+      "key": "appointment-recent-mfa-1396",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "In Session notes, expand Lifestyle plans and select the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and read the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload the habit was empty and no shared plan revision was shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share",
+        "The plan could not be signed. Check your account name and recent MFA."
+      ]
     }
   ],
   "revised": "2 December 2026"
