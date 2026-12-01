@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 670 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 664 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -797,10 +797,20 @@
       "category": "The report link appears only after an eligible review",
       "status": "Observed · Solutions and Design",
       "priority": "Low",
-      "observed": "In GCP, Psychologist, Psychotherapist, and Psychiatrist saw Reviews and drafts without an Assessment score changes link before the current-care synthetic assignment had a completed review. The link appeared after the eligible review.",
+      "observed": "In GCP, Psychologist, Psychotherapist, and Psychiatrist saw Reviews and drafts without an Assessment score changes link before the current-care synthetic assignment had a completed review. The link appeared after the eligible review. The same transition was reproduced for Counselor, Coach, and Institutional counselor with their exact training assignments.",
       "impact": "A reviewer looking for the report may not know which eligibility condition is missing.",
       "suggested_next_action": "Decide whether the reviews workspace should show a neutral report eligibility hint that preserves client confidentiality.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-change-report"
+    },
+    {
+      "id": "F-081",
+      "category": "A privacy-withheld result gives little guidance on what to do next",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "The assessment score report displayed Withheld for privacy in place of both paired-client counts and mean change. The report explained the score calculation. The withholding message did not explain the rule or link to further guidance.",
+      "impact": "A reviewer may read the privacy status as an empty result or a failed report.",
+      "suggested_next_action": "Consider a brief privacy note explaining that results below the applicable cohort threshold are withheld. Keep exact low counts and individual client data concealed.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assessment-score-report-in-additional-roles"
     }
   ]
 }

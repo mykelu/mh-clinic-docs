@@ -136455,5 +136455,776 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts before the synthetic assignment was reviewed.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-assessment-score-changes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2da09b82952fd48d731f42ae9f9f1ba2af40c97a319f070753669b0dda216726",
+    "alt": "Assessment score changes appears after an eligible review.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 2
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87044daecfc118794d978c8bf5623947498a7e8156389c3424bf7ddcbdeea964",
+    "alt": "The Assessment score changes page opens.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review",
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 3,
+      "Run a closed-month assessment score report with privacy withholding": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ],
+      "Run a closed-month assessment score report with privacy withholding": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-closed-month-hint-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c85bc2fd15c8eeda47a13a76c3afc9bd35fc63755f17ab15a7ed7bdbb050126d",
+    "alt": "The page asks for one or two closed Manila months.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-return-to-reviews-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c37164cfa4af4973fbcd761cb5ef84da0946ba419c270244ef1e123ec4922f3",
+    "alt": "Return to Reviews and drafts when finished.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-closed-month-filter-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "619cf940165cd0ed4aea6934cd0d9d2da52f655d2682df34573c0cd5a287af66",
+    "alt": "Start month and End month match in this one-month example.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 2
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-run-report-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e3736b0d5d1ec38f62fbfdb839d6f8bb0b4b1677c4cfab21cfcb0c4c9d6b31d",
+    "alt": "Run report reads the selected filters.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 3
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-privacy-withheld-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e4cb6561668fcbb689df8f6913bf9816caaeefc8c772d82b4d3bcc72d74c917",
+    "alt": "Both instruments show Withheld for privacy in the paired score table.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-counselor-aggregation-explanation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "351d3980fbdebf8415b58e0f39ee86e00a33918808f2ef3944e9d7892e60186b",
+    "alt": "The report explains how it compares follow-up and baseline scores.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts before the synthetic assignment was reviewed.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-assessment-score-changes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2da09b82952fd48d731f42ae9f9f1ba2af40c97a319f070753669b0dda216726",
+    "alt": "Assessment score changes appears after an eligible review.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 2
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87044daecfc118794d978c8bf5623947498a7e8156389c3424bf7ddcbdeea964",
+    "alt": "The Assessment score changes page opens.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review",
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 3,
+      "Run a closed-month assessment score report with privacy withholding": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ],
+      "Run a closed-month assessment score report with privacy withholding": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-closed-month-hint-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c85bc2fd15c8eeda47a13a76c3afc9bd35fc63755f17ab15a7ed7bdbb050126d",
+    "alt": "The page asks for one or two closed Manila months.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-return-to-reviews-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c37164cfa4af4973fbcd761cb5ef84da0946ba419c270244ef1e123ec4922f3",
+    "alt": "Return to Reviews and drafts when finished.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-closed-month-filter-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "619cf940165cd0ed4aea6934cd0d9d2da52f655d2682df34573c0cd5a287af66",
+    "alt": "Start month and End month match in this one-month example.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 2
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-run-report-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e3736b0d5d1ec38f62fbfdb839d6f8bb0b4b1677c4cfab21cfcb0c4c9d6b31d",
+    "alt": "Run report reads the selected filters.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 3
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-privacy-withheld-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e4cb6561668fcbb689df8f6913bf9816caaeefc8c772d82b4d3bcc72d74c917",
+    "alt": "Both instruments show Withheld for privacy in the paired score table.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-more-roles-coach-aggregation-explanation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "351d3980fbdebf8415b58e0f39ee86e00a33918808f2ef3944e9d7892e60186b",
+    "alt": "The report explains how it compares follow-up and baseline scores.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-review-workspace-before-eligibility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d20446710681947c4ba37e3fa9c8d475d26a76af92c5c0e6ac3b7ff1afbf378",
+    "alt": "Reviews and drafts before the synthetic assignment was reviewed.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-assessment-score-changes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2da09b82952fd48d731f42ae9f9f1ba2af40c97a319f070753669b0dda216726",
+    "alt": "Assessment score changes appears after an eligible review.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 2
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87044daecfc118794d978c8bf5623947498a7e8156389c3424bf7ddcbdeea964",
+    "alt": "The Assessment score changes page opens.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review",
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 3,
+      "Run a closed-month assessment score report with privacy withholding": 1
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ],
+      "Run a closed-month assessment score report with privacy withholding": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-closed-month-hint-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c85bc2fd15c8eeda47a13a76c3afc9bd35fc63755f17ab15a7ed7bdbb050126d",
+    "alt": "The page asks for one or two closed Manila months.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-return-to-reviews-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c37164cfa4af4973fbcd761cb5ef84da0946ba419c270244ef1e123ec4922f3",
+    "alt": "Return to Reviews and drafts when finished.",
+    "guide_features": [
+      "Find the assessment score change report after an eligible review"
+    ],
+    "guide_steps": {
+      "Find the assessment score change report after an eligible review": 0
+    },
+    "guide_phases": {
+      "Find the assessment score change report after an eligible review": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-closed-month-filter-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e97b2b4a927efb4da2b42ebd747c2bdf5de60e8f26b66461e6a3d5b8a531952",
+    "alt": "Start month and End month match in this one-month example.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 2
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-run-report-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e3736b0d5d1ec38f62fbfdb839d6f8bb0b4b1677c4cfab21cfcb0c4c9d6b31d",
+    "alt": "Run report reads the selected filters.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 3
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-privacy-withheld-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e4cb6561668fcbb689df8f6913bf9816caaeefc8c772d82b4d3bcc72d74c917",
+    "alt": "Both instruments show Withheld for privacy in the paired score table.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-paired-score-specialty-roles-ihc-professional-aggregation-explanation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "capture_persona": "Institutional counselor with a synthetic assessment, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "351d3980fbdebf8415b58e0f39ee86e00a33918808f2ef3944e9d7892e60186b",
+    "alt": "The report explains how it compares follow-up and baseline scores.",
+    "guide_features": [
+      "Run a closed-month assessment score report with privacy withholding"
+    ],
+    "guide_steps": {
+      "Run a closed-month assessment score report with privacy withholding": 0
+    },
+    "guide_phases": {
+      "Run a closed-month assessment score report with privacy withholding": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

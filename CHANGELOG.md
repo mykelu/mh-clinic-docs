@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Assessment score report in additional roles
+
+- Added 6 guides and 27 reviewed synthetic screenshots for Counselor, Coach, and Institutional counselor. The guides show how reviewed current-care eligibility changes the report entry and how privacy withholding appears for a closed month.
+- Coverage is 1,107 of 1,771 checked paths, with 664 pending.
+
 ## 2 December 2026: Assessment score change report
 
 - Added 6 guides and 27 reviewed synthetic screenshots for Psychologist, Psychotherapist, and Psychiatrist. The guides show how reviewed current-care eligibility changes the report entry and how privacy withholding appears for a closed month.

@@ -58347,6 +58347,216 @@
         "Paired assessment scores",
         "Withheld for privacy"
       ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1105",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for Assessment score changes",
+        "Open the report"
+      ],
+      "steps": [
+        "Open Reviews and drafts as the assigned professional.",
+        "After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes.",
+        "Open Assessment score changes. Check the closed Manila month instruction before choosing a period."
+      ],
+      "result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "Choose one or two closed Manila months."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1106",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Assessment score changes",
+        "Choose a brand and closed Manila month",
+        "Run the report and read the privacy status"
+      ],
+      "steps": [
+        "Open Assessment score changes in Reviews and drafts.",
+        "Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example.",
+        "Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores."
+      ],
+      "result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "ui_labels": [
+        "Assessment score changes",
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Paired assessment scores",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1107",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for Assessment score changes",
+        "Open the report"
+      ],
+      "steps": [
+        "Open Reviews and drafts as the assigned professional.",
+        "After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes.",
+        "Open Assessment score changes. Check the closed Manila month instruction before choosing a period."
+      ],
+      "result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "Choose one or two closed Manila months."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1108",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Assessment score changes",
+        "Choose a brand and closed Manila month",
+        "Run the report and read the privacy status"
+      ],
+      "steps": [
+        "Open Assessment score changes in Reviews and drafts.",
+        "Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example.",
+        "Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores."
+      ],
+      "result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "ui_labels": [
+        "Assessment score changes",
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Paired assessment scores",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1109",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Find the assessment score change report after an eligible review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check for Assessment score changes",
+        "Open the report"
+      ],
+      "steps": [
+        "Open Reviews and drafts as the assigned professional.",
+        "After an eligible assessment assignment is reviewed, return to Reviews and drafts and look for Assessment score changes.",
+        "Open Assessment score changes. Check the closed Manila month instruction before choosing a period."
+      ],
+      "result": "The report entry was absent before the reviewed assignment. It appeared after the eligible review. The report page opened without running a query.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an assigned synthetic client in your current care. This QA walkthrough follows access before and after a reviewed GAD-7 assignment.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Assessment score changes",
+        "Choose one or two closed Manila months."
+      ]
+    },
+    {
+      "revised": "2 December 2026",
+      "key": "professional-paired-score-1110",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Run a closed-month assessment score report with privacy withholding",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Assessment score changes",
+        "Choose a brand and closed Manila month",
+        "Run the report and read the privacy status"
+      ],
+      "steps": [
+        "Open Assessment score changes in Reviews and drafts.",
+        "Select the eligible Brand. Enter the same closed Manila month as Start month and End month for this example.",
+        "Select Run report. Read the PHQ-9 and GAD-7 rows in Paired assessment scores."
+      ],
+      "result": "Both rows showed Withheld for privacy in this synthetic result. Paired clients and mean change were withheld. The report showed no individual client names.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start from Assessment score changes after eligibility for an assigned, reviewed synthetic assessment is established.",
+      "ui_labels": [
+        "Assessment score changes",
+        "Brand",
+        "Start month",
+        "End month",
+        "Run report",
+        "Paired assessment scores",
+        "Withheld for privacy"
+      ]
     }
   ],
   "revised": "2 December 2026"
