@@ -1041,6 +1041,10 @@ No. In the [original fictional draft examples](personas/40-company-administrator
 
 In the [checked original practice example](personas/41-company-administrator-assessment-rights.md), re-entering the same brand/code after a rights record creates a separate inactive v2 with no scoring or reviews. The original v1 and its rights record stay unchanged. The rights entry does not perform the professional clinical, scoring or safety reviews or establish permission to reuse a real instrument.
 
+## Why does my assessment workspace show no drafts or recording controls?
+
+The checked [Counselor and Coach examples](personas/46-counselor-coach-assessment-workspaces.md) show empty draft, progress and assigned-response sections for two separate accounts with only their own verified qualification. A prepared original draft remains stored, so the empty text does not prove global absence; additional qualifications, assignments and account scope can change availability.
+
 ## Does recording an assessment draft review release a patient result?
 
 The checked Psychiatrist, Psychologist, Psychotherapist and [Psychometrician practice tasks](personas/45-psychometrician-assessment-reviews.md) retain separate exact-version draft reviews while their practice forms stay inactive, without client answers or scores. Patient-result review/release/revocation and administrator rights/activation remain separate workflows.

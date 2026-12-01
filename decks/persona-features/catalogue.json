@@ -47979,6 +47979,82 @@
         "JSON"
       ],
       "glossary_url": "https://github.com/mykelu/mh-clinic-docs/blob/docs/persona-feature-visual-decks-20261129/GLOSSARY.md"
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "assessment-empty-workspaces-counselor",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/46-counselor-coach-assessment-workspaces.md",
+      "scope": "your checked same-brand professional account with only its verified Counselor qualification and no assigned assessment responses",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check an empty assessment review workspace",
+      "area": "Professional work: empty assessment workspace and absent recording controls",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your assigned review workspace",
+        "Read the draft-review empty state",
+        "Distinguish progress and assigned-response empty states"
+      ],
+      "steps": [
+        "Use your existing assigned Counselor account and complete its required sign-in checks. Open /professional/assessments and find Reviews and drafts.",
+        "Under Draft assessment reviews read No draft assessment versions need your review. The checked section has no draft cards or recording forms; no Record approval action is demonstrated.",
+        "Read Comparable assessment progress and its No approved scoring results are available for your assigned clients message. Check Submitted client responses, then reload and read No assessment responses are waiting for your review."
+      ],
+      "result": "After reload the three empty sections match fresh reads for the checked account. No assessment review, client score, result release or other business change is recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional account has one same-brand professional grant and only a verified Counselor qualification. Account, grant, qualification, brand and an independently authored original nonclinical practice v1 draft are operator setup. That original remains stored but is not returned to this account; no assigned client responses exist. Empty text alone is not an authorization error or proof that no drafts exist. Additional qualifications, assignments and other accounts can change availability. No forced request, rejected submission or successful recording is demonstrated.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "No draft assessment versions need your review.",
+        "Comparable assessment progress",
+        "No approved scoring results are available for your assigned clients.",
+        "Submitted client responses",
+        "No assessment responses are waiting for your review."
+      ],
+      "glossary_terms": []
+    },
+    {
+      "revised": "1 December 2026",
+      "key": "assessment-empty-workspaces-coach",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/46-counselor-coach-assessment-workspaces.md",
+      "scope": "your checked same-brand professional account with only its verified Coach qualification and no assigned assessment responses",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check an empty assessment review workspace",
+      "area": "Professional work: empty assessment workspace and absent recording controls",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your assigned review workspace",
+        "Read the draft-review empty state",
+        "Distinguish progress and assigned-response empty states"
+      ],
+      "steps": [
+        "Use your existing assigned Coach account and complete its required sign-in checks. Open /professional/assessments and find Reviews and drafts.",
+        "Under Draft assessment reviews read No draft assessment versions need your review. The checked section has no draft cards or recording forms; no Record approval action is demonstrated.",
+        "Read Comparable assessment progress and its No approved scoring results are available for your assigned clients message. Check Submitted client responses, then reload and read No assessment responses are waiting for your review."
+      ],
+      "result": "After reload the three empty sections match fresh reads for the checked account. No assessment review, client score, result release or other business change is recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The fictional account has one same-brand professional grant and only a verified Coach qualification. Account, grant, qualification, brand and an independently authored original nonclinical practice v1 draft are operator setup. That original remains stored but is not returned to this account; no assigned client responses exist. Empty text alone is not an authorization error or proof that no drafts exist. Additional qualifications, assignments and other accounts can change availability. No forced request, rejected submission or successful recording is demonstrated.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "Draft assessment reviews",
+        "No draft assessment versions need your review.",
+        "Comparable assessment progress",
+        "No approved scoring results are available for your assigned clients.",
+        "Submitted client responses",
+        "No assessment responses are waiting for your review."
+      ],
+      "glossary_terms": []
     }
   ],
   "revised": "1 December 2026"

@@ -6,6 +6,19 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Counselor and Coach empty assessment workspaces
+
+- Added two separate persona tasks and sixteen reviewed native captures for empty draft, comparable-progress and submitted-response sections, absent draft recording controls and matching full reload.
+- Each exact account has one active same-brand professional grant and only its own fictional verified Counselor or Coach qualification. Accounts, grants, qualifications, brand and one independently authored original nonclinical scored v1 are operator setup. The original remains stored and unchanged but is not returned to either account. No assigned responses exist.
+- Fresh exact-account payloads and native empty messages agree before and after reload. Empty text does not establish global absence, a zero score, a clinical finding or an authorization error. Additional qualifications, assignments and other account scopes can change availability.
+- No assessment or clinical submission, forced request, rejection, review record or result release occurs. All checked business/clinical/staff/identity/template/resource/policy snapshots stay unchanged; normal signed-in activity is classified separately. No authentication-database immutability claim is made.
+- Four exact source candidates map to these two checked tasks. The generic Record approval label does not prove control availability; its absence is documented without claiming a completed recording. The revised 1,664-path plan has 891 checked decks, 3,802 reviewed captures and 773 pending Clinic candidates; consolidations preserve 428 source entries across 327 checked tasks. Other personas and patient-result workflows remain separate.
+- All 891 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 889 retain content. Two complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 12 LibreOffice slide previews and the mobile gallery are reviewed individually. All eight distinct native pixel groups are reviewed, with hashes/privacy sidecars checked for all sixteen originals and independent native evidence for each account. The 3,802-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Known shared-format limits remain: small secondary prerequisites, soft enlarged close-ups, tight long headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Full-size originals remain available. No central renderer correction is claimed.
+- Added Persona Guide 46, the preceding-guide link, README/index/register/FAQ and wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors are updated in commit `cf667ed545b63e2b024abf513de3b657b25c0621`.
+
 ## 1 December 2026: Psychometrician original assessment draft reviews
 
 - Added nine tasks and 60 reviewed native captures for exact original version/items/scoring, missing scoring, unsent reload, mismatched confirmation, whitespace references and separate clinical/scoring/two safety choices.

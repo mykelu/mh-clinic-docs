@@ -6782,6 +6782,56 @@
         "variant": "action"
       },
       "reason": "The exact Psychotherapist source candidate maps to this checked original draft-review task. The inventory extractor removes the dynamic type expression from Record {type} approval; its generic Record approval candidate is represented by the clinical-use task, with scoring and both safety outcomes documented as separate checked tasks. The broad Reviews and drafts entry maps only to draft inspection, not to patient-response review, progress, result release or revocation. One same-brand professional grant, a fictional verified Psychotherapist qualification, a distinct author and three original nonclinical practice v1 drafts are operator prerequisites. Six native attempts include confirmation and whitespace rejections plus four retained records: clinical, scoring, safety false and safety true on a separate draft. Stored actor/brand/version/type/evidence/choice and fresh current-account reads match after reload. Only the separate safety draft risk flag changes; all three stay inactive/unpublished/unretired without rights records. Private approver lines are checked without being pictured; notices are immediate feedback. No full command ledger, separate dialog, submission-response inspection, real clinical validity, real instrument rights, risk response workflow, patient result release or activation is claimed. Other staff/identity/template/clinical/financial/policy/resource and client-assessment snapshots remain unchanged; normal session activity is classified separately. Other personas and the patient-result revocation candidate remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b21908425ecbe64f493d",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        },
+        {
+          "plan_key": "75c3c3cca66c1d3d3460",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact Counselor workspace entry and generic Record approval inventory candidate are represented by this checked empty-workspace task, explicitly documenting absent draft recording controls rather than a completed approval. A separate native account has one same-brand professional grant and only its verified Counselor qualification. One independently authored original nonclinical scored v1 draft is prepared in that brand and remains stored unchanged, but the current-account draft payload is empty. Assigned client responses and comparable progress are also empty. Native messages, absent draft articles/forms/controls, fresh exact-account payloads and full reload agree. No assessment or clinical submission, forced request, server rejection, review record, client score or result release is demonstrated. All business/clinical/staff/template snapshots remain unchanged; normal session activity is classified separately. Empty text does not establish global absence or an authorization error. Additional qualifications and other accounts can change availability. Other roles and patient-result revocation remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "327d6db051e57ef41da5",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        },
+        {
+          "plan_key": "337a47ad54ac59cc8b32",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact Coach workspace entry and generic Record approval inventory candidate are represented by this checked empty-workspace task, explicitly documenting absent draft recording controls rather than a completed approval. A separate native account has one same-brand professional grant and only its verified Coach qualification. One independently authored original nonclinical scored v1 draft is prepared in that brand and remains stored unchanged, but the current-account draft payload is empty. Assigned client responses and comparable progress are also empty. Native messages, absent draft articles/forms/controls, fresh exact-account payloads and full reload agree. No assessment or clinical submission, forced request, server rejection, review record, client score or result release is demonstrated. All business/clinical/staff/template snapshots remain unchanged; normal session activity is classified separately. Empty text does not establish global absence or an authorization error. Additional qualifications and other accounts can change availability. Other roles and patient-result revocation remain separate."
     }
   ]
 }

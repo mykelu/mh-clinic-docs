@@ -72,6 +72,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-PER-43` | Psychologist Assessment Draft Reviews | [`personas/43-psychologist-assessment-reviews.md`](personas/43-psychologist-assessment-reviews.md) | How-to guide | 2026-12-01 |
 | `MHD-PER-44` | Psychotherapist Assessment Draft Reviews | [`personas/44-psychotherapist-assessment-reviews.md`](personas/44-psychotherapist-assessment-reviews.md) | How-to guide | 2026-12-01 |
 | `MHD-PER-45` | Psychometrician Assessment Draft Reviews | [`personas/45-psychometrician-assessment-reviews.md`](personas/45-psychometrician-assessment-reviews.md) | How-to guide | 2026-12-01 |
+| `MHD-PER-46` | Counselor and Coach Assessment Workspace Checks | [`personas/46-counselor-coach-assessment-workspaces.md`](personas/46-counselor-coach-assessment-workspaces.md) | How-to guide | 2026-12-01 |
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
 | `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-12-01 |
 | `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-12-01 |
@@ -979,6 +980,8 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-890` | Record scoring review for an original practice definition — Psychometrician | [`decks/persona-features/0890-psychometrician-record-scoring-review-for-an-original-practice-definition.md`](decks/persona-features/0890-psychometrician-record-scoring-review-for-an-original-practice-definition.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-891` | Record a not-risk-bearing classification for an original practice draft — Psychometrician | [`decks/persona-features/0891-psychometrician-record-a-not-risk-bearing-classification-for-an-original-practice-draft.md`](decks/persona-features/0891-psychometrician-record-a-not-risk-bearing-classification-for-an-original-practice-draft.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-892` | Record a risk-bearing flag on a separate original practice draft — Psychometrician | [`decks/persona-features/0892-psychometrician-record-a-risk-bearing-flag-on-a-separate-original-practice-draft.md`](decks/persona-features/0892-psychometrician-record-a-risk-bearing-flag-on-a-separate-original-practice-draft.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-893` | Check an empty assessment review workspace — Counselor | [`decks/persona-features/0893-counselor-check-an-empty-assessment-review-workspace.md`](decks/persona-features/0893-counselor-check-an-empty-assessment-review-workspace.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-894` | Check an empty assessment review workspace — Coach | [`decks/persona-features/0894-coach-check-an-empty-assessment-review-workspace.md`](decks/persona-features/0894-coach-check-an-empty-assessment-review-workspace.md) | Explanation | 2026-12-01 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
 | `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-01 |

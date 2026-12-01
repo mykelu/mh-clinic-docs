@@ -169,6 +169,8 @@ Other templates, staff/identities, resources/policies, clinical/financial and cl
 
 These nine Psychometrician tasks are newly identified persona/workflow combinations; no raw inventory assessment candidate is consolidated. Other personas, patient-response observations, comparable progress, patient-result release/revocation, eligibility/authorization boundaries, conflicts, repeat submissions, service errors, rights, activation and retirement remain separate tasks.
 
+The separate [Counselor and Coach workspace checks](46-counselor-coach-assessment-workspaces.md) document empty sections and absent recording controls for two other exact accounts. An eligible account’s visible forms do not establish another account’s availability.
+
 ## 12. Short task guides
 
 - [Inspect an exact original assessment draft for professional review](../decks/persona-features/0884-psychometrician-inspect-an-exact-original-assessment-draft-for-professional-review.md)

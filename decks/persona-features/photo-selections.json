@@ -109903,5 +109903,407 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-entry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d6a65d9bd6ee5a39599ea035ff0428974024b9ded17e30660cc2f9314e6ff26",
+    "alt": "Reviews and drafts identifies the native assessment workspace for the separately checked account.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "507c50dff6434ab5d70eceb122802e31be902ea146bdcd24ef0ba42cf4bfaf1e",
+    "alt": "Draft assessment reviews identifies the original-version review section.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-draft-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1475ad6a57632a77406f3ea20c8521861ab485152acd99acc0aee09a42ccc686",
+    "alt": "No draft assessment versions need your review is the native empty-state message; it does not prove no original drafts exist elsewhere.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-draft-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "The native draft-review section displays guidance and its empty state, without draft cards, forms or recording controls.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-progress-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f48bf6cd00031b5af4e10271e501df6484c86dd3e6cab03fcc3d3b9914196cff",
+    "alt": "Comparable assessment progress is a separate section from original draft reviews.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-progress-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eab1bed7d9329dc0a76478af84efab1e45062c566b6fa714a154e4c2e99fbcb2",
+    "alt": "No approved scoring results are available for your assigned clients is the native progress empty state, not a zero score or a clinical finding.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-response-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3989059e72d9e21a649f5898862e36720ab8e0eaa0848017da81f505b74ec106",
+    "alt": "Submitted client responses identifies the separate assigned-response section.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-counselor-response-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "counselor",
+    "shared": false,
+    "capture_persona": "Counselor reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3fdf74394820f546960fd5acc19a444c1263a6c316ab8af25a9f8d211c970017",
+    "alt": "After reload No assessment responses are waiting for your review remains visible, matching fresh current-account reads without a business submission.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-entry-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3d6a65d9bd6ee5a39599ea035ff0428974024b9ded17e30660cc2f9314e6ff26",
+    "alt": "Reviews and drafts identifies the native assessment workspace for the separately checked account.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-draft-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "507c50dff6434ab5d70eceb122802e31be902ea146bdcd24ef0ba42cf4bfaf1e",
+    "alt": "Draft assessment reviews identifies the original-version review section.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-draft-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "1475ad6a57632a77406f3ea20c8521861ab485152acd99acc0aee09a42ccc686",
+    "alt": "No draft assessment versions need your review is the native empty-state message; it does not prove no original drafts exist elsewhere.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-draft-section-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "The native draft-review section displays guidance and its empty state, without draft cards, forms or recording controls.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-progress-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "f48bf6cd00031b5af4e10271e501df6484c86dd3e6cab03fcc3d3b9914196cff",
+    "alt": "Comparable assessment progress is a separate section from original draft reviews.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-progress-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "eab1bed7d9329dc0a76478af84efab1e45062c566b6fa714a154e4c2e99fbcb2",
+    "alt": "No approved scoring results are available for your assigned clients is the native progress empty state, not a zero score or a clinical finding.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-response-heading-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3989059e72d9e21a649f5898862e36720ab8e0eaa0848017da81f505b74ec106",
+    "alt": "Submitted client responses identifies the separate assigned-response section.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/assessment-empty-workspaces-coach-response-empty-2026-12-01.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "persona": "coach",
+    "shared": false,
+    "capture_persona": "Coach reviewing an empty assessment workspace, Philippine Time",
+    "phase": "detail",
+    "reviewed": true,
+    "captured": "1 December 2026",
+    "sha256": "3fdf74394820f546960fd5acc19a444c1263a6c316ab8af25a9f8d211c970017",
+    "alt": "After reload No assessment responses are waiting for your review remains visible, matching fresh current-account reads without a business submission.",
+    "guide_features": [
+      "Check an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Check an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Check an empty assessment review workspace": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
