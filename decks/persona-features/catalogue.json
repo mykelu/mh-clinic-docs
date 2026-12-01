@@ -64777,6 +64777,486 @@
         "No assigned client relationships yet.",
         "This page isn’t available"
       ]
+    },
+    {
+      "key": "professional-review-participation-1295",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1296",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1297",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1298",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1299",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1300",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1301",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1302",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1303",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1304",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1305",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Accept clinical review responsibility for an assigned follow-up",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the reviewer designation",
+        "Choose the acceptance action",
+        "Save your acceptance"
+      ],
+      "steps": [
+        "Read Active clinical reviewer designation recorded. It also says explicit acceptance is required for each episode.",
+        "In Tracking action, select Accept own clinical review responsibility.",
+        "Choose the episode, enter the reason and select Save accept own clinical review responsibility."
+      ],
+      "result": "After acceptance, the selected episode had the reviewer recorded as its clinical owner and showed Safety planning discussion.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Disclosure and follow-up workspace as the designated reviewer. Choose an episode awaiting review.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
+    },
+    {
+      "key": "professional-review-participation-1306",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/follow-up",
+      "feature": "Save a completed discussion participation record",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety planning discussion",
+        "Select a participation outcome",
+        "Save the participation record"
+      ],
+      "steps": [
+        "Expand Safety planning discussion for the accepted episode and review its participation history.",
+        "Enter the discussion time in Manila time. Choose Participated in the discussion and add language or support needs if relevant.",
+        "Select Save participation record. Read the confirmation and check the entry in Participation history."
+      ],
+      "result": "The page said Discussion recorded in the clinical history. Participation history still showed Participated in the discussion after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned episode after accepting clinical review responsibility. This walkthrough uses the completed discussion outcome.",
+      "ui_labels": [
+        "Active clinical reviewer designation recorded",
+        "Tracking action",
+        "Accept own clinical review responsibility",
+        "Save accept own clinical review responsibility",
+        "Safety planning discussion",
+        "Save participation record",
+        "Client participation",
+        "Participated in the discussion",
+        "Discussion recorded in the clinical history.",
+        "Participation history"
+      ]
     }
   ],
   "revised": "2 December 2026"

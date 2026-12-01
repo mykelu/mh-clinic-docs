@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Clinical review acceptance and participation
+
+- Added twelve guides and nine reviewed shared captures for six independently checked roles.
+- Added 24 pending task paths for further participation outcomes and missing-context recovery.
+- Coverage is 1,303 of 1,831 checked paths, with 528 pending.
+
 ## 2 December 2026: Specialty follow-up availability
 
 - Added four guides and 20 screenshots showing the verified follow-up boundary for specialty accounts.

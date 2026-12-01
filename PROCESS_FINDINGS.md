@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,291 / 1,801 checked task paths (71.7%)**, 5,817 reviewed images and 510 pending Clinic candidates. Use the [1,291-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,303 / 1,831 checked task paths (71.2%)**, 5,826 reviewed images and 528 pending Clinic candidates. Use the [1,303-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -136,6 +136,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-114](#f-114) | Sample pathway matching still shows default rules before independent approval | Observed · Solutions and Documentation | Low |
 | [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
 | [F-116](#f-116) | A confirmed specialty booking can leave disclosure and follow-up unavailable | Observed · Clinical Solutions and Design | Medium |
+| [F-117](#f-117) | Clinical review acceptance controls and discussion availability | Observed · Clinical Solutions and Design | Medium |
+| [F-118](#f-118) | Participation outcomes and missing-context recovery need separate examples | Open verification · Clinical Solutions and Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -359,7 +361,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 528 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1530,6 +1532,30 @@ Reader or process impact. A professional who sees an assigned appointment may ne
 Suggested next action. Explain which care relationship enables the general workflow and identify the intended route for specialty follow-up.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability).
+
+### F-117
+
+**Clinical review acceptance controls and discussion availability** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. In six tested accounts, Safety planning discussion was absent after reviewer designation and appeared after the reviewer accepted the episode. The Tracking action menu said Accept own clinical review responsibility and the button said Save accept own clinical review responsibility.
+
+Reader or process impact. A new reviewer may need to locate the acceptance action before discovering where participation can be recorded.
+
+Suggested next action. Link the designation notice to the acceptance action and use a direct confirmation label such as Accept clinical review responsibility.
+
+[Reviewer designation notice](assets/screenshots/short-guides/professional-client-follow-up-participation-shared-designation-2026-12-02.png) · [Acceptance button](assets/screenshots/short-guides/professional-client-follow-up-participation-shared-accept-control-2026-12-02.png) · [Discussion control after acceptance](assets/screenshots/short-guides/professional-client-follow-up-participation-shared-discussion-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation).
+
+### F-118
+
+**Participation outcomes and missing-context recovery need separate examples** · Open verification · Clinical Solutions and Documentation. Suggested priority Medium.
+
+Observed. The completed-discussion outcome saved and persisted for six roles. The editor defines separate partial, declined and client-unavailable outcomes. Its requirements make Barriers or context mandatory for these additional outcomes.
+
+Reader or process impact. The completed example gives no evidence of the different prerequisites or recovery for the additional choices.
+
+Suggested next action. Capture each outcome, the missing-context message and the saved history after correction for the checked roles.
+
+[Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -29693,6 +29693,282 @@
     "exported": true
   },
   {
+    "plan_key": "b4cf0ff8eee05872b7aa",
+    "id": "MHD-DCK-1295",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1295-psychologist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "49ec7cf5688e30ee8454",
+    "id": "MHD-DCK-1296",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1296-psychologist-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "259f14314705f6bab31d",
+    "id": "MHD-DCK-1297",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1297-psychotherapist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bcf78ecf3903af1fd1e8",
+    "id": "MHD-DCK-1298",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1298-psychotherapist-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c076360e108db965d543",
+    "id": "MHD-DCK-1299",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1299-psychiatrist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "562d6233f1848c12cd65",
+    "id": "MHD-DCK-1300",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1300-psychiatrist-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7639d7f7e33983373f20",
+    "id": "MHD-DCK-1301",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1301-counselor-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "45920f0ac664ac244bec",
+    "id": "MHD-DCK-1302",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1302-counselor-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e89ffbcaad5349d2ef62",
+    "id": "MHD-DCK-1303",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1303-coach-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cb963c7eccbef4d70e35",
+    "id": "MHD-DCK-1304",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1304-coach-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c86301e5aabeff7028a7",
+    "id": "MHD-DCK-1305",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept clinical review responsibility for an assigned follow-up",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1305-ihc-professional-accept-clinical-review-responsibility-for-an-assigned-follow-up.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c20c06e37d4bd20a4dd7",
+    "id": "MHD-DCK-1306",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a completed discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1306-ihc-professional-save-a-completed-discussion-participation-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -35759,114 +36035,6 @@
     "exported": false
   },
   {
-    "plan_key": "a83b03a53f1a1390067b",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "dea31bccbb779872eefd",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e636b54aae04531ee407",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0f8ebf22014408fbd00c",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "ed4a9e1061313aac1d66",
     "id": null,
     "persona": "neurologist",
@@ -40808,33 +40976,6 @@
     "exported": false
   },
   {
-    "plan_key": "b2a8a920460d0c7d9445",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "224714a468030f181ce1",
     "id": null,
     "persona": "psychotherapist",
@@ -41527,33 +41668,6 @@
     "area": "Professional and clinical work",
     "feature": "Sign and issue link — Certificate verification",
     "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "56d29ef7aa94ec5255db",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Disclosure and follow-up",
-    "route": "/professional/clients/[clientId]/follow-up",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -43037,6 +43151,654 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "8d7782871bc6b146a86f",
+    "id": null,
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "c1c294ca671b9313351d",
+    "id": null,
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "3aab8ecfda81f0905072",
+    "id": null,
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "4c9bf437700987d1821a",
+    "id": null,
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "9a8b28d19cdb62a0fe52",
+    "id": null,
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "6a2aa6f708611814e6bc",
+    "id": null,
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "a7f850dc6f76109694f2",
+    "id": null,
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "5f8412f457c1ca0e3d18",
+    "id": null,
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "3f834f61b3e741d05030",
+    "id": null,
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "b95029e08b0f1c476c98",
+    "id": null,
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "5ea8e6716b69c9464b15",
+    "id": null,
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "a62c801216cc075570f0",
+    "id": null,
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "ab7b6adafed628bafcc2",
+    "id": null,
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "581afa88eb5cfc51c91b",
+    "id": null,
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "cc8c1ea1ef2933e22988",
+    "id": null,
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "7f4ba0cdc7d76937d8ec",
+    "id": null,
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "a45c545ae3e28e0108cf",
+    "id": null,
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "61a1dcc316c0f9d96d32",
+    "id": null,
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "abe7cf622cb43a78fee1",
+    "id": null,
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "028dce855b35e665e7c8",
+    "id": null,
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "0aa4750fb84f640b024a",
+    "id": null,
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a partial discussion participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "dd712b998616333444eb",
+    "id": null,
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save a declined participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "f8c2607010b904940f59",
+    "id": null,
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record that the client was unavailable for the discussion",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
+    ],
+    "photo_count": 0,
+    "file": null,
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": false
+  },
+  {
+    "plan_key": "d726e53a08121f90b059",
+    "id": null,
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Correct missing context before saving a participation record",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "variant": "action",
+    "content_review": "pending",
+    "screenshot_status": "capture-pending",
+    "missing_phases": [
+      "entry",
+      "form",
+      "result"
     ],
     "photo_count": 0,
     "file": null,

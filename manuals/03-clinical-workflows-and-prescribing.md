@@ -142,6 +142,15 @@ Four specialty accounts had a confirmed synthetic appointment. The general follo
 
 [Confirmed schedule row](../assets/screenshots/short-guides/professional-client-follow-up-specialties-schedule-acupuncturist-confirmed-schedule-2026-12-02.png) · [Assigned clients result](../assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-directory-empty-2026-12-02.png) · [Unavailable follow-up result](../assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-unavailable-2026-12-02.png).
 
+### Checked clinical review acceptance and participation
+
+Six professional roles were checked independently in synthetic sessions. The designated reviewer accepted responsibility for the selected episode, then saved a completed discussion record. The screenshots show matching controls across the six checked roles.
+
+- Accept clinical review responsibility · [Psychologist](../decks/persona-features/1295-psychologist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md) · [Psychotherapist](../decks/persona-features/1297-psychotherapist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md) · [Psychiatrist](../decks/persona-features/1299-psychiatrist-accept-clinical-review-responsibility-for-an-assigned-follow-up.md) · [Counselor](../decks/persona-features/1301-counselor-accept-clinical-review-responsibility-for-an-assigned-follow-up.md) · [Coach](../decks/persona-features/1303-coach-accept-clinical-review-responsibility-for-an-assigned-follow-up.md) · [Institutional counselor](../decks/persona-features/1305-ihc-professional-accept-clinical-review-responsibility-for-an-assigned-follow-up.md).
+- Save completed participation · [Psychologist](../decks/persona-features/1296-psychologist-save-a-completed-discussion-participation-record.md) · [Psychotherapist](../decks/persona-features/1298-psychotherapist-save-a-completed-discussion-participation-record.md) · [Psychiatrist](../decks/persona-features/1300-psychiatrist-save-a-completed-discussion-participation-record.md) · [Counselor](../decks/persona-features/1302-counselor-save-a-completed-discussion-participation-record.md) · [Coach](../decks/persona-features/1304-coach-save-a-completed-discussion-participation-record.md) · [Institutional counselor](../decks/persona-features/1306-ihc-professional-save-a-completed-discussion-participation-record.md).
+
+The partial, declined and unavailable outcomes and the context-field recovery path remain pending for these six roles.
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

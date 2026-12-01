@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 510 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 528 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1161,6 +1161,26 @@
       "impact": "A professional who sees an assigned appointment may need guidance on where to record follow-up within their role.",
       "suggested_next_action": "Explain which care relationship enables the general workflow and identify the intended route for specialty follow-up.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-disclosure-and-follow-up-availability"
+    },
+    {
+      "id": "F-117",
+      "category": "Clinical review acceptance controls and discussion availability",
+      "status": "Observed · Clinical Solutions and Design",
+      "priority": "Medium",
+      "observed": "In six tested accounts, Safety planning discussion was absent after reviewer designation and appeared after the reviewer accepted the episode. The Tracking action menu said Accept own clinical review responsibility and the button said Save accept own clinical review responsibility.",
+      "impact": "A new reviewer may need to locate the acceptance action before discovering where participation can be recorded.",
+      "suggested_next_action": "Link the designation notice to the acceptance action and use a direct confirmation label such as Accept clinical review responsibility.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation"
+    },
+    {
+      "id": "F-118",
+      "category": "Participation outcomes and missing-context recovery need separate examples",
+      "status": "Open verification · Clinical Solutions and Documentation",
+      "priority": "Medium",
+      "observed": "The completed-discussion outcome saved and persisted for six roles. The editor defines separate partial, declined and client-unavailable outcomes. Its requirements make Barriers or context mandatory for these additional outcomes.",
+      "impact": "The completed example gives no evidence of the different prerequisites or recovery for the additional choices.",
+      "suggested_next_action": "Capture each outcome, the missing-context message and the saved history after correction for the checked roles.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-clinical-review-acceptance-and-participation"
     }
   ]
 }

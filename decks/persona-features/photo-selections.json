@@ -168656,5 +168656,236 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-designation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e45adff729157aa95679312771f3d2138dc24518cbd0bfb7787eee7d3362985b",
+    "alt": "Active clinical reviewer designation recorded. Explicit acceptance is still required for each episode.",
+    "guide_features": [
+      "Accept clinical review responsibility for an assigned follow-up"
+    ],
+    "guide_steps": {
+      "Accept clinical review responsibility for an assigned follow-up": 1
+    },
+    "guide_phases": {
+      "Accept clinical review responsibility for an assigned follow-up": [
+        "entry",
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-accept-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "951dd3c95aa99684bcbc2923376fad2e1532d2953116db99f7f0fb42e77a81b3",
+    "alt": "Accept own clinical review responsibility",
+    "guide_features": [
+      "Accept clinical review responsibility for an assigned follow-up"
+    ],
+    "guide_steps": {
+      "Accept clinical review responsibility for an assigned follow-up": 2
+    },
+    "guide_phases": {
+      "Accept clinical review responsibility for an assigned follow-up": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-accept-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d35cda65cc7ddadc29a8dbf8df6c75e699790a054a631fc3db2e37b1fa1d1cf3",
+    "alt": "Save accept own clinical review responsibility",
+    "guide_features": [
+      "Accept clinical review responsibility for an assigned follow-up"
+    ],
+    "guide_steps": {
+      "Accept clinical review responsibility for an assigned follow-up": 3
+    },
+    "guide_phases": {
+      "Accept clinical review responsibility for an assigned follow-up": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-discussion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "04ceb58a79bcc19145d584ca7dfee7190ef9de3711011bd95d96908bc561b890",
+    "alt": "Safety planning discussion",
+    "guide_features": [
+      "Accept clinical review responsibility for an assigned follow-up",
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Accept clinical review responsibility for an assigned follow-up": 0,
+      "Save a completed discussion participation record": 1
+    },
+    "guide_phases": {
+      "Accept clinical review responsibility for an assigned follow-up": [
+        "result"
+      ],
+      "Save a completed discussion participation record": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-empty-discussion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a47cbee6c1f29c1d6214b0c10d8ee8327517be4d422a9089602fc3f33be99c8b",
+    "alt": "No discussions recorded.",
+    "guide_features": [
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a completed discussion participation record": 0
+    },
+    "guide_phases": {
+      "Save a completed discussion participation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-participated-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "46db9fe2935597a6253112f0d867d3b1eee0dd1d7e396cad43668f02bf75edb3",
+    "alt": "Participated in the discussion",
+    "guide_features": [
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a completed discussion participation record": 2
+    },
+    "guide_phases": {
+      "Save a completed discussion participation record": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-save-participation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a5f4d503ff73f3ca9f15129c1ff8ad0180ab2ad90846d0584d872f2ebbec8f8f",
+    "alt": "Save participation record",
+    "guide_features": [
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a completed discussion participation record": 3
+    },
+    "guide_phases": {
+      "Save a completed discussion participation record": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-participation-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4851522dba322cb4f6632623103a9268371b41df649f0914df6993a9017c964f",
+    "alt": "Discussion recorded in the clinical history.",
+    "guide_features": [
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a completed discussion participation record": 0
+    },
+    "guide_phases": {
+      "Save a completed discussion participation record": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-shared-reloaded-discussion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "579953238ac45be372907d8a5d6d00f86631c4d53dc655d886bb749ae48b69f6",
+    "alt": "Participated in the discussion",
+    "guide_features": [
+      "Save a completed discussion participation record"
+    ],
+    "guide_steps": {
+      "Save a completed discussion participation record": 0
+    },
+    "guide_phases": {
+      "Save a completed discussion participation record": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
