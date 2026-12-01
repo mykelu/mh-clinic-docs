@@ -6649,6 +6649,25 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator candidate maps to this checked original inactive draft task. The actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification; account/grant/empty training brand are operator fixtures. Original nonclinical practice content has one numeric-option item, never a real measure or client answers. Unsent reload and malformed JSON syntax create no assessment POST. Three direct native POSTs create, revise the same unreviewed v1 and save matching draft scoring; submitted fields match the independent stored version, fresh exact-actor workspace and full reload. No full stored-command ledger or separate confirmation is claimed. Draft scoring retains status draft/null approval reference; all four review types remain pending, proposed risk classification remains unconfirmed and activation/retirement controls are absent. Other templates, staff, identities, clinical/financial/resource/policy, approvals and client-assessment assignment/submission snapshots remain unchanged. Source-pack loading, rights/professional reviews, reviewed-version cloning, activation/retirement and other validation/eligibility/error paths remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f3d625cd182362219571",
+          "route": "/admin/assessments",
+          "feature": "Record rights approval — Assessment versions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/assessments",
+        "feature": "Record source-rights review for an original fictional draft",
+        "variant": "action"
+      },
+      "reason": "The Company administrator Record rights approval source candidate maps to the checked original fictional rights record task. Actor has one company-wide grant, native password/authenticator verification and no clinical qualification. Account/grant/brand/original scored v1 are operator fixtures, not native creation tasks. Five native attempts include wrong confirmation400, whitespace-reference400, accepted rights200, reviewed scoring change403 and new same-brand/code draft201. Two accepted submissions create one exact-version rights record and a distinct unreviewed v2. Sent fields match independent stored rows, fresh current-account workspace and full reload. The original v1 all-fields/scoring and rights record remain unchanged; the v2 starts without scoring or reviews. Raw native approver text is checked without picturing identifiers; Saved notice is immediate feedback, not expanded record proof. All clinical/scoring/safety reviews remain pending and both versions stay inactive/unpublished/unretired. No full command ledger, separate dialog confirmation, clinical readiness, real instrument rights, professional review, activation or retirement is claimed. Other templates/staff/identities/resources/policies/clinical/financial and client-assessment snapshots stay unchanged; normal session activity is classified separately. Six additional bounded tasks preserve distinct read, unsent, validation, scoring-lock and version-split paths; existing mapped read/save/scoring candidates are not remapped."
     }
   ]
 }

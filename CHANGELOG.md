@@ -6,6 +6,20 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Company administrator original assessment rights
+
+- Added seven tasks and 61 reviewed native captures for exact-version source-rights fields, unsent reload, mismatched confirmation, whitespace-only references, rights recording, reviewed scoring protection and a separate post-review draft.
+- The exact actor has one company-wide administrator grant, native password/authenticator verification and no clinical qualification. Account/grant/brand/original scored v1 are operator setup. All content is original nonclinical practice; no real instrument rights or clinical validity is established.
+- Five native attempts have three rejections and two accepted submissions. Invalid confirmation and whitespace reference create no record. One rights entry matches exact stored actor/company/brand/version/reference, fresh current-account workspace and reload. Its private approver text is checked without being pictured; Saved. is immediate feedback, not expanded record proof.
+- A valid scoring-definition change is rejected after rights recording while the same administrator scope remains valid. Reload retains original scoring definition 1. Re-entering the same brand/code creates a distinct unreviewed v2 with no scoring; every original v1 field and rights record remain unchanged. Both versions stay inactive/unpublished/unretired, with professional reviews pending and no activation/retirement controls in the checked cards.
+- Other templates, staff/identities, resources/policies, clinical/financial and client-assessment snapshots stay unchanged; normal session activity is classified separately. Empty scoring placeholder text is not a saved definition. Real licensing, professional review, activation/retirement, other eligibility/error boundaries and version histories require separate examples.
+- One raw rights candidate maps to the checked recording task. The expanded 1,636-path plan has 853 checked decks, 3,546 reviewed captures and 783 pending Clinic candidates; consolidations preserve 418 source entries across 319 checked tasks. Existing read/save/scoring mappings are not reused, and these examples do not establish exhaustive assessment coverage.
+- All 853 decks pass Markdown, HTML presence, six-page PDF text and editable-PowerPoint relationship checks. The previous 846 retain content. Seven complete HTML/PDF flows pass browser checks without broken images, copy overflow or footer overlap. All 42 LibreOffice slide previews have visual review: 35 exactly match reviewed pixels and seven corrected slots are reviewed individually. All 33 distinct native pixel groups, hashes/privacy sidecars for all 61 originals and the mobile gallery are reviewed. The 3,546-image gallery passes target, search/filter, keyboard and mobile checks. Machine checks run on the QA platform; Microsoft PowerPoint itself is not exercised.
+- Corrected-entry guides end in explicitly unsent fields; typing confirmation alone does not save a record. Known shared-format limits remain: small secondary prerequisites/editor text, soft enlarged controls, tight headings, awkward summary grammar/acronym casing and a reused heading illustration on summary slides. Narrow editor portions have explicit limits, with full original practice JSON in Persona Guide 41. No central renderer correction is claimed.
+- Added Persona Guide 41, linked the draft guide and updated README/index/FAQ/register/wiki entry points. The whole-repository Elephant-Goldfish review remains after coverage completion.
+
+- Wiki front doors are updated in commit `1a84bf36e7d85684488d540d6f092cd4939a876f`.
+
 ## 1 December 2026: Company administrator original assessment drafts
 
 - Added eight tasks and 54 reviewed native captures for original inactive draft setup, unsent reload, item/scoring JSON syntax, native creation, unreviewed revision, draft scoring and the pending-review gate.

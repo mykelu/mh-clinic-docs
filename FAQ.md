@@ -1037,6 +1037,10 @@ No. In the [checked read-audit examples](personas/39-company-administrator-read-
 
 No. In the [original fictional draft examples](personas/40-company-administrator-assessment-drafts.md), three saves retain one inactive v1 Draft with rights, clinical, scoring and safety reviews still pending. The proposed risk classification is not a final professional safety decision; real instruments, rights/professional review, activation and retirement are separate tasks.
 
+## Does a rights record carry over when I revise an assessment?
+
+In the [checked original practice example](personas/41-company-administrator-assessment-rights.md), re-entering the same brand/code after a rights record creates a separate inactive v2 with no scoring or reviews. The original v1 and its rights record stay unchanged. The rights entry does not perform the professional clinical, scoring or safety reviews or establish permission to reuse a real instrument.
+
 ---
 
 ← Previous: [Getting Started](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Glossary](GLOSSARY.md) →

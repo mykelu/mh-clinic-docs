@@ -173,6 +173,8 @@ The source requires separate rights, clinical, scoring and safety records for an
 
 Three raw Company administrator candidates map to read, Save draft and Save scoring definition. Five additional tasks cover unsent reload, the two syntax errors, an unreviewed revision and the retained review gate. Other source candidates remain pending. The whole-repository official Elephant-Goldfish review remains after coverage completion.
 
+The separate [Company Administrator Assessment Rights](41-company-administrator-assessment-rights.md) guide checks an original-form rights record, the reviewed-scoring restriction and creation of a separate unreviewed v2. Its prepared practice definition is a separate synthetic example.
+
 ## 11. Short task guides
 
 - [Review assessment setup and the exact-version activation gate](../decks/persona-features/0842-company-administrator-review-assessment-setup-and-the-exact-version-activation-gate.md)

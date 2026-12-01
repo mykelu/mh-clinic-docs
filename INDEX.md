@@ -65,6 +65,9 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 
+### Company Administrator Assessment Rights Route
+- `/admin/assessments` — Original-form rights records, validation, reviewed scoring protection and retained v1/new unreviewed v2 ([Company Administrator Assessment Rights](personas/41-company-administrator-assessment-rights.md)). Native rights text with a private approver identifier is checked without being pictured; real instrument rights and professional review remain separate.
+
 ### Company Administrator Assessment Drafts Route
 - `/admin/assessments` — Original inactive drafts, unsent reload, item/scoring syntax checks, unreviewed revision, saved draft scoring and the exact-version pending-review gate ([Company Administrator Assessment Drafts](personas/40-company-administrator-assessment-drafts.md)). Real instrument licensing, professional review and activation remain separate.
 
