@@ -47,6 +47,12 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-027](#f-027) | Different actions after voiding a workplan record | Observed · Solutions decision requested | Medium |
 | [F-028](#f-028) | Report period and Manila submission year | Observed · Design/documentation | Medium |
 | [F-029](#f-029) | Fixed report slot during correction | Observed · Solutions decision requested | Medium |
+| [F-030](#f-030) | Configured contact email omitted from brand preview | Observed · Solutions decision requested | Medium |
+| [F-031](#f-031) | Accessible theme sample during an invalid color edit | Observed · Design decision requested | Medium |
+| [F-032](#f-032) | Existing location locked to its brand | Observed · Solutions decision requested | Medium |
+| [F-033](#f-033) | Existing room locked to its physical location | Observed · Solutions decision requested | Medium |
+| [F-034](#f-034) | Restored submission card still says Correction | Observed · Solutions decision requested | Medium |
+| [F-035](#f-035) | Workplan register entry controls pictured without surrounding context | Open capture follow-up · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -397,6 +403,78 @@ Reader or process impact. An operator who selected the wrong period may expect t
 Suggested next action. Explain the locked slot in the correction form and verify a supported recovery for an incorrect period, including whether it requires voiding and creating a new record.
 
 [Evidence](personas/53-company-administrator-institutional-workplan-registers.md).
+
+### F-030
+
+**Configured contact email omitted from brand preview** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The administrator-only preview shows the saved address and phone. The configured Public contact email appears in the profile editor and is omitted from that preview. Visitor behavior remains unchecked.
+
+Reader or process impact. An administrator trying to verify all public contact fields may think that the email was never saved.
+
+Suggested next action. Confirm which fields the preview is meant to represent. If it intentionally omits email, explain that scope where the email is entered and in the preview.
+
+[Evidence](personas/25-company-brand-profiles.md#4-inspect-an-administrator-only-brand-profile-preview).
+
+### F-031
+
+**Accessible theme sample during an invalid color edit** · Observed · Design decision requested. Suggested priority Medium.
+
+Observed. The 1.00:1 contrast example shows an Accessible alternative preview while Save theme stays disabled. Applying the suggestion changes the editable values. Closing before saving discards the change.
+
+Reader or process impact. An operator may infer from the readable sample that the selected color already passes the contrast check.
+
+Suggested next action. Check whether the warning and alternative label are clear together. Explain when a suggestion affects the selected fields and when a save updates the brand.
+
+[Evidence](personas/26-company-brand-themes.md#2-correct-an-unsent-low-contrast-brand-color-and-discard-it).
+
+### F-032
+
+**Existing location locked to its brand** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The Brand field is disabled when editing an existing location. The walkthrough verifies name and time zone edits within the original brand.
+
+Reader or process impact. An administrator correcting a location created under the wrong brand may look for a move action in this editor.
+
+Suggested next action. Confirm the intended correction or move workflow, explain the scope lock in the editor, and separately verify the effect on linked bookings if a move is supported.
+
+[Evidence](personas/28-company-locations.md#4-update-a-company-locations-name-and-timezone-while-retaining-its-code).
+
+### F-033
+
+**Existing room locked to its physical location** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. Location is disabled in the existing-room editor. The checked rename stays within the same physical location.
+
+Reader or process impact. An administrator moving a real room assignment may need to know how to correct its location and handle linked appointments.
+
+Suggested next action. Document the allowed correction path and verify linked appointments and availability before presenting any move or replacement as supported.
+
+[Evidence](personas/29-company-rooms.md#4-rename-an-active-room-and-check-the-saved-name).
+
+### F-034
+
+**Restored submission card still says Correction** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The restore returned the report to Submitted and showed Report submission restored. The card still displays Correction and looks identical to the earlier corrected card.
+
+Reader or process impact. After the success message disappears, the card alone cannot show whether a restore occurred.
+
+Suggested next action. Clarify what the card label describes. Consider adding a history entry or visible timestamp for the restore if an administrator needs durable confirmation.
+
+[Evidence](assets/screenshots/short-guides/company-workplan-registers-reportrestore-saved-2026-12-01.png).
+
+### F-035
+
+**Workplan register entry controls pictured without surrounding context** · Open capture follow-up · Documentation. Suggested priority Low.
+
+Observed. The entry slides for the first field intervention and monthly report use heading-only images. The quarterly guide shows the report action as a separate close-up. The field intervention entry action has no dedicated image in this batch.
+
+Reader or process impact. A reader can identify the register by its heading but may still need help locating the action within the full workplan page.
+
+Suggested next action. Capture a wider register view that includes its heading and entry action. Tie the brand and workplan year to the entry view when the synthetic scope is visible.
+
+[Evidence](personas/53-company-administrator-institutional-workplan-registers.md#1-record-a-completed-field-intervention-in-the-workplan).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 1 December 2026: Process findings reconciliation
+
+- Added six observations from the brand profile preview, theme editor, location and room editors, and workplan register walkthroughs. These entries cover the omitted contact email, the accessible contrast sample, locked record scope, the restored report card, and the register entry screenshots that still need wider context.
+- The [engineering and solutions register](PROCESS_FINDINGS.md) now contains 35 triaged findings. The observation ledger covers all 955 checked tasks.
+
 ## 1 December 2026: Institutional workplan evidence registers
 
 - Added ten Company administrator guides and 50 reviewed native captures for field intervention recording, correction and void, monthly and quarterly report records, report correction, void and restore, and workshop designation and void. Ten native saves match submitted scope, receipt and stored revision.

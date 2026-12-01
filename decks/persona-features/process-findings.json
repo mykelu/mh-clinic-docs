@@ -291,6 +291,66 @@
       "impact": "An operator who selected the wrong period may expect to correct it in place.",
       "suggested_next_action": "Explain the locked slot in the correction form and verify a supported recovery for an incorrect period, including whether it requires voiding and creating a new record.",
       "evidence": "personas/53-company-administrator-institutional-workplan-registers.md"
+    },
+    {
+      "id": "F-030",
+      "category": "Configured contact email omitted from brand preview",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The administrator-only preview shows the saved address and phone. The configured Public contact email appears in the profile editor and is omitted from that preview. Visitor behavior remains unchecked.",
+      "impact": "An administrator trying to verify all public contact fields may think that the email was never saved.",
+      "suggested_next_action": "Confirm which fields the preview is meant to represent. If it intentionally omits email, explain that scope where the email is entered and in the preview.",
+      "evidence": "personas/25-company-brand-profiles.md#4-inspect-an-administrator-only-brand-profile-preview"
+    },
+    {
+      "id": "F-031",
+      "category": "Accessible theme sample during an invalid color edit",
+      "status": "Observed · Design decision requested",
+      "priority": "Medium",
+      "observed": "The 1.00:1 contrast example shows an Accessible alternative preview while Save theme stays disabled. Applying the suggestion changes the editable values. Closing before saving discards the change.",
+      "impact": "An operator may infer from the readable sample that the selected color already passes the contrast check.",
+      "suggested_next_action": "Check whether the warning and alternative label are clear together. Explain when a suggestion affects the selected fields and when a save updates the brand.",
+      "evidence": "personas/26-company-brand-themes.md#2-correct-an-unsent-low-contrast-brand-color-and-discard-it"
+    },
+    {
+      "id": "F-032",
+      "category": "Existing location locked to its brand",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The Brand field is disabled when editing an existing location. The walkthrough verifies name and time zone edits within the original brand.",
+      "impact": "An administrator correcting a location created under the wrong brand may look for a move action in this editor.",
+      "suggested_next_action": "Confirm the intended correction or move workflow, explain the scope lock in the editor, and separately verify the effect on linked bookings if a move is supported.",
+      "evidence": "personas/28-company-locations.md#4-update-a-company-locations-name-and-timezone-while-retaining-its-code"
+    },
+    {
+      "id": "F-033",
+      "category": "Existing room locked to its physical location",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "Location is disabled in the existing-room editor. The checked rename stays within the same physical location.",
+      "impact": "An administrator moving a real room assignment may need to know how to correct its location and handle linked appointments.",
+      "suggested_next_action": "Document the allowed correction path and verify linked appointments and availability before presenting any move or replacement as supported.",
+      "evidence": "personas/29-company-rooms.md#4-rename-an-active-room-and-check-the-saved-name"
+    },
+    {
+      "id": "F-034",
+      "category": "Restored submission card still says Correction",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The restore returned the report to Submitted and showed Report submission restored. The card still displays Correction and looks identical to the earlier corrected card.",
+      "impact": "After the success message disappears, the card alone cannot show whether a restore occurred.",
+      "suggested_next_action": "Clarify what the card label describes. Consider adding a history entry or visible timestamp for the restore if an administrator needs durable confirmation.",
+      "evidence": "assets/screenshots/short-guides/company-workplan-registers-reportrestore-saved-2026-12-01.png"
+    },
+    {
+      "id": "F-035",
+      "category": "Workplan register entry controls pictured without surrounding context",
+      "status": "Open capture follow-up · Documentation",
+      "priority": "Low",
+      "observed": "The entry slides for the first field intervention and monthly report use heading-only images. The quarterly guide shows the report action as a separate close-up. The field intervention entry action has no dedicated image in this batch.",
+      "impact": "A reader can identify the register by its heading but may still need help locating the action within the full workplan page.",
+      "suggested_next_action": "Capture a wider register view that includes its heading and entry action. Tie the brand and workplan year to the entry view when the synthetic scope is visible.",
+      "evidence": "personas/53-company-administrator-institutional-workplan-registers.md#1-record-a-completed-field-intervention-in-the-workplan"
     }
   ]
 }
