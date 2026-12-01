@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 585 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 581 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -917,7 +917,7 @@
       "category": "Booking channel review loses its selected brand on a full reload",
       "status": "Observed · Solutions and Design",
       "priority": "Low",
-      "observed": "The tested administrator selected a company and brand and saw the empty service result. A full browser reload returned to Select company and brand. Choosing the same scope again reopened the same empty result.",
+      "observed": "The tested administrator selected a company and brand and saw the empty service result. A full browser reload returned to Select company and brand. Choosing the same scope again reopened the same empty result. A second run captured the blank selector immediately after reload and the empty service result after reselecting the brand.",
       "impact": "After a refresh, the administrator needs to repeat the scope selection before deciding whether the brand has available services.",
       "suggested_next_action": "Consider retaining the validated company and brand in the URL or restoring the last permitted read scope. Keep scope visible and revalidate access before loading it.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
@@ -937,7 +937,7 @@
       "category": "The statutory register starts with Review invoices inactive until a branch is selected",
       "status": "Observed · Design and Documentation",
       "priority": "Low",
-      "observed": "The native register showed Choose a branch and an inactive Review invoices button in the tested entry state. The page says the register is scoped by branch and date range.",
+      "observed": "The native register showed Choose a branch and an inactive Review invoices button in the tested entry state. The page says the register is scoped by branch and date range. A completed follow-up selected the synthetic branch and ran the enabled review control. The scoped result contained no invoices.",
       "impact": "A first-time administrator may miss the requirement if they scroll directly to the disabled control.",
       "suggested_next_action": "Include Choose a branch beside the inactive action or add an inline message that explains the branch requirement.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
@@ -951,6 +951,26 @@
       "impact": "The unavailable state is documented. The capture session could not demonstrate a configured mailbox, connection or reconnection.",
       "suggested_next_action": "Provide a dedicated QA sender configuration and an authorized synthetic mailbox. Exercise the connection, reauthorization and disconnect states in that environment.",
       "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors"
+    },
+    {
+      "id": "F-096",
+      "category": "The statutory register clips the selected branch label",
+      "status": "Observed · Design and Documentation",
+      "priority": "Medium",
+      "observed": "The selected statutory register Branch control held the full synthetic company and MindWell.PH label. The collapsed field at the tested 1150-pixel desktop width clipped the text before the branch name.",
+      "impact": "An administrator checking the scope of a report can see the company prefix while the branch name is hidden.",
+      "suggested_next_action": "Show the full selected branch near the filters, or give the collapsed field room to display the branch. Include similarly named branches and narrow views in the check.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions"
+    },
+    {
+      "id": "F-097",
+      "category": "Attendance policies and the SLA timer studio apply different no-show ranges",
+      "status": "Observed · Engineering and Solutions",
+      "priority": "Medium",
+      "observed": "Attendance policies accepts 0–120 minutes and saved 65 as synthetic version 1. The SLA timer studio showed the same 65-minute value but its editor accepts 5–60. The browser blocked submission before a request. The screenshot shows the 65-minute entry. The native validation popup remains unpictured. An allowed 30-minute value then saved as version 2 and survived reload.",
+      "impact": "A valid existing brand value appears in the timer editor as an invalid draft. A user opening the compact editor cannot save that existing value from this screen.",
+      "suggested_next_action": "Confirm the intended range for each workflow. Align the controls if both should edit the same policy, or explain the narrower scope beside the field and direct users to Attendance policies when needed.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions"
     }
   ]
 }

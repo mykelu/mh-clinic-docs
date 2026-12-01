@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1200 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1205 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -16801,6 +16801,76 @@
       "walkthrough_steps": "In Configuration and permissions, choose Nutrition medication rules. The destination is Prepare nutrition medication rules. | Choose an authorized Brand to load the rules for that scope. | Find the Rule options and the initial selection. Reload and select the same brand again.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1203-company-administrator-review-the-administrator-nutrition-medication-rule-preparation.md"
+    },
+    {
+      "key": "company-admin-settings-action-neuro",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/configuration/neuro-diagnostics",
+      "feature": "Open the current neurological order set for a brand",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use the Company administrator account for the brand whose order set you need to check.",
+      "checked_expected_result": "The checked synthetic brand showed Ordering off after opening the order set and after reloading the same selected view.",
+      "walkthrough_steps": "Choose Diagnostic order sets in Configuration and permissions. | Use Brand to select the authorized scope. | Choose Open order set and read the state shown for that brand.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1204-company-administrator-open-the-current-neurological-order-set-for-a-brand.md"
+    },
+    {
+      "key": "company-admin-settings-action-statutory",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/configuration/statutory-sales/register",
+      "feature": "Run a branch-scoped statutory invoice review",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator scope for the branch and invoice period you need. The synthetic example contains zero matching invoices.",
+      "checked_expected_result": "The test showed No invoices for this page of the register. in the selected branch and period, including after reload and rerunning the same query.",
+      "walkthrough_steps": "Open Statutory sales register from Configuration and permissions. Choose the intended Branch before reading the results. | Review Invoice date from and Invoice date through. Use the period your organization needs. | Select Review invoices and read the filtered result. The action became available after branch selection.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1205-company-administrator-run-a-branch-scoped-statutory-invoice-review.md"
+    },
+    {
+      "key": "company-admin-settings-action-attendance",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/encounter-policies",
+      "feature": "Save a new no-show grace version from Attendance policies",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access and the intended brand. A confirmed version applies to future appointments.",
+      "checked_expected_result": "The synthetic brand saved 65 minutes as version 1. The version and training reason remained visible in Policy history after reload.",
+      "walkthrough_steps": "Choose Attendance policies in Policy control center & audit. Confirm Policy brand. | Enter the approved whole-minute grace and record the change reason. The full policy accepts 0 to 120 minutes. | Select Save a new policy version. Read the confirmation about future appointments.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1206-company-administrator-save-a-new-no-show-grace-version-from-attendance-policies.md"
+    },
+    {
+      "key": "company-admin-settings-action-timers",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/workflows/timers",
+      "feature": "Save a no-show grace change from the SLA timer studio",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access. Check the intended Timer brand and the current version before editing.",
+      "checked_expected_result": "The compact timer saved 30 minutes as revision 2, and the same value appeared after reload. An unchanged 65-minute value stayed outside the form range.",
+      "walkthrough_steps": "Open the SLA timer studio from Care pathways. In After the scheduled start, select Edit no-show grace. | Enter Grace minutes from 5 to 60 and give a reason. The training case used 30 minutes. | Select Save no-show grace. Read the confirmation for future appointments and reload the same brand.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1207-company-administrator-save-a-no-show-grace-change-from-the-sla-timer-studio.md"
+    },
+    {
+      "key": "company-admin-settings-action-booking",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/admin/service-channel-policies",
+      "feature": "Restore the selected booking channel scope after a full reload",
+      "variant": "action",
+      "observation_type": "Recorded scope and process caveat; not automatically a defect",
+      "recorded_context_and_limits": "Use Company administrator access. The training case begins with an authorized brand selected in Service and booking channels.",
+      "checked_expected_result": "The workspace reloaded the same scoped empty service state after the company and brand were selected again.",
+      "walkthrough_steps": "Open Service and booking channels from Clinical catalog & care pathways. Select and confirm the intended company and brand. | Reload the whole page. The synthetic workspace returned to Select company and brand. | Choose the intended scope again and read the service result it loads.",
+      "persona_guide": "manuals/11-configurations-and-reference.md",
+      "deck": "decks/persona-features/1208-company-administrator-restore-the-selected-booking-channel-scope-after-a-full-reload.md"
     }
   ]
 }

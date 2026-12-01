@@ -10404,6 +10404,82 @@
         "variant": "review"
       },
       "reason": "This guide records the reviewed Company administrator entry or current state in the synthetic scope. Distinct actions keep their source coverage rows."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bd45dfa02fd70ebcc6d8",
+          "route": "/admin/configuration/neuro-diagnostics",
+          "feature": "Open order set — Neurological diagnostic order sets",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/neuro-diagnostics",
+        "feature": "Open the current neurological order set for a brand",
+        "variant": "action"
+      },
+      "reason": "The native scoped control was exercised with synthetic records and its retained outcome was verified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "191c132eaf6a501489c4",
+          "route": "/admin/configuration/statutory-sales/register",
+          "feature": "Review invoices — Statutory sales register",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/statutory-sales/register",
+        "feature": "Run a branch-scoped statutory invoice review",
+        "variant": "action"
+      },
+      "reason": "The native scoped control was exercised with synthetic records and its retained outcome was verified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b9e6f2f0917ecb940c13",
+          "route": "/admin/encounter-policies",
+          "feature": "Save a new policy version — No-show grace settings",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/encounter-policies",
+        "feature": "Save a new no-show grace version from Attendance policies",
+        "variant": "action"
+      },
+      "reason": "The native scoped control was exercised with synthetic records and its retained outcome was verified."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e8f486f784581d5e313c",
+          "route": "/admin/workflows/timers",
+          "feature": "Save no-show grace — SLA timer studio",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workflows/timers",
+        "feature": "Save a no-show grace change from the SLA timer studio",
+        "variant": "action"
+      },
+      "reason": "The native scoped control was exercised with synthetic records and its retained outcome was verified."
     }
   ]
 }

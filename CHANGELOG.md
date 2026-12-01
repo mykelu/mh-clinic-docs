@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Company administrator settings actions
+
+- Added five native workflow guides and 46 reviewed synthetic captures. The distinct recovery path after reloading booking channel scope adds one planned task.
+- Coverage is 1,205 of 1,786 checked paths, with 581 pending.
+
 ## 2 December 2026: Company administrator configuration entry points
 
 - Added 16 guides and 102 native synthetic screenshots for verified Company administrator entry and review states.

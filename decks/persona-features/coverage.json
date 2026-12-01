@@ -27600,6 +27600,121 @@
     "exported": true
   },
   {
+    "plan_key": "bc6c6c27f5e28b5a062c",
+    "id": "MHD-DCK-1204",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Open the current neurological order set for a brand",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1204-company-administrator-open-the-current-neurological-order-set-for-a-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7de2807415d96d2da54d",
+    "id": "MHD-DCK-1205",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Run a branch-scoped statutory invoice review",
+    "route": "/admin/configuration/statutory-sales/register",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/1205-company-administrator-run-a-branch-scoped-statutory-invoice-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9bb89d80efe8afd6b4c9",
+    "id": "MHD-DCK-1206",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a new no-show grace version from Attendance policies",
+    "route": "/admin/encounter-policies",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 10,
+    "file": "decks/persona-features/1206-company-administrator-save-a-new-no-show-grace-version-from-attendance-policies.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b5d97d8ffece93e62a11",
+    "id": "MHD-DCK-1207",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a no-show grace change from the SLA timer studio",
+    "route": "/admin/workflows/timers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 11,
+    "file": "decks/persona-features/1207-company-administrator-save-a-no-show-grace-change-from-the-sla-timer-studio.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2fa00c4a05294fc41f67",
+    "id": "MHD-DCK-1208",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Restore the selected booking channel scope after a full reload",
+    "route": "/admin/service-channel-policies",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1208-company-administrator-restore-the-selected-booking-channel-scope-after-a-full-reload.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -27820,33 +27935,6 @@
     "area": "Administration and configuration",
     "feature": "Retire score capture — Review headache score capture",
     "route": "/admin/configuration/headache-instruments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bd45dfa02fd70ebcc6d8",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Open order set — Neurological diagnostic order sets",
-    "route": "/admin/configuration/neuro-diagnostics",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -28186,33 +28274,6 @@
     "exported": false
   },
   {
-    "plan_key": "191c132eaf6a501489c4",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review invoices — Statutory sales register",
-    "route": "/admin/configuration/statutory-sales/register",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "34ace57e68ba79ec9850",
     "id": null,
     "persona": "company-administrator",
@@ -28275,33 +28336,6 @@
     "area": "Administration and configuration",
     "feature": "Save designation version — Clinical completion correction approvers",
     "route": "/admin/encounter-approvers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b9e6f2f0917ecb940c13",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save a new policy version — No-show grace settings",
-    "route": "/admin/encounter-policies",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -29793,33 +29827,6 @@
     "area": "Administration and configuration",
     "feature": "Save paid service mapping — Care pathways",
     "route": "/admin/workflows",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e8f486f784581d5e313c",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save no-show grace — SLA timer studio",
-    "route": "/admin/workflows/timers",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

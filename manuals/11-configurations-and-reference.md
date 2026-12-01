@@ -65,6 +65,22 @@ In the checked statutory sales register entry state, the branch prompt is visibl
 
 The isolated GCP Notification sender workspace displayed its unavailable message after Refresh status. [Refresh status](../assets/screenshots/short-guides/company-admin-notification-sender-review-notification-senders-refresh-2026-12-02.png) · [Sender status after refresh](../assets/screenshots/short-guides/company-admin-notification-sender-review-notification-senders-reloaded-2026-12-02.png).
 
+### Checked company administrator settings actions
+
+These synthetic GCP guides cover native scope selection, loading a report and saving two versions of a disposable training policy. The appointment policy snapshots stayed unchanged.
+
+- [Open the current neurological order set for a brand](../decks/persona-features/1204-company-administrator-open-the-current-neurological-order-set-for-a-brand.md)
+- [Run a branch-scoped statutory invoice review](../decks/persona-features/1205-company-administrator-run-a-branch-scoped-statutory-invoice-review.md)
+- [Save a new no-show grace version from Attendance policies](../decks/persona-features/1206-company-administrator-save-a-new-no-show-grace-version-from-attendance-policies.md)
+- [Save a no-show grace change from the SLA timer studio](../decks/persona-features/1207-company-administrator-save-a-no-show-grace-change-from-the-sla-timer-studio.md)
+- [Restore the selected booking channel scope after a full reload](../decks/persona-features/1208-company-administrator-restore-the-selected-booking-channel-scope-after-a-full-reload.md)
+
+The booking channels run captured the blank selector immediately after full reload. Reselecting the same brand restored its scoped result. [Selected before reload](../assets/screenshots/short-guides/company-admin-settings-action-retake-booking-selected-before-reload-2026-12-02.png) · [Selector after reload](../assets/screenshots/short-guides/company-admin-settings-action-retake-booking-reset-after-reload-2026-12-02.png) · [Result after reselecting](../assets/screenshots/short-guides/company-admin-settings-action-retake-booking-empty-after-reselect-2026-12-02.png).
+
+Selecting the branch enabled Review invoices. The collapsed field clipped the branch name in the checked view. The scoped read returned no invoices. [Initial action](../assets/screenshots/short-guides/company-admin-settings-action-statutory-disabled-review-2026-12-02.png) · [Selected branch field](../assets/screenshots/short-guides/company-admin-settings-action-statutory-selected-scope-2026-12-02.png) · [Enabled action](../assets/screenshots/short-guides/company-admin-settings-action-statutory-enabled-review-2026-12-02.png) · [Empty query result](../assets/screenshots/short-guides/company-admin-settings-action-statutory-reloaded-2026-12-02.png).
+
+The full attendance policy saved 65 minutes in the synthetic scope. The compact timer form would only accept values from 5 to 60, so it blocked submitting 65 before sending a request. [Attendance confirmation](../assets/screenshots/short-guides/company-admin-settings-action-retake-attendance-receipt-2026-12-02.png) · [Compact timer with existing 65-minute value](../assets/screenshots/short-guides/company-admin-settings-action-retake-timers-outside-compact-range-2026-12-02.png) · [Retained 30-minute revision](../assets/screenshots/short-guides/company-admin-settings-action-retake-timers-reloaded-2026-12-02.png).
+
 ### 1.1 Policy & Governance Configurations
 | Sub-Module | Route | Purpose |
 | :--- | :--- | :--- |

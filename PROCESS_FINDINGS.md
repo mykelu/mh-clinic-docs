@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,200 / 1,785 checked task paths (67.2%)**, 5,319 reviewed images and 585 pending Clinic candidates. Use the [1,200-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,205 / 1,786 checked task paths (67.5%)**, 5,365 reviewed images and 581 pending Clinic candidates. Use the [1,205-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -113,6 +113,8 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-093](#f-093) | Three administrator configuration paths need explicit preparation wording | Documentation corrected · Documentation | Low |
 | [F-094](#f-094) | The statutory register starts with Review invoices inactive until a branch is selected | Observed · Design and Documentation | Low |
 | [F-095](#f-095) | The isolated QA sender service is unavailable | QA limitation · Engineering and Solutions | Medium |
+| [F-096](#f-096) | The statutory register clips the selected branch label | Observed · Design and Documentation | Medium |
+| [F-097](#f-097) | Attendance policies and the SLA timer studio apply different no-show ranges | Observed · Engineering and Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -336,7 +338,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 585 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 581 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1212,7 +1214,7 @@ Suggested next action. Review related orientation material for the same wording.
 
 **Booking channel review loses its selected brand on a full reload** · Observed · Solutions and Design. Suggested priority Low.
 
-Observed. The tested administrator selected a company and brand and saw the empty service result. A full browser reload returned to Select company and brand. Choosing the same scope again reopened the same empty result.
+Observed. The tested administrator selected a company and brand and saw the empty service result. A full browser reload returned to Select company and brand. Choosing the same scope again reopened the same empty result. A second run captured the blank selector immediately after reload and the empty service result after reselecting the brand.
 
 Reader or process impact. After a refresh, the administrator needs to repeat the scope selection before deciding whether the brand has available services.
 
@@ -1236,7 +1238,7 @@ Suggested next action. Keep preparation and credentialed clinical review distinc
 
 **The statutory register starts with Review invoices inactive until a branch is selected** · Observed · Design and Documentation. Suggested priority Low.
 
-Observed. The native register showed Choose a branch and an inactive Review invoices button in the tested entry state. The page says the register is scoped by branch and date range.
+Observed. The native register showed Choose a branch and an inactive Review invoices button in the tested entry state. The page says the register is scoped by branch and date range. A completed follow-up selected the synthetic branch and ran the enabled review control. The scoped result contained no invoices.
 
 Reader or process impact. A first-time administrator may miss the requirement if they scroll directly to the disabled control.
 
@@ -1255,6 +1257,30 @@ Reader or process impact. The unavailable state is documented. The capture sessi
 Suggested next action. Provide a dedicated QA sender configuration and an authorized synthetic mailbox. Exercise the connection, reauthorization and disconnect states in that environment.
 
 [Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-configuration-front-doors).
+
+### F-096
+
+**The statutory register clips the selected branch label** · Observed · Design and Documentation. Suggested priority Medium.
+
+Observed. The selected statutory register Branch control held the full synthetic company and MindWell.PH label. The collapsed field at the tested 1150-pixel desktop width clipped the text before the branch name.
+
+Reader or process impact. An administrator checking the scope of a report can see the company prefix while the branch name is hidden.
+
+Suggested next action. Show the full selected branch near the filters, or give the collapsed field room to display the branch. Include similarly named branches and narrow views in the check.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions).
+
+### F-097
+
+**Attendance policies and the SLA timer studio apply different no-show ranges** · Observed · Engineering and Solutions. Suggested priority Medium.
+
+Observed. Attendance policies accepts 0–120 minutes and saved 65 as synthetic version 1. The SLA timer studio showed the same 65-minute value but its editor accepts 5–60. The browser blocked submission before a request. The screenshot shows the 65-minute entry. The native validation popup remains unpictured. An allowed 30-minute value then saved as version 2 and survived reload.
+
+Reader or process impact. A valid existing brand value appears in the timer editor as an invalid draft. A user opening the compact editor cannot save that existing value from this screen.
+
+Suggested next action. Confirm the intended range for each workflow. Align the controls if both should edit the same policy, or explain the narrower scope beside the field and direct users to Attendance policies when needed.
+
+[Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-settings-actions).
 
 ## 4. Record findings during every remaining walkthrough
 
