@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/56-coach-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-999` · **Type:** Explanation · **Audience:** Coach · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-999` · **Type:** Explanation · **Audience:** Coach · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -38,7 +38,7 @@ Reload the appointment page in the browser when you have no unsaved changes. Wai
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/coach-intake-followup-recheck-appointment-heading-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 4: 3. Check the reopened draft
 
@@ -46,7 +46,7 @@ Find **Version 1: Draft** and review your saved follow-up in the section where y
 
 ![Version 1: Draft is visible after a full page reload.](../../assets/screenshots/short-guides/coach-intake-followup-recheck-reopen-version-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reloaded appointment shows saved draft version 1 and no local changes.](../../assets/screenshots/short-guides/coach-intake-followup-recheck-reopen-status-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 6: Continue from here
 

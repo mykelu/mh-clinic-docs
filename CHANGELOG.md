@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Intake screenshot date reconciliation
+
+- Matched 90 earlier screenshot records to their source image hashes and timestamps. Corrected 61 captions across 17 guides and the screenshot gallery to 2 December in Philippine Time. See [Capture dates](PROCESS_FINDINGS.md#f-058).
+- GCP checked 102 slide captions in each export format, all 17 revised browser guides and the published image links. The full-library check covered 1,015 guides and 4,387 screenshots. I compared the converted previews with the earlier exports. Visual verification in Microsoft PowerPoint remains open.
+- Updated the [wiki changelog](https://github.com/mykelu/mh-clinic-docs/wiki/_history/536ddac46db49d86399998d7564f85d5dbab000f).
+
 ## 2 December 2026: Institutional counselor and Lifestyle medicine intake follow-up
 
 - Added nine Institutional counselor guides and two Lifestyle medicine availability guides. The library covers 1,015 of 1,758 planned paths, with 4,387 reviewed captures and 743 pending Clinic candidates.

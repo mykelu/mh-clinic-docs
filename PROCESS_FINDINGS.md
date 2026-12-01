@@ -75,7 +75,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-055](#f-055) | Fixed appointment type in older clinical QA fixture | Corrected in the QA capture · Engineering | Medium |
 | [F-056](#f-056) | Lifestyle medicine booking has no general intake follow-up entry | Observed · Solutions decision requested | Medium |
 | [F-057](#f-057) | Pending institutional visits have no session-notes link | Observed · Solutions and design | Low |
-| [F-058](#f-058) | Capture dates crossed midnight in Philippine Time | Corrected for the latest guides · Documentation | Low |
+| [F-058](#f-058) | Capture dates crossed midnight in Philippine Time | Resolved for the identified captures · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -765,15 +765,15 @@ Suggested next action. Make the confirmation dependency and the expected follow-
 
 ### F-058
 
-**Capture dates crossed midnight in Philippine Time** · Corrected for the latest guides · Documentation. Suggested priority Low.
+**Capture dates crossed midnight in Philippine Time** · Resolved for the identified captures · Documentation. Suggested priority Low.
 
-Observed. The Lifestyle medicine and Institutional counselor capture labels initially used the UTC date. These screenshots were taken on 2 December in Philippine Time. Their labels were corrected before publication. A timestamp check found 61 earlier intake captures dated 2 December in Philippine Time that still display 1 December.
+Observed. The 37 Lifestyle medicine and Institutional counselor labels were corrected to Philippine Time before publication. A follow-up check matched 90 earlier intake screenshots to their archive timestamps and image hashes. It corrected 61 Coach, Psychiatrist and Psychologist labels to 2 December. The remaining 29 matched their existing 1 December label.
 
 Reader or process impact. A reader comparing walkthrough evidence with the release record can attribute a screenshot to the wrong local date.
 
-Suggested next action. Derive each capture date from its timestamp and stated timezone. Reconcile the earlier intake screenshots, including runs that crossed midnight.
+Suggested next action. Derive future capture labels from the capture timestamp in the timezone named in the caption.
 
-[Evidence](CHANGELOG.md#2-december-2026-institutional-counselor-and-lifestyle-medicine-intake-follow-up).
+[Evidence](CHANGELOG.md#2-december-2026-intake-screenshot-date-reconciliation).
 
 ## 4. Record findings during every remaining walkthrough
 

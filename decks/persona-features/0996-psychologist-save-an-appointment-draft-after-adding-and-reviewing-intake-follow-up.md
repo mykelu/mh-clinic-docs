@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/59-psychologist-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-996` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-996` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Psychologist account and use an assigned appointment. A separate 
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/psychologist-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 2: 1. Review the destination section
 
@@ -30,7 +30,7 @@ Use the review button for the destination section and check the added wording in
 
 ![Review assessment draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/psychologist-intake-followup-interpret-review-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 3: 2. Find the save control
 
@@ -38,7 +38,7 @@ Read the reminder to save the draft separately. Find **Save current draft** in t
 
 ![Save current draft in the appointment note workspace.](../../assets/screenshots/short-guides/psychologist-intake-followup-save-action-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 4: 3. Save and check the confirmation
 
@@ -46,7 +46,7 @@ Select **Save current draft**. Wait until the confirmation says **Saved.** befor
 
 ![Saved confirmation in the appointment note workspace.](../../assets/screenshots/short-guides/psychologist-intake-followup-save-result-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Version 1: Draft in the appointment note workspace.](../../assets/screenshots/short-guides/psychologist-intake-followup-save-version-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Return to the library for a different persona, action or outcome. Practise only 
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/psychologist-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Summary & Next Steps
 
