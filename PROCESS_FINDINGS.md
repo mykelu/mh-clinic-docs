@@ -2,13 +2,13 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Reviewed Images](decks/persona-features/screenshots.md) · [Coverage](decks/persona-features/coverage.csv)
 >
-> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 This register brings together findings noticed while following processes, checking variations and capturing visual guides. It separates observed behavior, design questions, missing evidence and resolved documentation defects. A suggestion is not a confirmed product bug or an approved change. Priorities below are triage suggestions; team assignment and acceptance remain pending.
 
 ## 1. Evidence and coverage
 
-The current update contains **1,004 / 1,751 checked task paths (57.3%)**, 4,350 reviewed images and 747 pending Clinic candidates. Use the [1,004-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,015 / 1,758 checked task paths (57.7%)**, 4,387 reviewed images and 743 pending Clinic candidates. Use the [1,015-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -73,6 +73,9 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-053](#f-053) | Full page reload stalls after a confirmed synthetic save | Open QA investigation · Engineering | Medium |
 | [F-054](#f-054) | Preliminary sign-in capture interrupts Counselor QA | Observed · Capture harness follow-up | Low |
 | [F-055](#f-055) | Fixed appointment type in older clinical QA fixture | Corrected in the QA capture · Engineering | Medium |
+| [F-056](#f-056) | Lifestyle medicine booking has no general intake follow-up entry | Observed · Solutions decision requested | Medium |
+| [F-057](#f-057) | Pending institutional visits have no session-notes link | Observed · Solutions and design | Low |
+| [F-058](#f-058) | Capture dates crossed midnight in Philippine Time | Corrected for the latest guides · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -296,7 +299,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 747 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 743 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -620,7 +623,7 @@ Suggested next action. Use singular and plural status text for the staged count.
 
 **Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
 
-Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment.
+Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment. The Institutional counselor check found the composer in the confirmed visit reached from IHC Today and read-only intake in Clinical history.
 
 Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
 
@@ -632,7 +635,7 @@ Suggested next action. Keep the inventory route-specific. Consider clearer instr
 
 **Inserting follow-up leaves the appointment draft unsaved** · Observed · Design decision requested. Suggested priority Medium.
 
-Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately.
+Observed. Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately. The Institutional counselor also verified one explicit save and the stored wording after a full reload.
 
 Reader or process impact. A Coach can complete the insertion and leave before storing the draft.
 
@@ -735,6 +738,42 @@ Reader or process impact. A fixture mismatch can look like a qualification probl
 Suggested next action. Use the role-aware appointment setup in new role tests. Verify that the fixture type matches the intended role before testing browser actions.
 
 [Evidence](personas/59-psychologist-intake-followup.md#9-scope-of-the-evidence).
+
+### F-056
+
+**Lifestyle medicine booking has no general intake follow-up entry** · Observed · Solutions decision requested. Suggested priority Medium.
+
+Observed. The synthetic Lifestyle medicine physician had a reviewed specialty credential valid through the assigned confirmed visit and no other qualification. My schedule showed the visit without a Session notes link. Client clinical history showed no assigned client relationships. The candidate inventory listed intake follow-up under both paths.
+
+Reader or process impact. A physician can see the booked visit and still be unable to find a route to add an intake follow-up. The mismatch can send staff to the wrong workspace or make them think the client record is missing.
+
+Suggested next action. Confirm the intended way for this specialty to receive intake context and record follow-up. If the separation is intended, surface the supported route or the access prerequisite near the appointment and correct the task inventory.
+
+[Evidence](personas/61-lifestyle-medicine-physician-intake-followup.md#3-scope-of-the-evidence).
+
+### F-057
+
+**Pending institutional visits have no session-notes link** · Observed · Solutions and design. Suggested priority Low.
+
+Observed. IHC Today listed the assigned pending visit as Awaiting confirmation without Open session notes. After the clinic confirmed the same visit, Open session notes appeared and led to that appointment.
+
+Reader or process impact. A counselor who sees the visit before it is confirmed may look for the missing action or open a different visit.
+
+Suggested next action. Make the confirmation dependency and the expected follow-up action clear in the pending row. Verify that the guidance still fits the calendar at narrow widths and with keyboard navigation.
+
+[Evidence](assets/screenshots/short-guides/ihc-professional-intake-followup-ihc-awaiting-confirmation-2026-12-02.png).
+
+### F-058
+
+**Capture dates crossed midnight in Philippine Time** · Corrected for the latest guides · Documentation. Suggested priority Low.
+
+Observed. The Lifestyle medicine and Institutional counselor capture labels initially used the UTC date. These screenshots were taken on 2 December in Philippine Time. Their labels were corrected before publication. A timestamp check found 61 earlier intake captures dated 2 December in Philippine Time that still display 1 December.
+
+Reader or process impact. A reader comparing walkthrough evidence with the release record can attribute a screenshot to the wrong local date.
+
+Suggested next action. Derive each capture date from its timestamp and stated timezone. Reconcile the earlier intake screenshots, including runs that crossed midnight.
+
+[Evidence](CHANGELOG.md#2-december-2026-institutional-counselor-and-lifestyle-medicine-intake-follow-up).
 
 ## 4. Record findings during every remaining walkthrough
 

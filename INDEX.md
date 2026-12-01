@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Glossary](GLOSSARY.md)
 >
-> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-02` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **turnkey report (`R01`–`R30`)**, and **compliance control** to its manual and persona guide.
 
@@ -66,6 +66,14 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 - `/oversight/overview` — Read-only company workspace with **Brand** and **Search** filters ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/oversight/clients/[clientId]` — Authorized client-record reader with structured evidence, exact-evidence disclosure and record pages ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
 - `/parent/clients/[clientId]` — Legacy address for the same client reader; the checked canonical links use the oversight address ([Company Oversight Viewer](personas/12-company-oversight-viewer.md)).
+
+### Lifestyle Medicine Intake Follow-up Availability
+
+Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).
+
+### Institutional Counselor Intake Follow-up
+
+Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](personas/62-ihc-professional-intake-followup.md).
 
 ### Psychiatrist Intake Follow-up in Session Notes
 

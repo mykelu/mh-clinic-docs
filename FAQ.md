@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-03` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ## About the platform
 
@@ -1049,6 +1049,14 @@ The checked [Counselor and Coach examples](personas/46-counselor-coach-assessmen
 
 The register can retain an individual record while the annual total remains withheld. A released total depends on the applicable evidence and privacy conditions. [Workplan register walkthroughs](personas/53-company-administrator-institutional-workplan-registers.md).
 
+## Where should a Lifestyle medicine physician check intake follow-up?
+
+Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).
+
+## Where should a Institutional counselor check intake follow-up?
+
+Find confirmed and pending visits in **IHC Today**, and add intake follow-up to the assigned confirmed appointment. [Walkthroughs](personas/62-ihc-professional-intake-followup.md).
+
 ## Where can a Psychiatrist add intake follow-up?
 
 Open **Session notes** for the assigned appointment from **Schedule**. **Clinical history** shows the read-only intake record. Use **Save current draft** after adding and reviewing the follow-up. [Walkthroughs](personas/60-psychiatrist-intake-followup.md).
@@ -1083,7 +1091,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1004 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1,015 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
 
 ## Does Review plan save a membership or grant benefits?
 

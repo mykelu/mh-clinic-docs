@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 >
-> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-05` · **Type:** Reference · **Audience:** Contributors and reviewers · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 This is the master list of documents in this public knowledge base. IDs use the prefix `MHD-` (MH-Clinic Docs): `DCK` decks, `MAN` manuals, `PER` persona guides, `TRN` training, `REF` reference, `HOW` how-to guides, `POL` policy, `HOM` home.
 
@@ -11,7 +11,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-01` | MH-Clinic: Executive Introduction Deck | [`decks/01-executive-introduction-deck.md`](decks/01-executive-introduction-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-02` | MH-Clinic: Engineering & Developer Architecture Deck | [`decks/02-engineering-and-developer-deck.md`](decks/02-engineering-and-developer-deck.md) | Explanation | 2026-11-25 |
 | `MHD-DCK-03` | MH-Clinic: Clinical & Operations User Walkthrough Deck | [`decks/03-clinical-and-operations-user-deck.md`](decks/03-clinical-and-operations-user-deck.md) | Explanation | 2026-11-25 |
-| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-12-01 |
+| `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-12-02 |
 | `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-29 |
 | `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
@@ -86,22 +86,24 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-PER-57` | Counselor Intake Follow-up in Session Notes | [`personas/57-counselor-intake-followup.md`](personas/57-counselor-intake-followup.md) | How-to guide | 2026-12-01 |
 | `MHD-PER-58` | Psychotherapist Intake Follow-up in Session Notes | [`personas/58-psychotherapist-intake-followup.md`](personas/58-psychotherapist-intake-followup.md) | How-to guide | 2026-12-01 |
 | `MHD-PER-59` | Psychologist Intake Follow-up in Session Notes | [`personas/59-psychologist-intake-followup.md`](personas/59-psychologist-intake-followup.md) | How-to guide | 2026-12-01 |
-| `MHD-PER-60` | Psychiatrist Intake Follow-up in Session Notes | [`personas/60-psychiatrist-intake-followup.md`](personas/60-psychiatrist-intake-followup.md) | How-to guide | 2026-12-01 |
+| `MHD-PER-60` | Psychiatrist Intake Follow-up in Session Notes | [`personas/60-psychiatrist-intake-followup.md`](personas/60-psychiatrist-intake-followup.md) | How-to guide | 2026-12-02 |
+| `MHD-PER-61` | Lifestyle Medicine Intake Follow-up Availability | [`personas/61-lifestyle-medicine-physician-intake-followup.md`](personas/61-lifestyle-medicine-physician-intake-followup.md) | How-to guide | 2026-12-02 |
+| `MHD-PER-62` | Institutional Counselor Intake Follow-up | [`personas/62-ihc-professional-intake-followup.md`](personas/62-ihc-professional-intake-followup.md) | How-to guide | 2026-12-02 |
 | `MHD-POL-01` | Security | [`SECURITY.md`](SECURITY.md) | Reference | 2026-11-26 |
 | `MHD-REF-01` | Glossary | [`GLOSSARY.md`](GLOSSARY.md) | Reference | 2026-12-01 |
-| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-12-01 |
-| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-12-01 |
+| `MHD-REF-02` | MH-Clinic Knowledge Base Index (`A–Z` & Route Map) | [`INDEX.md`](INDEX.md) | Reference | 2026-12-02 |
+| `MHD-REF-03` | Frequently Asked Questions | [`FAQ.md`](FAQ.md) | Reference | 2026-12-02 |
 | `MHD-REF-04` | Accessibility Statement and Checklist | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) | Reference | 2026-11-25 |
-| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-12-01 |
-| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-12-01 |
+| `MHD-REF-05` | Document Register | [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md) | Reference | 2026-12-02 |
+| `MHD-REF-06` | Changelog | [`CHANGELOG.md`](CHANGELOG.md) | Reference | 2026-12-02 |
 | `MHD-REF-07` | Documentation Standards (for every contributor and AI agent) | [`STANDARDS.md`](STANDARDS.md) | Reference | 2026-11-25 |
 | `MHD-TRN-01` | Training Labs 01: Role-Based Exercises & Hands-On Labs | [`training/01-role-exercises-and-labs.md`](training/01-role-exercises-and-labs.md) | Tutorial | 2026-11-25 |
 | `MHD-TRN-02` | Training Checklist 02: Content & Data Onboarding (Go-Live Readiness) | [`training/02-content-and-data-onboarding-checklist.md`](training/02-content-and-data-onboarding-checklist.md) | How-to guide | 2026-11-25 |
 | `MHD-TRN-03` | Training 03: Company & Branch Administrator Curriculum | [`training/03-admin-training-curriculum.md`](training/03-admin-training-curriculum.md) | Tutorial | 2026-11-25 |
 
-| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-12-01 |
-| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-12-01 |
-| `MHD-REF-10` | Process, Flow and Capture Findings | [`PROCESS_FINDINGS.md`](PROCESS_FINDINGS.md) | Reference | 2026-12-01 |
+| `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-12-02 |
+| `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-12-02 |
+| `MHD-REF-10` | Process, Flow and Capture Findings | [`PROCESS_FINDINGS.md`](PROCESS_FINDINGS.md) | Reference | 2026-12-02 |
 | `MHD-DCK-04` | Helpline not available in the January 2027 pilot — Prospective client or visitor | [`decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-05` | Choose a staff sign-in method — Company administrator | [`decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md`](decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-06` | Choose a staff sign-in method — Front desk coordinator | [`decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md`](decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
@@ -1110,11 +1112,22 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-1005` | Save an appointment draft after adding and reviewing intake follow-up — Psychiatrist | [`decks/persona-features/1005-psychiatrist-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up.md`](decks/persona-features/1005-psychiatrist-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-1006` | Find where to add intake follow-up from Clinical history — Psychiatrist | [`decks/persona-features/1006-psychiatrist-find-where-to-add-intake-follow-up-from-clinical-history.md`](decks/persona-features/1006-psychiatrist-find-where-to-add-intake-follow-up-from-clinical-history.md) | Explanation | 2026-12-01 |
 | `MHD-DCK-1007` | Reopen an appointment and check the saved intake follow-up — Psychiatrist | [`decks/persona-features/1007-psychiatrist-reopen-an-appointment-and-check-the-saved-intake-follow-up.md`](decks/persona-features/1007-psychiatrist-reopen-an-appointment-and-check-the-saved-intake-follow-up.md) | Explanation | 2026-12-01 |
+| `MHD-DCK-1008` | Check intake follow-up availability for a Lifestyle medicine visit — Lifestyle medicine physician | [`decks/persona-features/1008-lifestyle-medicine-physician-check-intake-follow-up-availability-for-a-lifestyle-medicine-vi.md`](decks/persona-features/1008-lifestyle-medicine-physician-check-intake-follow-up-availability-for-a-lifestyle-medicine-vi.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1009` | Check whether a Lifestyle medicine client appears in Clinical history — Lifestyle medicine physician | [`decks/persona-features/1009-lifestyle-medicine-physician-check-whether-a-lifestyle-medicine-client-appears-in-clinical-h.md`](decks/persona-features/1009-lifestyle-medicine-physician-check-whether-a-lifestyle-medicine-client-appears-in-clinical-h.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1010` | Add a client report from intake follow-up to Subjective — Institutional counselor | [`decks/persona-features/1010-ihc-professional-add-a-client-report-from-intake-follow-up-to-subjective.md`](decks/persona-features/1010-ihc-professional-add-a-client-report-from-intake-follow-up-to-subjective.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1011` | Add a third-party report from intake follow-up to Subjective — Institutional counselor | [`decks/persona-features/1011-ihc-professional-add-a-third-party-report-from-intake-follow-up-to-subjective.md`](decks/persona-features/1011-ihc-professional-add-a-third-party-report-from-intake-follow-up-to-subjective.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1012` | Add an observation from intake follow-up to Objective — Institutional counselor | [`decks/persona-features/1012-ihc-professional-add-an-observation-from-intake-follow-up-to-objective.md`](decks/persona-features/1012-ihc-professional-add-an-observation-from-intake-follow-up-to-objective.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1013` | Add an interpretation from intake follow-up to Assessment — Institutional counselor | [`decks/persona-features/1013-ihc-professional-add-an-interpretation-from-intake-follow-up-to-assessment.md`](decks/persona-features/1013-ihc-professional-add-an-interpretation-from-intake-follow-up-to-assessment.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1014` | Clear an uninserted intake follow-up and keep the current draft — Institutional counselor | [`decks/persona-features/1014-ihc-professional-clear-an-uninserted-intake-follow-up-and-keep-the-current-draft.md`](decks/persona-features/1014-ihc-professional-clear-an-uninserted-intake-follow-up-and-keep-the-current-draft.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1015` | Save an appointment draft after adding and reviewing intake follow-up — Institutional counselor | [`decks/persona-features/1015-ihc-professional-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up.md`](decks/persona-features/1015-ihc-professional-save-an-appointment-draft-after-adding-and-reviewing-intake-follow-up.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1016` | Find where to add intake follow-up from Clinical history — Institutional counselor | [`decks/persona-features/1016-ihc-professional-find-where-to-add-intake-follow-up-from-clinical-history.md`](decks/persona-features/1016-ihc-professional-find-where-to-add-intake-follow-up-from-clinical-history.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1017` | Reopen an appointment and check the saved intake follow-up — Institutional counselor | [`decks/persona-features/1017-ihc-professional-reopen-an-appointment-and-check-the-saved-intake-follow-up.md`](decks/persona-features/1017-ihc-professional-reopen-an-appointment-and-check-the-saved-intake-follow-up.md) | Explanation | 2026-12-02 |
+| `MHD-DCK-1018` | Check why session notes are unavailable for a pending IHC visit — Institutional counselor | [`decks/persona-features/1018-ihc-professional-check-why-session-notes-are-unavailable-for-a-pending-ihc-visit.md`](decks/persona-features/1018-ihc-professional-check-why-session-notes-are-unavailable-for-a-pending-ihc-visit.md) | Explanation | 2026-12-02 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
-| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-01 |
-| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-12-01 |
-| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-12-01 |
+| `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-02 |
+| `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-12-02 |
+| `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-12-02 |
 
 **25 November 2026 visual-availability revision:** `MHD-HOW-01`, `MHD-MAN-07`, `MHD-PER-09` and `MHD-TRN-01` clarify enabled and unavailable helpline views; document IDs and revision dates are unchanged.
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Welcome to the official public documentation, knowledge base, role-based training manuals, and presentation decks for **MH-Clinic** — an enterprise mental health, integrative medicine, and institutional counseling (`IHC`) scheduling, clinical documentation, billing, and BI platform.
 
@@ -333,6 +333,8 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [58 · Psychotherapist Intake Follow-up in Session Notes](personas/58-psychotherapist-intake-followup.md)
 - [59 · Psychologist Intake Follow-up in Session Notes](personas/59-psychologist-intake-followup.md)
 - [60 · Psychiatrist Intake Follow-up in Session Notes](personas/60-psychiatrist-intake-followup.md)
+- [61 · Lifestyle Medicine Intake Follow-up Availability](personas/61-lifestyle-medicine-physician-intake-followup.md)
+- [62 · Institutional Counselor Intake Follow-up](personas/62-ihc-professional-intake-followup.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

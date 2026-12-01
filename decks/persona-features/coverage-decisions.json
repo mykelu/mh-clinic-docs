@@ -7326,6 +7326,82 @@
         "variant": "review"
       },
       "reason": "The generated inventory listed the action under Clinical history. A native Psychiatrist check found a read-only intake section and no composer there. The replacement guide shows where to draft in the assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "825b2946b60169a905b8",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check intake follow-up availability for a Lifestyle medicine visit",
+        "variant": "review"
+      },
+      "reason": "The Schedule listed this verified specialty appointment without the general Session notes link. The guide illustrates availability for the exact account tested."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "da00f3530d1a7acd5ae4",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients",
+        "feature": "Check whether a Lifestyle medicine client appears in Clinical history",
+        "variant": "review"
+      },
+      "reason": "The synthetic client was absent from the assigned client directory. The available guide shows where to check this boundary."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c3cd1026e77c3b1afb92",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Add follow-up to SOAP draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Add a client report from intake follow-up to Subjective",
+        "variant": "action"
+      },
+      "reason": "The confirmed institutional appointment supports four classified sources. This target shows the client report path and related guides separate other sources, clearing, saving and reopening."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "98b8c04767b36f3288a5",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Add follow-up to SOAP draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find where to add intake follow-up from Clinical history",
+        "variant": "review"
+      },
+      "reason": "Native institutional counselor Clinical history is read-only for intake. The matching confirmed appointment contains the composer."
     }
   ]
 }

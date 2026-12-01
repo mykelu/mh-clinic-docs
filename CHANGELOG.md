@@ -2,9 +2,19 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 2 December 2026: Institutional counselor and Lifestyle medicine intake follow-up
+
+- Added nine Institutional counselor guides and two Lifestyle medicine availability guides. The library covers 1,015 of 1,758 planned paths, with 4,387 reviewed captures and 743 pending Clinic candidates.
+- The Institutional counselor opened the assigned appointment from **IHC Today** after confirmation. One explicit save stored all four sourced entries. The same draft wording and version reappeared after a full reload.
+- The Lifestyle medicine specialty-only account could see its confirmed visit. The browser check found no general **Session notes** link or assigned client history entry. The captures show the schedule heading, service name and empty client-history state. The 58-entry findings register records the intake and confirmation dependencies. See [Lifestyle medicine intake follow-up entry](PROCESS_FINDINGS.md#f-056) and [Pending institutional visits](PROCESS_FINDINGS.md#f-057).
+- Verified all 37 capture timestamps in Philippine Time and corrected their dates. Earlier screenshot labels that cross midnight remain under review. See [Capture dates](PROCESS_FINDINGS.md#f-058).
+- GCP checked all 1,015 guides in four formats, 1,004 earlier guides for stable content, all 4,387 image hashes, all eleven new browser guides and both mobile gallery filters.
+- Reviewed all 66 converted slide previews and checked that each primary image is embedded in the editable PowerPoint, printable PDF and converted PDF. The Lifestyle medicine availability guide uses the recorded service close-up on multiple slides. Its missing link outcome comes from the browser check. Visual verification in Microsoft PowerPoint remains open.
+- Updated the [wiki navigation](https://github.com/mykelu/mh-clinic-docs/wiki/_history/f10c044364178f8a6da8453063681d385680f2a5).
 
 ## 1 December 2026: Coach and Psychiatrist intake follow-up
 

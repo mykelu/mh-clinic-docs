@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Short Deck Library](../decks/04-persona-feature-library.md) · [Process findings](../PROCESS_FINDINGS.md)
 >
-> **Doc ID:** `MHD-PER-60` · **Type:** How-to guide · **Audience:** Psychiatrist · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-60` · **Type:** How-to guide · **Audience:** Psychiatrist · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 Open **Schedule** and choose **Session notes** for an assigned appointment. The fictional client has an intake submission and is assigned to the Psychiatrist. Use **Show client intake** if the reference is collapsed.
 
@@ -123,4 +123,4 @@ The browser exercise used native sign-in with an assigned synthetic account. The
 
 ---
 
-← Previous: [Psychologist Intake Follow-up in Session Notes](59-psychologist-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Short Deck Library](../decks/04-persona-feature-library.md) →
+← Previous: [Psychologist Intake Follow-up in Session Notes](59-psychologist-intake-followup.md) · [Knowledge Base Home](../README.md) · [Getting Started](../GETTING_STARTED.md) · [FAQ](../FAQ.md) · Next: [Lifestyle Medicine Intake Follow-up Availability](61-lifestyle-medicine-physician-intake-followup.md) →

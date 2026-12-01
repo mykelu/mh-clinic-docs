@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 747 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 743 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -457,7 +457,7 @@
       "category": "Intake follow-up inventory lists an action under Clinical history",
       "status": "Observed · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment.",
+      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment. The Institutional counselor check found the composer in the confirmed visit reached from IHC Today and read-only intake in Clinical history.",
       "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
       "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
       "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
@@ -467,7 +467,7 @@
       "category": "Inserting follow-up leaves the appointment draft unsaved",
       "status": "Observed · Design decision requested",
       "priority": "Medium",
-      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately.",
+      "observed": "Add follow-up to SOAP draft updates the selected note section locally. Source insertions made no note save. In a separate interpretation exercise, Save current draft returned a successful response and the screen showed Saved. In a Counselor exercise, four insertions preceded one explicit save. A separate read verified the stored wording. The Psychotherapist and Psychologist runs also recorded one explicit save each after local insertion. The later Coach and Psychiatrist exercises each recorded one explicit save and verified the stored draft separately. The Institutional counselor also verified one explicit save and the stored wording after a full reload.",
       "impact": "A Coach can complete the insertion and leave before storing the draft.",
       "suggested_next_action": "Keep the unsaved state and the next save control visible together. Preserve explicit review before saving.",
       "evidence": "assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png"
@@ -551,6 +551,36 @@
       "impact": "A fixture mismatch can look like a qualification problem and delay proof for the requested role.",
       "suggested_next_action": "Use the role-aware appointment setup in new role tests. Verify that the fixture type matches the intended role before testing browser actions.",
       "evidence": "personas/59-psychologist-intake-followup.md#9-scope-of-the-evidence"
+    },
+    {
+      "id": "F-056",
+      "category": "Lifestyle medicine booking has no general intake follow-up entry",
+      "status": "Observed · Solutions decision requested",
+      "priority": "Medium",
+      "observed": "The synthetic Lifestyle medicine physician had a reviewed specialty credential valid through the assigned confirmed visit and no other qualification. My schedule showed the visit without a Session notes link. Client clinical history showed no assigned client relationships. The candidate inventory listed intake follow-up under both paths.",
+      "impact": "A physician can see the booked visit and still be unable to find a route to add an intake follow-up. The mismatch can send staff to the wrong workspace or make them think the client record is missing.",
+      "suggested_next_action": "Confirm the intended way for this specialty to receive intake context and record follow-up. If the separation is intended, surface the supported route or the access prerequisite near the appointment and correct the task inventory.",
+      "evidence": "personas/61-lifestyle-medicine-physician-intake-followup.md#3-scope-of-the-evidence"
+    },
+    {
+      "id": "F-057",
+      "category": "Pending institutional visits have no session-notes link",
+      "status": "Observed · Solutions and design",
+      "priority": "Low",
+      "observed": "IHC Today listed the assigned pending visit as Awaiting confirmation without Open session notes. After the clinic confirmed the same visit, Open session notes appeared and led to that appointment.",
+      "impact": "A counselor who sees the visit before it is confirmed may look for the missing action or open a different visit.",
+      "suggested_next_action": "Make the confirmation dependency and the expected follow-up action clear in the pending row. Verify that the guidance still fits the calendar at narrow widths and with keyboard navigation.",
+      "evidence": "assets/screenshots/short-guides/ihc-professional-intake-followup-ihc-awaiting-confirmation-2026-12-02.png"
+    },
+    {
+      "id": "F-058",
+      "category": "Capture dates crossed midnight in Philippine Time",
+      "status": "Corrected for the latest guides · Documentation",
+      "priority": "Low",
+      "observed": "The Lifestyle medicine and Institutional counselor capture labels initially used the UTC date. These screenshots were taken on 2 December in Philippine Time. Their labels were corrected before publication. A timestamp check found 61 earlier intake captures dated 2 December in Philippine Time that still display 1 December.",
+      "impact": "A reader comparing walkthrough evidence with the release record can attribute a screenshot to the wrong local date.",
+      "suggested_next_action": "Derive each capture date from its timestamp and stated timezone. Reconcile the earlier intake screenshots, including runs that crossed midnight.",
+      "evidence": "CHANGELOG.md#2-december-2026-institutional-counselor-and-lifestyle-medicine-intake-follow-up"
     }
   ]
 }
