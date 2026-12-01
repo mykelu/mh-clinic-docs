@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 546 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 532 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1031,6 +1031,36 @@
       "impact": "A user may think the visualization choice failed to save when privacy rules suppress all values.",
       "suggested_next_action": "Show the saved visualization and explain when bars are hidden by privacy rules in the preview.",
       "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-operations-reports-and-report-studio"
+    },
+    {
+      "id": "F-104",
+      "category": "The R15 matrix uses a technical privacy term for withheld counts",
+      "status": "Observed · Design and Documentation",
+      "priority": "Low",
+      "observed": "The R15 matrix labeled a withheld monthly row Suppressed (< k-anonymity floor). The adjacent R14 workflow used Withheld for privacy.",
+      "impact": "A reader may need help understanding the technical term before interpreting the unavailable row.",
+      "suggested_next_action": "Use consistent plain-language privacy copy and explain the cohort threshold where users see the result.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
+    },
+    {
+      "id": "F-105",
+      "category": "The R19 menu and page describe the feedback measure differently",
+      "status": "Observed · Solutions and Documentation",
+      "priority": "Low",
+      "observed": "Institutional workplan calls R19 outreach & survey. The report page calls the result a single-rating preview and displays Rating, Status and Count.",
+      "impact": "A reader looking for the survey may expect a complete set of survey questions and measures.",
+      "suggested_next_action": "Align the menu and page terminology and describe the exact feedback measure alongside the report link.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
+    },
+    {
+      "id": "F-106",
+      "category": "R21 replaces both result tables with a single small-cohort privacy notice",
+      "status": "Documentation corrected · Documentation",
+      "priority": "Low",
+      "observed": "After a successful R21 query for an eligible synthetic brand, the page said categories and counts were unavailable to protect small cohorts. Both result tables were absent after each run.",
+      "impact": "A reader comparing the result with a guide for a reportable cohort may look for tables that the privacy rule hides.",
+      "suggested_next_action": "Keep the privacy notice walkthrough beside the general report guide and add the reportable-cohort walkthrough when synthetic evidence is available.",
+      "evidence": "manuals/06-reporting-and-analytics-guide.md#checked-institutional-workplan-reports"
     }
   ]
 }

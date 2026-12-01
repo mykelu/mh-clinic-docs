@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional workplan reports
+
+- Added 16 guides and 83 screenshots, including the R17 reporting-month change and R21 small-cohort privacy outcome.
+- Coverage is 1,260 of 1,792 checked paths, with 532 pending.
+
 ## 2 December 2026: Operations reports and Report Studio
 
 - Added 14 guides and 65 screenshots, including two distinct preview states that add two planned tasks.

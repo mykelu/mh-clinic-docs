@@ -63130,6 +63130,534 @@
         "Preview report",
         "Save recipe"
       ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1248",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/service-volume",
+      "feature": "Review the filters for the R14 service-volume preview",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R14 service-volume preview from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R14 service-volume preview",
+        "R14 service-volume preview",
+        "Run report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1249",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/service-volume",
+      "feature": "Run the R14 service-volume preview",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Run report"
+      ],
+      "steps": [
+        "Open R14 service-volume preview and select the authorized institutional brand.",
+        "Confirm Completed Manila year.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The result showed individual consultations and group sessions by month. The selected synthetic count read Withheld for privacy after running the query and again after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R14 service-volume preview",
+        "R14 service-volume preview",
+        "Run report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1250",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/referral-closure",
+      "feature": "Review the filters for the outbound referral closure report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose Outbound referral closure from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Use Start issuance month and End issuance month for the issuance period to review."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "Outbound referral closure",
+        "Outbound referral closure",
+        "Run report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1251",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/referral-closure",
+      "feature": "Run the outbound referral closure report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Run report"
+      ],
+      "steps": [
+        "Open Outbound referral closure and select the authorized institutional brand.",
+        "Read both issuance-month fields for the intended window.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The result separated Closed by clinician and Without recorded closure by Manila issuance month. The captured synthetic count read Withheld for privacy after the query and again after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "Outbound referral closure",
+        "Outbound referral closure",
+        "Run report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1252",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/sessions-count",
+      "feature": "Review the filters for the R15 sessions count matrix",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R15 sessions count matrix from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R15 sessions count matrix",
+        "R15 sessions count monthly activity & modality matrix",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1253",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/sessions-count",
+      "feature": "Run the R15 sessions count matrix",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R15 sessions count matrix and select the authorized institutional brand.",
+        "Confirm Completed Manila year.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The monthly matrix included activity and modality columns. The synthetic result displayed Suppressed (< k-anonymity floor) after loading the report and again after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R15 sessions count matrix",
+        "R15 sessions count monthly activity & modality matrix",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1254",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/demographics",
+      "feature": "Review the filters for the R16 client demographics matrix",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R16 client demographics matrix from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R16 client demographics matrix",
+        "R16 client demographics 6-band matrix",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1255",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/demographics",
+      "feature": "Run the R16 client demographics matrix",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R16 client demographics matrix and select the authorized institutional brand.",
+        "Confirm Completed Manila year.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The synthetic scope loaded the demographics report. The total served client count was suppressed after both runs.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R16 client demographics matrix",
+        "R16 client demographics 6-band matrix",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1256",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/summary",
+      "feature": "Review the filters for the R17 summaries and subtopics dashboard",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R17 summary dashboard from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year and check Month. The tested selection was DEC."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R17 summary dashboard",
+        "R17 summary dashboard & 27-subtopic issues",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1257",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/summary",
+      "feature": "Run the R17 summaries and subtopics dashboard",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R17 summary dashboard and select the authorized institutional brand.",
+        "Confirm Completed Manila year. Check Month before loading the dashboard.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The report context showed the selected brand, Manila year and DEC. The synthetic results showed Presenting Issue Subtopic, Month and YTD headers after both runs.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R17 summary dashboard",
+        "R17 summary dashboard & 27-subtopic issues",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1258",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/fun-at-work",
+      "feature": "Review the filters for the R19 outreach and single-rating preview",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R19 F.U.N.@Work outreach & survey from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R19 F.U.N.@Work outreach & survey",
+        "R19 F.U.N.@Work outreach & single-rating preview",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1259",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/fun-at-work",
+      "feature": "Run the R19 outreach and single-rating preview",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R19 F.U.N.@Work outreach & survey and select the authorized institutional brand.",
+        "Confirm Completed Manila year.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The synthetic result showed Rating, Status and Count columns, with a suppressed rating status after both runs.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R19 F.U.N.@Work outreach & survey",
+        "R19 F.U.N.@Work outreach & single-rating preview",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1260",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Review R21 return-to-work report filters",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the report",
+        "Choose the authorized brand",
+        "Check the reporting period"
+      ],
+      "steps": [
+        "Choose R21 workplace accommodation & RTW summary from Institutional workplan.",
+        "Set the Brand selector to the institutional scope you intend to review.",
+        "Choose a completed Manila year."
+      ],
+      "result": "The synthetic report form displayed the selected institutional brand and its reporting-period controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R21 workplace accommodation & RTW summary",
+        "R21 workplace accommodation & return-to-work summary",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1261",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Run the R21 workplace accommodation and return-to-work report",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Set the report brand",
+        "Check the period",
+        "Select Load report"
+      ],
+      "steps": [
+        "Open R21 workplace accommodation & RTW summary and select the authorized institutional brand.",
+        "Confirm Completed Manila year.",
+        "Apply the selected scope and compare the reporting context with the result."
+      ],
+      "result": "The synthetic result showed the small-cohort privacy notice in place of the Reintegration Status and Hardship Assignment Milestones tables. The notice returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Company administrator access to an eligible institutional brand. Open Institutional workplan to find the report.",
+      "ui_labels": [
+        "R21 workplace accommodation & RTW summary",
+        "R21 workplace accommodation & return-to-work summary",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1262",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/summary",
+      "feature": "Change the reporting month on the R17 dashboard",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose a different Month",
+        "Select Load report",
+        "Confirm the new report context"
+      ],
+      "steps": [
+        "Set Month for the period you want to review. The synthetic replay used JUN.",
+        "Load the result for the selected month and year.",
+        "Check that the displayed scope contains the intended brand, year and month."
+      ],
+      "result": "The synthetic context showed JUN and the report displayed suppressed monthly and year-to-date counts. The same context and suppression returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start on the R17 summary dashboard for an eligible institutional brand and a completed Manila year.",
+      "ui_labels": [
+        "R17 summary dashboard",
+        "R17 summary dashboard & 27-subtopic issues",
+        "Load report"
+      ]
+    },
+    {
+      "key": "company-admin-institutional-reports-1263",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/06-reporting-and-analytics-guide.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-workplan/rtw",
+      "feature": "Read the R21 small-cohort privacy notice",
+      "area": "Reporting and analytics",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the institutional brand",
+        "Load the annual result",
+        "Read the privacy notice"
+      ],
+      "steps": [
+        "Use the selected brand whose annual result you intend to review.",
+        "Confirm Completed Manila year and select Load report.",
+        "When the cohort is too small, the report shows the suppression notice."
+      ],
+      "result": "The report confirmed that categories and counts were unavailable. It showed no result table, and the same notice returned after reload and rerun.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the R21 workplace accommodation and return-to-work report for an eligible institutional brand and completed Manila year.",
+      "ui_labels": [
+        "R21 workplace accommodation & RTW summary",
+        "R21 workplace accommodation & return-to-work summary",
+        "Load report"
+      ]
     }
   ],
   "revised": "2 December 2026"

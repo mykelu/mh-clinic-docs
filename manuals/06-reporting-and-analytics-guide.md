@@ -77,6 +77,29 @@ Use these Company administrator guides for operations report filters and saving 
 
 Saving a change restored the inactive preview control. The selected bar chart displayed no bars when the entire synthetic cohort result was withheld. [Bar chart selected](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-choice-2026-12-02.png) · [Preview before saving](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-preview-disabled-2026-12-02.png) · [Saved revision confirmation](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-bar-saved-2026-12-02.png) · [Withheld preview cell](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-preview-cell-bar-2026-12-02.png) · [Bar chart selection retained after reload](../assets/screenshots/short-guides/company-admin-operations-and-studio-studio-reloaded-visual-2026-12-02.png).
 
+### Checked institutional workplan reports
+
+These Company administrator guides use an eligible synthetic institutional brand. The native report queries were read-only. Annual reports use a completed Manila year. Outbound referral closure uses issuance months, and the R17 dashboard adds a Month selector.
+
+- [Review the filters for the R14 service-volume preview](../decks/persona-features/1248-company-administrator-review-the-filters-for-the-r14-service-volume-preview.md)
+- [Run the R14 service-volume preview](../decks/persona-features/1249-company-administrator-run-the-r14-service-volume-preview.md)
+- [Review the filters for the outbound referral closure report](../decks/persona-features/1250-company-administrator-review-the-filters-for-the-outbound-referral-closure-report.md)
+- [Run the outbound referral closure report](../decks/persona-features/1251-company-administrator-run-the-outbound-referral-closure-report.md)
+- [Review the filters for the R15 sessions count matrix](../decks/persona-features/1252-company-administrator-review-the-filters-for-the-r15-sessions-count-matrix.md)
+- [Run the R15 sessions count matrix](../decks/persona-features/1253-company-administrator-run-the-r15-sessions-count-matrix.md)
+- [Review the filters for the R16 client demographics matrix](../decks/persona-features/1254-company-administrator-review-the-filters-for-the-r16-client-demographics-matrix.md)
+- [Run the R16 client demographics matrix](../decks/persona-features/1255-company-administrator-run-the-r16-client-demographics-matrix.md)
+- [Review the filters for the R17 summaries and subtopics dashboard](../decks/persona-features/1256-company-administrator-review-the-filters-for-the-r17-summaries-and-subtopics-dashboard.md)
+- [Run the R17 summaries and subtopics dashboard](../decks/persona-features/1257-company-administrator-run-the-r17-summaries-and-subtopics-dashboard.md)
+- [Review the filters for the R19 outreach and single-rating preview](../decks/persona-features/1258-company-administrator-review-the-filters-for-the-r19-outreach-and-single-rating-preview.md)
+- [Run the R19 outreach and single-rating preview](../decks/persona-features/1259-company-administrator-run-the-r19-outreach-and-single-rating-preview.md)
+- [Review R21 return-to-work report filters](../decks/persona-features/1260-company-administrator-review-r21-return-to-work-report-filters.md)
+- [Run the R21 workplace accommodation and return-to-work report](../decks/persona-features/1261-company-administrator-run-the-r21-workplace-accommodation-and-return-to-work-report.md)
+- [Change the reporting month on the R17 dashboard](../decks/persona-features/1262-company-administrator-change-the-reporting-month-on-the-r17-dashboard.md)
+- [Read the R21 small-cohort privacy notice](../decks/persona-features/1263-company-administrator-read-the-r21-small-cohort-privacy-notice.md)
+
+The R15 matrix used a technical privacy label, and the R19 navigation and page wording differed. The R16 and R17 details showed suppressed totals, and the R21 result replaced both tables with a small-cohort notice. The R16 and R17 column labels also ran together, as recorded in [F-101](../PROCESS_FINDINGS.md#f-101). [R15 privacy wording](../assets/screenshots/short-guides/company-admin-institutional-reports-r15-result-2026-12-02.png) · [R16 column spacing](../assets/screenshots/short-guides/company-admin-institutional-reports-r16-headers-2026-12-02.png) · [R17 column spacing](../assets/screenshots/short-guides/company-admin-institutional-reports-r17-headers-2026-12-02.png) · [R19 menu](../assets/screenshots/short-guides/company-admin-institutional-reports-r19-menu-2026-12-02.png) · [R19 heading](../assets/screenshots/short-guides/company-admin-institutional-reports-r19-heading-2026-12-02.png) · [R21 privacy notice](../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-result-2026-12-02.png).
+
 ### Executive & Operations (`/staff/reports` & `/admin/configuration/consultation-retention`)
 | Code | Report | Route |
 | :--- | :--- | :--- |

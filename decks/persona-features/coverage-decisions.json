@@ -11145,6 +11145,272 @@
         "variant": "action"
       },
       "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a419e3bd1c2f87f5b491",
+          "route": "/admin/ihc-workplan/service-volume",
+          "feature": "R14 service-volume preview",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/service-volume",
+        "feature": "Review the filters for the R14 service-volume preview",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f61c31490185f372bf09",
+          "route": "/admin/ihc-workplan/service-volume",
+          "feature": "Run report — R14 service-volume preview",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/service-volume",
+        "feature": "Run the R14 service-volume preview",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "976011de588e852623b3",
+          "route": "/admin/ihc-workplan/referral-closure",
+          "feature": "Outbound referral closure",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/referral-closure",
+        "feature": "Review the filters for the outbound referral closure report",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "53c3b9fc8a8e40828394",
+          "route": "/admin/ihc-workplan/referral-closure",
+          "feature": "Run report — Outbound referral closure",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/referral-closure",
+        "feature": "Run the outbound referral closure report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fe86a77fcf7494ce851a",
+          "route": "/admin/ihc-workplan/sessions-count",
+          "feature": "R15 sessions count monthly activity & modality matrix",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/sessions-count",
+        "feature": "Review the filters for the R15 sessions count matrix",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5229b0057d42dc141bd3",
+          "route": "/admin/ihc-workplan/sessions-count",
+          "feature": "Load report — R15 sessions count monthly activity & modality matrix",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/sessions-count",
+        "feature": "Run the R15 sessions count matrix",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "317f0bda7a3dd5a209fa",
+          "route": "/admin/ihc-workplan/demographics",
+          "feature": "R16 client demographics 6-band matrix",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/demographics",
+        "feature": "Review the filters for the R16 client demographics matrix",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a6560f7574171283f2f6",
+          "route": "/admin/ihc-workplan/demographics",
+          "feature": "Load report — R16 client demographics 6-band matrix",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/demographics",
+        "feature": "Run the R16 client demographics matrix",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d20267ac35b1479a7c4c",
+          "route": "/admin/ihc-workplan/summary",
+          "feature": "R17 summary dashboard & 27-subtopic issues",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/summary",
+        "feature": "Review the filters for the R17 summaries and subtopics dashboard",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "df58d9b912d2830cfd5c",
+          "route": "/admin/ihc-workplan/summary",
+          "feature": "Load report — R17 summary dashboard & 27-subtopic issues",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/summary",
+        "feature": "Run the R17 summaries and subtopics dashboard",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "36643b8b97f43f55292e",
+          "route": "/admin/ihc-workplan/fun-at-work",
+          "feature": "R19 F.U.N.@Work outreach & single-rating preview",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/fun-at-work",
+        "feature": "Review the filters for the R19 outreach and single-rating preview",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6b1393491d5a44cde3da",
+          "route": "/admin/ihc-workplan/fun-at-work",
+          "feature": "Load report — R19 F.U.N.@Work outreach & single-rating preview",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/fun-at-work",
+        "feature": "Run the R19 outreach and single-rating preview",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c2fbe2a077824c01c0ad",
+          "route": "/admin/ihc-workplan/rtw",
+          "feature": "Rtw",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/rtw",
+        "feature": "Review R21 return-to-work report filters",
+        "variant": "review"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d5201e21191ef5a6d808",
+          "route": "/admin/ihc-workplan/rtw",
+          "feature": "Load report — Rtw",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-workplan/rtw",
+        "feature": "Run the R21 workplace accommodation and return-to-work report",
+        "variant": "action"
+      },
+      "reason": "The exact role and native menu, scope, actions and observed synthetic result were verified on GCP."
     }
   ]
 }
