@@ -26,7 +26,7 @@ Open Care pathways and select the intended brand. Use the synthetic Company admi
 
 ## Slide 2: 1. Read the confirmation reminder
 
-When **Check the title and reason. Type PUBLISH to publish the version.** appears, check the title, reason and publication confirmation.
+Read the reminder about the title, reason and publication confirmation. Verify the title and reason, then check whether the confirmation is blank.
 
 ![Check the title and reason. Type PUBLISH to publish the version.](../../assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-missing-message-2026-12-02.png)
 

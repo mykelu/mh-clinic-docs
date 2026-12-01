@@ -1187,7 +1187,7 @@
       "category": "Participation context becomes required without a visible required marker",
       "status": "Observed · Clinical Solutions and Design",
       "priority": "Medium",
-      "observed": "In all six checked roles, selecting partial participation, declined or client unavailable made Barriers or context required. The visible field label stayed the same. With the field empty, the browser blocked submission before it sent a save request.",
+      "observed": "In all six checked roles, selecting partial participation, declined or client unavailable made Barriers or context required. The visible field label stayed the same. With the field empty, the browser blocked submission before it sent a save request. The checked browser focused the field and displayed Please fill out this field.",
       "impact": "A reviewer can discover that context is required only after trying to save.",
       "suggested_next_action": "Mark the field required when the selected outcome needs context and show an inline message when it is empty.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context"

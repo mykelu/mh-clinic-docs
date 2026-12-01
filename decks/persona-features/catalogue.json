@@ -65400,7 +65400,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -65419,7 +65419,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -65564,7 +65565,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -65583,7 +65584,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -65728,7 +65730,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -65747,7 +65749,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -65892,7 +65895,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -65911,7 +65914,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -66056,7 +66060,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -66075,7 +66079,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -66220,7 +66225,7 @@
         "Save and check the selected outcome"
       ],
       "steps": [
-        "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty.",
+        "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field.",
         "Enter context for the selected participation outcome.",
         "Select Save participation record. Check the outcome in Participation history after reopening the discussion."
       ],
@@ -66239,7 +66244,8 @@
         "Partially participated",
         "Declined to participate",
         "Client was unavailable",
-        "Partially participated"
+        "Partially participated",
+        "Please fill out this field."
       ]
     },
     {
@@ -66339,7 +66345,7 @@
         "Publish the corrected version"
       ],
       "steps": [
-        "When Check the title and reason. Type PUBLISH to publish the version. appears, check the title, reason and publication confirmation.",
+        "Read the reminder about the title, reason and publication confirmation. Verify the title and reason, then check whether the confirmation is blank.",
         "Type PUBLISH in Type PUBLISH to publish.",
         "Select Publish intake version and verify the published version."
       ],

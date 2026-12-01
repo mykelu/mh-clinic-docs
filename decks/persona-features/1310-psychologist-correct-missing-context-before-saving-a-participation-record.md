@@ -26,11 +26,11 @@ Use the assigned episode after accepting clinical review responsibility. Enter a
 
 ## Slide 2: 1. Check the required context field
 
-When the selected outcome requires context, the browser blocks **Save participation record** while **Barriers or context** is empty.
+Select **Save participation record** with the required context empty. The checked browser focused **Barriers or context** and showed **Please fill out this field.**
 
-![Participation form with no text in Barriers or context](../../assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-missing-context-2026-12-02.png)
+![Browser message Please fill out this field beside the required Barriers or context field](../../assets/screenshots/short-guides/professional-client-follow-up-participation-validation-psychologist-validation-panel-2026-12-02.png)
 
-*Synthetic professional workspace with six independently verified roles, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic Psychologist workspace with fictional data, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 3: 2. Complete Barriers or context
 

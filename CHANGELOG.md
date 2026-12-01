@@ -6,6 +6,10 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Participation validation screenshot
+
+- Added the full browser validation message to six recovery guides and clarified the Short HMO confirmation step.
+
 ## 2 December 2026: Short HMO intake draft and publication
 
 - Added three guides and 13 reviewed captures for draft retention, publication and missing confirmation.

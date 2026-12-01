@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,330 / 1,840 checked task paths (72.3%)**, 5,850 reviewed images and 510 pending Clinic candidates. Use the [1,330-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,330 / 1,840 checked task paths (72.3%)**, 5,851 reviewed images and 510 pending Clinic candidates. Use the [1,330-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -1565,13 +1565,13 @@ Suggested next action. Use the documented outcome and recovery guides during han
 
 **Participation context becomes required without a visible required marker** · Observed · Clinical Solutions and Design. Suggested priority Medium.
 
-Observed. In all six checked roles, selecting partial participation, declined or client unavailable made Barriers or context required. The visible field label stayed the same. With the field empty, the browser blocked submission before it sent a save request.
+Observed. In all six checked roles, selecting partial participation, declined or client unavailable made Barriers or context required. The visible field label stayed the same. With the field empty, the browser blocked submission before it sent a save request. The checked browser focused the field and displayed Please fill out this field.
 
 Reader or process impact. A reviewer can discover that context is required only after trying to save.
 
 Suggested next action. Mark the field required when the selected outcome needs context and show an inline message when it is empty.
 
-[Required context after the blocked save](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-missing-context-2026-12-02.png) · [Corrected partial participation form](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-context-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
+[Browser validation beside the required context field](assets/screenshots/short-guides/professional-client-follow-up-participation-validation-psychologist-validation-panel-2026-12-02.png) · [Corrected partial participation form](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-context-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
 
 ### F-120
 

@@ -168894,7 +168894,7 @@
     "route": "/professional/clients/[clientId]/follow-up",
     "persona": "psychologist",
     "shared": true,
-    "phase": "entry",
+    "phase": "detail",
     "capture_persona": "professional workspace with six independently verified roles, Philippine Time",
     "reviewed": true,
     "captured": "2 December 2026",
@@ -168904,12 +168904,11 @@
       "Correct missing context before saving a participation record"
     ],
     "guide_steps": {
-      "Correct missing context before saving a participation record": 1
+      "Correct missing context before saving a participation record": 0
     },
     "guide_phases": {
       "Correct missing context before saving a participation record": [
-        "entry",
-        "form"
+        "detail"
       ]
     },
     "layout": "compact"
@@ -169530,6 +169529,32 @@
     "guide_phases": {
       "Correct missing confirmation before publishing Short HMO intake": [
         "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-client-follow-up-participation-validation-psychologist-validation-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/follow-up",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "Psychologist workspace with fictional data, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a6ec7a25b2e56c6595810f8f936102052eeae4d3c6d73c948720154dfeccbaff",
+    "alt": "Browser message Please fill out this field beside the required Barriers or context field",
+    "guide_features": [
+      "Correct missing context before saving a participation record"
+    ],
+    "guide_steps": {
+      "Correct missing context before saving a participation record": 1
+    },
+    "guide_phases": {
+      "Correct missing context before saving a participation record": [
+        "entry",
+        "form"
       ]
     },
     "layout": "compact"

@@ -4,7 +4,7 @@
 >
 > **Doc ID:** `MHD-REF-09` · **Type:** Reference · **Audience:** All platform personas and documentation reviewers · **Revised:** 2 December 2026 · All examples use synthetic data.
 
-Browse all **5850 reviewed captures**, including supporting close-ups used to check fields and saved outcomes. [Open the searchable browser gallery](screenshots.html), or use the links below. Download and extract the repository first to use the browser gallery offline.
+Browse all **5851 reviewed captures**, including supporting close-ups used to check fields and saved outcomes. [Open the searchable browser gallery](screenshots.html), or use the links below. Download and extract the repository first to use the browser gallery offline.
 
 ## Read each capture in context
 
@@ -5866,6 +5866,7 @@ Images remain original captures. Contact details are anonymized and setup values
 | Company administrator | [Intake variant published.](../../assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-published-2026-12-02.png) | [MHD-DCK-1332](1332-company-administrator-publish-a-short-hmo-intake-version.md) · [MHD-DCK-1333](1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md) | Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. |
 | Company administrator | [Published version · Synthetic short HMO intake](../../assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-published-version-2026-12-02.png) | [MHD-DCK-1332](1332-company-administrator-publish-a-short-hmo-intake-version.md) | Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. |
 | Company administrator | [Published version · Synthetic short HMO intake](../../assets/screenshots/short-guides/company-admin-care-pathways-intake-verified-intake-publish-retained-version-2026-12-02.png) | [MHD-DCK-1333](1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md) | Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. |
+| Psychologist | [Browser message Please fill out this field beside the required Barriers or context field](../../assets/screenshots/short-guides/professional-client-follow-up-participation-validation-psychologist-validation-panel-2026-12-02.png) | [MHD-DCK-1310](1310-psychologist-correct-missing-context-before-saving-a-participation-record.md) · [MHD-DCK-1314](1314-psychotherapist-correct-missing-context-before-saving-a-participation-record.md) · [MHD-DCK-1318](1318-psychiatrist-correct-missing-context-before-saving-a-participation-record.md) · [MHD-DCK-1322](1322-counselor-correct-missing-context-before-saving-a-participation-record.md) · [MHD-DCK-1326](1326-coach-correct-missing-context-before-saving-a-participation-record.md) · [MHD-DCK-1330](1330-ihc-professional-correct-missing-context-before-saving-a-participation-record.md) | Synthetic Psychologist workspace with fictional data, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies. |
 
 ---
 

@@ -18296,7 +18296,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1310-psychologist-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18352,7 +18352,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1314-psychotherapist-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18408,7 +18408,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1318-psychiatrist-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18464,7 +18464,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1322-counselor-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18520,7 +18520,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1326-coach-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18576,7 +18576,7 @@
       "observation_type": "Verified scoped clinical tracking variation",
       "recorded_context_and_limits": "Use the assigned episode after accepting clinical review responsibility. Enter a fictional discussion or attempt time in Manila time.",
       "checked_expected_result": "The blank field blocked the save. After context was entered, Participation history showed Partially participated after reload.",
-      "walkthrough_steps": "When the selected outcome requires context, the browser blocks Save participation record while Barriers or context is empty. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
+      "walkthrough_steps": "Select Save participation record with the required context empty. The checked browser focused Barriers or context and showed Please fill out this field. | Enter context for the selected participation outcome. | Select Save participation record. Check the outcome in Participation history after reopening the discussion.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1330-ihc-professional-correct-missing-context-before-saving-a-participation-record.md"
     },
@@ -18618,7 +18618,7 @@
       "observation_type": "Verified company configuration action",
       "recorded_context_and_limits": "Open Care pathways and select the intended brand. Use the synthetic Company administrator workspace for practice.",
       "checked_expected_result": "With the confirmation blank, the editor kept the draft. With PUBLISH entered, it showed the published version after reload.",
-      "walkthrough_steps": "When Check the title and reason. Type PUBLISH to publish the version. appears, check the title, reason and publication confirmation. | Type PUBLISH in Type PUBLISH to publish. | Select Publish intake version and verify the published version.",
+      "walkthrough_steps": "Read the reminder about the title, reason and publication confirmation. Verify the title and reason, then check whether the confirmation is blank. | Type PUBLISH in Type PUBLISH to publish. | Select Publish intake version and verify the published version.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1333-company-administrator-correct-missing-confirmation-before-publishing-short-hmo-intake.md"
     }
