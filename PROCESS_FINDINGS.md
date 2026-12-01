@@ -129,6 +129,7 @@ This is a continuing register, not the requested final official Elephant-Goldfis
 | [F-109](#f-109) | The HMO confirmations link opens a generic unavailable page without an active contract | Observed · Engineering and Solutions | Medium |
 | [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
 | [F-111](#f-111) | The clinical manual overstated what the disclosure and follow-up workspace includes | Documentation corrected · Clinical Solutions and Documentation | Medium |
+| [F-112](#f-112) | One-line workflow screenshots become small in editable decks | Observed · Documentation and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -1463,6 +1464,18 @@ Reader or process impact. Staff following the old manual could look for a licens
 Suggested next action. Keep the tracking steps and clinic-led form and communication procedures clearly described where staff open this workflow.
 
 [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up).
+
+### F-112
+
+**One-line workflow screenshots become small in editable decks** · Observed · Documentation and Design. Suggested priority Low.
+
+Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size.
+
+Reader or process impact. Readers may need to zoom to check the exact validation or status wording.
+
+Suggested next action. Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.
+
+[HMO validation slide](decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message) · [Psychologist result slide](decks/persona-features/1274-psychologist-record-a-professional-concern-for-an-assigned-client.md#slide-5-check-the-result).
 
 ## 4. Record findings during every remaining walkthrough
 

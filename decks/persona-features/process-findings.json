@@ -1111,6 +1111,16 @@
       "impact": "Staff following the old manual could look for a licensed form in the workspace or assume a saved concern has been communicated.",
       "suggested_next_action": "Keep the tracking steps and clinic-led form and communication procedures clearly described where staff open this workflow.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-assigned-client-disclosure-and-follow-up"
+    },
+    {
+      "id": "F-112",
+      "category": "One-line workflow screenshots become small in editable decks",
+      "status": "Observed · Documentation and Design",
+      "priority": "Low",
+      "observed": "The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size.",
+      "impact": "Readers may need to zoom to check the exact validation or status wording.",
+      "suggested_next_action": "Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.",
+      "evidence": "decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message"
     }
   ]
 }
