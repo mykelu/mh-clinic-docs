@@ -81,6 +81,14 @@ Additional checked accounts covered Psychiatrist, Psychologist, Counselor and Co
 
 [Process findings](../PROCESS_FINDINGS.md#f-072).
 
+### Checked specialty charts for confirmed sponsored visits
+
+The assigned Neurologist, Registered nutritionist-dietitian and Medical acupuncturist each opened a confirmed sponsored visit with its attendance outcome still blank. Their encounter pages offered the correct specialty chart link and retained that link after reload. The generic Presenting concern category editor was absent. These examples cover the confirmed visit before an attendance decision.
+
+- Neurologist · [Find the specialty chart on a confirmed sponsored visit](../decks/persona-features/1562-neurologist-find-the-specialty-chart-on-a-confirmed-sponsored-visit.md)
+- Registered nutritionist-dietitian · [Find the specialty chart on a confirmed sponsored visit](../decks/persona-features/1563-dietitian-find-the-specialty-chart-on-a-confirmed-sponsored-visit.md)
+- Medical acupuncturist · [Find the specialty chart on a confirmed sponsored visit](../decks/persona-features/1564-acupuncturist-find-the-specialty-chart-on-a-confirmed-sponsored-visit.md)
+
 ### Reviewing a note draft conflict
 
 ![Current appointment note showing a draft conflict and a disabled Save current changes button](../assets/screenshots/soap-draft-conflict.png)

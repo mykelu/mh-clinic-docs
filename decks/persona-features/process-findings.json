@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 353 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 350 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1601,6 +1601,16 @@
       "impact": "A professional searching for a portability action may have trouble distinguishing the clinical-history link from the workflow that changes an eligible release.",
       "suggested_next_action": "Consider role-specific guidance for professionals who expect a portability action. Keep eligibility and ownership checks in place and limit guidance to the result the account can already view.",
       "evidence": "manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments"
+    },
+    {
+      "id": "F-161",
+      "category": "The generic concern task is listed for specialty charts where it is unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked confirmed sponsored visits for the Neurologist, Registered nutritionist-dietitian and Medical acupuncturist offered their own specialty chart links. The generic presenting-concern editor and Save concern category were absent. The source-derived inventory had listed that action for all three.",
+      "impact": "The general instructions for a sponsored visit can send these specialty professionals looking for a control their encounter page does not offer.",
+      "suggested_next_action": "Drive the documentation and in-app guidance from the actual chart type. If a program requires a presenting concern on a specialty visit, confirm where that category should be recorded before adding a step.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits"
     }
   ]
 }

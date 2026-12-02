@@ -188893,5 +188893,341 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 1
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8a09105d7d851ee4a44854bf174145e923c05f5ff9a3204d9e1a7fe37a0addcd",
+    "alt": "Booking: confirmed · Current outcome: not recorded",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 2
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9c4741f8bd8f8e3acece4c2d1a5c4f926f9017cc1f4a93189c7a9082ab18cb6",
+    "alt": "Open neurological exam",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 3
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-retained-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9c4741f8bd8f8e3acece4c2d1a5c4f926f9017cc1f4a93189c7a9082ab18cb6",
+    "alt": "Open neurological exam after reopening",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 0
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-dietitian-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 1
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-dietitian-professional-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8a09105d7d851ee4a44854bf174145e923c05f5ff9a3204d9e1a7fe37a0addcd",
+    "alt": "Booking: confirmed · Current outcome: not recorded",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 2
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-dietitian-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd894dabf84ef1db4392bc95aab2b660dace90530115532796793f7874fd0e84",
+    "alt": "Open nutrition chart",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 3
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-dietitian-retained-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd894dabf84ef1db4392bc95aab2b660dace90530115532796793f7874fd0e84",
+    "alt": "Open nutrition chart after reopening",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 0
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 1
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-professional-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8a09105d7d851ee4a44854bf174145e923c05f5ff9a3204d9e1a7fe37a0addcd",
+    "alt": "Booking: confirmed · Current outcome: not recorded",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 2
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee7d312131eae321e047a08f691a2108165ed367ce60a8b04b096507da166ebc",
+    "alt": "Open acupuncture chart",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 3
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-retained-clinical-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Confirmed sponsored specialty encounter, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee7d312131eae321e047a08f691a2108165ed367ce60a8b04b096507da166ebc",
+    "alt": "Open acupuncture chart after reopening",
+    "guide_features": [
+      "Find the specialty chart on a confirmed sponsored visit"
+    ],
+    "guide_steps": {
+      "Find the specialty chart on a confirmed sponsored visit": 0
+    },
+    "guide_phases": {
+      "Find the specialty chart on a confirmed sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

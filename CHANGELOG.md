@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Specialty charts for sponsored encounters
+
+- Added 3 guides for specialty chart access on confirmed sponsored visits.
+- Coverage is 1,561 of 1,911 checked paths, with 350 pending. The findings register contains 161 entries.
+
 ## 2 December 2026: Reviewed assessment portability controls
 
 - Added 4 guides for assigned reviewed results and availability of portability actions.

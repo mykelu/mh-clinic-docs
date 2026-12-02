@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,558 / 1,911 checked task paths (81.5%)**, 6,535 reviewed images and 353 pending Clinic candidates. Use the [1,558-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,561 / 1,911 checked task paths (81.7%)**, 6,547 reviewed images and 350 pending Clinic candidates. Use the [1,561-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -180,6 +180,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-158](#f-158) | The draft review empty message gives no qualification context | Observed workflow · Verified in GCP QA | Medium |
 | [F-159](#f-159) | The sign-in instructions did not show what pre-approved acceptance activates | Resolved for the verified pre-approval flow · Documentation | Medium |
 | [F-160](#f-160) | Reviewed assessment stays visible when its portability actions are unavailable | Observed workflow · Verified in GCP QA | Medium |
+| [F-161](#f-161) | The generic concern task is listed for specialty charts where it is unavailable | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -403,7 +404,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 353 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 350 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2102,6 +2103,18 @@ Reader or process impact. A professional searching for a portability action may 
 Suggested next action. Consider role-specific guidance for professionals who expect a portability action. Keep eligibility and ownership checks in place and limit guidance to the result the account can already view.
 
 [Assigned result](assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-assigned-result-2026-12-02.png) · [Clinical history link](assets/screenshots/short-guides/assessment-result-release-role-availability-coach-clinical-history-link-2026-12-02.png) · [Evidence](manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments).
+
+### F-161
+
+**The generic concern task is listed for specialty charts where it is unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked confirmed sponsored visits for the Neurologist, Registered nutritionist-dietitian and Medical acupuncturist offered their own specialty chart links. The generic presenting-concern editor and Save concern category were absent. The source-derived inventory had listed that action for all three.
+
+Reader or process impact. The general instructions for a sponsored visit can send these specialty professionals looking for a control their encounter page does not offer.
+
+Suggested next action. Drive the documentation and in-app guidance from the actual chart type. If a program requires a presenting concern on a specialty visit, confirm where that category should be recorded before adding a step.
+
+[Neurology chart entry](assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-clinical-chart-link-2026-12-02.png) · [Acupuncture chart entry](assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-clinical-chart-link-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits).
 
 ## 4. Record findings during every remaining walkthrough
 
