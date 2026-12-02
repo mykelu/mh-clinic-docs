@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,818 / 1,966 checked task paths (92.5%)**, 7,410 reviewed images and 148 pending Clinic candidates. Use the [1,818-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,828 / 1,959 checked task paths (93.3%)**, 7,469 reviewed images and 131 pending Clinic candidates. Use the [1,828-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -259,6 +259,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-237](#f-237) | A referral print link opens only for the exact issued revision | Observed workflow · Verified in GCP QA | Medium |
 | [F-238](#f-238) | The adult portal confirms the decision separately from choosing it | Observed workflow · Verified in GCP QA | Medium |
 | [F-239](#f-239) | The clinician sees the same declined status after withdrawal and initial decline | Observed workflow · Verified in GCP QA | Medium |
+| [F-240](#f-240) | A served couples chart can still require current signature verification | Observed workflow · Verified in GCP QA | Medium |
+| [F-241](#f-241) | The shared group narrative and each participant’s signed addendum have different views | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -482,7 +484,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 148 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 131 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3129,6 +3131,30 @@ Reader or process impact. An authorized clinician coordinating the referral may 
 Suggested next action. Review how the referral timeline can present the current permission and its ordering to the authorized clinician without increasing the scope of shared information.
 
 [Reviewed screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychologist-decline-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychologist-withdraw-status-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print).
+
+### F-240
+
+**A served couples chart can still require current signature verification** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Earlier verified roster and served examples with an unverified session showed the same generic signing refusal that refers to care, attendance, addenda and signature. Five checked qualified role paths with verified sessions later signed exact served couples charts after both care relationships and the individual addenda were in place.
+
+Reader or process impact. A clinician may re-enter attendance or text while the required next step is session verification.
+
+Suggested next action. When the system can distinguish session verification, present the applicable requirement and keep the exact chart available after the clinician completes it.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-couples-charts-psychologist-signature-controls-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-couples-charts-psychologist-signed-group-narrative-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-couples-chart-signature-and-addenda).
+
+### F-241
+
+**The shared group narrative and each participant’s signed addendum have different views** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked author signed the shared narrative and individual addenda in the same revision. Each checked individual chart displayed its own addendum and omitted the shared narrative and the other participant’s text.
+
+Reader or process impact. A learner following a general group-chart guide may search the individual history for shared notes or accidentally include the other participant’s details in their own addendum.
+
+Suggested next action. Keep the intended participant and the scope of the addendum visible beside the individual-chart links, and teach the separate shared-chart entry.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-couples-charts-counselor-first-addendum-only-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-couples-charts-counselor-second-addendum-only-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda).
 
 ## 4. Record findings during every remaining walkthrough
 

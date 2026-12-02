@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 148 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 131 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2391,6 +2391,26 @@
       "impact": "An authorized clinician coordinating the referral may be unsure whether the client never allowed the packet or changed an earlier decision.",
       "suggested_next_action": "Review how the referral timeline can present the current permission and its ordering to the authorized clinician without increasing the scope of shared information.",
       "evidence": "personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print"
+    },
+    {
+      "id": "F-240",
+      "category": "A served couples chart can still require current signature verification",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Earlier verified roster and served examples with an unverified session showed the same generic signing refusal that refers to care, attendance, addenda and signature. Five checked qualified role paths with verified sessions later signed exact served couples charts after both care relationships and the individual addenda were in place.",
+      "impact": "A clinician may re-enter attendance or text while the required next step is session verification.",
+      "suggested_next_action": "When the system can distinguish session verification, present the applicable requirement and keep the exact chart available after the clinician completes it.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-couples-chart-signature-and-addenda"
+    },
+    {
+      "id": "F-241",
+      "category": "The shared group narrative and each participant’s signed addendum have different views",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked author signed the shared narrative and individual addenda in the same revision. Each checked individual chart displayed its own addendum and omitted the shared narrative and the other participant’s text.",
+      "impact": "A learner following a general group-chart guide may search the individual history for shared notes or accidentally include the other participant’s details in their own addendum.",
+      "suggested_next_action": "Keep the intended participant and the scope of the addendum visible beside the individual-chart links, and teach the separate shared-chart entry.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda"
     }
   ]
 }

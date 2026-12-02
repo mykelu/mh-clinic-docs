@@ -137,6 +137,13 @@ Use the selected authored referral and check the client’s current decision bef
 - Psychologist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1809-psychologist-open-the-printable-continuity-of-care-referral-after-issuance.md)
 - Psychologist · [Check a declined or withdrawn referral sharing decision](../decks/persona-features/1821-psychologist-check-a-declined-or-withdrawn-referral-sharing-decision.md)
 
+### Checked couples chart signature and addenda
+
+Check the intended couples roster and your care assignment for both participants. Attest the consultation served before signing with your verified session. Review individual addenda in their separate participant charts.
+
+- Psychologist · [Sign the couples group chart after the served attestation](../decks/persona-features/1822-psychologist-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Psychologist · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1823-psychologist-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

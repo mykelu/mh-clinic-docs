@@ -117,6 +117,13 @@ Review the intended referral and current consent. Open printable issued packet o
 - Psychiatrist · [Check referral print availability before the packet is issued](../decks/persona-features/1806-psychiatrist-check-referral-print-availability-before-the-packet-is-issued.md)
 - Psychiatrist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1807-psychiatrist-open-the-printable-continuity-of-care-referral-after-issuance.md)
 
+### Checked couples chart signature and addenda
+
+Check the intended couples roster and your care assignment for both participants. Attest the consultation served before signing with your verified session. Review individual addenda in their separate participant charts.
+
+- Psychiatrist · [Sign the couples group chart after the served attestation](../decks/persona-features/1824-psychiatrist-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Psychiatrist · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1825-psychiatrist-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

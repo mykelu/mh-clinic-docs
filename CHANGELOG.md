@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Signed couples charts and individual addenda
+
+- Added 10 checked guides covering couples chart signatures and the separate participant addenda.
+- Linked eight overlapping action candidates to their already verified specialty disclosure and follow-up access guides.
+- Coverage is 1,828 of 1,959 checked paths, with 131 pending. The findings register contains 241 entries.
+
 ## 2 December 2026: Referral consent and printable packet guides
 
 - Added 16 checked guides covering referral sharing decisions and exact issued print access.

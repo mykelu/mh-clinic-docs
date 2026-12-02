@@ -106,6 +106,17 @@ Open the issued copy from the selected appointment referral. Check the issue sta
 - Institutional counselor · [Check referral print availability before the packet is issued](../decks/persona-features/1816-ihc-professional-check-referral-print-availability-before-the-packet-is-issued.md)
 - Institutional counselor · [Open the printable continuity of care referral after issuance](../decks/persona-features/1817-ihc-professional-open-the-printable-continuity-of-care-referral-after-issuance.md)
 
+### Checked couples chart signature and addenda
+
+Check the intended couples roster and your care assignment for both participants. Attest the consultation served before signing with your verified session. Review individual addenda in their separate participant charts.
+
+- Counselor · [Sign the couples group chart after the served attestation](../decks/persona-features/1826-counselor-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Counselor · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1827-counselor-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+- Coach · [Sign the couples group chart after the served attestation](../decks/persona-features/1828-coach-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Coach · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1829-coach-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+- Institutional counselor · [Sign the couples group chart after the served attestation](../decks/persona-features/1830-ihc-professional-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Institutional counselor · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1831-ihc-professional-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

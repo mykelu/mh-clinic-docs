@@ -11764,6 +11764,18 @@
           "route": "/professional/clients/[clientId]/follow-up",
           "feature": "Disclosure and follow-up",
           "variant": "review"
+        },
+        {
+          "plan_key": "cb556168ab3f520fd007",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        },
+        {
+          "plan_key": "99f2ee443529b1de75fc",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save participation record — Disclosure and follow-up",
+          "variant": "action"
         }
       ],
       "target": {
@@ -11771,7 +11783,7 @@
         "feature": "Check disclosure and follow-up access for a scheduled client",
         "variant": "review"
       },
-      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session. The checked appointment-only scope could not open either follow-up editing action. The existing illustrated access guide records this outcome."
     },
     {
       "application": "Clinic",
@@ -11783,6 +11795,18 @@
           "route": "/professional/clients/[clientId]/follow-up",
           "feature": "Disclosure and follow-up",
           "variant": "review"
+        },
+        {
+          "plan_key": "1c01bbffef802b76e04b",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        },
+        {
+          "plan_key": "e8aaf0fffdf3e7aa7f23",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save participation record — Disclosure and follow-up",
+          "variant": "action"
         }
       ],
       "target": {
@@ -11790,7 +11814,7 @@
         "feature": "Check disclosure and follow-up access for a scheduled client",
         "variant": "review"
       },
-      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session. The checked appointment-only scope could not open either follow-up editing action. The existing illustrated access guide records this outcome."
     },
     {
       "application": "Clinic",
@@ -11802,6 +11826,18 @@
           "route": "/professional/clients/[clientId]/follow-up",
           "feature": "Disclosure and follow-up",
           "variant": "review"
+        },
+        {
+          "plan_key": "cec692e3f0773ca90104",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        },
+        {
+          "plan_key": "ed4a9e1061313aac1d66",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save participation record — Disclosure and follow-up",
+          "variant": "action"
         }
       ],
       "target": {
@@ -11809,7 +11845,7 @@
         "feature": "Check disclosure and follow-up access for a scheduled client",
         "variant": "review"
       },
-      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session. The checked appointment-only scope could not open either follow-up editing action. The existing illustrated access guide records this outcome."
     },
     {
       "application": "Clinic",
@@ -11821,6 +11857,18 @@
           "route": "/professional/clients/[clientId]/follow-up",
           "feature": "Disclosure and follow-up",
           "variant": "review"
+        },
+        {
+          "plan_key": "8a2493cb1f0cafdbc16e",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save — Disclosure and follow-up",
+          "variant": "action"
+        },
+        {
+          "plan_key": "97538278ac871017a754",
+          "route": "/professional/clients/[clientId]/follow-up",
+          "feature": "Save participation record — Disclosure and follow-up",
+          "variant": "action"
         }
       ],
       "target": {
@@ -11828,7 +11876,7 @@
         "feature": "Check disclosure and follow-up access for a scheduled client",
         "variant": "review"
       },
-      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session."
+      "reason": "The synthetic professional was assigned to a verified confirmed visit. The checked general follow-up entry was unavailable in that same active session. The checked appointment-only scope could not open either follow-up editing action. The existing illustrated access guide records this outcome."
     },
     {
       "application": "Clinic",
@@ -18261,6 +18309,177 @@
         "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
         "feature": "Open the printable continuity of care referral after issuance",
         "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "048efa1032009cec6ecf",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign the couples group chart after the served attestation",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9d5d18e700a82da64e8a",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Review the signed addendum in the selected participant’s chart",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4182d2a48c9e17671b3a",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign the couples group chart after the served attestation",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b364f4f7fde39b7c0e1a",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Review the signed addendum in the selected participant’s chart",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2205fbf3beb668e5b6a7",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign the couples group chart after the served attestation",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e9014f1ab4735e3d283a",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Review the signed addendum in the selected participant’s chart",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "21a12bf9870a06bc3d02",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign the couples group chart after the served attestation",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3faea88c683c537b17fd",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Review the signed addendum in the selected participant’s chart",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0162d104d80b67224a49",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Sign group chart — Group session chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Sign the couples group chart after the served attestation",
+        "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
