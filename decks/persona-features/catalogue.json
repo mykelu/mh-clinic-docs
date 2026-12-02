@@ -73953,6 +73953,327 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "The clinic recorded your guardian authority and linked the case to a child record. This example checks the portal before it has separate access for that child."
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1573",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/certificate-verifications",
+      "feature": "Check certificate sharing for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to share a certificate, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to share a certificate. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1574",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/evaluation-reports",
+      "feature": "Check evaluation report access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to review a psychological evaluation report, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to review a psychological evaluation report. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1575",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/group-appointments",
+      "feature": "Check group appointment access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to look up group appointments, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to look up group appointments. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1576",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/lifestyle-rx",
+      "feature": "Check lifestyle plan access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to view lifestyle plans, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to view lifestyle plans. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1577",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/nutrition-summary",
+      "feature": "Check nutrition summary access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to review a nutrition summary, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to review a nutrition summary. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1578",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/post-session-survey",
+      "feature": "Check post-session feedback access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to give post-session feedback, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to give post-session feedback. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1579",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/referral-consents",
+      "feature": "Check referral sharing access for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to review referral sharing, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to review referral sharing. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1580",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/waitlist",
+      "feature": "Check appointment offers for a guardian",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to review appointment offers, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to review appointment offers. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1581",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/portability",
+      "feature": "Check whether a guardian can request a copy of records",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the verified sign-in guidance",
+        "Recognize the unavailable feature page",
+        "Use the clinic’s staff-assisted process"
+      ],
+      "steps": [
+        "Start at your clinic’s portal and check whether it offers adult self-registration or a clinic-issued claim link.",
+        "If you reach this page to request a copy of records, the checked guardian account displayed This page isn’t available.",
+        "Check that online self-registration is for adults. Contact the clinic about the child’s record and the task you need to complete."
+      ],
+      "result": "The checked guardian account could not use this portal page to request a copy of records. The clinic can explain how to proceed for the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The clinic verified your guardian authority and linked the case to a child record. Your signed-in account has no separate portal access for the child in this checked example.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Online self-registration is for adults"
+      ]
+    },
+    {
+      "key": "guardian-feature-availability-visual-guide-1582",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/user-access",
+      "feature": "Check the staff-assisted status for guardian access",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Roles and access",
+        "Look for Parents and guardians",
+        "Read the Staff-assisted status"
+      ],
+      "steps": [
+        "In Configuration and permissions, select Open roles and access guide.",
+        "Find the Parent or guardian card, which describes access for a specific minor’s record.",
+        "The checked card says that minor intake and acknowledgement use staff assistance."
+      ],
+      "result": "The Parent or guardian card identifies the supported staff-assisted process.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are reviewing access as the assigned Company administrator.",
+      "ui_labels": [
+        "Open roles and access guide",
+        "Parents and guardians",
+        "Staff-assisted"
+      ]
     }
   ],
   "revised": "2 December 2026"

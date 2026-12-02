@@ -189922,5 +189922,570 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-portal-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications",
+      "/client/[brand]/evaluation-reports",
+      "/client/[brand]/group-appointments",
+      "/client/[brand]/lifestyle-rx",
+      "/client/[brand]/nutrition-summary",
+      "/client/[brand]/portability",
+      "/client/[brand]/post-session-survey",
+      "/client/[brand]/referral-consents",
+      "/client/[brand]/waitlist"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check certificate sharing for a guardian",
+      "Check evaluation report access for a guardian",
+      "Check group appointment access for a guardian",
+      "Check lifestyle plan access for a guardian",
+      "Check nutrition summary access for a guardian",
+      "Check post-session feedback access for a guardian",
+      "Check referral sharing access for a guardian",
+      "Check appointment offers for a guardian",
+      "Check whether a guardian can request a copy of records"
+    ],
+    "guide_steps": {
+      "Check certificate sharing for a guardian": 1,
+      "Check evaluation report access for a guardian": 1,
+      "Check group appointment access for a guardian": 1,
+      "Check lifestyle plan access for a guardian": 1,
+      "Check nutrition summary access for a guardian": 1,
+      "Check post-session feedback access for a guardian": 1,
+      "Check referral sharing access for a guardian": 1,
+      "Check appointment offers for a guardian": 1,
+      "Check whether a guardian can request a copy of records": 1
+    },
+    "guide_phases": {
+      "Check certificate sharing for a guardian": [
+        "entry"
+      ],
+      "Check evaluation report access for a guardian": [
+        "entry"
+      ],
+      "Check group appointment access for a guardian": [
+        "entry"
+      ],
+      "Check lifestyle plan access for a guardian": [
+        "entry"
+      ],
+      "Check nutrition summary access for a guardian": [
+        "entry"
+      ],
+      "Check post-session feedback access for a guardian": [
+        "entry"
+      ],
+      "Check referral sharing access for a guardian": [
+        "entry"
+      ],
+      "Check appointment offers for a guardian": [
+        "entry"
+      ],
+      "Check whether a guardian can request a copy of records": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-certificate-verifications-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check certificate sharing for a guardian"
+    ],
+    "guide_steps": {
+      "Check certificate sharing for a guardian": 2
+    },
+    "guide_phases": {
+      "Check certificate sharing for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-adult-only-profile-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications",
+      "/client/[brand]/evaluation-reports",
+      "/client/[brand]/group-appointments",
+      "/client/[brand]/lifestyle-rx",
+      "/client/[brand]/nutrition-summary",
+      "/client/[brand]/portability",
+      "/client/[brand]/post-session-survey",
+      "/client/[brand]/referral-consents",
+      "/client/[brand]/waitlist"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fadaa304ea4f270b4abd6d4bbc6fffe17a97394ff720affa24cd5aeab1db7de3",
+    "alt": "I confirm that I am 18 years old or older. Online self-registration is for adults.",
+    "guide_features": [
+      "Check certificate sharing for a guardian",
+      "Check evaluation report access for a guardian",
+      "Check group appointment access for a guardian",
+      "Check lifestyle plan access for a guardian",
+      "Check nutrition summary access for a guardian",
+      "Check post-session feedback access for a guardian",
+      "Check referral sharing access for a guardian",
+      "Check appointment offers for a guardian",
+      "Check whether a guardian can request a copy of records"
+    ],
+    "guide_steps": {
+      "Check certificate sharing for a guardian": 3,
+      "Check evaluation report access for a guardian": 3,
+      "Check group appointment access for a guardian": 3,
+      "Check lifestyle plan access for a guardian": 3,
+      "Check nutrition summary access for a guardian": 3,
+      "Check post-session feedback access for a guardian": 3,
+      "Check referral sharing access for a guardian": 3,
+      "Check appointment offers for a guardian": 3,
+      "Check whether a guardian can request a copy of records": 3
+    },
+    "guide_phases": {
+      "Check certificate sharing for a guardian": [
+        "action"
+      ],
+      "Check evaluation report access for a guardian": [
+        "action"
+      ],
+      "Check group appointment access for a guardian": [
+        "action"
+      ],
+      "Check lifestyle plan access for a guardian": [
+        "action"
+      ],
+      "Check nutrition summary access for a guardian": [
+        "action"
+      ],
+      "Check post-session feedback access for a guardian": [
+        "action"
+      ],
+      "Check referral sharing access for a guardian": [
+        "action"
+      ],
+      "Check appointment offers for a guardian": [
+        "action"
+      ],
+      "Check whether a guardian can request a copy of records": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications",
+      "/client/[brand]/evaluation-reports",
+      "/client/[brand]/group-appointments",
+      "/client/[brand]/lifestyle-rx",
+      "/client/[brand]/nutrition-summary",
+      "/client/[brand]/portability",
+      "/client/[brand]/post-session-survey",
+      "/client/[brand]/referral-consents",
+      "/client/[brand]/waitlist"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check certificate sharing for a guardian",
+      "Check evaluation report access for a guardian",
+      "Check group appointment access for a guardian",
+      "Check lifestyle plan access for a guardian",
+      "Check nutrition summary access for a guardian",
+      "Check post-session feedback access for a guardian",
+      "Check referral sharing access for a guardian",
+      "Check appointment offers for a guardian",
+      "Check whether a guardian can request a copy of records"
+    ],
+    "guide_steps": {
+      "Check certificate sharing for a guardian": 0,
+      "Check evaluation report access for a guardian": 0,
+      "Check group appointment access for a guardian": 0,
+      "Check lifestyle plan access for a guardian": 0,
+      "Check nutrition summary access for a guardian": 0,
+      "Check post-session feedback access for a guardian": 0,
+      "Check referral sharing access for a guardian": 0,
+      "Check appointment offers for a guardian": 0,
+      "Check whether a guardian can request a copy of records": 0
+    },
+    "guide_phases": {
+      "Check certificate sharing for a guardian": [
+        "result"
+      ],
+      "Check evaluation report access for a guardian": [
+        "result"
+      ],
+      "Check group appointment access for a guardian": [
+        "result"
+      ],
+      "Check lifestyle plan access for a guardian": [
+        "result"
+      ],
+      "Check nutrition summary access for a guardian": [
+        "result"
+      ],
+      "Check post-session feedback access for a guardian": [
+        "result"
+      ],
+      "Check referral sharing access for a guardian": [
+        "result"
+      ],
+      "Check appointment offers for a guardian": [
+        "result"
+      ],
+      "Check whether a guardian can request a copy of records": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-evaluation-reports-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check evaluation report access for a guardian"
+    ],
+    "guide_steps": {
+      "Check evaluation report access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check evaluation report access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-group-appointments-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/group-appointments",
+    "guide_routes": [
+      "/client/[brand]/group-appointments"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check group appointment access for a guardian"
+    ],
+    "guide_steps": {
+      "Check group appointment access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check group appointment access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-lifestyle-rx-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check lifestyle plan access for a guardian"
+    ],
+    "guide_steps": {
+      "Check lifestyle plan access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check lifestyle plan access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-nutrition-summary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/nutrition-summary",
+    "guide_routes": [
+      "/client/[brand]/nutrition-summary"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check nutrition summary access for a guardian"
+    ],
+    "guide_steps": {
+      "Check nutrition summary access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check nutrition summary access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-post-session-survey-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check post-session feedback access for a guardian"
+    ],
+    "guide_steps": {
+      "Check post-session feedback access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check post-session feedback access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-referral-consents-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral sharing access for a guardian"
+    ],
+    "guide_steps": {
+      "Check referral sharing access for a guardian": 2
+    },
+    "guide_phases": {
+      "Check referral sharing access for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-waitlist-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/waitlist",
+    "guide_routes": [
+      "/client/[brand]/waitlist"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check appointment offers for a guardian"
+    ],
+    "guide_steps": {
+      "Check appointment offers for a guardian": 2
+    },
+    "guide_phases": {
+      "Check appointment offers for a guardian": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-unlinked-portability-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian in the staff-assisted state, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check whether a guardian can request a copy of records"
+    ],
+    "guide_steps": {
+      "Check whether a guardian can request a copy of records": 2
+    },
+    "guide_phases": {
+      "Check whether a guardian can request a copy of records": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-roles-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/user-access",
+    "guide_routes": [
+      "/admin/user-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b8289c5db146a53a66e0b563649ad95eadf14d8ecaac07d82265a02c31a24b0",
+    "alt": "Roles and access",
+    "guide_features": [
+      "Check the staff-assisted status for guardian access"
+    ],
+    "guide_steps": {
+      "Check the staff-assisted status for guardian access": 1
+    },
+    "guide_phases": {
+      "Check the staff-assisted status for guardian access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-guardian-card-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/user-access",
+    "guide_routes": [
+      "/admin/user-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "88d355ac545f9f7f06f887f14a2589cf275214855091c9265ae536fa278e9f66",
+    "alt": "Parent or guardian Staff-assisted A specific minor’s record A separate guardian login and record-scoped access grant are not available. Minor intake and acknowledgement remain staff-assisted.",
+    "guide_features": [
+      "Check the staff-assisted status for guardian access"
+    ],
+    "guide_steps": {
+      "Check the staff-assisted status for guardian access": 2
+    },
+    "guide_phases": {
+      "Check the staff-assisted status for guardian access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-feature-availability-staff-assisted-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/user-access",
+    "guide_routes": [
+      "/admin/user-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03b298d9fed2f02989172e5b90a059784529a8efdae3457ebc69336fafcc3398",
+    "alt": "Staff-assisted",
+    "guide_features": [
+      "Check the staff-assisted status for guardian access"
+    ],
+    "guide_steps": {
+      "Check the staff-assisted status for guardian access": 3
+    },
+    "guide_phases": {
+      "Check the staff-assisted status for guardian access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
   }
 ]

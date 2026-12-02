@@ -191,6 +191,12 @@ Use these guides to find company setup controls and read the checked account’s
 - [Find landing-page settings and read the domain scope](../decks/persona-features/1498-company-administrator-find-landing-page-settings-and-read-the-domain-scope.md)
 - [Find the read-only company oversight grant settings](../decks/persona-features/1499-company-administrator-find-the-read-only-company-oversight-grant-settings.md)
 
+### Checked guardian role in Administration
+
+In **Roles and access**, the **Parents and guardians** section marks the role **Staff-assisted**. The checked card states that minor intake and acknowledgement are handled with clinic staff.
+
+- Company administrator · [Check the staff-assisted status for guardian access](../decks/persona-features/1582-company-administrator-check-the-staff-assisted-status-for-guardian-access.md)
+
 ## 2. 6-Layer Policy Resolution Hierarchy
 
 When evaluating any operational or clinical rule (such as booking lead time, telehealth eligibility, or cancellation fee), MH-Clinic resolves settings from most general to most specific:

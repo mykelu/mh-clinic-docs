@@ -43,6 +43,8 @@ Ang **Client, Pasyente, at Authorized Guardian** (`PATIENT` / `GUARDIAN`) ay gum
 
 Sa sinuring halimbawa, na-review ng clinic ang awtoridad ng guardian at naiugnay ang case sa record ng bata. Hiwalay na hakbang ang pagbigay ng portal access. Para sa susunod na hakbang sa record ng bata, makipag-ugnayan sa clinic.
 
+Kung lumabas ang **This page isn’t available** sa portal, gamitin ang karaniwang contact channel ng clinic para itanong kung paano aasikasuhin ang kailangan ng bata. Para sa adults ang online self-registration.
+
 ### 2.5 Anonymous Helpline (`/helpline`) at Learning Hub (`/learn`)
 - **Kailangan mo ba ng agarang kausap sa oras ng krisis?**
   - Kung nasa agarang panganib, tumawag agad sa **911** o sa mga verified Philippine National Crisis Hotlines sa [Manual 07](../manuals/07-helpline-learning-hub-and-ai-coordinator.md#verified-philippine-national-crisis-hotlines-checked-25-november-2026-pht) (**NCMH 1553**, **In Touch**, **Hopeline PH** — verified 25 November 2026 PHT; pending clinical reviewer confirmation).

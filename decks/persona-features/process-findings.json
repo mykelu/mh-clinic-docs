@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 345 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 336 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1651,6 +1651,16 @@
       "impact": "A blank image leaves the reader without a visual cue for opening preparation.",
       "suggested_next_action": "In future captures, verify that the exact link is unobstructed and visually check the exported first step before publishing.",
       "evidence": "manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment"
+    },
+    {
+      "id": "F-166",
+      "category": "Nine guardian feature pages show the same unavailable message",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The signed-in guardian with a staff-verified case and an unlinked portal saw This page isn’t available on the checked certificate sharing, evaluation reports, group appointments, lifestyle plans, nutrition summary, feedback, referral sharing, appointment offers and record copy pages. The Company administrator’s Roles and access reference identifies guardian access as Staff-assisted.",
+      "impact": "The page offers the general home page. It gives the guardian no instructions for the clinic’s staff-assisted next step.",
+      "suggested_next_action": "Give parents and guardians a clear route back to the clinic and explain the current staff-assisted process in onboarding. Keep feature outcomes and child records confidential.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal"
     }
   ]
 }

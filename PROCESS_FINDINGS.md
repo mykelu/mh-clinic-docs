@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,569 / 1,914 checked task paths (82.0%)**, 6,571 reviewed images and 345 pending Clinic candidates. Use the [1,569-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,579 / 1,915 checked task paths (82.5%)**, 6,586 reviewed images and 336 pending Clinic candidates. Use the [1,579-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -185,6 +185,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-163](#f-163) | Appointment preparation changes the fields based on the duty station choice | Observed workflow · Verified in GCP QA | Low |
 | [F-164](#f-164) | Guardian authority review and linking the case leave the portal access step open | Documentation gap · Verified in GCP QA | Medium |
 | [F-165](#f-165) | The first preparation entry screenshot omitted the visible link text | Capture gap · Corrected in GCP QA | Low |
+| [F-166](#f-166) | Nine guardian feature pages show the same unavailable message | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -408,7 +409,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 345 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 336 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2167,6 +2168,18 @@ Reader or process impact. A blank image leaves the reader without a visual cue f
 Suggested next action. In future captures, verify that the exact link is unobstructed and visually check the exported first step before publishing.
 
 [First screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-prepare-link-2026-12-02.png) · [Result screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-preparation-heading-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment).
+
+### F-166
+
+**Nine guardian feature pages show the same unavailable message** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The signed-in guardian with a staff-verified case and an unlinked portal saw This page isn’t available on the checked certificate sharing, evaluation reports, group appointments, lifestyle plans, nutrition summary, feedback, referral sharing, appointment offers and record copy pages. The Company administrator’s Roles and access reference identifies guardian access as Staff-assisted.
+
+Reader or process impact. The page offers the general home page. It gives the guardian no instructions for the clinic’s staff-assisted next step.
+
+Suggested next action. Give parents and guardians a clear route back to the clinic and explain the current staff-assisted process in onboarding. Keep feature outcomes and child records confidential.
+
+[Example guardian result](assets/screenshots/short-guides/guardian-feature-availability-unlinked-group-appointments-2026-12-02.png) · [Administrator reference](assets/screenshots/short-guides/guardian-feature-availability-guardian-card-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal).
 
 ## 4. Record findings during every remaining walkthrough
 

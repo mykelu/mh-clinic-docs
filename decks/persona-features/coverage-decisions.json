@@ -14923,6 +14923,177 @@
         "variant": "review"
       },
       "reason": "The exact synthetic account checked the illustrated client appointment preparation or verified guardian portal state."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "aad73184a2e4a725b9d6",
+          "route": "/client/[brand]/certificate-verifications",
+          "feature": "Certificate sharing",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/certificate-verifications",
+        "feature": "Check certificate sharing for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5373d0e4533e4403f09c",
+          "route": "/client/[brand]/evaluation-reports",
+          "feature": "Psychological evaluation report",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/evaluation-reports",
+        "feature": "Check evaluation report access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "406ea4fb7b965cfc24e0",
+          "route": "/client/[brand]/group-appointments",
+          "feature": "Group appointments",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/group-appointments",
+        "feature": "Check group appointment access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5f9310b1f8ff23302226",
+          "route": "/client/[brand]/lifestyle-rx",
+          "feature": "My lifestyle plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/lifestyle-rx",
+        "feature": "Check lifestyle plan access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a308c47ea1a9ca09b632",
+          "route": "/client/[brand]/nutrition-summary",
+          "feature": "Nutrition summary",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/nutrition-summary",
+        "feature": "Check nutrition summary access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ae08f34db76edcb4e684",
+          "route": "/client/[brand]/post-session-survey",
+          "feature": "Post-session feedback",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/post-session-survey",
+        "feature": "Check post-session feedback access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6df57c4efd0e2eed1a0a",
+          "route": "/client/[brand]/referral-consents",
+          "feature": "Referral sharing",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/referral-consents",
+        "feature": "Check referral sharing access for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9068bdfbf9d2fc58fdb9",
+          "route": "/client/[brand]/waitlist",
+          "feature": "Appointment offers",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/waitlist",
+        "feature": "Check appointment offers for a guardian",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "32d7df44579e857e9c72",
+          "route": "/client/[brand]/portability",
+          "feature": "Request a copy of my records",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/portability",
+        "feature": "Check whether a guardian can request a copy of records",
+        "variant": "review"
+      },
+      "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
     }
   ]
 }

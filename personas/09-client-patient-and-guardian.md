@@ -58,6 +58,20 @@ The clinic verified authority and linked the guardian case to the child record i
 
 - Parent or guardian · [Check portal access after guardian authority has been recorded](../decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md)
 
+#### Checked access to specific features in the guardian portal
+
+The checked staff-assisted family case had no separate portal access. If you see **This page isn’t available** on one of these feature pages, use your clinic’s usual contact channel to ask about the child’s task. **Online self-registration is for adults.**
+
+- Parent or guardian · [Check certificate sharing for a guardian](../decks/persona-features/1573-guardian-check-certificate-sharing-for-a-guardian.md)
+- Parent or guardian · [Check evaluation report access for a guardian](../decks/persona-features/1574-guardian-check-evaluation-report-access-for-a-guardian.md)
+- Parent or guardian · [Check group appointment access for a guardian](../decks/persona-features/1575-guardian-check-group-appointment-access-for-a-guardian.md)
+- Parent or guardian · [Check lifestyle plan access for a guardian](../decks/persona-features/1576-guardian-check-lifestyle-plan-access-for-a-guardian.md)
+- Parent or guardian · [Check nutrition summary access for a guardian](../decks/persona-features/1577-guardian-check-nutrition-summary-access-for-a-guardian.md)
+- Parent or guardian · [Check post-session feedback access for a guardian](../decks/persona-features/1578-guardian-check-post-session-feedback-access-for-a-guardian.md)
+- Parent or guardian · [Check referral sharing access for a guardian](../decks/persona-features/1579-guardian-check-referral-sharing-access-for-a-guardian.md)
+- Parent or guardian · [Check appointment offers for a guardian](../decks/persona-features/1580-guardian-check-appointment-offers-for-a-guardian.md)
+- Parent or guardian · [Check whether a guardian can request a copy of records](../decks/persona-features/1581-guardian-check-whether-a-guardian-can-request-a-copy-of-records.md)
+
 ### 2.5 Anonymous Helpline & Learning Hub (`/helpline`, `/learn`)
 - **Check helpline availability at `/helpline`** (`WP-31`). If the page says the helpline is unavailable, it shows public crisis-support information and has no passcode form. Where anonymous sessions are enabled, an issued corporate passcode or blinded member token opens the entitlement flow.
 - **Want self-guided psychoeducation?** Browse **`/learn`** for evidence-based articles, breathing/grounding exercises, and Filipino/English mental health resources. The library does not require a clinic login.

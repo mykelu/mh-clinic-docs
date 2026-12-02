@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Guardian feature availability
+
+- Added 10 guides for the nine separately checked guardian portal pages and the Company administrator’s staff-assisted guardian reference.
+- Coverage is 1,579 of 1,915 checked paths, with 336 pending. The findings register contains 166 entries.
+
 ## 2 December 2026: Client preparation and guardian access
 
 - Added 6 guides for adult appointment preparation, counselor readback and staff-assisted guardian access.
