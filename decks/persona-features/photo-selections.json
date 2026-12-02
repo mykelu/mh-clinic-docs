@@ -184641,5 +184641,909 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ee22a8ff33ce0f28350bbe18248e92be5d3a7c560cb9477a89ed20e074e008",
+    "alt": "Reviews and drafts",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-progress-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf2cb7907b6c0fc53469f3aa59138be1bb2047543df5b487f832ad3a847e325b",
+    "alt": "No approved scoring results are available for your assigned clients.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-response-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c40eaff620d7b772a6151ff61c14bda2a18619fc99a579a7e932d44feb63b5e3",
+    "alt": "No assessment responses are waiting for your review.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-progress-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ffeb5f569c5390b47c75f0a77e495979aebe3f8dbfdfeb2d94d65aa2c1ffcd6",
+    "alt": "Comparable assessment progress",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-response-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3c502222906f04ace867e4790c2d70cd1137dfd1a83a389ce9073a7318e62fe",
+    "alt": "Submitted client responses",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-draft-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "88f72568e45422addddef4d0e7ef8ac8c4fa6d577e1a02391470e56d5469878a",
+    "alt": "Draft assessment reviews",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 1
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-draft-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "Draft assessment reviews instructions with no draft assessment versions needing review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 2
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-draft-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1bd9a37ae48aca1c230a7aba598dd1eb0d80395e459b2dc249ed31b9991999d7",
+    "alt": "No draft assessment versions need your review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 3
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ee22a8ff33ce0f28350bbe18248e92be5d3a7c560cb9477a89ed20e074e008",
+    "alt": "Reviews and drafts",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-progress-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf2cb7907b6c0fc53469f3aa59138be1bb2047543df5b487f832ad3a847e325b",
+    "alt": "No approved scoring results are available for your assigned clients.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-response-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c40eaff620d7b772a6151ff61c14bda2a18619fc99a579a7e932d44feb63b5e3",
+    "alt": "No assessment responses are waiting for your review.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-progress-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ffeb5f569c5390b47c75f0a77e495979aebe3f8dbfdfeb2d94d65aa2c1ffcd6",
+    "alt": "Comparable assessment progress",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-response-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3c502222906f04ace867e4790c2d70cd1137dfd1a83a389ce9073a7318e62fe",
+    "alt": "Submitted client responses",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-draft-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "88f72568e45422addddef4d0e7ef8ac8c4fa6d577e1a02391470e56d5469878a",
+    "alt": "Draft assessment reviews",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 1
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-draft-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "Draft assessment reviews instructions with no draft assessment versions needing review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 2
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-dietitian-draft-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1bd9a37ae48aca1c230a7aba598dd1eb0d80395e459b2dc249ed31b9991999d7",
+    "alt": "No draft assessment versions need your review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 3
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ee22a8ff33ce0f28350bbe18248e92be5d3a7c560cb9477a89ed20e074e008",
+    "alt": "Reviews and drafts",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-progress-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf2cb7907b6c0fc53469f3aa59138be1bb2047543df5b487f832ad3a847e325b",
+    "alt": "No approved scoring results are available for your assigned clients.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-response-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c40eaff620d7b772a6151ff61c14bda2a18619fc99a579a7e932d44feb63b5e3",
+    "alt": "No assessment responses are waiting for your review.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-progress-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ffeb5f569c5390b47c75f0a77e495979aebe3f8dbfdfeb2d94d65aa2c1ffcd6",
+    "alt": "Comparable assessment progress",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-response-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3c502222906f04ace867e4790c2d70cd1137dfd1a83a389ce9073a7318e62fe",
+    "alt": "Submitted client responses",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-draft-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "88f72568e45422addddef4d0e7ef8ac8c4fa6d577e1a02391470e56d5469878a",
+    "alt": "Draft assessment reviews",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 1
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-draft-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "Draft assessment reviews instructions with no draft assessment versions needing review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 2
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-draft-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1bd9a37ae48aca1c230a7aba598dd1eb0d80395e459b2dc249ed31b9991999d7",
+    "alt": "No draft assessment versions need your review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 3
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ee22a8ff33ce0f28350bbe18248e92be5d3a7c560cb9477a89ed20e074e008",
+    "alt": "Reviews and drafts",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 1
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-progress-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf2cb7907b6c0fc53469f3aa59138be1bb2047543df5b487f832ad3a847e325b",
+    "alt": "No approved scoring results are available for your assigned clients.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 2
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-response-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c40eaff620d7b772a6151ff61c14bda2a18619fc99a579a7e932d44feb63b5e3",
+    "alt": "No assessment responses are waiting for your review.",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 3
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-progress-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ffeb5f569c5390b47c75f0a77e495979aebe3f8dbfdfeb2d94d65aa2c1ffcd6",
+    "alt": "Comparable assessment progress",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-response-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3c502222906f04ace867e4790c2d70cd1137dfd1a83a389ce9073a7318e62fe",
+    "alt": "Submitted client responses",
+    "guide_features": [
+      "Read an empty assessment review workspace"
+    ],
+    "guide_steps": {
+      "Read an empty assessment review workspace": 0
+    },
+    "guide_phases": {
+      "Read an empty assessment review workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "88f72568e45422addddef4d0e7ef8ac8c4fa6d577e1a02391470e56d5469878a",
+    "alt": "Draft assessment reviews",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 1
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "22274ba9eed99305a0347fa8a7b4fd74b9ff849998b6fb0e6c1b225d5095a5d6",
+    "alt": "Draft assessment reviews instructions with no draft assessment versions needing review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 2
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Specialty Reviews and drafts workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1bd9a37ae48aca1c230a7aba598dd1eb0d80395e459b2dc249ed31b9991999d7",
+    "alt": "No draft assessment versions need your review.",
+    "guide_features": [
+      "Check when assessment draft approval controls are absent"
+    ],
+    "guide_steps": {
+      "Check when assessment draft approval controls are absent": 3
+    },
+    "guide_phases": {
+      "Check when assessment draft approval controls are absent": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -72324,6 +72324,230 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1515",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Read an empty assessment review workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check Comparable assessment progress",
+        "Check Submitted client responses"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in the professional workspace.",
+        "Read the message for approved scoring results for clients in your current scope.",
+        "Read the queue for submitted responses that require your review."
+      ],
+      "result": "In the checked account, the page had no approved scoring results or submitted responses for review. Reopening the page gave the same result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1516",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check when assessment draft approval controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Draft assessment reviews",
+        "Look for an assigned draft and its review controls",
+        "Read the empty result"
+      ],
+      "steps": [
+        "Find Draft assessment reviews in Reviews and drafts.",
+        "If a draft is available to you, it appears in this section. The checked specialty-only account had no draft or approval buttons.",
+        "The message says No draft assessment versions need your review. Check your brand and review qualification with your administrator if you expected an item."
+      ],
+      "result": "The checked specialty-only account had no draft approval controls. An independently authored draft still existed unchanged in the same brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1517",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Read an empty assessment review workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check Comparable assessment progress",
+        "Check Submitted client responses"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in the professional workspace.",
+        "Read the message for approved scoring results for clients in your current scope.",
+        "Read the queue for submitted responses that require your review."
+      ],
+      "result": "In the checked account, the page had no approved scoring results or submitted responses for review. Reopening the page gave the same result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1518",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check when assessment draft approval controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Draft assessment reviews",
+        "Look for an assigned draft and its review controls",
+        "Read the empty result"
+      ],
+      "steps": [
+        "Find Draft assessment reviews in Reviews and drafts.",
+        "If a draft is available to you, it appears in this section. The checked specialty-only account had no draft or approval buttons.",
+        "The message says No draft assessment versions need your review. Check your brand and review qualification with your administrator if you expected an item."
+      ],
+      "result": "The checked specialty-only account had no draft approval controls. An independently authored draft still existed unchanged in the same brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1519",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Read an empty assessment review workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check Comparable assessment progress",
+        "Check Submitted client responses"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in the professional workspace.",
+        "Read the message for approved scoring results for clients in your current scope.",
+        "Read the queue for submitted responses that require your review."
+      ],
+      "result": "In the checked account, the page had no approved scoring results or submitted responses for review. Reopening the page gave the same result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1520",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check when assessment draft approval controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Draft assessment reviews",
+        "Look for an assigned draft and its review controls",
+        "Read the empty result"
+      ],
+      "steps": [
+        "Find Draft assessment reviews in Reviews and drafts.",
+        "If a draft is available to you, it appears in this section. The checked specialty-only account had no draft or approval buttons.",
+        "The message says No draft assessment versions need your review. Check your brand and review qualification with your administrator if you expected an item."
+      ],
+      "result": "The checked specialty-only account had no draft approval controls. An independently authored draft still existed unchanged in the same brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1521",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Read an empty assessment review workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check Comparable assessment progress",
+        "Check Submitted client responses"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in the professional workspace.",
+        "Read the message for approved scoring results for clients in your current scope.",
+        "Read the queue for submitted responses that require your review."
+      ],
+      "result": "In the checked account, the page had no approved scoring results or submitted responses for review. Reopening the page gave the same result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "specialty-assessment-workspace-visual-guide-1522",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check when assessment draft approval controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Draft assessment reviews",
+        "Look for an assigned draft and its review controls",
+        "Read the empty result"
+      ],
+      "steps": [
+        "Find Draft assessment reviews in Reviews and drafts.",
+        "If a draft is available to you, it appears in this section. The checked specialty-only account had no draft or approval buttons.",
+        "The message says No draft assessment versions need your review. Check your brand and review qualification with your administrator if you expected an item."
+      ],
+      "result": "The checked specialty-only account had no draft approval controls. An independently authored draft still existed unchanged in the same brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
     }
   ],
   "revised": "2 December 2026"

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 382 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 374 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1571,6 +1571,16 @@
       "impact": "A reader could have confused the sticky save controls with the field described in the instructions.",
       "suggested_next_action": "Center the target, check for overlays and review the actual image before publishing an appointment note screenshot.",
       "evidence": "manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts"
+    },
+    {
+      "id": "F-158",
+      "category": "The draft review empty message gives no qualification context",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The neurologist, registered nutritionist-dietitian, medical acupuncturist, and lifestyle medicine physician with current specialty credentials and only their same-brand professional grants all saw No draft assessment versions need your review, below the general recording instructions. The original synthetic draft still existed in the same brand, and the pinned app limits draft approval to certain verified qualifications.",
+      "impact": "A specialty user expecting an item can read the same message as an eligible reviewer facing an empty queue and may have trouble identifying the next step.",
+      "suggested_next_action": "Give the current account a concise next step when draft review requires an eligible qualification, while keeping the number, identity, and content of drafts outside that account’s assignment private.",
+      "evidence": "manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability"
     }
   ]
 }

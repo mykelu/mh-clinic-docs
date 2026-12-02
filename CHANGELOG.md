@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Specialty assessment draft availability
+
+- Added eight guides for specialty assessment review workspaces and draft approval availability.
+- Coverage is 1,519 of 1,893 checked paths, with 374 pending. The findings register contains 158 entries.
+
 ## 2 December 2026: Institutional session note drafts
 
 - Added five guides for institutional session notes, including SOAP and 5Ps, draft saves and the ethics fields.

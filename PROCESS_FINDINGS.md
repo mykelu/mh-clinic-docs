@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,511 / 1,893 checked task paths (79.8%)**, 6,387 reviewed images and 382 pending Clinic candidates. Use the [1,511-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,519 / 1,893 checked task paths (80.2%)**, 6,419 reviewed images and 374 pending Clinic candidates. Use the [1,519-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -177,6 +177,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-155](#f-155) | The first walk-in capture stopped before the desk screen was checked | Observed during capture · Documentation QA | Low |
 | [F-156](#f-156) | The IHC formulation manual omitted draft save and the ethics fields | Documentation gap · Verified in GCP QA | Medium |
 | [F-157](#f-157) | Sticky save controls covered parts of the first note screenshots | Observed during capture · Documentation QA | Low |
+| [F-158](#f-158) | The draft review empty message gives no qualification context | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -400,7 +401,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 382 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 374 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2063,6 +2064,18 @@ Reader or process impact. A reader could have confused the sticky save controls 
 Suggested next action. Center the target, check for overlays and review the actual image before publishing an appointment note screenshot.
 
 [Unobstructed 5Ps field](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-presenting-problem-2026-12-02.png) · [Unobstructed SOAP field](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-subjective-field-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts).
+
+### F-158
+
+**The draft review empty message gives no qualification context** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The neurologist, registered nutritionist-dietitian, medical acupuncturist, and lifestyle medicine physician with current specialty credentials and only their same-brand professional grants all saw No draft assessment versions need your review, below the general recording instructions. The original synthetic draft still existed in the same brand, and the pinned app limits draft approval to certain verified qualifications.
+
+Reader or process impact. A specialty user expecting an item can read the same message as an eligible reviewer facing an empty queue and may have trouble identifying the next step.
+
+Suggested next action. Give the current account a concise next step when draft review requires an eligible qualification, while keeping the number, identity, and content of drafts outside that account’s assignment private.
+
+[Neurologist result](assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-draft-empty-2026-12-02.png) · [Lifestyle medicine physician draft section](assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-section-2026-12-02.png) · [Evidence](manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability).
 
 ## 4. Record findings during every remaining walkthrough
 

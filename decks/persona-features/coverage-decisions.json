@@ -14220,6 +14220,158 @@
         "variant": "action"
       },
       "reason": "The assigned counselor used the illustrated exact appointment and reached the observed result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2d045c9c2b3e94d9b2dc",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Read an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "94d0510e32f9691267a4",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check when assessment draft approval controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "83d2d8aa075213ce042a",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Read an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0906d5f9e2fea456bd45",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check when assessment draft approval controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cb9e8fc77208a877ac5e",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Read an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c75e3f665b0b89d528b9",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check when assessment draft approval controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "78e3263bc71af45213c1",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Read an empty assessment review workspace",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "52130cd3546c1db3a538",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check when assessment draft approval controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
     }
   ]
 }
