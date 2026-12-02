@@ -218052,5 +218052,714 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ba93267152e5d7fd2c156467c03c4c21d2477c6ec663a5b0e3e288153ba90bbd",
+    "alt": "Controlled prescription records",
+    "guide_features": [
+      "Check whether you can record an external controlled prescription"
+    ],
+    "guide_steps": {
+      "Check whether you can record an external controlled prescription": 1
+    },
+    "guide_phases": {
+      "Check whether you can record an external controlled prescription": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-current-authority-required-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "85a4371277812a50899c68e8f32360fcdde59ca8a9c4a8e7d0f6504d6f2475a6",
+    "alt": "Recording requires a current verified S2 authorization for this brand.",
+    "guide_features": [
+      "Check whether you can record an external controlled prescription"
+    ],
+    "guide_steps": {
+      "Check whether you can record an external controlled prescription": 2
+    },
+    "guide_phases": {
+      "Check whether you can record an external controlled prescription": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8661d4795a8226140281ccdf3f402a046decdc9a2ecaa0f914141ca97060596",
+    "alt": "Controlled prescription records",
+    "guide_features": [
+      "Check whether you can record an external controlled prescription",
+      "Check external form history after recording authority is paused"
+    ],
+    "guide_steps": {
+      "Check whether you can record an external controlled prescription": 3,
+      "Check external form history after recording authority is paused": 1
+    },
+    "guide_phases": {
+      "Check whether you can record an external controlled prescription": [
+        "action"
+      ],
+      "Check external form history after recording authority is paused": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-record-evidence-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96d7ad3eb887c3c2072b234ce8cda9ef43e2ddb52692539f22e283b5a79f4e49",
+    "alt": "Record external form evidence",
+    "guide_features": [
+      "Record evidence of an already-issued external controlled prescription"
+    ],
+    "guide_steps": {
+      "Record evidence of an already-issued external controlled prescription": 1
+    },
+    "guide_phases": {
+      "Record evidence of an already-issued external controlled prescription": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-verified-external-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "69c4ab89f40552f1d0392faeed6b7f006c397056d4124fa22380bbc039f6295f",
+    "alt": "Verified external form",
+    "guide_features": [
+      "Record evidence of an already-issued external controlled prescription"
+    ],
+    "guide_steps": {
+      "Record evidence of an already-issued external controlled prescription": 2
+    },
+    "guide_phases": {
+      "Record evidence of an already-issued external controlled prescription": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-record-external-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3fa9869ec92e574806713aa8d0dd6d03b674dd391954ccc3afff94bfd8ce785c",
+    "alt": "Record external form",
+    "guide_features": [
+      "Record evidence of an already-issued external controlled prescription"
+    ],
+    "guide_steps": {
+      "Record evidence of an already-issued external controlled prescription": 3
+    },
+    "guide_phases": {
+      "Record evidence of an already-issued external controlled prescription": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-external-history-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7602663bad9e218237a4a023ce3b81c9390eb5045d0b6c0059067645ea187714",
+    "alt": "Synthetic training product · Synthetic strength · Synthetic form",
+    "guide_features": [
+      "Record evidence of an already-issued external controlled prescription"
+    ],
+    "guide_steps": {
+      "Record evidence of an already-issued external controlled prescription": 0
+    },
+    "guide_phases": {
+      "Record evidence of an already-issued external controlled prescription": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-search-controlled-products-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "84358894316eb7ea764414d7a967ab00b33d3b29e4979edc06ebf308a256aee1",
+    "alt": "Search controlled products",
+    "guide_features": [
+      "Record evidence of an already-issued external controlled prescription"
+    ],
+    "guide_steps": {
+      "Record evidence of an already-issued external controlled prescription": 0
+    },
+    "guide_phases": {
+      "Record evidence of an already-issued external controlled prescription": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-required-after-pause-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bade0632086841369b044319711553e6b75c78f7663c1c1a513c9e433ca94ef2",
+    "alt": "Recording requires a current verified S2 authorization for this brand.",
+    "guide_features": [
+      "Check external form history after recording authority is paused"
+    ],
+    "guide_steps": {
+      "Check external form history after recording authority is paused": 2
+    },
+    "guide_phases": {
+      "Check external form history after recording authority is paused": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-history-kept-after-pause-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7602663bad9e218237a4a023ce3b81c9390eb5045d0b6c0059067645ea187714",
+    "alt": "Synthetic training product · Synthetic strength · Synthetic form",
+    "guide_features": [
+      "Check external form history after recording authority is paused"
+    ],
+    "guide_steps": {
+      "Check external form history after recording authority is paused": 3
+    },
+    "guide_phases": {
+      "Check external form history after recording authority is paused": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8661d4795a8226140281ccdf3f402a046decdc9a2ecaa0f914141ca97060596",
+    "alt": "Controlled prescription records",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 1
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-access-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ddeaee3a5ba2465d042cf730257e9563e4294b3c475f003baab3911d041d83e",
+    "alt": "Controlled prescription access could not be verified.",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 2
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-neurologist-back-to-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28623ca63eb9a805f15bebaa936d3f4db318452a6b8e4ee36b15d3f42b72a346",
+    "alt": "Back to clinical record",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 3
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-lifestyle-medicine-physician-controlled-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8661d4795a8226140281ccdf3f402a046decdc9a2ecaa0f914141ca97060596",
+    "alt": "Controlled prescription records",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 1
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-lifestyle-medicine-physician-controlled-access-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ddeaee3a5ba2465d042cf730257e9563e4294b3c475f003baab3911d041d83e",
+    "alt": "Controlled prescription access could not be verified.",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 2
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-lifestyle-medicine-physician-back-to-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/controlled-prescriptions",
+    "guide_routes": [
+      "/professional/clients/[clientId]/controlled-prescriptions"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28623ca63eb9a805f15bebaa936d3f4db318452a6b8e4ee36b15d3f42b72a346",
+    "alt": "Back to clinical record",
+    "guide_features": [
+      "Check the controlled prescription records access message"
+    ],
+    "guide_steps": {
+      "Check the controlled prescription records access message": 3
+    },
+    "guide_phases": {
+      "Check the controlled prescription records access message": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-ordinary-policy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d83d6704f13908231368c080919cf742e67db12ee54e8033ea00f7ebad1cab55",
+    "alt": "Ordinary issuance policy",
+    "guide_features": [
+      "Pause ordinary prescription issuance for the selected brand"
+    ],
+    "guide_steps": {
+      "Pause ordinary prescription issuance for the selected brand": 1
+    },
+    "guide_phases": {
+      "Pause ordinary prescription issuance for the selected brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-ordinary-enabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0bef15344e92d9a28374df3607ed9255839613334e5e0b4db4ee7f055b9bb84",
+    "alt": "Enabled · revision 1",
+    "guide_features": [
+      "Pause ordinary prescription issuance for the selected brand"
+    ],
+    "guide_steps": {
+      "Pause ordinary prescription issuance for the selected brand": 2
+    },
+    "guide_phases": {
+      "Pause ordinary prescription issuance for the selected brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-ordinary-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcbc068788bf018f68328694147fb85a658cb8300658fea29215cfcfd069070d",
+    "alt": "Save issuer policy",
+    "guide_features": [
+      "Pause ordinary prescription issuance for the selected brand"
+    ],
+    "guide_steps": {
+      "Pause ordinary prescription issuance for the selected brand": 3
+    },
+    "guide_phases": {
+      "Pause ordinary prescription issuance for the selected brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-ordinary-paused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "357ed691578b73b65d775dd88f06a7899be9f2651d96d1f0953d8dde1ae34fb9",
+    "alt": "Paused · revision 2",
+    "guide_features": [
+      "Pause ordinary prescription issuance for the selected brand"
+    ],
+    "guide_steps": {
+      "Pause ordinary prescription issuance for the selected brand": 0
+    },
+    "guide_phases": {
+      "Pause ordinary prescription issuance for the selected brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-authorization-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "439358964163570b12b7a7f71bfde42b085fe311b553ca70b10575c52f3d89e2",
+    "alt": "S2 authorization",
+    "guide_features": [
+      "Pause a clinician’s controlled-form recording authority"
+    ],
+    "guide_steps": {
+      "Pause a clinician’s controlled-form recording authority": 1
+    },
+    "guide_phases": {
+      "Pause a clinician’s controlled-form recording authority": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-enabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfcb2a27092efce43331d0efff26080950fe9840bf162798abf7da8a329d29d",
+    "alt": "Enable this approved authority checkbox selected",
+    "guide_features": [
+      "Pause a clinician’s controlled-form recording authority"
+    ],
+    "guide_steps": {
+      "Pause a clinician’s controlled-form recording authority": 2
+    },
+    "guide_phases": {
+      "Pause a clinician’s controlled-form recording authority": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8af0468317021c1df7c0bfc272caad1e727d27d8993b2f64a7a481d93405cc55",
+    "alt": "Save controlled authorization",
+    "guide_features": [
+      "Pause a clinician’s controlled-form recording authority"
+    ],
+    "guide_steps": {
+      "Pause a clinician’s controlled-form recording authority": 3
+    },
+    "guide_phases": {
+      "Pause a clinician’s controlled-form recording authority": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-paused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "822b91830c0b8a67ccb4ef5041f967e0aa00f4dc8bb80f0a58444fba5518b065",
+    "alt": "Prescription authority recorded.",
+    "guide_features": [
+      "Pause a clinician’s controlled-form recording authority"
+    ],
+    "guide_steps": {
+      "Pause a clinician’s controlled-form recording authority": 0
+    },
+    "guide_phases": {
+      "Pause a clinician’s controlled-form recording authority": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-toggle-paused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prescription-authority",
+    "guide_routes": [
+      "/admin/configuration/prescription-authority"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2496adf1be790d846ef46da41723d78309b9f359b7f47f17b0ad6bd8dd4fffc6",
+    "alt": "Enable this approved authority checkbox unselected",
+    "guide_features": [
+      "Pause a clinician’s controlled-form recording authority"
+    ],
+    "guide_steps": {
+      "Pause a clinician’s controlled-form recording authority": 0
+    },
+    "guide_phases": {
+      "Pause a clinician’s controlled-form recording authority": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

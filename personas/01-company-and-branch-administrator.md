@@ -130,6 +130,13 @@ Prepare product evidence in the selected brand and hand the prepared entry to th
 - Company administrator · [Save a reviewed charge for a completed corporate event](../decks/persona-features/1710-company-administrator-save-a-reviewed-charge-for-a-completed-corporate-event.md)
 - Company administrator · [Withdraw an existing reviewed corporate event charge](../decks/persona-features/1711-company-administrator-withdraw-an-existing-reviewed-corporate-event-charge.md)
 
+### Checked controlled prescription authority and external records
+
+Check the exact brand and clinical scope before recording evidence from an already-issued external form. The authority revision controls new recording. Previously saved external evidence remains in history after the checked pause.
+
+- Company administrator · [Pause ordinary prescription issuance for the selected brand](../decks/persona-features/1855-company-administrator-pause-ordinary-prescription-issuance-for-the-selected-brand.md)
+- Company administrator · [Pause a clinician’s controlled-form recording authority](../decks/persona-features/1856-company-administrator-pause-a-clinician-s-controlled-form-recording-authority.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

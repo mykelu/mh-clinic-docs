@@ -131,6 +131,13 @@ The checked confirmed specialty appointment had no separate current care assignm
 - Lifestyle medicine physician · [Recognize unavailable Session notes for a confirmed specialty appointment](../decks/persona-features/1804-lifestyle-medicine-physician-recognize-unavailable-session-notes-for-a-confirmed-specialty-a.md)
 - Lifestyle medicine physician · [Recognize unavailable Clinical history for a confirmed specialty appointment](../decks/persona-features/1805-lifestyle-medicine-physician-recognize-unavailable-clinical-history-for-a-confirmed-specialt.md)
 
+### Checked controlled prescription authority and external records
+
+Check the exact brand and clinical scope before recording evidence from an already-issued external form. The authority revision controls new recording. Previously saved external evidence remains in history after the checked pause.
+
+- Neurologist · [Check the controlled prescription records access message](../decks/persona-features/1853-neurologist-check-the-controlled-prescription-records-access-message.md)
+- Lifestyle medicine physician · [Check the controlled prescription records access message](../decks/persona-features/1854-lifestyle-medicine-physician-check-the-controlled-prescription-records-access-message.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

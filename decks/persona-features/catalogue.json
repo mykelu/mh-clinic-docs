@@ -83993,6 +83993,239 @@
         "Valid issuance",
         "Verification link available until the displayed time"
       ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1850",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/controlled-prescriptions",
+      "feature": "Check whether you can record an external controlled prescription",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Controlled prescription records",
+        "Review the current brand’s authority message",
+        "Check whether recording is available"
+      ],
+      "steps": [
+        "From Clinical history, open Controlled prescription records for the intended client.",
+        "Check the expected authority and client scope. If you see the current verified S2 authorization message, follow your clinic’s help path.",
+        "In the checked missing-authority state, the history workspace opened and the new recording action was absent."
+      ],
+      "result": "The checked psychiatrist could open the workspace. The notice said Recording requires a current verified S2 authorization for this brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This example shows a psychiatrist with current client care whose brand authorization for recording was absent.",
+      "ui_labels": [
+        "Controlled prescription records",
+        "Recording requires a current verified S2 authorization for this brand."
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1851",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/controlled-prescriptions",
+      "feature": "Record evidence of an already-issued external controlled prescription",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Record external form evidence",
+        "Search the reviewed products and complete Verified external form",
+        "Select Record external form"
+      ],
+      "steps": [
+        "Confirm the intended client. Use the approved external form that has already been issued.",
+        "Select the matching reviewed product and enter the exact form reference, issue date and evidence required by your clinic.",
+        "Use the displayed signature fields in a verified session. Reopen the client’s External form history to verify the saved record."
+      ],
+      "result": "The exact external-form record appeared in history after reload. This action saved evidence of the existing form.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychiatrist had current brand authorization and a verified signing session.",
+      "ui_labels": [
+        "Record external form evidence",
+        "Verified external form",
+        "Record external form",
+        "Synthetic training product · Synthetic strength · Synthetic form"
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1852",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/controlled-prescriptions",
+      "feature": "Check external form history after recording authority is paused",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Controlled prescription records for the same client",
+        "Check the current recording notice",
+        "Check External form history for the prior evidence"
+      ],
+      "steps": [
+        "Confirm the intended clinical record after the administrator updates the brand authorization.",
+        "Refresh or reopen the record and read the message about current verified S2 authorization.",
+        "Verify that the earlier external form remains available in history for the intended client."
+      ],
+      "result": "After the checked pause, the earlier record remained readable. The new Record external form action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychiatrist retained authorized clinical history access after the separate recording authority was paused.",
+      "ui_labels": [
+        "Controlled prescription records",
+        "Recording requires a current verified S2 authorization for this brand.",
+        "Synthetic training product · Synthetic strength · Synthetic form"
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1853",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/controlled-prescriptions",
+      "feature": "Check the controlled prescription records access message",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended client workspace",
+        "Read the controlled prescription access message",
+        "Look for the next permitted action"
+      ],
+      "steps": [
+        "Confirm that you are signed in for the intended assignment and visit.",
+        "In the checked case, opening Controlled prescription records displayed Controlled prescription access could not be verified.",
+        "Check your current clinical assignment and use the clinic’s approved help path when the workspace displays the access notice."
+      ],
+      "result": "The assigned visit was present in the synthetic case. The controlled records workspace showed an access notice and the new record action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This result applies to the checked exact specialty account and appointment configuration.",
+      "ui_labels": [
+        "Controlled prescription records",
+        "Controlled prescription access could not be verified.",
+        "Back to clinical record"
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1854",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/controlled-prescriptions",
+      "feature": "Check the controlled prescription records access message",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended client workspace",
+        "Read the controlled prescription access message",
+        "Look for the next permitted action"
+      ],
+      "steps": [
+        "Confirm that you are signed in for the intended assignment and visit.",
+        "In the checked case, opening Controlled prescription records displayed Controlled prescription access could not be verified.",
+        "Check your current clinical assignment and use the clinic’s approved help path when the workspace displays the access notice."
+      ],
+      "result": "The assigned visit was present in the synthetic case. The controlled records workspace showed an access notice and the new record action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This result applies to the checked exact specialty account and appointment configuration.",
+      "ui_labels": [
+        "Controlled prescription records",
+        "Controlled prescription access could not be verified.",
+        "Back to clinical record"
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1855",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/prescription-authority",
+      "feature": "Pause ordinary prescription issuance for the selected brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the intended authority brand",
+        "Review the enabled revision and document the approval",
+        "Select Save issuer policy"
+      ],
+      "steps": [
+        "In Prescription authority, choose the brand and locate Ordinary issuance policy.",
+        "Check the current revision. Use the approved reason for the change and complete the signature fields.",
+        "Confirm the newer paused revision for the exact brand."
+      ],
+      "result": "The selected brand’s ordinary issuance policy changed from Enabled · revision 1 to Paused · revision 2.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the brand’s approved governance process and a verified administrator session.",
+      "ui_labels": [
+        "Ordinary issuance policy",
+        "Enabled · revision 1",
+        "Save issuer policy",
+        "Paused · revision 2"
+      ]
+    },
+    {
+      "key": "controlled-prescription-authority-visual-guide-1856",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/prescription-authority",
+      "feature": "Pause a clinician’s controlled-form recording authority",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the intended authority brand and clinician",
+        "Review the enabled checkbox and document the approval",
+        "Select Save controlled authorization"
+      ],
+      "steps": [
+        "Open S2 authorization for the exact clinician under the intended brand.",
+        "Confirm Enable this approved authority was selected. Clear the checkbox for the approved pause and complete the signature fields.",
+        "Look for Prescription authority recorded. Check that the clinician’s enable checkbox is now unselected."
+      ],
+      "result": "The administration workspace confirmed the save and the exact clinician’s checkbox was unselected. The clinician retained access to previously saved external evidence.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the brand’s approved governance process and confirm the exact clinician before changing authority.",
+      "ui_labels": [
+        "S2 authorization",
+        "Enable this approved authority",
+        "Save controlled authorization",
+        "Prescription authority recorded."
+      ]
     }
   ],
   "revised": "2 December 2026"

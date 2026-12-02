@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,846 / 1,963 checked task paths (94.0%)**, 7,539 reviewed images and 117 pending Clinic candidates. Use the [1,846-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,853 / 1,962 checked task paths (94.4%)**, 7,564 reviewed images and 109 pending Clinic candidates. Use the [1,853-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -266,6 +266,10 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-244](#f-244) | Institutional intake has separate attachment and structured records | Observed workflow · Verified in GCP QA | Medium |
 | [F-245](#f-245) | The coach is offered certificate issuance that the application refuses | Observed workflow · Verified in GCP QA | Medium |
 | [F-246](#f-246) | Certificate permission field labels are difficult to separate from values | Observed workflow and capture gap · Verified in GCP QA | Low |
+| [F-247](#f-247) | Controlled record access gives different levels of guidance by scope | Observed workflow · Verified in GCP QA | Medium |
+| [F-248](#f-248) | Pausing recording authority leaves the exact external record in history | Observed workflow · Verified in GCP QA | Medium |
+| [F-249](#f-249) | Controlled authorization saves with a generic acknowledgement | Observed workflow · Verified in GCP QA | Medium |
+| [F-250](#f-250) | The controlled authority screenshot initially omitted the selected checkbox | Capture gap · Corrected in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -489,7 +493,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 117 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 109 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3220,6 +3224,54 @@ Reader or process impact. The screenshots can make the field label and the enter
 Suggested next action. Use a clear visual gap between the field label and entered value. Check longer text and focus changes at the supported desktop and mobile widths.
 
 [Reviewed recipient field](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-request-recipient-field-2026-12-02.png) · [Reviewed purpose field](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-request-purpose-field-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes).
+
+### F-247
+
+**Controlled record access gives different levels of guidance by scope** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked psychiatrist could read the workspace and saw a precise current brand authorization notice before recording was enabled. The exact assigned neurologist and lifestyle medicine accounts saw Controlled prescription access could not be verified with no new recording action.
+
+Reader or process impact. An assigned specialty clinician may be unable to tell whether to verify their assignment, ask about brand authorization or open a different workspace.
+
+Suggested next action. When safe, explain the applicable next step without disclosing access to a protected client record.
+
+[Reviewed screenshot](assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-current-authority-required-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-access-unavailable-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records).
+
+### F-248
+
+**Pausing recording authority leaves the exact external record in history** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. A verified administrator paused the checked clinician’s current brand authorization. The clinician still saw the previously recorded external form in history and the new recording action was absent after reload.
+
+Reader or process impact. A staff member may assume that pausing future recording also removes existing evidence. An administrator may need to explain what remains visible in clinical history.
+
+Suggested next action. Keep the saved policy revision and its effect on future recording visible in each workspace.
+
+[Reviewed screenshot](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-paused-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-history-kept-after-pause-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records).
+
+### F-249
+
+**Controlled authorization saves with a generic acknowledgement** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. After the checked administrator saved the ordinary issuer policy, its form showed Paused · revision 2. Saving the selected clinician’s controlled authorization showed Prescription authority recorded and reloaded the unchecked enable box. The revised controlled authority version was confirmed in the QA record.
+
+Reader or process impact. The administrator gets less visible confirmation about the specific controlled authority revision and state after a consequential change.
+
+Suggested next action. Show the selected clinician’s saved authority status and revision near the controlled authorization action.
+
+[Reviewed screenshot](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-ordinary-paused-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-paused-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records).
+
+### F-250
+
+**The controlled authority screenshot initially omitted the selected checkbox** · Capture gap · Corrected in GCP QA. Suggested priority Low.
+
+Observed. The checked form places the enable checkbox apart from its label. The initial focus crop kept the label and omitted the selected checkbox. The revised picture includes the selected control and label, with a separate image for the unselected state.
+
+Reader or process impact. An administrator needs the checkbox and its label together to distinguish the two authority states in a visual guide.
+
+Suggested next action. Capture both parts of the control together when refreshing the guide.
+
+[Selected checkbox](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-enabled-2026-12-02.png) · [Unselected checkbox](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-toggle-paused-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-controlled-prescription-authority-and-external-records).
 
 ## 4. Record findings during every remaining walkthrough
 

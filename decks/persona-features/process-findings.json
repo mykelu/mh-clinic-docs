@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 117 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 109 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2461,6 +2461,46 @@
       "impact": "The screenshots can make the field label and the entered value look like a single string. An issuer may have difficulty reviewing longer recipient or purpose text before requesting permission.",
       "suggested_next_action": "Use a clear visual gap between the field label and entered value. Check longer text and focus changes at the supported desktop and mobile widths.",
       "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes"
+    },
+    {
+      "id": "F-247",
+      "category": "Controlled record access gives different levels of guidance by scope",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked psychiatrist could read the workspace and saw a precise current brand authorization notice before recording was enabled. The exact assigned neurologist and lifestyle medicine accounts saw Controlled prescription access could not be verified with no new recording action.",
+      "impact": "An assigned specialty clinician may be unable to tell whether to verify their assignment, ask about brand authorization or open a different workspace.",
+      "suggested_next_action": "When safe, explain the applicable next step without disclosing access to a protected client record.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records"
+    },
+    {
+      "id": "F-248",
+      "category": "Pausing recording authority leaves the exact external record in history",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "A verified administrator paused the checked clinician’s current brand authorization. The clinician still saw the previously recorded external form in history and the new recording action was absent after reload.",
+      "impact": "A staff member may assume that pausing future recording also removes existing evidence. An administrator may need to explain what remains visible in clinical history.",
+      "suggested_next_action": "Keep the saved policy revision and its effect on future recording visible in each workspace.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records"
+    },
+    {
+      "id": "F-249",
+      "category": "Controlled authorization saves with a generic acknowledgement",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "After the checked administrator saved the ordinary issuer policy, its form showed Paused · revision 2. Saving the selected clinician’s controlled authorization showed Prescription authority recorded and reloaded the unchecked enable box. The revised controlled authority version was confirmed in the QA record.",
+      "impact": "The administrator gets less visible confirmation about the specific controlled authority revision and state after a consequential change.",
+      "suggested_next_action": "Show the selected clinician’s saved authority status and revision near the controlled authorization action.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-controlled-prescription-authority-and-external-records"
+    },
+    {
+      "id": "F-250",
+      "category": "The controlled authority screenshot initially omitted the selected checkbox",
+      "status": "Capture gap · Corrected in GCP QA",
+      "priority": "Low",
+      "observed": "The checked form places the enable checkbox apart from its label. The initial focus crop kept the label and omitted the selected checkbox. The revised picture includes the selected control and label, with a separate image for the unselected state.",
+      "impact": "An administrator needs the checkbox and its label together to distinguish the two authority states in a visual guide.",
+      "suggested_next_action": "Capture both parts of the control together when refreshing the guide.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-controlled-prescription-authority-and-external-records"
     }
   ]
 }

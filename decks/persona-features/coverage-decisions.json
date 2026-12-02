@@ -18735,6 +18735,132 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "af12bc36f05ff0325cf7",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Review controlled prescription authority",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/controlled-prescriptions",
+        "feature": "Check whether you can record an external controlled prescription",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "12d400cb8a0c9955fafc",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Record external form — Review controlled prescription authority",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/controlled-prescriptions",
+        "feature": "Record evidence of an already-issued external controlled prescription",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cd300552c51c93c4903f",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Review controlled prescription authority",
+          "variant": "review"
+        },
+        {
+          "plan_key": "bb421c5652545672ae80",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Record external form — Review controlled prescription authority",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/controlled-prescriptions",
+        "feature": "Check the controlled prescription records access message",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "83421f7d0a821c495fd2",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Review controlled prescription authority",
+          "variant": "review"
+        },
+        {
+          "plan_key": "eda82d7bbf68e3e4b0b5",
+          "route": "/professional/clients/[clientId]/controlled-prescriptions",
+          "feature": "Record external form — Review controlled prescription authority",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/controlled-prescriptions",
+        "feature": "Check the controlled prescription records access message",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "658403ef791059861d9e",
+          "route": "/admin/configuration/prescription-authority",
+          "feature": "Save issuer policy — Prescription authority",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/prescription-authority",
+        "feature": "Pause ordinary prescription issuance for the selected brand",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "072cd83315716f1cd9b6",
+          "route": "/admin/configuration/prescription-authority",
+          "feature": "Save controlled authorization — Prescription authority",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/prescription-authority",
+        "feature": "Pause a clinician’s controlled-form recording authority",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

@@ -124,6 +124,14 @@ Check the intended couples roster and your care assignment for both participants
 - Psychiatrist · [Sign the couples group chart after the served attestation](../decks/persona-features/1824-psychiatrist-sign-the-couples-group-chart-after-the-served-attestation.md)
 - Psychiatrist · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1825-psychiatrist-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
 
+### Checked controlled prescription authority and external records
+
+Check the exact brand and clinical scope before recording evidence from an already-issued external form. The authority revision controls new recording. Previously saved external evidence remains in history after the checked pause.
+
+- Psychiatrist · [Check whether you can record an external controlled prescription](../decks/persona-features/1850-psychiatrist-check-whether-you-can-record-an-external-controlled-prescription.md)
+- Psychiatrist · [Record evidence of an already-issued external controlled prescription](../decks/persona-features/1851-psychiatrist-record-evidence-of-an-already-issued-external-controlled-prescription.md)
+- Psychiatrist · [Check external form history after recording authority is paused](../decks/persona-features/1852-psychiatrist-check-external-form-history-after-recording-authority-is-paused.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.
