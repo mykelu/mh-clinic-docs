@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-06` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -69,6 +69,19 @@ This checked task ends at chart entry, with no clinical submission or session-no
 *Synthetic clinician-training captures, November 2026. Specialty protocols and nutrition-medication rules require explicit clinical sign-off before activation in charts.*
 
 ---
+
+### Checked specialty clinical record and appointment notes
+
+Check the intended appointment and the active care relationship before opening protected records. These guides show the outputs for the separately verified specialty roles.
+
+- Lifestyle medicine physician · [Open Clinical history and check the client’s saved session notes](../decks/persona-features/1659-lifestyle-medicine-physician-open-clinical-history-and-check-the-client-s-saved-session-note.md)
+- Lifestyle medicine physician · [Recognize an access refusal when saving an appointment draft](../decks/persona-features/1660-lifestyle-medicine-physician-recognize-an-access-refusal-when-saving-an-appointment-draft.md)
+- Registered nutritionist-dietitian · [Open Clinical history and check the client’s saved session notes](../decks/persona-features/1661-dietitian-open-clinical-history-and-check-the-client-s-saved-session-notes.md)
+- Registered nutritionist-dietitian · [Recognize an access refusal when saving an appointment draft](../decks/persona-features/1662-dietitian-recognize-an-access-refusal-when-saving-an-appointment-draft.md)
+- Neurologist · [Open Clinical history and check the client’s saved session notes](../decks/persona-features/1663-neurologist-open-clinical-history-and-check-the-client-s-saved-session-notes.md)
+- Neurologist · [Recognize an access refusal when saving an appointment draft](../decks/persona-features/1664-neurologist-recognize-an-access-refusal-when-saving-an-appointment-draft.md)
+- Medical acupuncturist · [Open Clinical history and check the client’s saved session notes](../decks/persona-features/1665-acupuncturist-open-clinical-history-and-check-the-client-s-saved-session-notes.md)
+- Medical acupuncturist · [Recognize an access refusal when saving an appointment draft](../decks/persona-features/1666-acupuncturist-recognize-an-access-refusal-when-saving-an-appointment-draft.md)
 
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).

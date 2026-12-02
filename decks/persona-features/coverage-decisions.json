@@ -16075,6 +16075,120 @@
         "variant": "action"
       },
       "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0cec2fb76a913cf5a5a1",
+          "route": "/client/[brand]/post-session-survey",
+          "feature": "Post-session feedback",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/post-session-survey",
+        "feature": "Check optional feedback when there are no eligible institutional visits",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ef1e390aedac426856e4",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Clinical history",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Open Clinical history and check the client’s saved session notes",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "14e3c351c2c00ed48967",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Session notes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Recognize an access refusal when saving an appointment draft",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "210c989c0ac14f90f6ab",
+          "route": "/client/[brand]/portability",
+          "feature": "Download encrypted trust pack — Request a copy of my records",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/portability",
+        "feature": "Download your approved encrypted clinic records",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "eb69d7a9d459f80be901",
+          "route": "/admin/compliance-exports",
+          "feature": "Download encrypted trust pack — Compliance exports",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/compliance-exports",
+        "feature": "Download the selected branch’s encrypted trust pack",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8c8f37e1c539924a30cb",
+          "route": "/admin/professionals",
+          "feature": "Save age range — Professional profiles",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals",
+        "feature": "Save a professional’s accepted age range for one brand",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
     }
   ]
 }

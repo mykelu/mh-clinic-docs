@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,653 / 1,936 checked task paths (85.4%)**, 6,840 reviewed images and 283 pending Clinic candidates. Use the [1,653-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,669 / 1,946 checked task paths (85.8%)**, 6,905 reviewed images and 277 pending Clinic candidates. Use the [1,669-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -207,6 +207,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-185](#f-185) | An internal payout packet has separate admission, preparation and release steps | Observed workflow · Verified in GCP QA | Medium |
 | [F-186](#f-186) | The co-sign review shows a proposed change and the saved requirement has its own readback | Observed workflow · Verified in GCP QA | Low |
 | [F-187](#f-187) | The cropped catalog continuations cut off part of each button | Capture issue · Corrected | Low |
+| [F-188](#f-188) | Institutional feedback can open before an individual session is eligible | Observed workflow · Verified in GCP QA | Low |
+| [F-189](#f-189) | Specialty appointment notes can offer a save that the clinic then refuses | Observed workflow · Verified in GCP QA | High |
+| [F-190](#f-190) | A tight crop of the specialty draft save hid the action behind its status text | Capture issue · Corrected | Low |
+| [F-191](#f-191) | The adult record download and the administrator trust pack use different actions | Observed workflow · Verified in GCP QA | Medium |
+| [F-192](#f-192) | To clear a brand age range, empty both fields and save | Observed workflow · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -430,7 +435,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 283 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 277 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2350,7 +2355,7 @@ Suggested next action. Place the decline action under booking conditions. Keep t
 
 **The navigation crop for Nutrition summary included adjacent links** · Capture issue · Corrected. Suggested priority Low.
 
-Observed. At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps.
+Observed. At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps. The institutional Post-session feedback link had a similar wrap. Its guide uses the destination heading.
 
 Reader or process impact. A learner could mistake the extra links for part of the Nutrition summary control.
 
@@ -2453,6 +2458,66 @@ Reader or process impact. The cropped images made it harder to recognize the ful
 Suggested next action. Keep the full control when the native button spans the form. Review the rendered slide for clipped edges before publishing.
 
 [First reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-continue-2026-12-02.png) · [Second reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-open-account-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times).
+
+### F-188
+
+**Institutional feedback can open before an individual session is eligible** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked institutional adult could open Post-session feedback before the visit was served. The list was empty. After the exact individual visit was recorded as served, it appeared. Submitting a rating showed Rating submitted after reload, and the recorded appointment outcome stayed the same.
+
+Reader or process impact. An empty list may leave the patient unsure whether the visit is awaiting its served status or which visit supports feedback.
+
+Suggested next action. Explain who can see institutional feedback and when a served visit appears. Keep the feedback receipt separate from the appointment outcome.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-empty-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-submitted-after-reload-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-institutional-post-session-feedback).
+
+### F-189
+
+**Specialty appointment notes can offer a save that the clinic then refuses** · Observed workflow · Verified in GCP QA. Suggested priority High.
+
+Observed. The Lifestyle medicine physician, Dietitian, Neurologist and Medical acupuncturist each had a confirmed appointment and current care in the synthetic fixture. The checked schedule rows had no direct Session notes link. Each could still open Clinical history and the scoped appointment editor. Save current draft was refused, the page reported clearing local drafts, and the checked appointment retained no note.
+
+Reader or process impact. A professional can enter a note and only discover that the save is unavailable after committing their time to the draft.
+
+Suggested next action. Check note-writing eligibility before displaying an editable draft. If the role cannot save, explain the missing requirement before entry and provide the clinic’s access handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-create-draft-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-draft-save-refused-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes).
+
+### F-190
+
+**A tight crop of the specialty draft save hid the action behind its status text** · Capture issue · Corrected. Suggested priority Low.
+
+Observed. The first button-only capture showed the unsaved status text instead of the full Save current draft action. The checked capture now shows the complete save area with the status and the button.
+
+Reader or process impact. A cropped image could make learners look for a status message where the guide refers to an action.
+
+Suggested next action. Capture the save area together when a status message and action share the same fixed region. Confirm the target is visible in the rendered deck.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-create-draft-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-draft-save-refused-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes).
+
+### F-191
+
+**The adult record download and the administrator trust pack use different actions** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. A linked adult used Request my records, waited for the exact clinic decision, then used Download encrypted records. The branch’s Company administrator used Download encrypted trust pack for consent governance records and separately reviewed the patient request.
+
+Reader or process impact. Using the same export label for both roles makes it harder to find the right download and can conflate different contents and approval steps.
+
+Suggested next action. Use the native export names in training and navigation. Explain the adult request status and the separate governance export scope.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-records-download-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-trust-download-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-request-and-download-clinic-records).
+
+### F-192
+
+**To clear a brand age range, empty both fields and save** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. Accepted ages by brand used Save age range both to persist a range and to clear it. After both ages were cleared, reopening the same brand showed Saved range · Unspecified.
+
+Reader or process impact. An administrator may leave one age filled or overlook the need to save after clearing the entries.
+
+Suggested next action. Make the clear action and resulting Unspecified state easy to find beside the saved range.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-clear-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-cleared-reloaded-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports).
 
 ## 4. Record findings during every remaining walkthrough
 

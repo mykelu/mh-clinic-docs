@@ -197824,5 +197824,1840 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7f56191891a3144e4dfdb251859d7289bcadfdd3f9d3ca566e911b03a1ebbfaa",
+    "alt": "Post-session feedback",
+    "guide_features": [
+      "Check optional feedback when there are no eligible institutional visits"
+    ],
+    "guide_steps": {
+      "Check optional feedback when there are no eligible institutional visits": 1
+    },
+    "guide_phases": {
+      "Check optional feedback when there are no eligible institutional visits": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-optional-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bee02cae80857ab46758da678e8bf6a8132bd5bb3b9a07f0e10a00c10c0a26ca",
+    "alt": "Your feedback is optional.",
+    "guide_features": [
+      "Check optional feedback when there are no eligible institutional visits"
+    ],
+    "guide_steps": {
+      "Check optional feedback when there are no eligible institutional visits": 2
+    },
+    "guide_phases": {
+      "Check optional feedback when there are no eligible institutional visits": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4fa13633665e5c5242489c1ac9d88558c703b81be6b6683fd15f6973ba80e891",
+    "alt": "There are no sessions to show on this page.",
+    "guide_features": [
+      "Check optional feedback when there are no eligible institutional visits"
+    ],
+    "guide_steps": {
+      "Check optional feedback when there are no eligible institutional visits": 3
+    },
+    "guide_phases": {
+      "Check optional feedback when there are no eligible institutional visits": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-individual-session-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1e2b6c5311cd660e6b5a85c86f2441861d1c6c3197280a6ec0ac6731fbf568ea",
+    "alt": "Individual session · Dec 2, 2026, 1:48 PM Manila time",
+    "guide_features": [
+      "Submit an optional rating for a served individual institutional visit"
+    ],
+    "guide_steps": {
+      "Submit an optional rating for a served individual institutional visit": 1
+    },
+    "guide_phases": {
+      "Submit an optional rating for a served individual institutional visit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-rating-question-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dd4bbaf99e6e74190b32ca104f75ac4d8139c1036367aabbeb5d117c74805002",
+    "alt": "How was your experience in this session?",
+    "guide_features": [
+      "Submit an optional rating for a served individual institutional visit"
+    ],
+    "guide_steps": {
+      "Submit an optional rating for a served individual institutional visit": 2
+    },
+    "guide_phases": {
+      "Submit an optional rating for a served individual institutional visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-submit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1982d261052b2cb420df2e0295ed8638780895e689d4d9bc92e5934c5f98f7e6",
+    "alt": "Submit rating",
+    "guide_features": [
+      "Submit an optional rating for a served individual institutional visit"
+    ],
+    "guide_steps": {
+      "Submit an optional rating for a served individual institutional visit": 3
+    },
+    "guide_phases": {
+      "Submit an optional rating for a served individual institutional visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-submitted-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dccc4b391321e41e165fe02e1fe2488a20749d845f8bd428bdcb64ec1e3e10a9",
+    "alt": "Rating submitted",
+    "guide_features": [
+      "Submit an optional rating for a served individual institutional visit"
+    ],
+    "guide_steps": {
+      "Submit an optional rating for a served individual institutional visit": 0
+    },
+    "guide_phases": {
+      "Submit an optional rating for a served individual institutional visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-submitted-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dccc4b391321e41e165fe02e1fe2488a20749d845f8bd428bdcb64ec1e3e10a9",
+    "alt": "Rating submitted",
+    "guide_features": [
+      "Submit an optional rating for a served individual institutional visit"
+    ],
+    "guide_steps": {
+      "Submit an optional rating for a served individual institutional visit": 0
+    },
+    "guide_phases": {
+      "Submit an optional rating for a served individual institutional visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 1
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df8bf22ccf06020e856af673df8624d55310678591da037ca89d463e8a9a90f4",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 2
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1e61b72bae35b1ef3415e2705e22edc0270a70b84ca8ff5345c7211b9b202287",
+    "alt": "No session notes are recorded for Synthetic clinical session client 2225a161.",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 3
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-appointment-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 1
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cc517a7ca629cabba9b2f6437f9f1310b9c50eca449dcb427c3b566192909a17",
+    "alt": "Current appointment note Unsaved current-appointment draft. Save explicitly; this tab does not autosave. Save current draft",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 2
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-draft-save-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4bd712d58bb3180109297c59ab87feff5ba654108f21055955c991977dfb54",
+    "alt": "Note access was denied. Local note drafts were cleared. Reload after your access is restored.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 3
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-empty-history-after-refusal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1e61b72bae35b1ef3415e2705e22edc0270a70b84ca8ff5345c7211b9b202287",
+    "alt": "No session notes are recorded for Synthetic clinical session client 2225a161.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-schedule-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "57eb510dbd81a6f256f06f71491c408e5263afbe0bc6b35c9552d1679b4999e8",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 1
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df8bf22ccf06020e856af673df8624d55310678591da037ca89d463e8a9a90f4",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 2
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dfb2eecaa2bc1f72638b75cedb3819e2b21b9858963410406d86465ea7fc56fd",
+    "alt": "No session notes are recorded for Synthetic clinical session client b5f58525.",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 3
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-appointment-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 1
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cc517a7ca629cabba9b2f6437f9f1310b9c50eca449dcb427c3b566192909a17",
+    "alt": "Current appointment note Unsaved current-appointment draft. Save explicitly; this tab does not autosave. Save current draft",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 2
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-draft-save-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4bd712d58bb3180109297c59ab87feff5ba654108f21055955c991977dfb54",
+    "alt": "Note access was denied. Local note drafts were cleared. Reload after your access is restored.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 3
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-empty-history-after-refusal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dfb2eecaa2bc1f72638b75cedb3819e2b21b9858963410406d86465ea7fc56fd",
+    "alt": "No session notes are recorded for Synthetic clinical session client b5f58525.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-dietitian-schedule-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03783d0197f7351c60d53eee193019f32656a1ce7bb1e91189917814bf10746a",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 1
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df8bf22ccf06020e856af673df8624d55310678591da037ca89d463e8a9a90f4",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 2
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "91cc7e6cb309187fefd29e3fbc76eb66d64fa3d44d17b8998c90421b70ee8b3b",
+    "alt": "No session notes are recorded for Synthetic clinical session client d63504c9.",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 3
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-appointment-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 1
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cc517a7ca629cabba9b2f6437f9f1310b9c50eca449dcb427c3b566192909a17",
+    "alt": "Current appointment note Unsaved current-appointment draft. Save explicitly; this tab does not autosave. Save current draft",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 2
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-draft-save-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "92008ff481f5ac66e1507dc711bfcd8a3743fa4d143828b1d305c5e4132b3494",
+    "alt": "Note access was denied. Local note drafts were cleared. Reload after your access is restored.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 3
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-empty-history-after-refusal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "91cc7e6cb309187fefd29e3fbc76eb66d64fa3d44d17b8998c90421b70ee8b3b",
+    "alt": "No session notes are recorded for Synthetic clinical session client d63504c9.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-neurologist-schedule-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6a475c345e73dafe2907260d447c685e28ca8a53e81392422837761c866a9815",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 1
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df8bf22ccf06020e856af673df8624d55310678591da037ca89d463e8a9a90f4",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 2
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a08e9a4e0d2dc830d42f898973911eea92feb7d3fa8715ac4601bbb618879b54",
+    "alt": "No session notes are recorded for Synthetic clinical session client 5e97b40c.",
+    "guide_features": [
+      "Open Clinical history and check the client’s saved session notes"
+    ],
+    "guide_steps": {
+      "Open Clinical history and check the client’s saved session notes": 3
+    },
+    "guide_phases": {
+      "Open Clinical history and check the client’s saved session notes": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-appointment-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 1
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-create-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cc517a7ca629cabba9b2f6437f9f1310b9c50eca449dcb427c3b566192909a17",
+    "alt": "Current appointment note Unsaved current-appointment draft. Save explicitly; this tab does not autosave. Save current draft",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 2
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-draft-save-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c4bd712d58bb3180109297c59ab87feff5ba654108f21055955c991977dfb54",
+    "alt": "Note access was denied. Local note drafts were cleared. Reload after your access is restored.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 3
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-empty-history-after-refusal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a08e9a4e0d2dc830d42f898973911eea92feb7d3fa8715ac4601bbb618879b54",
+    "alt": "No session notes are recorded for Synthetic clinical session client 5e97b40c.",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-acupuncturist-schedule-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6661561fc73f30c9c3ec870ec08d717f9865ef4d68a18b265b33cf325f2b627b",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Recognize an access refusal when saving an appointment draft"
+    ],
+    "guide_steps": {
+      "Recognize an access refusal when saving an appointment draft": 0
+    },
+    "guide_phases": {
+      "Recognize an access refusal when saving an appointment draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-request-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "70fd4b491fec15b83b007df5578c3e89292a3f65371a7b5b84372d89a6e5f717",
+    "alt": "Request a copy of my records",
+    "guide_features": [
+      "Submit a request for a copy of your clinic records"
+    ],
+    "guide_steps": {
+      "Submit a request for a copy of your clinic records": 1
+    },
+    "guide_phases": {
+      "Submit a request for a copy of your clinic records": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-request-review-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4d94522c1b5f5dc0fb0e9a548119269bcc0d0ba69bdd977350e810660e03aa92",
+    "alt": "Your clinic reviews the request for this branch.",
+    "guide_features": [
+      "Submit a request for a copy of your clinic records"
+    ],
+    "guide_steps": {
+      "Submit a request for a copy of your clinic records": 2
+    },
+    "guide_phases": {
+      "Submit a request for a copy of your clinic records": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-request-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a1945b52ca2a7439607d35327faa2ab74e094d43cba673fec113ef3720e11acb",
+    "alt": "Request my records",
+    "guide_features": [
+      "Submit a request for a copy of your clinic records"
+    ],
+    "guide_steps": {
+      "Submit a request for a copy of your clinic records": 3
+    },
+    "guide_phases": {
+      "Submit a request for a copy of your clinic records": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-pending-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "febf0a13fe790b27b8ea1dbcabd4b4fd2ea24e4d1013d10ea405984d4f4d6e75",
+    "alt": "pending",
+    "guide_features": [
+      "Submit a request for a copy of your clinic records"
+    ],
+    "guide_steps": {
+      "Submit a request for a copy of your clinic records": 0
+    },
+    "guide_phases": {
+      "Submit a request for a copy of your clinic records": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-compliance-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e046d35b1a0a97ef8b8c589a35174cc3456f2c0f533d5bb6f2cbdc23105ed5b4",
+    "alt": "Compliance exports",
+    "guide_features": [
+      "Review and approve a patient record request for the selected branch"
+    ],
+    "guide_steps": {
+      "Review and approve a patient record request for the selected branch": 1
+    },
+    "guide_phases": {
+      "Review and approve a patient record request for the selected branch": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-request-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1651edaeeb9b137d4f6b84077b4ee754d3f94bf19f3ce432e914db8df4556b8d",
+    "alt": "Patient record requests",
+    "guide_features": [
+      "Review and approve a patient record request for the selected branch"
+    ],
+    "guide_steps": {
+      "Review and approve a patient record request for the selected branch": 2
+    },
+    "guide_phases": {
+      "Review and approve a patient record request for the selected branch": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-approval-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f8f8100da57657c3ce10e5284b64f6e332197510185223f296a159c566e43079",
+    "alt": "Approve request",
+    "guide_features": [
+      "Review and approve a patient record request for the selected branch"
+    ],
+    "guide_steps": {
+      "Review and approve a patient record request for the selected branch": 3
+    },
+    "guide_phases": {
+      "Review and approve a patient record request for the selected branch": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-request-approved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1e9cfc47a3b2ed707d926b4a10796ee568a11fc16758e1174a703562297ba252",
+    "alt": "Revoke approval",
+    "guide_features": [
+      "Review and approve a patient record request for the selected branch"
+    ],
+    "guide_steps": {
+      "Review and approve a patient record request for the selected branch": 0
+    },
+    "guide_phases": {
+      "Review and approve a patient record request for the selected branch": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-approved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ea44d3c7f6b6f156843f50098f28f2ac0c9dbde8ab333a432ccfc95797d9c43",
+    "alt": "approved",
+    "guide_features": [
+      "Download your approved encrypted clinic records"
+    ],
+    "guide_steps": {
+      "Download your approved encrypted clinic records": 1
+    },
+    "guide_phases": {
+      "Download your approved encrypted clinic records": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-download-passphrase-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d59b49550611ff07b6854146f7bbd435393053c3552c288fa5c3770c19f779a5",
+    "alt": "Keep this passphrase to open the download. Use at least 16 characters.",
+    "guide_features": [
+      "Download your approved encrypted clinic records"
+    ],
+    "guide_steps": {
+      "Download your approved encrypted clinic records": 2
+    },
+    "guide_phases": {
+      "Download your approved encrypted clinic records": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-records-download-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cb8b596e2e7e1a278b3fcc5df4849e4fff1771b513383779d680edacab8063bc",
+    "alt": "Download encrypted records",
+    "guide_features": [
+      "Download your approved encrypted clinic records"
+    ],
+    "guide_steps": {
+      "Download your approved encrypted clinic records": 3
+    },
+    "guide_phases": {
+      "Download your approved encrypted clinic records": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-client-download-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e29d9714b48b25311e948c84d04c22d9794da7ebc0bc445d25ac5996ea138db",
+    "alt": "Encrypted download ready.",
+    "guide_features": [
+      "Download your approved encrypted clinic records"
+    ],
+    "guide_steps": {
+      "Download your approved encrypted clinic records": 0
+    },
+    "guide_phases": {
+      "Download your approved encrypted clinic records": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-trust-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b97e59c5abf473e9a9725b94def326bc2ebc34b82a8636c2a3391fcb5ac80afc",
+    "alt": "Tenant trust packs",
+    "guide_features": [
+      "Download the selected branch’s encrypted trust pack"
+    ],
+    "guide_steps": {
+      "Download the selected branch’s encrypted trust pack": 1
+    },
+    "guide_phases": {
+      "Download the selected branch’s encrypted trust pack": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-trust-passphrase-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "78293f2b41609af2147cbf0f26a3166119d3064307ddceff996e85a7edf1e1ec",
+    "alt": "Keep this passphrase to open the download. Use at least 16 characters.",
+    "guide_features": [
+      "Download the selected branch’s encrypted trust pack"
+    ],
+    "guide_steps": {
+      "Download the selected branch’s encrypted trust pack": 2
+    },
+    "guide_phases": {
+      "Download the selected branch’s encrypted trust pack": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-trust-download-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "202126a69d12bdb74609371841e6c2bd69028cbfdc2d29284e7727e8f8f29bbb",
+    "alt": "Download encrypted trust pack",
+    "guide_features": [
+      "Download the selected branch’s encrypted trust pack"
+    ],
+    "guide_steps": {
+      "Download the selected branch’s encrypted trust pack": 3
+    },
+    "guide_phases": {
+      "Download the selected branch’s encrypted trust pack": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-staff-trust-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/compliance-exports",
+    "guide_routes": [
+      "/admin/compliance-exports"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bcb63880f0c4abb167066a0ed0be6fe1c1fc32e2d4a8626067e4158f9f7ede23",
+    "alt": "Encrypted download ready.",
+    "guide_features": [
+      "Download the selected branch’s encrypted trust pack"
+    ],
+    "guide_steps": {
+      "Download the selected branch’s encrypted trust pack": 0
+    },
+    "guide_phases": {
+      "Download the selected branch’s encrypted trust pack": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-summary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c522f4895a2d79986dc7214c93fefbfa5a4bbb490969f16d44e0aa0f1c8585f4",
+    "alt": "Accepted ages by brand",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand",
+      "Clear a professional’s saved age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 1,
+      "Clear a professional’s saved age range for one brand": 1
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "entry"
+      ],
+      "Clear a professional’s saved age range for one brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-legend-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b3f39d9e5aa09247377eb4e8862dad9bd350e09fcc3c3e29e7b6e2cf1eb9dbff",
+    "alt": "Booking age range",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 2
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bfa500a34072340a4e9d5c0cd9337330561b7c9b097f21b42e3fb97638c026f0",
+    "alt": "Save age range",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand",
+      "Clear a professional’s saved age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 3,
+      "Clear a professional’s saved age range for one brand": 3
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "action"
+      ],
+      "Clear a professional’s saved age range for one brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "206b6378fb01b23c49702a822e6b53710a78fa467fc9039d7abe1d96abf9c928",
+    "alt": "Saved range · 21–70",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 0
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-profiles-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "085837361ff0fb988b445b56a72c657d0dce710ec9d3a0a7714e57ad9d3d36b9",
+    "alt": "Professional profiles",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 0
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c1a47b4b46649bf53a8f6cf78dc16f1f9278dd0529063a4860c4b8ff79a75b9e",
+    "alt": "Accepted age range saved.",
+    "guide_features": [
+      "Save a professional’s accepted age range for one brand"
+    ],
+    "guide_steps": {
+      "Save a professional’s accepted age range for one brand": 0
+    },
+    "guide_phases": {
+      "Save a professional’s accepted age range for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-clear-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4fc61b45d8ab3c7946a1036a08eab6d8f4ee25f03df1d65a7fce75e739de4885",
+    "alt": "Booking checks use this range. Leave both ages blank to clear it.",
+    "guide_features": [
+      "Clear a professional’s saved age range for one brand"
+    ],
+    "guide_steps": {
+      "Clear a professional’s saved age range for one brand": 2
+    },
+    "guide_phases": {
+      "Clear a professional’s saved age range for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-cleared-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2edef3e21dff691d8759e84b81d290e60540dc3e50b1e02786c534098fa19864",
+    "alt": "Saved range · Unspecified",
+    "guide_features": [
+      "Clear a professional’s saved age range for one brand"
+    ],
+    "guide_steps": {
+      "Clear a professional’s saved age range for one brand": 0
+    },
+    "guide_phases": {
+      "Clear a professional’s saved age range for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-cleared-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2edef3e21dff691d8759e84b81d290e60540dc3e50b1e02786c534098fa19864",
+    "alt": "Saved range · Unspecified",
+    "guide_features": [
+      "Clear a professional’s saved age range for one brand"
+    ],
+    "guide_steps": {
+      "Clear a professional’s saved age range for one brand": 0
+    },
+    "guide_phases": {
+      "Clear a professional’s saved age range for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

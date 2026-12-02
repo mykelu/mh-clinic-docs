@@ -49,6 +49,12 @@ On a confirmed institutional appointment, the Front desk coordinator saves the e
 - Institutional counselor · [Recognize a refused institutional couples chart signature](../decks/persona-features/1612-ihc-professional-recognize-a-refused-institutional-couples-chart-signature.md)
 - Front desk coordinator · [Save the couples roster for an institutional appointment](../decks/persona-features/1613-coordinator-save-the-couples-roster-for-an-institutional-appointment.md)
 
+### Checked institutional post-session feedback
+
+The checked adult opened **Post-session feedback** in the linked clinic account. One completed individual visit appeared after it was recorded as served. The visit’s recorded outcome stayed the same after the adult submitted the optional rating.
+
+[Linked adult feedback guides](../personas/09-client-patient-and-guardian.md#checked-institutional-post-session-feedback).
+
 ## 2. Institutional Client Codes & Demographics
 - **Client Code Format:** `MMDDYYYY+Initials+MMDDYYYY` (normalized Unicode initials, generated in `/professional/appointments/[appointmentId]/institutional-code`).
 - **6-Band Demographics (`/professional/appointments/[appointmentId]/institutional-profile`):** Records `genderIdentity`, `geographicOrigin`, `dutyStation` (`headquarters` vs. `field_office`), `tenure`, `staffCategory`, and `gradeBand` (`levels_1_to_6` vs. `levels_7_plus`), feeding `R16`.

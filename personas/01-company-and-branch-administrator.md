@@ -88,6 +88,15 @@ Check the intended company and brand before reviewing a supervisor designation. 
 - Company administrator · [Save a reviewed co-sign requirement and verify the current setting](../decks/persona-features/1656-company-administrator-save-a-reviewed-co-sign-requirement-and-verify-the-current-setting.md)
 - Psychologist · [Review a guided MSE narrative before inserting it](../decks/persona-features/1088-psychologist-review-a-guided-mse-narrative-before-inserting-it.md)
 
+### Checked professional age ranges and record exports
+
+Choose the professional and brand before updating **Accepted ages by brand**. In **Compliance exports**, patient record requests and tenant trust packs have separate scopes and actions.
+
+- Company administrator · [Review and approve a patient record request for the selected branch](../decks/persona-features/1668-company-administrator-review-and-approve-a-patient-record-request-for-the-selected-branch.md)
+- Company administrator · [Download the selected branch’s encrypted trust pack](../decks/persona-features/1670-company-administrator-download-the-selected-branch-s-encrypted-trust-pack.md)
+- Company administrator · [Save a professional’s accepted age range for one brand](../decks/persona-features/1671-company-administrator-save-a-professional-s-accepted-age-range-for-one-brand.md)
+- Company administrator · [Clear a professional’s saved age range for one brand](../decks/persona-features/1672-company-administrator-clear-a-professional-s-saved-age-range-for-one-brand.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

@@ -107,6 +107,20 @@ These guides show the sections offered to the linked adult and the messages disp
 - Adult client · [Check Referral sharing for requests](../decks/persona-features/1643-adult-client-check-referral-sharing-for-requests.md)
 - Adult client · [Handle an unavailable post-session feedback page](../decks/persona-features/1644-adult-client-handle-an-unavailable-post-session-feedback-page.md)
 
+#### Checked institutional post-session feedback
+
+If your linked clinic account offers **Post-session feedback**, open it and check the visits listed there. You can skip the rating. In the GCP example, a visit appeared after it was marked served. After submitting a rating, reopen feedback and check **Rating submitted**.
+
+- Adult client · [Check optional feedback when there are no eligible institutional visits](../decks/persona-features/1657-adult-client-check-optional-feedback-when-there-are-no-eligible-institutional-visits.md)
+- Adult client · [Submit an optional rating for a served individual institutional visit](../decks/persona-features/1658-adult-client-submit-an-optional-rating-for-a-served-individual-institutional-visit.md)
+
+#### Checked request and download clinic records
+
+In the linked clinic account, use **Request my records**. Check the exact clinic and the pending or approved state. When the clinic approves your request, use **Download encrypted records** and keep the export passphrase securely.
+
+- Adult client · [Submit a request for a copy of your clinic records](../decks/persona-features/1667-adult-client-submit-a-request-for-a-copy-of-your-clinic-records.md)
+- Adult client · [Download your approved encrypted clinic records](../decks/persona-features/1669-adult-client-download-your-approved-encrypted-clinic-records.md)
+
 ### 2.5 Anonymous Helpline & Learning Hub (`/helpline`, `/learn`)
 - **Check helpline availability at `/helpline`** (`WP-31`). If the page says the helpline is unavailable, it shows public crisis-support information and has no passcode form. Where anonymous sessions are enabled, an issued corporate passcode or blinded member token opens the entitlement flow.
 - **Want self-guided psychoeducation?** Browse **`/learn`** for evidence-based articles, breathing/grounding exercises, and Filipino/English mental health resources. The library does not require a clinic login.

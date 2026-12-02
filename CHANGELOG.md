@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional feedback and clinical record tasks
+
+- Added 16 checked guides. The guides cover optional feedback, specialty records, the adult request and the administrator’s separate exports and accepted age range.
+- Coverage is 1,669 of 1,946 checked paths, with 277 pending. The findings register contains 192 entries.
+
 ## 2 December 2026: Service catalog and clinical administration
 
 - Added 12 native guides for the linked adult service catalog and Company administrator workflows.

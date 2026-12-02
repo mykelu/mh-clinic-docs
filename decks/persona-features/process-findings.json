@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 283 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 277 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1787,7 +1787,7 @@
       "category": "The navigation crop for Nutrition summary included adjacent links",
       "status": "Capture issue · Corrected",
       "priority": "Low",
-      "observed": "At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps.",
+      "observed": "At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps. The institutional Post-session feedback link had a similar wrap. Its guide uses the destination heading.",
       "impact": "A learner could mistake the extra links for part of the Nutrition summary control.",
       "suggested_next_action": "Use the account and destination heading when a link wraps in the capture. Check the link layout at the supported widths before choosing a replacement.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal"
@@ -1871,6 +1871,56 @@
       "impact": "The cropped images made it harder to recognize the full button and how it appears within the page.",
       "suggested_next_action": "Keep the full control when the native button spans the form. Review the rendered slide for clipped edges before publishing.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times"
+    },
+    {
+      "id": "F-188",
+      "category": "Institutional feedback can open before an individual session is eligible",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked institutional adult could open Post-session feedback before the visit was served. The list was empty. After the exact individual visit was recorded as served, it appeared. Submitting a rating showed Rating submitted after reload, and the recorded appointment outcome stayed the same.",
+      "impact": "An empty list may leave the patient unsure whether the visit is awaiting its served status or which visit supports feedback.",
+      "suggested_next_action": "Explain who can see institutional feedback and when a served visit appears. Keep the feedback receipt separate from the appointment outcome.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-institutional-post-session-feedback"
+    },
+    {
+      "id": "F-189",
+      "category": "Specialty appointment notes can offer a save that the clinic then refuses",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "High",
+      "observed": "The Lifestyle medicine physician, Dietitian, Neurologist and Medical acupuncturist each had a confirmed appointment and current care in the synthetic fixture. The checked schedule rows had no direct Session notes link. Each could still open Clinical history and the scoped appointment editor. Save current draft was refused, the page reported clearing local drafts, and the checked appointment retained no note.",
+      "impact": "A professional can enter a note and only discover that the save is unavailable after committing their time to the draft.",
+      "suggested_next_action": "Check note-writing eligibility before displaying an editable draft. If the role cannot save, explain the missing requirement before entry and provide the clinic’s access handoff.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes"
+    },
+    {
+      "id": "F-190",
+      "category": "A tight crop of the specialty draft save hid the action behind its status text",
+      "status": "Capture issue · Corrected",
+      "priority": "Low",
+      "observed": "The first button-only capture showed the unsaved status text instead of the full Save current draft action. The checked capture now shows the complete save area with the status and the button.",
+      "impact": "A cropped image could make learners look for a status message where the guide refers to an action.",
+      "suggested_next_action": "Capture the save area together when a status message and action share the same fixed region. Confirm the target is visible in the rendered deck.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-clinical-record-and-appointment-notes"
+    },
+    {
+      "id": "F-191",
+      "category": "The adult record download and the administrator trust pack use different actions",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "A linked adult used Request my records, waited for the exact clinic decision, then used Download encrypted records. The branch’s Company administrator used Download encrypted trust pack for consent governance records and separately reviewed the patient request.",
+      "impact": "Using the same export label for both roles makes it harder to find the right download and can conflate different contents and approval steps.",
+      "suggested_next_action": "Use the native export names in training and navigation. Explain the adult request status and the separate governance export scope.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-request-and-download-clinic-records"
+    },
+    {
+      "id": "F-192",
+      "category": "To clear a brand age range, empty both fields and save",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "Accepted ages by brand used Save age range both to persist a range and to clear it. After both ages were cleared, reopening the same brand showed Saved range · Unspecified.",
+      "impact": "An administrator may leave one age filled or overlook the need to save after clearing the entries.",
+      "suggested_next_action": "Make the clear action and resulting Unspecified state easy to find beside the saved range.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports"
     }
   ]
 }
