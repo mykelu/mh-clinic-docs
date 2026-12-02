@@ -185545,5 +185545,2093 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-planned-coach-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a861895f537062bf3b1c0b63c62691754ad9a1f4033a18b814b203261d8e7c55",
+    "alt": "Planned types: Coach. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72f6b9c8178107f970ab5b45206979b0614983b7a45abbca9ea848366896bee4",
+    "alt": "Planned types: Psychiatrist. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychiatrist-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2cfa538d00c8b3eca0ccfaabc61c7c3073dffdcc14f358c197cb4d5e00b3229e",
+    "alt": "Planned types: Psychologist. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8389adbde050859a5fb04ff23250f93a6958a1a335f45ed1c8625d7641f06727",
+    "alt": "Planned types: Counselor. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b2d958949e3fd591917190a9082a8ed41a6859494bb84891dccc35535bd992e8",
+    "alt": "Planned types: Psychotherapist. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychotherapist-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3b90b02b434ee484682ad20d9ac1c966a929312ed189e56ccc424f621c4bb5c8",
+    "alt": "Planned types: Neurologist. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-neurologist-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9d6f8b4d2cf4594bec73ef6e3d68085a0ff93c32b8b8f7a3e749cf9b5667dcf5",
+    "alt": "Planned types: Registered nutritionist-dietitian. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ecf0b80b6042fd33f6939e7b07bb9c11b974d8aa63bff50c22036f6c244a924c",
+    "alt": "Planned types: Medical acupuncturist. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-invitation-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ba7ca38b4ece5d0f5645433cddc1abd3263e4a6ad55345e47cd7202e1ab3c30",
+    "alt": "Accept your professional invitation",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 1
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-invited-account-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d564e7cb5d20e587d588f384e046716f14f40657c18023825bd1d54df237b5bc",
+    "alt": "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 2
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-password-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f52769835d92687dd64d726becb12c12c901a779324b2bf39ef3b180dc5f8c0c",
+    "alt": "Sign in with email and password",
+    "guide_features": [
+      "Find the invited-account sign-in on a professional invitation"
+    ],
+    "guide_steps": {
+      "Find the invited-account sign-in on a professional invitation": 3
+    },
+    "guide_phases": {
+      "Find the invited-account sign-in on a professional invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-ready-instructions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab17e07b01e749f4c2569fd464930658ad0b0fd0e1ca0a152e919e5fb98e6e39",
+    "alt": "A clinic invitation is ready. Accept it only with the verified email invited by your clinic.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-accept-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e6cce392b54c65fb842287a0a235d932c4292cf937f9bf5a5d231fe1ce4231",
+    "alt": "Accept professional invitation",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 2
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-activated-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65cc8af321dfce5ea21ac5d01368456db2840a7f38c5458cc82faa4028edcb27",
+    "alt": "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.",
+    "guide_features": [
+      "Accept a pre-approved professional invitation after MFA",
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Accept a pre-approved professional invitation after MFA": 3,
+      "Review the planned professional type and the staff workspace link": 1
+    },
+    "guide_phases": {
+      "Accept a pre-approved professional invitation after MFA": [
+        "action",
+        "result"
+      ],
+      "Review the planned professional type and the staff workspace link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-planned-professional-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b80a258f65a86ec08d8ff3146e9547b472b0f8bce72bef44365655a0e3a4c9b1",
+    "alt": "Planned types: Lifestyle medicine physician. These are not a credential-verification result.",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 2
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-invitation-persona-guide-native-lifestyle-medicine-physician-open-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional-invite",
+    "guide_routes": [
+      "/professional-invite"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Pre-approved professional invitation, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0dc9ae8240ae1c5f3ebef558160b5706355923f7e0236777f11599194d5fa69a",
+    "alt": "Open your authorized staff workspace",
+    "guide_features": [
+      "Review the planned professional type and the staff workspace link"
+    ],
+    "guide_steps": {
+      "Review the planned professional type and the staff workspace link": 3
+    },
+    "guide_phases": {
+      "Review the planned professional type and the staff workspace link": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

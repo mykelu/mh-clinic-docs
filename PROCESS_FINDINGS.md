@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,519 / 1,893 checked task paths (80.2%)**, 6,419 reviewed images and 374 pending Clinic candidates. Use the [1,519-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,546 / 1,911 checked task paths (80.9%)**, 6,491 reviewed images and 365 pending Clinic candidates. Use the [1,546-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -178,6 +178,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-156](#f-156) | The IHC formulation manual omitted draft save and the ethics fields | Documentation gap · Verified in GCP QA | Medium |
 | [F-157](#f-157) | Sticky save controls covered parts of the first note screenshots | Observed during capture · Documentation QA | Low |
 | [F-158](#f-158) | The draft review empty message gives no qualification context | Observed workflow · Verified in GCP QA | Medium |
+| [F-159](#f-159) | The sign-in instructions did not show what pre-approved acceptance activates | Resolved for the verified pre-approval flow · Documentation | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -401,7 +402,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 374 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 365 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2076,6 +2077,18 @@ Reader or process impact. A specialty user expecting an item can read the same m
 Suggested next action. Give the current account a concise next step when draft review requires an eligible qualification, while keeping the number, identity, and content of drafts outside that account’s assignment private.
 
 [Neurologist result](assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-neurologist-draft-empty-2026-12-02.png) · [Lifestyle medicine physician draft section](assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-section-2026-12-02.png) · [Evidence](manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability).
+
+### F-159
+
+**The sign-in instructions did not show what pre-approved acceptance activates** · Resolved for the verified pre-approval flow · Documentation. Suggested priority Medium.
+
+Observed. The sign-in instructions mentioned account creation and a granted staff role without explaining that a separate pre-approved professional invitation can activate its brand when the invited person accepts after required MFA. The walkthroughs showed that exact grant and confirmed that qualifications and scheduling readiness stayed as they were.
+
+Reader or process impact. A new professional may stop after setting a password, wait for a second access grant after acceptance, or read the planned role as credential verification.
+
+Suggested next action. Use separate instructions for staff-account setup, professional invitation acceptance and later readiness checks. Preserve the exact activation and planned-type messages in the guide.
+
+[Invited-account instructions](assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-invited-account-instructions-2026-12-02.png) · [Brand-access confirmation](assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-activated-message-2026-12-02.png) · [Evidence](manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation).
 
 ## 4. Record findings during every remaining walkthrough
 

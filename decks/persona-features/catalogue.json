@@ -72548,6 +72548,762 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You are signed in with a verified specialty credential and a professional grant for the selected brand. This example uses a separate account with only its specialty credential."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1523",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1524",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1525",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1526",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1527",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1528",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1529",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1530",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1531",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1532",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1533",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1534",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1535",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1536",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1537",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1538",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1539",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1540",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1541",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1542",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1543",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1544",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1545",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1546",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1547",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Find the invited-account sign-in on a professional invitation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your professional invitation",
+        "Read the invited-account instructions",
+        "Find the email and password entry"
+      ],
+      "steps": [
+        "Open the professional invitation sent by your clinic. Check the Accept your professional invitation heading.",
+        "Use the email address the clinic invited. For a new password account, first complete the separate staff account invitation.",
+        "If your clinic assigned password sign-in, find Sign in with email and password. Keep the professional invitation available."
+      ],
+      "result": "The checked invitation showed the invited-account instructions and the email and password option.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1548",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a pre-approved professional invitation after MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Return after completing the identity check",
+        "Select Accept professional invitation",
+        "Check the brand-access confirmation"
+      ],
+      "steps": [
+        "Complete staff sign-in and the required MFA. Return to the professional invitation and check that it is ready.",
+        "Confirm you are using the invited account before accepting.",
+        "Look for Professional workspace access activated for the pre-approved brands. The page also names checks that still apply."
+      ],
+      "result": "The checked invitation activated the exact pre-approved brand after native acceptance and the required MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "professional-invitation-visual-guide-1549",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/01-getting-started-and-mfa.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Review the planned professional type and the staff workspace link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the activation result",
+        "Check the planned professional type",
+        "Find the staff workspace entry"
+      ],
+      "steps": [
+        "After acceptance, check the confirmation for the pre-approved brand.",
+        "Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result.",
+        "Find Open your authorized staff workspace to continue."
+      ],
+      "result": "The checked invitation showed the planned role and the link to the authorized staff workspace. Qualification and scheduling settings were unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
     }
   ],
   "revised": "2 December 2026"

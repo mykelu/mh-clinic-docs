@@ -24,6 +24,38 @@
 
 *Synthetic operator-training capture, November 2026. Child and parent/guardian details are captured separately so staff can verify safe contact and authority before linking portal access.*
 
+### Checked professional invitations and brand activation
+
+A new password user first completes the staff account invitation. Use the separate professional invitation with the invited account. For checked pre-approved invitations, completing the required identity check and selecting Accept professional invitation activated the exact brand grant. The planned professional type is the clinic’s onboarding entry. Credential verification, scheduling and signing retain their own requirements.
+
+- Coach · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1523-coach-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Coach · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1524-coach-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Coach · [Review the planned professional type and the staff workspace link](../decks/persona-features/1525-coach-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Psychiatrist · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1526-psychiatrist-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Psychiatrist · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1527-psychiatrist-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Psychiatrist · [Review the planned professional type and the staff workspace link](../decks/persona-features/1528-psychiatrist-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Psychologist · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1529-psychologist-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Psychologist · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1530-psychologist-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Psychologist · [Review the planned professional type and the staff workspace link](../decks/persona-features/1531-psychologist-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Counselor · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1532-counselor-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Counselor · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1533-counselor-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Counselor · [Review the planned professional type and the staff workspace link](../decks/persona-features/1534-counselor-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Psychotherapist · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1535-psychotherapist-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Psychotherapist · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1536-psychotherapist-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Psychotherapist · [Review the planned professional type and the staff workspace link](../decks/persona-features/1537-psychotherapist-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Neurologist · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1538-neurologist-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Neurologist · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1539-neurologist-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Neurologist · [Review the planned professional type and the staff workspace link](../decks/persona-features/1540-neurologist-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Registered nutritionist-dietitian · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1541-dietitian-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Registered nutritionist-dietitian · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1542-dietitian-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Registered nutritionist-dietitian · [Review the planned professional type and the staff workspace link](../decks/persona-features/1543-dietitian-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Medical acupuncturist · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1544-acupuncturist-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Medical acupuncturist · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1545-acupuncturist-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Medical acupuncturist · [Review the planned professional type and the staff workspace link](../decks/persona-features/1546-acupuncturist-review-the-planned-professional-type-and-the-staff-workspace-link.md)
+- Lifestyle medicine physician · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1547-lifestyle-medicine-physician-find-the-invited-account-sign-in-on-a-professional-invitation.md)
+- Lifestyle medicine physician · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1548-lifestyle-medicine-physician-accept-a-pre-approved-professional-invitation-after-mfa.md)
+- Lifestyle medicine physician · [Review the planned professional type and the staff workspace link](../decks/persona-features/1549-lifestyle-medicine-physician-review-the-planned-professional-type-and-the-staff-workspace-li.md)
+
 ## 2. Mandatory Multi-Factor Authentication (MFA)
 Privileged roles (**Company Administrator**, **Branch Administrator**, **Coordinator**, **Parent/Oversight Viewer**, **Platform Master Admin**) require MFA on every active session:
 1. **Setup (`/mfa/setup`):** Follow the private authenticator-app setup instructions and keep one-time backup codes privately and offline.

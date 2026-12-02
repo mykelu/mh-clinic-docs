@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 374 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 365 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1581,6 +1581,16 @@
       "impact": "A specialty user expecting an item can read the same message as an eligible reviewer facing an empty queue and may have trouble identifying the next step.",
       "suggested_next_action": "Give the current account a concise next step when draft review requires an eligible qualification, while keeping the number, identity, and content of drafts outside that account’s assignment private.",
       "evidence": "manuals/04-assessments-and-specialty-tracks.md#checked-specialty-assessment-draft-availability"
+    },
+    {
+      "id": "F-159",
+      "category": "The sign-in instructions did not show what pre-approved acceptance activates",
+      "status": "Resolved for the verified pre-approval flow · Documentation",
+      "priority": "Medium",
+      "observed": "The sign-in instructions mentioned account creation and a granted staff role without explaining that a separate pre-approved professional invitation can activate its brand when the invited person accepts after required MFA. The walkthroughs showed that exact grant and confirmed that qualifications and scheduling readiness stayed as they were.",
+      "impact": "A new professional may stop after setting a password, wait for a second access grant after acceptance, or read the planned role as credential verification.",
+      "suggested_next_action": "Use separate instructions for staff-account setup, professional invitation acceptance and later readiness checks. Preserve the exact activation and planned-type messages in the guide.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation"
     }
   ]
 }

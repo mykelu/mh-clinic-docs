@@ -14372,6 +14372,177 @@
         "variant": "review"
       },
       "reason": "The exact specialty-only account opened the current professional workspace. The original action candidate maps to the observed availability check where recording controls were absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "936f434bb83c9f6ee618",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ccc428126cf47d4c3795",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e8505fbb7fc087f7b28b",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b49afa1bc0201b880083",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "129c6743ef0ec80e819e",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6ca29f12e68daee33095",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e353b68ebac1e24f2c3f",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c14cf5ce45d7c3aaee1c",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c0a09416d0928fb265e3",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a pre-approved professional invitation after MFA",
+        "variant": "action"
+      },
+      "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
     }
   ]
 }

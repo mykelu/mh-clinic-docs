@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Pre-approved professional invitations
+
+- Added 27 guides for pre-approved invitations across 9 professional personas.
+- Coverage is 1,546 of 1,911 checked paths, with 365 pending. The findings register contains 159 entries.
+
 ## 2 December 2026: Specialty assessment draft availability
 
 - Added eight guides for specialty assessment review workspaces and draft approval availability.
