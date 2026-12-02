@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,932 / 1,972 checked task paths (98.0%)**, 7,912 reviewed images and 40 pending Clinic candidates. Use the [1,932-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,939 / 1,969 checked task paths (98.5%)**, 7,935 reviewed images and 30 pending Clinic candidates. Use the [1,939-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -305,6 +305,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-283](#f-283) | Anonymous event check-in and optional feedback are separate | Observed workflow · Verified in GCP QA | Low |
 | [F-284](#f-284) | Verified specialty alone did not open the general assessment score change report | Observed workflow · Verified in GCP QA | Medium |
 | [F-285](#f-285) | Evaluation report visibility follows feedback and release | Observed workflow · Verified in GCP QA | Low |
+| [F-286](#f-286) | The sponsor directory opens a specific published period and keeps small groups protected | Observed workflow · Verified in GCP QA | Low |
+| [F-287](#f-287) | The Clinic return keeps brand scope even when mappings are unavailable | Observed workflow · Verified in GCP QA | Medium |
+| [F-288](#f-288) | Completing a specialty chart did not unlock the standard certificate author workspace | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -528,7 +531,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 40 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 30 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3727,6 +3730,42 @@ Reader or process impact. Clients can expect a report immediately after assessme
 Suggested next action. Keep the report list’s empty state aligned with the approved explanation of feedback and release.
 
 [Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-before-release-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-open-report-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-released-evaluation-reports).
+
+### F-286
+
+**The sponsor directory opens a specific published period and keeps small groups protected** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked sponsor opened the granted program and its published month from Sponsor reports. The report and CSV both withheld the small department cell while the allowed larger aggregate was available.
+
+Reader or process impact. A reader may treat the small group entry as a count or expect unapproved periods or programs to appear.
+
+Suggested next action. Keep the month, program, and confidentiality labels visible in both the screen and export.
+
+[Reviewed screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-directory-period-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-small-cell-2026-12-02.png) · [Evidence](personas/66-sponsor-report-viewer.md#checked-published-sponsor-reports).
+
+### F-287
+
+**The Clinic return keeps brand scope even when mappings are unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The same existing scoped Clinic return opened the picker with the company administrator and front desk coordinator roles checked separately. Both role states showed no connected workspaces. No destination ticket was issued by the return.
+
+Reader or process impact. Users can interpret the picker’s empty result as a failed return or assume the return link grants Accounting or CRM access.
+
+Suggested next action. Explain current mapping availability next to the return result and make the approved owner for mapping review discoverable.
+
+[Reviewed screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-no-mappings-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-scoped-return-from-connected-workspaces).
+
+### F-288
+
+**Completing a specialty chart did not unlock the standard certificate author workspace** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. For the assigned neurologist, dietitian and acupuncturist, the checked specialty consultation remained served after reload. The standard notes page was unavailable and the certificate author read returned no workspace for each specialty-only account.
+
+Reader or process impact. A professional can expect completion to reveal the steps for requesting permission and sharing a verification link.
+
+Suggested next action. Confirm the certificate path for each specialty and publish an explicit issuer handoff wherever a served specialty chart and certificate workflows are separate.
+
+[Reviewed screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-notes-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-certificate-verification-availability).
 
 ## 4. Record findings during every remaining walkthrough
 

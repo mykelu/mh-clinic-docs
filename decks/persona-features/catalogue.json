@@ -205,6 +205,11 @@
       "Event attendee",
       "personas/65-event-attendee-check-in.md",
       "the published check-in link and event window"
+    ],
+    "sponsor-viewer": [
+      "Sponsor report viewer",
+      "personas/66-sponsor-report-viewer.md",
+      "the sponsor program and published periods granted to your account"
     ]
   },
   "decks": [
@@ -86874,6 +86879,238 @@
         "Psychological evaluation report · Dec 2, 2026 · revision 2",
         "Print / Save as PDF",
         "Psychological evaluation report"
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1936",
+      "revised": "2 December 2026",
+      "persona": "sponsor-viewer",
+      "persona_name": "Sponsor report viewer",
+      "manual": "personas/66-sponsor-report-viewer.md",
+      "scope": "the sponsor program and published periods granted to your account",
+      "application": "Clinic",
+      "route": "/sponsor-access/[company]/[brand]",
+      "feature": "Open the sponsor report for a published month",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Sponsor reports",
+        "Find the approved sponsor program",
+        "Select the published month"
+      ],
+      "steps": [
+        "Sign in with the approved sponsor account. Open the directory for the company and brand in your invitation.",
+        "Check the program name before choosing a published month.",
+        "Open the month and confirm the Sponsor utilization report for the intended period."
+      ],
+      "result": "The selected link opened the exact granted program and published month for the checked sponsor account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked sponsor held access to one program under the selected company and brand.",
+      "ui_labels": [
+        "Sponsor reports",
+        "Synthetic isolated sponsor program",
+        "2026-11",
+        "Sponsor utilization report"
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1937",
+      "revised": "2 December 2026",
+      "persona": "sponsor-viewer",
+      "persona_name": "Sponsor report viewer",
+      "manual": "personas/66-sponsor-report-viewer.md",
+      "scope": "the sponsor program and published periods granted to your account",
+      "application": "Clinic",
+      "route": "/partner-portal/[brandSlug]",
+      "feature": "Read a published sponsor report and its privacy limits",
+      "area": "Reports and oversight",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Sponsor utilization report",
+        "Check the privacy status of small groups",
+        "Select Download monthly CSV when needed"
+      ],
+      "steps": [
+        "Confirm the sponsor program and month. Read the published aggregate before downloading anything.",
+        "Under Department utilization, read Other / Suppressed and the confidentiality note. Treat the protected value as withheld.",
+        "Keep the privacy status with the exported summary. Apply the same interpretation to the downloadable report."
+      ],
+      "result": "The checked report and CSV both withheld small departmental cells. The approved larger aggregate was visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The sponsor account could read the published aggregate for its own approved program and period.",
+      "ui_labels": [
+        "Sponsor utilization report",
+        "Other / Suppressed\t< 5 (Protected for confidentiality)",
+        "Download monthly CSV"
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1938",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/connected-apps/return",
+      "feature": "Return to the scoped Clinic workspace without an active mapping",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the existing Clinic return link",
+        "Read Connected workspaces",
+        "Read the current access message"
+      ],
+      "steps": [
+        "Use the current link for the intended company and brand. Complete Staff sign-in first if your session has ended.",
+        "Confirm the return has arrived at the Clinic workspace picker in the original scope.",
+        "Open Connected workspace access to review the intended brand and assignment when you own mapping review."
+      ],
+      "result": "The checked link preserved the company and brand. The picker showed no available connected workspaces, and returning generated no destination entry ticket.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic account had its own exact role. No destination mapping was available in the selected brand.",
+      "ui_labels": [
+        "Staff sign-in",
+        "Connected workspaces",
+        "No connected workspaces are available for your current Clinic access."
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1939",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/connected-apps/return",
+      "feature": "Return to the scoped Clinic workspace without an active mapping",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the existing Clinic return link",
+        "Read Connected workspaces",
+        "Read the current access message"
+      ],
+      "steps": [
+        "Use the current link for the intended company and brand. Complete Staff sign-in first if your session has ended.",
+        "Confirm the return has arrived at the Clinic workspace picker in the original scope.",
+        "Ask your clinic administrator to confirm the approved mapping if an expected workspace is unavailable."
+      ],
+      "result": "The checked link preserved the company and brand. The picker showed no available connected workspaces, and returning generated no destination entry ticket.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic account had its own exact role. No destination mapping was available in the selected brand.",
+      "ui_labels": [
+        "Staff sign-in",
+        "Connected workspaces",
+        "No connected workspaces are available for your current Clinic access."
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1940",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact visit is served",
+        "Check the certificate handoff from that visit",
+        "Use Go to home page and the approved handoff"
+      ],
+      "steps": [
+        "Use the verified specialty account and review the completion of the assigned visit.",
+        "Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace.",
+        "Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it."
+      ],
+      "result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "ui_labels": [
+        "served",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1941",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact visit is served",
+        "Check the certificate handoff from that visit",
+        "Use Go to home page and the approved handoff"
+      ],
+      "steps": [
+        "Use the verified specialty account and review the completion of the assigned visit.",
+        "Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace.",
+        "Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it."
+      ],
+      "result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "ui_labels": [
+        "served",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1942",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the exact visit is served",
+        "Check the certificate handoff from that visit",
+        "Use Go to home page and the approved handoff"
+      ],
+      "steps": [
+        "Use the verified specialty account and review the completion of the assigned visit.",
+        "Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace.",
+        "Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it."
+      ],
+      "result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "ui_labels": [
+        "served",
+        "This page isn’t available",
+        "Go to home page"
       ]
     }
   ],

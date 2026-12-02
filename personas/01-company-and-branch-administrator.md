@@ -189,6 +189,12 @@ Use the separate preview, save or lookup actions shown for each administrator ta
 - Company administrator · [Find the mapping workspace from Integration status](../decks/persona-features/1928-company-administrator-find-the-mapping-workspace-from-integration-status.md)
 - Company administrator · [Review the service options in a brand design preview](../decks/persona-features/1929-company-administrator-review-the-service-options-in-a-brand-design-preview.md)
 
+### Checked scoped return from connected workspaces
+
+The checked return kept the selected company and brand. Current Clinic mappings determine the available destinations.
+
+- Company administrator · [Return to the scoped Clinic workspace without an active mapping](../decks/persona-features/1938-company-administrator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

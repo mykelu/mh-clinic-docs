@@ -228717,5 +228717,661 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-directory-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sponsor-access/[company]/[brand]",
+    "guide_routes": [
+      "/sponsor-access/[company]/[brand]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "01f0ab9695b8ccb38454ec168623dba3272f25d5129e7a3c7be2c33257d426bc",
+    "alt": "Sponsor reports",
+    "guide_features": [
+      "Open the sponsor report for a published month"
+    ],
+    "guide_steps": {
+      "Open the sponsor report for a published month": 1
+    },
+    "guide_phases": {
+      "Open the sponsor report for a published month": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-directory-program-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sponsor-access/[company]/[brand]",
+    "guide_routes": [
+      "/sponsor-access/[company]/[brand]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c2efbff2d41db7ceefbb64ae482f498a6e1813a685495f9c3b9ea88ef664cd3",
+    "alt": "Synthetic isolated sponsor program",
+    "guide_features": [
+      "Open the sponsor report for a published month"
+    ],
+    "guide_steps": {
+      "Open the sponsor report for a published month": 2
+    },
+    "guide_phases": {
+      "Open the sponsor report for a published month": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-directory-period-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sponsor-access/[company]/[brand]",
+    "guide_routes": [
+      "/sponsor-access/[company]/[brand]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "350b4f3cb562190c57c647376459066217e0fe5f41c0f1b3486f3aa486f4a27e",
+    "alt": "2026-11",
+    "guide_features": [
+      "Open the sponsor report for a published month"
+    ],
+    "guide_steps": {
+      "Open the sponsor report for a published month": 3
+    },
+    "guide_phases": {
+      "Open the sponsor report for a published month": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/partner-portal/[brandSlug]",
+    "guide_routes": [
+      "/partner-portal/[brandSlug]",
+      "/sponsor-access/[company]/[brand]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e6e083a3897422982f1f9f9d38d65b47e1eb4232be20fe4884571ecac79fe83e",
+    "alt": "Sponsor utilization report",
+    "guide_features": [
+      "Open the sponsor report for a published month",
+      "Read a published sponsor report and its privacy limits"
+    ],
+    "guide_steps": {
+      "Open the sponsor report for a published month": 0,
+      "Read a published sponsor report and its privacy limits": 1
+    },
+    "guide_phases": {
+      "Open the sponsor report for a published month": [
+        "result"
+      ],
+      "Read a published sponsor report and its privacy limits": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-small-cell-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/partner-portal/[brandSlug]",
+    "guide_routes": [
+      "/partner-portal/[brandSlug]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "83c8d521c70d91173543799ed2538257c429f22a2c1655b0978c368b884fc6e5",
+    "alt": "Other / Suppressed < 5 (Protected for confidentiality)",
+    "guide_features": [
+      "Read a published sponsor report and its privacy limits"
+    ],
+    "guide_steps": {
+      "Read a published sponsor report and its privacy limits": 2
+    },
+    "guide_phases": {
+      "Read a published sponsor report and its privacy limits": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-download-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/partner-portal/[brandSlug]",
+    "guide_routes": [
+      "/partner-portal/[brandSlug]"
+    ],
+    "persona": "sponsor-viewer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsor report viewer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b46a1272a81226e293e0b6c2d70514384569df6f26ea9aed9d758398f7d7c0e3",
+    "alt": "Download monthly CSV",
+    "guide_features": [
+      "Read a published sponsor report and its privacy limits"
+    ],
+    "guide_steps": {
+      "Read a published sponsor report and its privacy limits": 3
+    },
+    "guide_phases": {
+      "Read a published sponsor report and its privacy limits": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 1
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dbe7b6935de5fae7e4d590d2492e6865dcf00e980b70f9d7a41dc15ea6d84842",
+    "alt": "Connected workspaces",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 2
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-no-mappings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d72fd373c40af3bedc99678fdc05121158d39b9620bd0d91f200baff94a10fc4",
+    "alt": "No connected workspaces are available for your current Clinic access.",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 3
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-pricing-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72f14273f827c37b477929673143f6cff0b35d7247c35ce6f62fc2fa9b808e34",
+    "alt": "HMO pricing preview",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 0
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-sign-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 1
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dbe7b6935de5fae7e4d590d2492e6865dcf00e980b70f9d7a41dc15ea6d84842",
+    "alt": "Connected workspaces",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 2
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-no-mappings-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d72fd373c40af3bedc99678fdc05121158d39b9620bd0d91f200baff94a10fc4",
+    "alt": "No connected workspaces are available for your current Clinic access.",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 3
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-coordinator-coordinator-return-pricing-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/connected-workspaces",
+    "guide_routes": [
+      "/connected-apps/return"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72f14273f827c37b477929673143f6cff0b35d7247c35ce6f62fc2fa9b808e34",
+    "alt": "HMO pricing preview",
+    "guide_features": [
+      "Return to the scoped Clinic workspace without an active mapping"
+    ],
+    "guide_steps": {
+      "Return to the scoped Clinic workspace without an active mapping": 0
+    },
+    "guide_phases": {
+      "Return to the scoped Clinic workspace without an active mapping": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b55b674a3ffd74460a2603fbb5b59a7b2d0ca51e7751a3be2091a174e089a7fd",
+    "alt": "served",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 1
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-notes-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 2
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-return-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 3
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-dietitian-assigned-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b55b674a3ffd74460a2603fbb5b59a7b2d0ca51e7751a3be2091a174e089a7fd",
+    "alt": "served",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 1
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-dietitian-notes-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 2
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-dietitian-return-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 3
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-acupuncturist-assigned-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b55b674a3ffd74460a2603fbb5b59a7b2d0ca51e7751a3be2091a174e089a7fd",
+    "alt": "served",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 1
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-acupuncturist-notes-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 2
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-acupuncturist-return-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check certificate verification availability after a served specialty visit"
+    ],
+    "guide_steps": {
+      "Check certificate verification availability after a served specialty visit": 3
+    },
+    "guide_phases": {
+      "Check certificate verification availability after a served specialty visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
   }
 ]

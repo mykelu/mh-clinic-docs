@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1932 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1939 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -27049,6 +27049,104 @@
       "walkthrough_steps": "Sign in to the verified linked adult portal and open the evaluation report workspace. | Choose the intended report after the professional has completed and released the feedback step. | Check the report title and release. Use the printable view when you need the authorized copy.",
       "persona_guide": "personas/09-client-patient-and-guardian.md",
       "deck": "decks/persona-features/1935-adult-client-open-a-released-psychological-evaluation-report.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1936",
+      "persona": "Sponsor report viewer",
+      "application": "Clinic",
+      "route": "/sponsor-access/[company]/[brand]",
+      "feature": "Open the sponsor report for a published month",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked sponsor held access to one program under the selected company and brand.",
+      "checked_expected_result": "The selected link opened the exact granted program and published month for the checked sponsor account.",
+      "walkthrough_steps": "Sign in with the approved sponsor account. Open the directory for the company and brand in your invitation. | Check the program name before choosing a published month. | Open the month and confirm the Sponsor utilization report for the intended period.",
+      "persona_guide": "personas/66-sponsor-report-viewer.md",
+      "deck": "decks/persona-features/1936-sponsor-viewer-open-the-sponsor-report-for-a-published-month.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1937",
+      "persona": "Sponsor report viewer",
+      "application": "Clinic",
+      "route": "/partner-portal/[brandSlug]",
+      "feature": "Read a published sponsor report and its privacy limits",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The sponsor account could read the published aggregate for its own approved program and period.",
+      "checked_expected_result": "The checked report and CSV both withheld small departmental cells. The approved larger aggregate was visible.",
+      "walkthrough_steps": "Confirm the sponsor program and month. Read the published aggregate before downloading anything. | Under Department utilization, read Other / Suppressed and the confidentiality note. Treat the protected value as withheld. | Keep the privacy status with the exported summary. Apply the same interpretation to the downloadable report.",
+      "persona_guide": "personas/66-sponsor-report-viewer.md",
+      "deck": "decks/persona-features/1937-sponsor-viewer-read-a-published-sponsor-report-and-its-privacy-limits.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1938",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/connected-apps/return",
+      "feature": "Return to the scoped Clinic workspace without an active mapping",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked Clinic account had its own exact role. No destination mapping was available in the selected brand.",
+      "checked_expected_result": "The checked link preserved the company and brand. The picker showed no available connected workspaces, and returning generated no destination entry ticket.",
+      "walkthrough_steps": "Use the current link for the intended company and brand. Complete Staff sign-in first if your session has ended. | Confirm the return has arrived at the Clinic workspace picker in the original scope. | Open Connected workspace access to review the intended brand and assignment when you own mapping review.",
+      "persona_guide": "personas/01-company-and-branch-administrator.md",
+      "deck": "decks/persona-features/1938-company-administrator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1939",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/connected-apps/return",
+      "feature": "Return to the scoped Clinic workspace without an active mapping",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked Clinic account had its own exact role. No destination mapping was available in the selected brand.",
+      "checked_expected_result": "The checked link preserved the company and brand. The picker showed no available connected workspaces, and returning generated no destination entry ticket.",
+      "walkthrough_steps": "Use the current link for the intended company and brand. Complete Staff sign-in first if your session has ended. | Confirm the return has arrived at the Clinic workspace picker in the original scope. | Ask your clinic administrator to confirm the approved mapping if an expected workspace is unavailable.",
+      "persona_guide": "personas/02-front-desk-coordinator.md",
+      "deck": "decks/persona-features/1939-coordinator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1940",
+      "persona": "Neurologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "checked_expected_result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "walkthrough_steps": "Use the verified specialty account and review the completion of the assigned visit. | Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace. | Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it.",
+      "persona_guide": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "deck": "decks/persona-features/1940-neurologist-check-certificate-verification-availability-after-a-served-specialty-visit.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1941",
+      "persona": "Registered nutritionist-dietitian",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "checked_expected_result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "walkthrough_steps": "Use the verified specialty account and review the completion of the assigned visit. | Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace. | Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it.",
+      "persona_guide": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "deck": "decks/persona-features/1941-dietitian-check-certificate-verification-availability-after-a-served-specialty-visit.md"
+    },
+    {
+      "key": "sponsor-and-clinic-access-workflows-visual-guide-1942",
+      "persona": "Medical acupuncturist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate verification availability after a served specialty visit",
+      "variant": "review",
+      "observation_type": "Verified sponsor, Clinic return or specialty certificate workflow",
+      "recorded_context_and_limits": "The checked account held only its own verified specialty after the assigned visit was signed and marked served. Certificate controls varied with the authorized issuer scope.",
+      "checked_expected_result": "The checked same-visit certificate author workspace was unavailable even though the specialty encounter was recorded as served.",
+      "walkthrough_steps": "Use the verified specialty account and review the completion of the assigned visit. | Open the intended appointment’s Session notes path if directed there. The checked account saw This page isn’t available and no certificate author workspace. | Return to the workspace. Ask the clinic to confirm whether the intended issuer can open the certificate and request or record sharing permission for it.",
+      "persona_guide": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "deck": "decks/persona-features/1942-acupuncturist-check-certificate-verification-availability-after-a-served-specialty-visit.md"
     }
   ]
 }

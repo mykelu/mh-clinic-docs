@@ -17,7 +17,7 @@ Staff standard operating procedures live in the internal operator documentation.
 ---
 
 
-[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up. The library has checked **1,932 / 1,972** planned task paths. [Download the findings CSV](decks/persona-features/process-findings.csv).
+[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up. The library has checked **1,939 / 1,969** planned task paths. [Download the findings CSV](decks/persona-features/process-findings.csv).
 ## Contents
 
 - [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish draft)](GETTING_STARTED_FIL.md)
@@ -338,6 +338,7 @@ Accounting examples distinguish balanced previews, saved drafts, independent app
 - [63 · Invited Staff Password and Invitation Entry](personas/63-invited-staff-password-entry.md)
 - [64 · Front Desk Coordinator Password Setup and Recovery](personas/64-coordinator-password-recovery.md)
 - [65 · Event Attendee Check-in](personas/65-event-attendee-check-in.md)
+- [66 · Sponsor Report Viewer](personas/66-sponsor-report-viewer.md)
 
 ### 4. Training Labs & Onboarding (`training/`)
 - [Role Exercises & Hands-On Labs](training/01-role-exercises-and-labs.md)

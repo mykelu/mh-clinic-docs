@@ -79,6 +79,10 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 
 [Open the checked anonymous event walkthrough](personas/65-event-attendee-check-in.md).
 
+### Sponsor Report Viewer
+
+[Open the published report walkthroughs](personas/66-sponsor-report-viewer.md).
+
 ### Lifestyle Medicine Intake Follow-up Availability
 
 Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).

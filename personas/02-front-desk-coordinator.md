@@ -165,6 +165,12 @@ The checked front desk role could review current care access. Membership payment
 - Front desk coordinator · [Recognize the front desk access boundary for a prepaid bundle refund](../decks/persona-features/1912-coordinator-recognize-the-front-desk-access-boundary-for-a-prepaid-bundle-refund.md)
 - Front desk coordinator · [Review current client care access for an assigned brand](../decks/persona-features/1913-coordinator-review-current-client-care-access-for-an-assigned-brand.md)
 
+### Checked scoped return from connected workspaces
+
+Use the current return link for the original Clinic brand. Ask the clinic administrator which connected workspace is approved if the picker shows no available choices.
+
+- Front desk coordinator · [Return to the scoped Clinic workspace without an active mapping](../decks/persona-features/1939-coordinator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md)
+
 ## 4. Do's and Don'ts at Reception
 
 | Do | Don't |

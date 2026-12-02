@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 40 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 30 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2851,6 +2851,36 @@
       "impact": "Clients can expect a report immediately after assessment or signature even when it is still awaiting authorized release.",
       "suggested_next_action": "Keep the report list’s empty state aligned with the approved explanation of feedback and release.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-released-evaluation-reports"
+    },
+    {
+      "id": "F-286",
+      "category": "The sponsor directory opens a specific published period and keeps small groups protected",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked sponsor opened the granted program and its published month from Sponsor reports. The report and CSV both withheld the small department cell while the allowed larger aggregate was available.",
+      "impact": "A reader may treat the small group entry as a count or expect unapproved periods or programs to appear.",
+      "suggested_next_action": "Keep the month, program, and confidentiality labels visible in both the screen and export.",
+      "evidence": "personas/66-sponsor-report-viewer.md#checked-published-sponsor-reports"
+    },
+    {
+      "id": "F-287",
+      "category": "The Clinic return keeps brand scope even when mappings are unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The same existing scoped Clinic return opened the picker with the company administrator and front desk coordinator roles checked separately. Both role states showed no connected workspaces. No destination ticket was issued by the return.",
+      "impact": "Users can interpret the picker’s empty result as a failed return or assume the return link grants Accounting or CRM access.",
+      "suggested_next_action": "Explain current mapping availability next to the return result and make the approved owner for mapping review discoverable.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-scoped-return-from-connected-workspaces"
+    },
+    {
+      "id": "F-288",
+      "category": "Completing a specialty chart did not unlock the standard certificate author workspace",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "For the assigned neurologist, dietitian and acupuncturist, the checked specialty consultation remained served after reload. The standard notes page was unavailable and the certificate author read returned no workspace for each specialty-only account.",
+      "impact": "A professional can expect completion to reveal the steps for requesting permission and sharing a verification link.",
+      "suggested_next_action": "Confirm the certificate path for each specialty and publish an explicit issuer handoff wherever a served specialty chart and certificate workflows are separate.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-certificate-verification-availability"
     }
   ]
 }

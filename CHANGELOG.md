@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Sponsor reports and Clinic access workflows
+
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `cf2e253dcd4cbd0d0cf0b1830d920bce5f654aee`.
+- Added 7 checked guides for published sponsor reports, scoped Clinic returns, and specialty certificate availability.
+- Coverage is 1,939 of 1,969 checked paths, with 30 pending. The findings register contains 288 entries.
+
 ## 2 December 2026: Administrator, specialty and attendee workflows
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `85db6c595ef3fe4baa78b550284b87d7560cd18d`.

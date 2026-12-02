@@ -156,6 +156,14 @@ The checked professional accounts held current brand access and only their relev
 - Medical acupuncturist · [Check access to the assessment score change report](../decks/persona-features/1933-acupuncturist-check-access-to-the-assessment-score-change-report.md)
 - Lifestyle medicine physician · [Check access to the assessment score change report](../decks/persona-features/1934-lifestyle-medicine-physician-check-access-to-the-assessment-score-change-report.md)
 
+### Checked certificate verification availability
+
+Verify the exact assigned visit and the issuer workspace before looking for consent or verification-link actions. Ask the clinic for the authorized issuer handoff when the workspace is unavailable.
+
+- Neurologist · [Check certificate verification availability after a served specialty visit](../decks/persona-features/1940-neurologist-check-certificate-verification-availability-after-a-served-specialty-visit.md)
+- Registered nutritionist-dietitian · [Check certificate verification availability after a served specialty visit](../decks/persona-features/1941-dietitian-check-certificate-verification-availability-after-a-served-specialty-visit.md)
+- Medical acupuncturist · [Check certificate verification availability after a served specialty visit](../decks/persona-features/1942-acupuncturist-check-certificate-verification-availability-after-a-served-specialty-visit.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).
