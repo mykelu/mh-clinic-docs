@@ -72044,6 +72044,146 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "Calendar preview is open for the selected brand and at least one exact match is ready to link."
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1505",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/ihc",
+      "feature": "Open IHC Today and find Session calendar",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open IHC Today from My schedule",
+        "Confirm the IHC Today workspace",
+        "Find Session calendar"
+      ],
+      "steps": [
+        "In My schedule, select Open IHC Today.",
+        "Check the IHC Today heading for your institutional work.",
+        "Use Session calendar to see your assigned visits."
+      ],
+      "result": "IHC Today displayed the checked counselor’s Session calendar.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for the checked institutional visit."
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1506",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/ihc",
+      "feature": "Find the assigned session notes link in IHC Today",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open IHC Today",
+        "Find the appointment in Session calendar",
+        "Check Open session notes"
+      ],
+      "steps": [
+        "Go to the IHC Today workspace for your institutional work.",
+        "Use the Session calendar and locate your assigned visit.",
+        "Find the Open session notes link on the assigned visit."
+      ],
+      "result": "The checked assigned visit showed the link to its session notes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for the checked institutional visit."
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1507",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Open IHC walk-in desk and locate Find client",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find IHC walk-in desk",
+        "Check the desk heading",
+        "Locate Find client"
+      ],
+      "steps": [
+        "In your staff workspace, use the IHC walk-in desk entry.",
+        "Confirm the IHC walk-in desk heading and use the selected institutional brand.",
+        "Use the desk’s client name, mobile or email search when you need the client’s appointments."
+      ],
+      "result": "The checked coordinator could access IHC walk-in desk and Find client in the institutional brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as a Front desk coordinator for the institutional brand you manage."
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1508",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Find an institutional client and open scoped appointments",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the client in the selected brand",
+        "Open appointments for the matching client",
+        "Check the Appointments workspace"
+      ],
+      "steps": [
+        "Enter the client name, mobile or email and select Find client.",
+        "Use Open appointments for the intended client in the selected brand.",
+        "Confirm you arrived at Appointments with the matching client and institutional brand filters."
+      ],
+      "result": "Appointments opened for the exact checked client and selected institutional brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as a Front desk coordinator for the institutional brand you manage."
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1509",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Check an empty result at IHC walk-in desk",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open IHC walk-in desk",
+        "Search with Find client",
+        "Read the empty result"
+      ],
+      "steps": [
+        "Open the desk and confirm your institutional brand.",
+        "Search using the client name, mobile or email.",
+        "The checked search showed No clients found in this brand. Confirm the selected brand and client details before searching again."
+      ],
+      "result": "The checked search returned the message for an empty result in that brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as a Front desk coordinator for the institutional brand you manage."
     }
   ],
   "revised": "2 December 2026"

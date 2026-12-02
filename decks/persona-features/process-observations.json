@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1501 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1506 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21015,6 +21015,76 @@
       "walkthrough_steps": "Read Exact matches ready to link before applying. The checked file had one exact match and one unresolved event. | Apply the reviewed references with matching appointment times. Unresolved events stay unchanged. | The checked result said Calendar matches applied. 1 linked. Read Current calendar links afterward.",
       "persona_guide": "manuals/05-ihc-and-case-management.md",
       "deck": "decks/persona-features/1504-company-administrator-apply-exact-matches-from-an-institutional-calendar-preview.md"
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1505",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/ihc",
+      "feature": "Open IHC Today and find Session calendar",
+      "variant": "review",
+      "observation_type": "Verified institutional calendar or walk-in workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for the checked institutional visit.",
+      "checked_expected_result": "IHC Today displayed the checked counselor’s Session calendar.",
+      "walkthrough_steps": "In My schedule, select Open IHC Today. | Check the IHC Today heading for your institutional work. | Use Session calendar to see your assigned visits.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1505-ihc-professional-open-ihc-today-and-find-session-calendar.md"
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1506",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/ihc",
+      "feature": "Find the assigned session notes link in IHC Today",
+      "variant": "review",
+      "observation_type": "Verified institutional calendar or walk-in workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for the checked institutional visit.",
+      "checked_expected_result": "The checked assigned visit showed the link to its session notes.",
+      "walkthrough_steps": "Go to the IHC Today workspace for your institutional work. | Use the Session calendar and locate your assigned visit. | Find the Open session notes link on the assigned visit.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1506-ihc-professional-find-the-assigned-session-notes-link-in-ihc-today.md"
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1507",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Open IHC walk-in desk and locate Find client",
+      "variant": "review",
+      "observation_type": "Verified institutional calendar or walk-in workflow",
+      "recorded_context_and_limits": "You are signed in as a Front desk coordinator for the institutional brand you manage.",
+      "checked_expected_result": "The checked coordinator could access IHC walk-in desk and Find client in the institutional brand.",
+      "walkthrough_steps": "In your staff workspace, use the IHC walk-in desk entry. | Confirm the IHC walk-in desk heading and use the selected institutional brand. | Use the desk’s client name, mobile or email search when you need the client’s appointments.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1507-coordinator-open-ihc-walk-in-desk-and-locate-find-client.md"
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1508",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Find an institutional client and open scoped appointments",
+      "variant": "action",
+      "observation_type": "Verified institutional calendar or walk-in workflow",
+      "recorded_context_and_limits": "You are signed in as a Front desk coordinator for the institutional brand you manage.",
+      "checked_expected_result": "Appointments opened for the exact checked client and selected institutional brand.",
+      "walkthrough_steps": "Enter the client name, mobile or email and select Find client. | Use Open appointments for the intended client in the selected brand. | Confirm you arrived at Appointments with the matching client and institutional brand filters.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1508-coordinator-find-an-institutional-client-and-open-scoped-appointments.md"
+    },
+    {
+      "key": "institutional-today-and-walk-in-visual-guide-1509",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/ihc",
+      "feature": "Check an empty result at IHC walk-in desk",
+      "variant": "review",
+      "observation_type": "Verified institutional calendar or walk-in workflow",
+      "recorded_context_and_limits": "You are signed in as a Front desk coordinator for the institutional brand you manage.",
+      "checked_expected_result": "The checked search returned the message for an empty result in that brand.",
+      "walkthrough_steps": "Open the desk and confirm your institutional brand. | Search using the client name, mobile or email. | The checked search showed No clients found in this brand. Confirm the selected brand and client details before searching again.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1509-coordinator-check-an-empty-result-at-ihc-walk-in-desk.md"
     }
   ]
 }

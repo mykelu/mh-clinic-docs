@@ -183917,5 +183917,315 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-today-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/ihc"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9925e16f820a2d06c8755bf02d7ccf11943386abab4ac20bd59da0a91b42d3fe",
+    "alt": "Open IHC Today",
+    "guide_features": [
+      "Open IHC Today and find Session calendar"
+    ],
+    "guide_steps": {
+      "Open IHC Today and find Session calendar": 1
+    },
+    "guide_phases": {
+      "Open IHC Today and find Session calendar": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-today-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/ihc",
+    "guide_routes": [
+      "/professional/ihc"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e848331cff3089dd3596645504fb1a4cab9eeba08ed6f9f839692f6e1ef09f4",
+    "alt": "IHC Today",
+    "guide_features": [
+      "Open IHC Today and find Session calendar",
+      "Find the assigned session notes link in IHC Today"
+    ],
+    "guide_steps": {
+      "Open IHC Today and find Session calendar": 2,
+      "Find the assigned session notes link in IHC Today": 1
+    },
+    "guide_phases": {
+      "Open IHC Today and find Session calendar": [
+        "form"
+      ],
+      "Find the assigned session notes link in IHC Today": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-session-calendar-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/ihc",
+    "guide_routes": [
+      "/professional/ihc"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3159dedb18215702e0cf857ab26d2cbe2bd8cc0f35bd7532ddeea99292c014f",
+    "alt": "Session calendar",
+    "guide_features": [
+      "Open IHC Today and find Session calendar",
+      "Find the assigned session notes link in IHC Today"
+    ],
+    "guide_steps": {
+      "Open IHC Today and find Session calendar": 3,
+      "Find the assigned session notes link in IHC Today": 2
+    },
+    "guide_phases": {
+      "Open IHC Today and find Session calendar": [
+        "action",
+        "result"
+      ],
+      "Find the assigned session notes link in IHC Today": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-open-session-notes-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/ihc",
+    "guide_routes": [
+      "/professional/ihc"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2c2bf225e98bdb7fcb9cd3a2a168ecec243da9adeac811bc1358392ef908bc3a",
+    "alt": "Open session notes",
+    "guide_features": [
+      "Find the assigned session notes link in IHC Today"
+    ],
+    "guide_steps": {
+      "Find the assigned session notes link in IHC Today": 3
+    },
+    "guide_phases": {
+      "Find the assigned session notes link in IHC Today": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3a4cd2250a2c394fce4b38ca71502ec3286943a395a263200b719f3eb7f02495",
+    "alt": "IHC walk-in desk →",
+    "guide_features": [
+      "Open IHC walk-in desk and locate Find client"
+    ],
+    "guide_steps": {
+      "Open IHC walk-in desk and locate Find client": 1
+    },
+    "guide_phases": {
+      "Open IHC walk-in desk and locate Find client": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/ihc",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dea1bea36b88b05e6af6400aa4ae05687b3b3611384ddb3c270079815d46a2bb",
+    "alt": "IHC walk-in desk",
+    "guide_features": [
+      "Open IHC walk-in desk and locate Find client",
+      "Check an empty result at IHC walk-in desk"
+    ],
+    "guide_steps": {
+      "Open IHC walk-in desk and locate Find client": 2,
+      "Check an empty result at IHC walk-in desk": 1
+    },
+    "guide_phases": {
+      "Open IHC walk-in desk and locate Find client": [
+        "form"
+      ],
+      "Check an empty result at IHC walk-in desk": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-client-find-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/ihc",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0293113b306f5739b7db4cec0342b6f70a6f4046f5c030c2ab1962790a4f917d",
+    "alt": "Find client",
+    "guide_features": [
+      "Open IHC walk-in desk and locate Find client",
+      "Find an institutional client and open scoped appointments",
+      "Check an empty result at IHC walk-in desk"
+    ],
+    "guide_steps": {
+      "Open IHC walk-in desk and locate Find client": 3,
+      "Find an institutional client and open scoped appointments": 1,
+      "Check an empty result at IHC walk-in desk": 2
+    },
+    "guide_phases": {
+      "Open IHC walk-in desk and locate Find client": [
+        "action",
+        "result"
+      ],
+      "Find an institutional client and open scoped appointments": [
+        "entry"
+      ],
+      "Check an empty result at IHC walk-in desk": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-open-exact-appointments-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/ihc",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7a91514b23f7e1711628694ef0595300854da42cf019982bf378b93178aa2129",
+    "alt": "Open appointments for Synthetic ADB client 7384e22a",
+    "guide_features": [
+      "Find an institutional client and open scoped appointments"
+    ],
+    "guide_steps": {
+      "Find an institutional client and open scoped appointments": 2
+    },
+    "guide_phases": {
+      "Find an institutional client and open scoped appointments": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-filtered-appointment-page-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a7fa689d13fa1dd12dc681d8f23ff7400c2128a5ff577a50443b69120693435d",
+    "alt": "Appointments",
+    "guide_features": [
+      "Find an institutional client and open scoped appointments"
+    ],
+    "guide_steps": {
+      "Find an institutional client and open scoped appointments": 3
+    },
+    "guide_phases": {
+      "Find an institutional client and open scoped appointments": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-no-match-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/ihc",
+    "guide_routes": [
+      "/staff/ihc"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "IHC Today or walk-in desk, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12149f5b5fbef511f3e09f9d15d4d6b6b3e8242ec3bd694271310ec5b563f102",
+    "alt": "No clients found in this brand.",
+    "guide_features": [
+      "Check an empty result at IHC walk-in desk"
+    ],
+    "guide_steps": {
+      "Check an empty result at IHC walk-in desk": 3
+    },
+    "guide_phases": {
+      "Check an empty result at IHC walk-in desk": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

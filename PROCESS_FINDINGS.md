@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,501 / 1,887 checked task paths (79.5%)**, 6,363 reviewed images and 386 pending Clinic candidates. Use the [1,501-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,506 / 1,890 checked task paths (79.7%)**, 6,373 reviewed images and 384 pending Clinic candidates. Use the [1,506-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -174,6 +174,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-152](#f-152) | Workspace previews require Platform Master access | Verified role boundary · Platform Solutions and Documentation | Low |
 | [F-153](#f-153) | Calendar preview counts unresolved events without identifying them in the summary | Observed · Institutional Solutions and Documentation | Low |
 | [F-154](#f-154) | Earlier calendar manual conflated previewing and applying links | Fixed in guide · Documentation | Low |
+| [F-155](#f-155) | The first walk-in capture stopped before the desk screen was checked | Observed during capture · Documentation QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -397,7 +398,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 386 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 384 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2024,6 +2025,18 @@ Reader or process impact. The earlier wording could lead an administrator to exp
 Suggested next action. Describe preview and apply as separate actions whenever the calendar import is documented.
 
 [Before applying](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-no-links-2026-12-02.png) · [Apply confirmation](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-apply-confirmed-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import).
+
+### F-155
+
+**The first walk-in capture stopped before the desk screen was checked** · Observed during capture · Documentation QA. Suggested priority Low.
+
+Observed. The first Coordinator capture showed the IHC walk-in desk entry and then stopped before the desk heading was checked. In the next run, following the verified entry destination loaded IHC walk-in desk and completed the client search and appointments handoff.
+
+Reader or process impact. The first capture alone could not establish whether the desk was available or show the next user step.
+
+Suggested next action. Keep the verified desk and handoff screenshots together. During capture checks, wait for the expected desk page before deciding whether entry failed.
+
+[Desk entry](assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-entry-2026-12-02.png) · [Verified desk](assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk).
 
 ## 4. Record findings during every remaining walkthrough
 

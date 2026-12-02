@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: IHC Today and walk-in desk guides
+
+- Added five guides for assigned IHC visits, walk-in desk search and the scoped appointments handoff.
+- Coverage is 1,506 of 1,890 checked paths, with 384 pending. The findings register contains 155 entries.
+
 ## 2 December 2026: Institutional calendar import guides
 
 - Added five guides for file requirements, reference correction, preview, unresolved events and applying exact matches.

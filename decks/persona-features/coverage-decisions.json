@@ -14144,6 +14144,44 @@
         "variant": "action"
       },
       "reason": "The exact Company administrator saw this native workflow and its visible result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a7984cae1fb911df2e32",
+          "route": "/professional/ihc",
+          "feature": "IHC Today",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/ihc",
+        "feature": "Open IHC Today and find Session calendar",
+        "variant": "review"
+      },
+      "reason": "The exact role used the illustrated institutional workspace and reached the observed result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5d3df7db2ec875cb8df2",
+          "route": "/staff/ihc",
+          "feature": "IHC walk-in desk",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/ihc",
+        "feature": "Open IHC walk-in desk and locate Find client",
+        "variant": "review"
+      },
+      "reason": "The exact role used the illustrated institutional workspace and reached the observed result."
     }
   ]
 }

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 386 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 384 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1541,6 +1541,16 @@
       "impact": "The earlier wording could lead an administrator to expect Preview calendar to save links.",
       "suggested_next_action": "Describe preview and apply as separate actions whenever the calendar import is documented.",
       "evidence": "manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import"
+    },
+    {
+      "id": "F-155",
+      "category": "The first walk-in capture stopped before the desk screen was checked",
+      "status": "Observed during capture · Documentation QA",
+      "priority": "Low",
+      "observed": "The first Coordinator capture showed the IHC walk-in desk entry and then stopped before the desk heading was checked. In the next run, following the verified entry destination loaded IHC walk-in desk and completed the client search and appointments handoff.",
+      "impact": "The first capture alone could not establish whether the desk was available or show the next user step.",
+      "suggested_next_action": "Keep the verified desk and handoff screenshots together. During capture checks, wait for the expected desk page before deciding whether entry failed.",
+      "evidence": "manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk"
     }
   ]
 }

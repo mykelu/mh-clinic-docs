@@ -19,6 +19,16 @@ Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such 
 
 *Synthetic coordinator-training capture, November 2026. Coordinators confirm the institutional brand (`ABC Bank`) before searching for an existing client or booking a walk-in visit.*
 
+### Checked IHC Today and walk-in desk
+
+The checked Institutional counselor could use IHC Today and find the assigned visit’s session notes link. The checked Front desk coordinator could use IHC walk-in desk to find a client in the selected institutional brand and open that client’s filtered appointments. A separate search showed the empty result.
+
+- [Open IHC Today and find Session calendar](../decks/persona-features/1505-ihc-professional-open-ihc-today-and-find-session-calendar.md)
+- [Find the assigned session notes link in IHC Today](../decks/persona-features/1506-ihc-professional-find-the-assigned-session-notes-link-in-ihc-today.md)
+- [Open IHC walk-in desk and locate Find client](../decks/persona-features/1507-coordinator-open-ihc-walk-in-desk-and-locate-find-client.md)
+- [Find an institutional client and open scoped appointments](../decks/persona-features/1508-coordinator-find-an-institutional-client-and-open-scoped-appointments.md)
+- [Check an empty result at IHC walk-in desk](../decks/persona-features/1509-coordinator-check-an-empty-result-at-ihc-walk-in-desk.md)
+
 ## 2. Institutional Client Codes & Demographics
 - **Client Code Format:** `MMDDYYYY+Initials+MMDDYYYY` (normalized Unicode initials, generated in `/professional/appointments/[appointmentId]/institutional-code`).
 - **6-Band Demographics (`/professional/appointments/[appointmentId]/institutional-profile`):** Records `genderIdentity`, `geographicOrigin`, `dutyStation` (`headquarters` vs. `field_office`), `tenure`, `staffCategory`, and `gradeBand` (`levels_1_to_6` vs. `levels_7_plus`), feeding `R16`.
